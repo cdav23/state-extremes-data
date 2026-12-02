@@ -1,0 +1,61 @@
+name: Build feed
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "11,41 * * * *"   # backup only; the main trigger is an outside call every 15 minutes
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: build-feed
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 14
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 1
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+      - run: pip install -q numpy
+      - name: Restore today's readings
+        uses: actions/cache/restore@v4
+        with:
+          path: cache/store.json.gz
+          key: store-${{ github.run_id }}
+          restore-keys: store-
+      - name: Build the feed (new readings since the last run)
+        working-directory: model
+        run: python build_feed.py
+      - name: Keep today's readings for the next run
+        uses: actions/cache/save@v4
+        with:
+          path: cache/store.json.gz
+          key: store-${{ github.run_id }}
+      - name: Drop older copies of the readings
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh cache list --key store- --sort created_at --order desc --limit 100 --json id --jq '.[3:][].id' | xargs -r -n1 gh cache delete || true
+      - name: Save last rain / last snow
+        run: |
+          git config user.name "state-extremes-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add model/state
+          if ! git diff --cached --quiet; then
+            git commit -q -m "Last rain/snow $(date -u '+%Y-%m-%d %H:%MZ')"
+            for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 5; done
+          fi
+      - name: Publish the feed (feed branch, latest only)
+        run: |
+          mkdir -p /tmp/feed && cp feed/*.json /tmp/feed/
+          cd /tmp/feed
+          git init -q -b feed
+          git config user.name "state-extremes-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .
+          git commit -q -m "Feed $(date -u '+%Y-%m-%d %H:%MZ')"
+          git push -q --force "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" feed
