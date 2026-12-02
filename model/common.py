@@ -63,7 +63,7 @@ def short_name(nm, n=12):
     if len(s) > n:
         cut = ""
         for w in re.split(r"(?<=[ \-])", s):
-            if len(cut + w) > n:
+            if len((cut + w).rstrip(" -")) > n:
                 break
             cut += w
         s = cut.strip(" -") or s[:n]
