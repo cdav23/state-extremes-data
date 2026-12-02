@@ -63,7 +63,7 @@
   "rain": {
    "date": "2026-12-02",
    "name": "NR DURANGO",
-   "v": 0.54
+   "v": 0.55
   },
   "snow": {
    "date": "2026-11-29",
@@ -501,8 +501,8 @@
  "TX": {
   "rain": {
    "date": "2026-12-02",
-   "name": "NR EL PASO",
-   "v": 0.23
+   "name": "NR DELL CITY",
+   "v": 0.38
   },
   "snow": {
    "date": "2026-11-24",
