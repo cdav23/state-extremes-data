@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-03",
    "name": "NR CORDOVA",
-   "v": 1.28
+   "v": 1.78
   },
   "snow": {
    "date": "2026-12-01",
@@ -26,8 +26,8 @@
  "AR": {
   "rain": {
    "date": "2026-12-03",
-   "name": "ARKADELPHIA",
-   "v": 0.91
+   "name": "LITTLE ROCK",
+   "v": 1.15
   },
   "snow": {
    "date": "2026-11-26",
@@ -63,7 +63,7 @@
   "rain": {
    "date": "2026-12-03",
    "name": "NR LAPORTE",
-   "v": 1.12
+   "v": 1.28
   },
   "snow": {
    "date": "2026-12-03",
@@ -111,7 +111,7 @@
   "rain": {
    "date": "2026-12-03",
    "name": "THOMASVILLE",
-   "v": 0.14
+   "v": 0.15
   },
   "snow": {
    "date": "2026-11-27",
@@ -201,8 +201,8 @@
  "LA": {
   "rain": {
    "date": "2026-12-03",
-   "name": "NR PROVENCAL",
-   "v": 2.68
+   "name": "SHREVEPORT",
+   "v": 2.97
   },
   "snow": {
    "date": "2026-01-25",
@@ -274,7 +274,7 @@
   "rain": {
    "date": "2026-12-03",
    "name": "KANSAS CITY",
-   "v": 0.09
+   "v": 0.19
   },
   "snow": {
    "date": "2026-11-27",
@@ -286,7 +286,7 @@
   "rain": {
    "date": "2026-12-03",
    "name": "GREENVILLE",
-   "v": 0.44
+   "v": 0.53
   },
   "snow": {
    "date": "2026-01-24",
@@ -333,8 +333,8 @@
  "NE": {
   "rain": {
    "date": "2026-12-03",
-   "name": "KEARNEY",
-   "v": 0.69
+   "name": "POOLE",
+   "v": 0.79
   },
   "snow": {
    "date": "2026-11-29",
@@ -346,7 +346,7 @@
   "rain": {
    "date": "2026-12-03",
    "name": "NR FRANCESTOWN",
-   "v": 0.05
+   "v": 0.07
   },
   "snow": {
    "date": "2026-11-15",
@@ -502,7 +502,7 @@
   "rain": {
    "date": "2026-12-03",
    "name": "KENNARD",
-   "v": 4.29
+   "v": 4.37
   },
   "snow": {
    "date": "2026-11-24",
@@ -586,7 +586,7 @@
   "rain": {
    "date": "2026-12-03",
    "name": "CHEYENNE",
-   "v": 0.46
+   "v": 0.47
   },
   "snow": {
    "date": "2026-12-03",
