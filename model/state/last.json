@@ -27,7 +27,7 @@
   "rain": {
    "date": "2026-12-02",
    "name": "MARIANNA",
-   "v": 0.08
+   "v": 0.12
   },
   "snow": {
    "date": "2026-11-26",
@@ -153,7 +153,7 @@
  "IL": {
   "rain": {
    "date": "2026-12-02",
-   "name": "FAIRFIELD",
+   "name": "LACON",
    "v": 0.07
   },
   "snow": {
@@ -370,7 +370,7 @@
   "rain": {
    "date": "2026-12-02",
    "name": "MOGOLLON",
-   "v": 1.29
+   "v": 1.38
   },
   "snow": {
    "date": "2026-12-02",
