@@ -38,8 +38,8 @@
  "AZ": {
   "rain": {
    "date": "2026-12-03",
-   "name": "NR ELEPHANT HEAD",
-   "v": 0.3
+   "name": "NR SOUTH KOMELIK",
+   "v": 0.33
   },
   "snow": {
    "date": "2026-12-02",
@@ -50,8 +50,8 @@
  "CA": {
   "rain": {
    "date": "2026-12-03",
-   "name": "NR GASQUET",
-   "v": 0.26
+   "name": "NR SCOTIA",
+   "v": 0.3
   },
   "snow": {
    "date": "2026-12-01",
@@ -63,7 +63,7 @@
   "rain": {
    "date": "2026-12-03",
    "name": "NR ROXBOROUGH PARK",
-   "v": 0.45
+   "v": 0.52
   },
   "snow": {
    "date": "2026-12-03",
@@ -429,8 +429,8 @@
  "OR": {
   "rain": {
    "date": "2026-12-03",
-   "name": "BROOKINGS",
-   "v": 0.3
+   "name": "GOLD BEACH",
+   "v": 0.33
   },
   "snow": {
    "date": "2026-11-22",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-03",
    "name": "NR NEILTON",
-   "v": 0.3
+   "v": 0.39
   },
   "snow": {
    "date": "2026-11-26",
