@@ -123,7 +123,7 @@
   "rain": {
    "date": "2026-12-03",
    "name": "NR WAILUA HOMESTEADS",
-   "v": 0.8
+   "v": 0.85
   }
  },
  "IA": {
@@ -202,7 +202,7 @@
   "rain": {
    "date": "2026-12-03",
    "name": "SHREVEPORT",
-   "v": 3.32
+   "v": 3.43
   },
   "snow": {
    "date": "2026-01-25",
@@ -382,7 +382,7 @@
   "rain": {
    "date": "2026-12-03",
    "name": "NR DENIO",
-   "v": 0.17
+   "v": 0.2
   },
   "snow": {
    "date": "2026-12-01",
@@ -489,8 +489,8 @@
  "TN": {
   "rain": {
    "date": "2026-12-03",
-   "name": "MEMPHIS",
-   "v": 0.07
+   "name": "MILLINGTON",
+   "v": 0.14
   },
   "snow": {
    "date": "2026-11-28",
