@@ -26,8 +26,8 @@
  "AR": {
   "rain": {
    "date": "2026-12-03",
-   "name": "NR MOUNTAIN PINE",
-   "v": 0.26
+   "name": "CADDO GAP",
+   "v": 0.32
   },
   "snow": {
    "date": "2026-11-26",
@@ -202,7 +202,7 @@
   "rain": {
    "date": "2026-12-03",
    "name": "NR PROVENCAL",
-   "v": 2.41
+   "v": 2.58
   },
   "snow": {
    "date": "2026-01-25",
