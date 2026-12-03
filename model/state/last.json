@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-03",
    "name": "SELDOVIA",
-   "v": 0.69
+   "v": 0.79
   },
   "snow": {
    "date": "2026-12-01",
@@ -27,7 +27,7 @@
   "rain": {
    "date": "2026-12-03",
    "name": "NR VANDERVOORT",
-   "v": 0.21
+   "v": 0.22
   },
   "snow": {
    "date": "2026-11-26",
@@ -50,8 +50,8 @@
  "CA": {
   "rain": {
    "date": "2026-12-03",
-   "name": "KEP'EL",
-   "v": 0.99
+   "name": "NR TRINITY CENTER",
+   "v": 1.2
   },
   "snow": {
    "date": "2026-12-01",
@@ -67,8 +67,8 @@
   },
   "snow": {
    "date": "2026-12-03",
-   "name": "NR BLACK FOREST",
-   "v": 5.2
+   "name": "FLORISSANT",
+   "v": 8.0
   }
  },
  "CT": {
@@ -178,7 +178,7 @@
   "rain": {
    "date": "2026-12-03",
    "name": "OBERLIN",
-   "v": 0.66
+   "v": 0.82
   },
   "snow": {
    "date": "2026-05-06",
@@ -334,7 +334,7 @@
   "rain": {
    "date": "2026-12-03",
    "name": "MCCOOK",
-   "v": 0.36
+   "v": 0.45
   },
   "snow": {
    "date": "2026-11-29",
@@ -418,7 +418,7 @@
   "rain": {
    "date": "2026-12-03",
    "name": "PAULS VALLEY",
-   "v": 0.73
+   "v": 0.83
   },
   "snow": {
    "date": "2026-01-26",
@@ -586,7 +586,7 @@
   "rain": {
    "date": "2026-12-03",
    "name": "CHEYENNE",
-   "v": 0.23
+   "v": 0.32
   },
   "snow": {
    "date": "2026-12-03",
