@@ -40,15 +40,6 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           gh cache list --key store- --sort created_at --order desc --limit 100 --json id --jq '.[3:][].id' | xargs -r -n1 gh cache delete || true
-      - name: Save last rain / last snow
-        run: |
-          git config user.name "state-extremes-bot"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add model/state
-          if ! git diff --cached --quiet; then
-            git commit -q -m "Last rain/snow $(date -u '+%Y-%m-%d %H:%MZ')"
-            for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 5; done
-          fi
       - name: Publish the feed (feed branch, latest only)
         run: |
           mkdir -p /tmp/feed && cp feed/*.json /tmp/feed/
@@ -58,4 +49,14 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add .
           git commit -q -m "Feed $(date -u '+%Y-%m-%d %H:%MZ')"
-          git push -q --force "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" feed
+          for i in 1 2 3; do git push -q --force "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" feed && exit 0; sleep 10; done
+          exit 1
+      - name: Save last rain / last snow
+        run: |
+          git config user.name "state-extremes-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add model/state
+          if ! git diff --cached --quiet; then
+            git commit -q -m "Last rain/snow $(date -u '+%Y-%m-%d %H:%MZ')"
+            for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 5; done
+          fi
