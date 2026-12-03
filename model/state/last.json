@@ -123,7 +123,7 @@
   "rain": {
    "date": "2026-12-03",
    "name": "NR WAILUA HOMESTEADS",
-   "v": 0.85
+   "v": 0.9
   }
  },
  "IA": {
@@ -381,8 +381,8 @@
  "NV": {
   "rain": {
    "date": "2026-12-03",
-   "name": "NR DENIO",
-   "v": 0.2
+   "name": "GLENBROOK",
+   "v": 0.16
   },
   "snow": {
    "date": "2026-12-01",
