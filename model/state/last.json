@@ -62,8 +62,8 @@
  "CO": {
   "rain": {
    "date": "2026-12-02",
-   "name": "NR PIEDRA",
-   "v": 0.6
+   "name": "JOHNSON VILLAGE",
+   "v": 0.63
   },
   "snow": {
    "date": "2026-12-02",
@@ -356,9 +356,9 @@
  },
  "NJ": {
   "rain": {
-   "date": "2026-11-30",
-   "name": "ATLANTIC CITY",
-   "v": 0.93
+   "date": "2026-12-03",
+   "name": "MILLSTONE",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-03-12",
@@ -501,8 +501,8 @@
  "TX": {
   "rain": {
    "date": "2026-12-03",
-   "name": "NR PADUCAH",
-   "v": 0.09
+   "name": "LAMESA",
+   "v": 0.2
   },
   "snow": {
    "date": "2026-11-24",
