@@ -62,7 +62,7 @@
  "CO": {
   "rain": {
    "date": "2026-12-02",
-   "name": "NR DURANGO",
+   "name": "HOTCHKISS",
    "v": 0.59
   },
   "snow": {
@@ -123,7 +123,7 @@
   "rain": {
    "date": "2026-12-02",
    "name": "NR WAIMEA",
-   "v": 1.77
+   "v": 1.79
   }
  },
  "IA": {
@@ -154,7 +154,7 @@
   "rain": {
    "date": "2026-12-02",
    "name": "LACON",
-   "v": 0.07
+   "v": 0.08
   },
   "snow": {
    "date": "2026-11-26",
@@ -237,8 +237,8 @@
  "ME": {
   "rain": {
    "date": "2026-12-02",
-   "name": "NR TURNER",
-   "v": 0.07
+   "name": "NR WOODLAND",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-10-16",
