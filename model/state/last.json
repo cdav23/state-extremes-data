@@ -63,7 +63,7 @@
   "rain": {
    "date": "2026-12-02",
    "name": "NR DURANGO",
-   "v": 0.55
+   "v": 0.56
   },
   "snow": {
    "date": "2026-11-29",
@@ -142,7 +142,7 @@
   "rain": {
    "date": "2026-12-02",
    "name": "NR RIRIE",
-   "v": 0.49
+   "v": 0.5
   },
   "snow": {
    "date": "2026-11-28",
@@ -374,8 +374,8 @@
   },
   "snow": {
    "date": "2026-12-02",
-   "name": "NR OMEGA",
-   "v": 2.0
+   "name": "NR BONITO LAKE",
+   "v": 4.0
   }
  },
  "NV": {
@@ -501,8 +501,8 @@
  "TX": {
   "rain": {
    "date": "2026-12-02",
-   "name": "NR EL PASO",
-   "v": 0.28
+   "name": "NR DELL CITY",
+   "v": 0.54
   },
   "snow": {
    "date": "2026-11-24",
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2026-12-02",
-   "name": "NR LOOMIS",
-   "v": 0.17
+   "name": "NR RIVERPOINT",
+   "v": 1.23
   },
   "snow": {
    "date": "2026-11-26",
