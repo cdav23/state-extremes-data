@@ -39,7 +39,7 @@
   "rain": {
    "date": "2026-12-02",
    "name": "NR NEW RIVER",
-   "v": 3.84
+   "v": 3.88
   },
   "snow": {
    "date": "2026-12-02",
@@ -417,8 +417,8 @@
  "OK": {
   "rain": {
    "date": "2026-12-02",
-   "name": "GUYMON",
-   "v": 0.15
+   "name": "GOODWELL",
+   "v": 0.52
   },
   "snow": {
    "date": "2026-01-26",
