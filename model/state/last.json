@@ -50,8 +50,8 @@
  "CA": {
   "rain": {
    "date": "2026-12-03",
-   "name": "NR GASQUET",
-   "v": 0.15
+   "name": "KEP'EL",
+   "v": 0.16
   },
   "snow": {
    "date": "2026-12-01",
@@ -122,8 +122,8 @@
  "HI": {
   "rain": {
    "date": "2026-12-03",
-   "name": "MILILANI MAUKA",
-   "v": 0.06
+   "name": "NR HANA",
+   "v": 0.09
   }
  },
  "IA": {
@@ -176,9 +176,9 @@
  },
  "KS": {
   "rain": {
-   "date": "2026-12-02",
-   "name": "ELKHART",
-   "v": 0.06
+   "date": "2026-12-03",
+   "name": "NR ST. FRANCIS",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-05-06",
