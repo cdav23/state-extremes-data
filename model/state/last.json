@@ -39,7 +39,7 @@
   "rain": {
    "date": "2026-12-03",
    "name": "NR SAN MANUEL",
-   "v": 0.18
+   "v": 0.19
   },
   "snow": {
    "date": "2026-12-02",
@@ -63,7 +63,7 @@
   "rain": {
    "date": "2026-12-03",
    "name": "ROCK CREEK PARK",
-   "v": 0.2
+   "v": 0.23
   },
   "snow": {
    "date": "2026-12-03",
@@ -109,9 +109,9 @@
  },
  "GA": {
   "rain": {
-   "date": "2026-12-02",
-   "name": "SUWANEE",
-   "v": 0.07
+   "date": "2026-12-03",
+   "name": "THOMASVILLE",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-11-27",
@@ -123,7 +123,7 @@
   "rain": {
    "date": "2026-12-02",
    "name": "NR WAIMEA",
-   "v": 1.95
+   "v": 1.98
   }
  },
  "IA": {
@@ -370,7 +370,7 @@
   "rain": {
    "date": "2026-12-03",
    "name": "NR REDROCK",
-   "v": 0.12
+   "v": 0.13
   },
   "snow": {
    "date": "2026-12-02",
@@ -429,8 +429,8 @@
  "OR": {
   "rain": {
    "date": "2026-12-03",
-   "name": "BROOKINGS",
-   "v": 0.05
+   "name": "NR MAPLETON",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-11-22",
@@ -501,8 +501,8 @@
  "TX": {
   "rain": {
    "date": "2026-12-03",
-   "name": "MIDLAND",
-   "v": 0.35
+   "name": "BEAUMONT",
+   "v": 1.29
   },
   "snow": {
    "date": "2026-11-24",
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2026-12-03",
-   "name": "NR AMANDA PARK",
-   "v": 0.12
+   "name": "NR CLALLAM BAY",
+   "v": 0.14
   },
   "snow": {
    "date": "2026-11-26",
