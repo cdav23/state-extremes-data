@@ -1,9 +1,9 @@
 {
  "AK": {
   "rain": {
-   "date": "2026-12-02",
-   "name": "NR SAXMAN",
-   "v": 1.01
+   "date": "2026-12-03",
+   "name": "NR PILOT POINT",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-01",
@@ -38,8 +38,8 @@
  "AZ": {
   "rain": {
    "date": "2026-12-03",
-   "name": "NR SAN MANUEL",
-   "v": 0.19
+   "name": "NR SOUTH KOMELIK",
+   "v": 0.25
   },
   "snow": {
    "date": "2026-12-02",
@@ -51,7 +51,7 @@
   "rain": {
    "date": "2026-12-03",
    "name": "NR JAMUL",
-   "v": 0.05
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-01",
@@ -62,8 +62,8 @@
  "CO": {
   "rain": {
    "date": "2026-12-03",
-   "name": "ROCK CREEK PARK",
-   "v": 0.23
+   "name": "NR ROXBOROUGH PARK",
+   "v": 0.36
   },
   "snow": {
    "date": "2026-12-03",
@@ -417,8 +417,8 @@
  "OK": {
   "rain": {
    "date": "2026-12-03",
-   "name": "SWEETWATER",
-   "v": 0.16
+   "name": "SAYRE",
+   "v": 0.21
   },
   "snow": {
    "date": "2026-01-26",
@@ -429,8 +429,8 @@
  "OR": {
   "rain": {
    "date": "2026-12-03",
-   "name": "NR MAPLETON",
-   "v": 0.06
+   "name": "GOLD BEACH",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-11-22",
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2026-12-03",
-   "name": "NR CLALLAM BAY",
-   "v": 0.14
+   "name": "NR NEILTON",
+   "v": 0.21
   },
   "snow": {
    "date": "2026-11-26",
