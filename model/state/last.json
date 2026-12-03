@@ -62,8 +62,8 @@
  "CO": {
   "rain": {
    "date": "2026-12-02",
-   "name": "HOTCHKISS",
-   "v": 0.59
+   "name": "NR PIEDRA",
+   "v": 0.6
   },
   "snow": {
    "date": "2026-12-02",
@@ -123,7 +123,7 @@
   "rain": {
    "date": "2026-12-02",
    "name": "NR WAIMEA",
-   "v": 1.87
+   "v": 1.88
   }
  },
  "IA": {
@@ -500,9 +500,9 @@
  },
  "TX": {
   "rain": {
-   "date": "2026-12-02",
-   "name": "NR DELL CITY",
-   "v": 0.72
+   "date": "2026-12-03",
+   "name": "NR PADUCAH",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-11-24",
