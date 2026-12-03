@@ -38,8 +38,8 @@
  "AZ": {
   "rain": {
    "date": "2026-12-03",
-   "name": "NR SOUTH KOMELIK",
-   "v": 0.29
+   "name": "NR ELEPHANT HEAD",
+   "v": 0.3
   },
   "snow": {
    "date": "2026-12-02",
@@ -429,8 +429,8 @@
  "OR": {
   "rain": {
    "date": "2026-12-03",
-   "name": "GOLD BEACH",
-   "v": 0.14
+   "name": "BROOKINGS",
+   "v": 0.3
   },
   "snow": {
    "date": "2026-11-22",
@@ -514,7 +514,7 @@
   "rain": {
    "date": "2026-12-03",
    "name": "NR BONANZA",
-   "v": 0.08
+   "v": 0.09
   },
   "snow": {
    "date": "2026-11-20",
