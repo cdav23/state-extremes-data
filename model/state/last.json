@@ -38,8 +38,8 @@
  "AZ": {
   "rain": {
    "date": "2026-12-03",
-   "name": "NR CLIFTON",
-   "v": 0.05
+   "name": "NR ARIVACA",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-02",
@@ -62,8 +62,8 @@
  "CO": {
   "rain": {
    "date": "2026-12-03",
-   "name": "REDSTONE",
-   "v": 0.05
+   "name": "NR ROXBOROUGH PARK",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-02",
@@ -417,8 +417,8 @@
  "OK": {
   "rain": {
    "date": "2026-12-03",
-   "name": "NR REYDON",
-   "v": 0.05
+   "name": "SWEETWATER",
+   "v": 0.1
   },
   "snow": {
    "date": "2026-01-26",
