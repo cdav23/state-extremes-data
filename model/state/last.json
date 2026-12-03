@@ -50,8 +50,8 @@
  "CA": {
   "rain": {
    "date": "2026-12-03",
-   "name": "NR GASQUET",
-   "v": 0.73
+   "name": "NR SCOTIA",
+   "v": 0.83
   },
   "snow": {
    "date": "2026-12-01",
@@ -63,7 +63,7 @@
   "rain": {
    "date": "2026-12-03",
    "name": "NR ROXBOROUGH PARK",
-   "v": 0.58
+   "v": 0.63
   },
   "snow": {
    "date": "2026-12-03",
@@ -122,8 +122,8 @@
  "HI": {
   "rain": {
    "date": "2026-12-03",
-   "name": "HILO",
-   "v": 0.43
+   "name": "MILILANI MAUKA",
+   "v": 0.51
   }
  },
  "IA": {
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-03",
    "name": "NR NEILTON",
-   "v": 0.51
+   "v": 0.63
   },
   "snow": {
    "date": "2026-11-26",
