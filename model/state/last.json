@@ -38,8 +38,8 @@
  "AZ": {
   "rain": {
    "date": "2026-12-03",
-   "name": "NR SAN MANUEL",
-   "v": 0.12
+   "name": "NR ARIVACA",
+   "v": 0.15
   },
   "snow": {
    "date": "2026-12-02",
@@ -62,8 +62,8 @@
  "CO": {
   "rain": {
    "date": "2026-12-03",
-   "name": "NR PENROSE",
-   "v": 0.13
+   "name": "ROCK CREEK PARK",
+   "v": 0.2
   },
   "snow": {
    "date": "2026-12-02",
@@ -123,7 +123,7 @@
   "rain": {
    "date": "2026-12-02",
    "name": "NR WAIMEA",
-   "v": 1.88
+   "v": 1.95
   }
  },
  "IA": {
@@ -417,8 +417,8 @@
  "OK": {
   "rain": {
    "date": "2026-12-03",
-   "name": "SWEETWATER",
-   "v": 0.1
+   "name": "NR REYDON",
+   "v": 0.11
   },
   "snow": {
    "date": "2026-01-26",
@@ -502,7 +502,7 @@
   "rain": {
    "date": "2026-12-03",
    "name": "MIDLAND",
-   "v": 0.34
+   "v": 0.35
   },
   "snow": {
    "date": "2026-11-24",
@@ -548,9 +548,9 @@
  },
  "WA": {
   "rain": {
-   "date": "2026-12-02",
-   "name": "NR RIVERPOINT",
-   "v": 1.23
+   "date": "2026-12-03",
+   "name": "NR CLALLAM BAY",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-11-26",
