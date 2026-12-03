@@ -62,8 +62,8 @@
  "CO": {
   "rain": {
    "date": "2026-12-03",
-   "name": "NR ROXBOROUGH PARK",
-   "v": 0.09
+   "name": "NR PENROSE",
+   "v": 0.13
   },
   "snow": {
    "date": "2026-12-02",
@@ -97,9 +97,9 @@
  },
  "FL": {
   "rain": {
-   "date": "2026-12-02",
-   "name": "NR CLEVELAND",
-   "v": 0.3
+   "date": "2026-12-03",
+   "name": "LAKEWOOD RANCH",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-01-18",
@@ -284,9 +284,9 @@
  },
  "MS": {
   "rain": {
-   "date": "2026-12-02",
-   "name": "BATESVILLE",
-   "v": 0.05
+   "date": "2026-12-03",
+   "name": "NR REDWOOD",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-01-24",
@@ -358,7 +358,7 @@
   "rain": {
    "date": "2026-12-03",
    "name": "MILLSTONE",
-   "v": 0.06
+   "v": 0.09
   },
   "snow": {
    "date": "2026-03-12",
