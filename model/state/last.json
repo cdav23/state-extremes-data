@@ -39,7 +39,7 @@
   "rain": {
    "date": "2026-12-03",
    "name": "NR ELEPHANT HEAD",
-   "v": 0.78
+   "v": 0.86
   },
   "snow": {
    "date": "2026-12-03",
@@ -62,8 +62,8 @@
  "CO": {
   "rain": {
    "date": "2026-12-03",
-   "name": "MERINO",
-   "v": 1.0
+   "name": "NR SOMERSET",
+   "v": 1.01
   },
   "snow": {
    "date": "2026-12-03",
@@ -123,7 +123,7 @@
   "rain": {
    "date": "2026-12-03",
    "name": "HILO",
-   "v": 0.68
+   "v": 0.69
   }
  },
  "IA": {
@@ -285,8 +285,8 @@
  "MS": {
   "rain": {
    "date": "2026-12-03",
-   "name": "NR CARY",
-   "v": 0.16
+   "name": "GREENVILLE",
+   "v": 0.24
   },
   "snow": {
    "date": "2026-01-24",
