@@ -27,7 +27,7 @@
   "rain": {
    "date": "2026-12-03",
    "name": "EL DORADO",
-   "v": 2.41
+   "v": 2.54
   },
   "snow": {
    "date": "2026-11-26",
@@ -122,8 +122,8 @@
  "HI": {
   "rain": {
    "date": "2026-12-03",
-   "name": "NR WAIMEA",
-   "v": 0.9
+   "name": "NR WAILUA HOMESTEADS",
+   "v": 1.01
   }
  },
  "IA": {
@@ -142,7 +142,7 @@
   "rain": {
    "date": "2026-12-03",
    "name": "NR RIRIE",
-   "v": 0.05
+   "v": 0.06
   },
   "snow": {
    "date": "2026-11-28",
@@ -382,7 +382,7 @@
   "rain": {
    "date": "2026-12-03",
    "name": "NR DENIO",
-   "v": 0.23
+   "v": 0.28
   },
   "snow": {
    "date": "2026-12-01",
