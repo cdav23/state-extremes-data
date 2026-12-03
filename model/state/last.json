@@ -38,8 +38,8 @@
  "AZ": {
   "rain": {
    "date": "2026-12-03",
-   "name": "NR SOUTH KOMELIK",
-   "v": 0.17
+   "name": "NR SAN MANUEL",
+   "v": 0.18
   },
   "snow": {
    "date": "2026-12-02",
@@ -369,8 +369,8 @@
  "NM": {
   "rain": {
    "date": "2026-12-03",
-   "name": "MOUNTAINAIR",
-   "v": 0.07
+   "name": "NR REDROCK",
+   "v": 0.12
   },
   "snow": {
    "date": "2026-12-02",
@@ -428,9 +428,9 @@
  },
  "OR": {
   "rain": {
-   "date": "2026-12-02",
-   "name": "NR COVE",
-   "v": 0.06
+   "date": "2026-12-03",
+   "name": "BROOKINGS",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-11-22",
@@ -512,9 +512,9 @@
  },
  "UT": {
   "rain": {
-   "date": "2026-12-02",
-   "name": "NR OAKLEY",
-   "v": 0.9
+   "date": "2026-12-03",
+   "name": "NR BONANZA",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-11-20",
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2026-12-03",
-   "name": "NR NEILTON",
-   "v": 0.1
+   "name": "NR AMANDA PARK",
+   "v": 0.12
   },
   "snow": {
    "date": "2026-11-26",
