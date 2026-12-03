@@ -50,8 +50,8 @@
  "CA": {
   "rain": {
    "date": "2026-12-03",
-   "name": "NR GASQUET",
-   "v": 0.93
+   "name": "KEP'EL",
+   "v": 0.99
   },
   "snow": {
    "date": "2026-12-01",
@@ -202,7 +202,7 @@
   "rain": {
    "date": "2026-12-03",
    "name": "NR PROVENCAL",
-   "v": 2.25
+   "v": 2.41
   },
   "snow": {
    "date": "2026-01-25",
