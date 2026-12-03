@@ -26,8 +26,8 @@
  "AR": {
   "rain": {
    "date": "2026-12-03",
-   "name": "NR VANDERVOORT",
-   "v": 0.22
+   "name": "NR MOUNTAIN PINE",
+   "v": 0.26
   },
   "snow": {
    "date": "2026-11-26",
@@ -39,7 +39,7 @@
   "rain": {
    "date": "2026-12-03",
    "name": "NR ELEPHANT HEAD",
-   "v": 0.59
+   "v": 0.7
   },
   "snow": {
    "date": "2026-12-02",
@@ -63,7 +63,7 @@
   "rain": {
    "date": "2026-12-03",
    "name": "NR SOMERSET",
-   "v": 0.81
+   "v": 0.96
   },
   "snow": {
    "date": "2026-12-03",
@@ -122,15 +122,15 @@
  "HI": {
   "rain": {
    "date": "2026-12-03",
-   "name": "MILILANI MAUKA",
-   "v": 0.65
+   "name": "HILO",
+   "v": 0.66
   }
  },
  "IA": {
   "rain": {
-   "date": "2026-11-29",
-   "name": "LAMONI",
-   "v": 0.28
+   "date": "2026-12-03",
+   "name": "PALO",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-11-26",
@@ -164,8 +164,8 @@
  },
  "IN": {
   "rain": {
-   "date": "2026-12-02",
-   "name": "PLYMOUTH",
+   "date": "2026-12-03",
+   "name": "HARRODSBURG",
    "v": 0.09
   },
   "snow": {
@@ -406,7 +406,7 @@
   "rain": {
    "date": "2026-12-03",
    "name": "BALLVILLE",
-   "v": 0.08
+   "v": 0.09
   },
   "snow": {
    "date": "2026-03-28",
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-03",
    "name": "BROOKINGS",
-   "v": 1.01
+   "v": 1.02
   },
   "snow": {
    "date": "2026-11-22",
@@ -513,8 +513,8 @@
  "UT": {
   "rain": {
    "date": "2026-12-03",
-   "name": "NR BONANZA",
-   "v": 0.1
+   "name": "NR FILLMORE",
+   "v": 0.11
   },
   "snow": {
    "date": "2026-11-20",
