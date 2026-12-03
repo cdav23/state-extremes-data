@@ -26,8 +26,8 @@
  "AR": {
   "rain": {
    "date": "2026-12-03",
-   "name": "LITTLE ROCK",
-   "v": 1.15
+   "name": "NATURAL STEPS",
+   "v": 1.22
   },
   "snow": {
    "date": "2026-11-26",
@@ -142,7 +142,7 @@
   "rain": {
    "date": "2026-12-03",
    "name": "NR SODA SPRINGS",
-   "v": 0.05
+   "v": 0.09
   },
   "snow": {
    "date": "2026-11-28",
@@ -501,8 +501,8 @@
  "TX": {
   "rain": {
    "date": "2026-12-03",
-   "name": "KENNARD",
-   "v": 4.37
+   "name": "NR ALTO",
+   "v": 4.45
   },
   "snow": {
    "date": "2026-11-24",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-03",
    "name": "NR NEILTON",
-   "v": 0.91
+   "v": 0.92
   },
   "snow": {
    "date": "2026-11-26",
