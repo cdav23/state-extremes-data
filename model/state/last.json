@@ -39,7 +39,7 @@
   "rain": {
    "date": "2026-12-03",
    "name": "NR ELEPHANT HEAD",
-   "v": 0.88
+   "v": 0.92
   },
   "snow": {
    "date": "2026-12-03",
@@ -122,8 +122,8 @@
  "HI": {
   "rain": {
    "date": "2026-12-03",
-   "name": "MILILANI MAUKA",
-   "v": 0.71
+   "name": "NR WAIMEA",
+   "v": 0.78
   }
  },
  "IA": {
@@ -286,7 +286,7 @@
   "rain": {
    "date": "2026-12-03",
    "name": "GREENVILLE",
-   "v": 0.53
+   "v": 1.0
   },
   "snow": {
    "date": "2026-01-24",
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-03",
    "name": "BROOKINGS",
-   "v": 1.16
+   "v": 1.26
   },
   "snow": {
    "date": "2026-11-22",
@@ -536,9 +536,9 @@
  },
  "VT": {
   "rain": {
-   "date": "2026-11-30",
-   "name": "SPRINGFIELD",
-   "v": 0.41
+   "date": "2026-12-03",
+   "name": "UNDERHILL CENTER",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-11-13",
