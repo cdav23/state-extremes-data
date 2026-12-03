@@ -37,9 +37,9 @@
  },
  "AZ": {
   "rain": {
-   "date": "2026-12-02",
-   "name": "NR NEW RIVER",
-   "v": 3.88
+   "date": "2026-12-03",
+   "name": "NR CLIFTON",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-02",
@@ -61,9 +61,9 @@
  },
  "CO": {
   "rain": {
-   "date": "2026-12-02",
-   "name": "JOHNSON VILLAGE",
-   "v": 0.63
+   "date": "2026-12-03",
+   "name": "REDSTONE",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-02",
@@ -200,9 +200,9 @@
  },
  "LA": {
   "rain": {
-   "date": "2026-12-02",
-   "name": "AMITE CITY",
-   "v": 0.06
+   "date": "2026-12-03",
+   "name": "NR SORRENTO",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-01-25",
@@ -416,9 +416,9 @@
  },
  "OK": {
   "rain": {
-   "date": "2026-12-02",
-   "name": "GOODWELL",
-   "v": 0.52
+   "date": "2026-12-03",
+   "name": "NR REYDON",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-01-26",
@@ -501,8 +501,8 @@
  "TX": {
   "rain": {
    "date": "2026-12-03",
-   "name": "LAMESA",
-   "v": 0.2
+   "name": "MIDLAND",
+   "v": 0.34
   },
   "snow": {
    "date": "2026-11-24",
