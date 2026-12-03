@@ -39,7 +39,7 @@
   "rain": {
    "date": "2026-12-03",
    "name": "NR SOUTH KOMELIK",
-   "v": 0.33
+   "v": 0.36
   },
   "snow": {
    "date": "2026-12-02",
@@ -63,7 +63,7 @@
   "rain": {
    "date": "2026-12-03",
    "name": "NR ROXBOROUGH PARK",
-   "v": 0.52
+   "v": 0.58
   },
   "snow": {
    "date": "2026-12-03",
@@ -333,8 +333,8 @@
  "NE": {
   "rain": {
    "date": "2026-12-03",
-   "name": "MCCOOK",
-   "v": 0.07
+   "name": "NAPONEE",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-11-29",
@@ -429,8 +429,8 @@
  "OR": {
   "rain": {
    "date": "2026-12-03",
-   "name": "BROOKINGS",
-   "v": 0.54
+   "name": "GOLD BEACH",
+   "v": 0.58
   },
   "snow": {
    "date": "2026-11-22",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-03",
    "name": "NR NEILTON",
-   "v": 0.39
+   "v": 0.51
   },
   "snow": {
    "date": "2026-11-26",
