@@ -27,7 +27,7 @@
   "rain": {
    "date": "2026-12-03",
    "name": "EL DORADO",
-   "v": 2.38
+   "v": 2.41
   },
   "snow": {
    "date": "2026-11-26",
@@ -286,7 +286,7 @@
   "rain": {
    "date": "2026-12-03",
    "name": "NR BELZONI",
-   "v": 2.0
+   "v": 4.0
   },
   "snow": {
    "date": "2026-01-24",
@@ -298,7 +298,7 @@
   "rain": {
    "date": "2026-12-03",
    "name": "SILVER GATE",
-   "v": 0.05
+   "v": 0.06
   },
   "snow": {
    "date": "2026-11-28",
@@ -320,9 +320,9 @@
  },
  "ND": {
   "rain": {
-   "date": "2026-11-20",
-   "name": "BISMARCK",
-   "v": 0.08
+   "date": "2026-12-03",
+   "name": "NR BEACH",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-11-22",
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-03",
    "name": "BROOKINGS",
-   "v": 1.43
+   "v": 1.51
   },
   "snow": {
    "date": "2026-11-22",
@@ -590,8 +590,8 @@
   },
   "snow": {
    "date": "2026-12-03",
-   "name": "NR SOUTH GREELEY HIGH",
-   "v": 3.0
+   "name": "NR VEDAUWOO",
+   "v": 4.3
   }
  }
 }
