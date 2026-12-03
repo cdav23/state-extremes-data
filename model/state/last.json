@@ -27,7 +27,7 @@
   "rain": {
    "date": "2026-12-03",
    "name": "EL DORADO",
-   "v": 1.65
+   "v": 2.06
   },
   "snow": {
    "date": "2026-11-26",
@@ -111,7 +111,7 @@
   "rain": {
    "date": "2026-12-03",
    "name": "THOMASVILLE",
-   "v": 0.16
+   "v": 0.17
   },
   "snow": {
    "date": "2026-11-27",
@@ -202,7 +202,7 @@
   "rain": {
    "date": "2026-12-03",
    "name": "SHREVEPORT",
-   "v": 3.43
+   "v": 3.9
   },
   "snow": {
    "date": "2026-01-25",
@@ -273,8 +273,8 @@
  "MO": {
   "rain": {
    "date": "2026-12-03",
-   "name": "KANSAS CITY",
-   "v": 0.2
+   "name": "BRANSON WEST",
+   "v": 0.47
   },
   "snow": {
    "date": "2026-11-27",
@@ -334,7 +334,7 @@
   "rain": {
    "date": "2026-12-03",
    "name": "ORD",
-   "v": 0.83
+   "v": 0.89
   },
   "snow": {
    "date": "2026-11-29",
@@ -369,7 +369,7 @@
  "NM": {
   "rain": {
    "date": "2026-12-03",
-   "name": "LA CUEVA",
+   "name": "NR COYOTE",
    "v": 0.22
   },
   "snow": {
@@ -489,8 +489,8 @@
  "TN": {
   "rain": {
    "date": "2026-12-03",
-   "name": "MILLINGTON",
-   "v": 0.14
+   "name": "MEMPHIS",
+   "v": 0.33
   },
   "snow": {
    "date": "2026-11-28",
