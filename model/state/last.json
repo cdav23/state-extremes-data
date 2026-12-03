@@ -26,8 +26,8 @@
  "AR": {
   "rain": {
    "date": "2026-12-03",
-   "name": "JONES MILLS",
-   "v": 0.9
+   "name": "ARKADELPHIA",
+   "v": 0.91
   },
   "snow": {
    "date": "2026-11-26",
@@ -39,7 +39,7 @@
   "rain": {
    "date": "2026-12-03",
    "name": "NR ELEPHANT HEAD",
-   "v": 0.86
+   "v": 0.88
   },
   "snow": {
    "date": "2026-12-03",
@@ -274,7 +274,7 @@
   "rain": {
    "date": "2026-12-03",
    "name": "KANSAS CITY",
-   "v": 0.06
+   "v": 0.09
   },
   "snow": {
    "date": "2026-11-27",
@@ -285,8 +285,8 @@
  "MS": {
   "rain": {
    "date": "2026-12-03",
-   "name": "NR CARY",
-   "v": 0.31
+   "name": "GREENVILLE",
+   "v": 0.44
   },
   "snow": {
    "date": "2026-01-24",
@@ -429,8 +429,8 @@
  "OR": {
   "rain": {
    "date": "2026-12-03",
-   "name": "NR BARVIEW",
-   "v": 1.04
+   "name": "BROOKINGS",
+   "v": 1.16
   },
   "snow": {
    "date": "2026-11-22",
