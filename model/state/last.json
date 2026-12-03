@@ -2,8 +2,8 @@
  "AK": {
   "rain": {
    "date": "2026-12-03",
-   "name": "NR LOWELL POINT",
-   "v": 1.06
+   "name": "NR CORDOVA",
+   "v": 1.28
   },
   "snow": {
    "date": "2026-12-01",
@@ -26,8 +26,8 @@
  "AR": {
   "rain": {
    "date": "2026-12-03",
-   "name": "ARKADELPHIA",
-   "v": 0.82
+   "name": "NR MOUNTAIN PINE",
+   "v": 0.84
   },
   "snow": {
    "date": "2026-11-26",
@@ -51,7 +51,7 @@
   "rain": {
    "date": "2026-12-03",
    "name": "NR TRINITY CENTER",
-   "v": 1.9
+   "v": 2.0
   },
   "snow": {
    "date": "2026-12-01",
@@ -62,8 +62,8 @@
  "CO": {
   "rain": {
    "date": "2026-12-03",
-   "name": "NR SOMERSET",
-   "v": 1.01
+   "name": "NR LAPORTE",
+   "v": 1.12
   },
   "snow": {
    "date": "2026-12-03",
@@ -98,8 +98,8 @@
  "FL": {
   "rain": {
    "date": "2026-12-03",
-   "name": "LAKEWOOD RANCH",
-   "v": 0.06
+   "name": "PLANT CITY",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-01-18",
@@ -111,7 +111,7 @@
   "rain": {
    "date": "2026-12-03",
    "name": "THOMASVILLE",
-   "v": 0.13
+   "v": 0.14
   },
   "snow": {
    "date": "2026-11-27",
@@ -178,7 +178,7 @@
   "rain": {
    "date": "2026-12-03",
    "name": "OBERLIN",
-   "v": 0.88
+   "v": 0.89
   },
   "snow": {
    "date": "2026-05-06",
@@ -334,7 +334,7 @@
   "rain": {
    "date": "2026-12-03",
    "name": "KEARNEY",
-   "v": 0.67
+   "v": 0.69
   },
   "snow": {
    "date": "2026-11-29",
@@ -344,9 +344,9 @@
  },
  "NH": {
   "rain": {
-   "date": "2026-12-02",
-   "name": "BLODGETT LANDING",
-   "v": 0.11
+   "date": "2026-12-03",
+   "name": "NR FRANCESTOWN",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-11-15",
@@ -502,7 +502,7 @@
   "rain": {
    "date": "2026-12-03",
    "name": "KENNARD",
-   "v": 4.24
+   "v": 4.29
   },
   "snow": {
    "date": "2026-11-24",
@@ -586,7 +586,7 @@
   "rain": {
    "date": "2026-12-03",
    "name": "CHEYENNE",
-   "v": 0.42
+   "v": 0.46
   },
   "snow": {
    "date": "2026-12-03",
