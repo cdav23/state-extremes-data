@@ -2,8 +2,8 @@
  "AK": {
   "rain": {
    "date": "2026-12-03",
-   "name": "NR PILOT POINT",
-   "v": 0.07
+   "name": "KODIAK",
+   "v": 0.14
   },
   "snow": {
    "date": "2026-12-01",
@@ -404,9 +404,9 @@
  },
  "OH": {
   "rain": {
-   "date": "2026-12-02",
-   "name": "SPRINGFIELD",
-   "v": 0.08
+   "date": "2026-12-03",
+   "name": "BALLVILLE",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-03-28",
@@ -429,8 +429,8 @@
  "OR": {
   "rain": {
    "date": "2026-12-03",
-   "name": "GOLD BEACH",
-   "v": 0.07
+   "name": "BROOKINGS",
+   "v": 0.14
   },
   "snow": {
    "date": "2026-11-22",
@@ -514,7 +514,7 @@
   "rain": {
    "date": "2026-12-03",
    "name": "NR BONANZA",
-   "v": 0.05
+   "v": 0.08
   },
   "snow": {
    "date": "2026-11-20",
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2026-12-03",
-   "name": "NR NEILTON",
-   "v": 0.21
+   "name": "NR AMANDA PARK",
+   "v": 0.22
   },
   "snow": {
    "date": "2026-11-26",
