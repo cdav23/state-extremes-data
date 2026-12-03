@@ -26,8 +26,8 @@
  "AR": {
   "rain": {
    "date": "2026-12-03",
-   "name": "NATURAL STEPS",
-   "v": 1.22
+   "name": "CONWAY",
+   "v": 1.51
   },
   "snow": {
    "date": "2026-11-26",
@@ -122,8 +122,8 @@
  "HI": {
   "rain": {
    "date": "2026-12-03",
-   "name": "NR WAIMEA",
-   "v": 0.78
+   "name": "NR WAILUA HOMESTEADS",
+   "v": 0.8
   }
  },
  "IA": {
@@ -382,7 +382,7 @@
   "rain": {
    "date": "2026-12-03",
    "name": "NR DENIO",
-   "v": 0.12
+   "v": 0.17
   },
   "snow": {
    "date": "2026-12-01",
