@@ -123,7 +123,7 @@
   "rain": {
    "date": "2026-12-03",
    "name": "NR WAILUA HOMESTEADS",
-   "v": 1.01
+   "v": 1.1
   }
  },
  "IA": {
@@ -141,8 +141,8 @@
  "ID": {
   "rain": {
    "date": "2026-12-03",
-   "name": "NR GRAND VIEW",
-   "v": 0.07
+   "name": "NR NEW MEADOWS",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-11-28",
@@ -202,7 +202,7 @@
   "rain": {
    "date": "2026-12-03",
    "name": "SHREVEPORT",
-   "v": 4.34
+   "v": 4.36
   },
   "snow": {
    "date": "2026-01-25",
@@ -236,9 +236,9 @@
  },
  "ME": {
   "rain": {
-   "date": "2026-12-02",
-   "name": "NR WOODLAND",
-   "v": 0.08
+   "date": "2026-12-03",
+   "name": "NR ROCKLAND",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-10-16",
@@ -382,7 +382,7 @@
   "rain": {
    "date": "2026-12-03",
    "name": "NR DENIO",
-   "v": 0.28
+   "v": 0.29
   },
   "snow": {
    "date": "2026-12-01",
@@ -429,8 +429,8 @@
  "OR": {
   "rain": {
    "date": "2026-12-03",
-   "name": "BROOKINGS",
-   "v": 1.51
+   "name": "NR BROOKINGS",
+   "v": 1.53
   },
   "snow": {
    "date": "2026-11-22",
@@ -477,8 +477,8 @@
  "SD": {
   "rain": {
    "date": "2026-12-03",
-   "name": "YANKTON",
-   "v": 0.08
+   "name": "WAGNER",
+   "v": 0.16
   },
   "snow": {
    "date": "2026-11-29",
