@@ -99,7 +99,7 @@
   "rain": {
    "date": "2026-12-03",
    "name": "PLANT CITY",
-   "v": 0.05
+   "v": 0.06
   },
   "snow": {
    "date": "2026-01-18",
@@ -141,8 +141,8 @@
  "ID": {
   "rain": {
    "date": "2026-12-03",
-   "name": "NR SODA SPRINGS",
-   "v": 0.09
+   "name": "NR RIRIE",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-11-28",
@@ -296,9 +296,9 @@
  },
  "MT": {
   "rain": {
-   "date": "2026-12-02",
-   "name": "NR LAKEVIEW",
-   "v": 0.16
+   "date": "2026-12-03",
+   "name": "SILVER GATE",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-11-28",
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-03",
    "name": "BROOKINGS",
-   "v": 1.3
+   "v": 1.43
   },
   "snow": {
    "date": "2026-11-22",
