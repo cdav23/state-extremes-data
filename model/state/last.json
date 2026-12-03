@@ -26,8 +26,8 @@
  "AR": {
   "rain": {
    "date": "2026-12-03",
-   "name": "NR MOUNTAIN PINE",
-   "v": 0.55
+   "name": "ARKADELPHIA",
+   "v": 0.82
   },
   "snow": {
    "date": "2026-11-26",
@@ -202,7 +202,7 @@
   "rain": {
    "date": "2026-12-03",
    "name": "NR PROVENCAL",
-   "v": 2.58
+   "v": 2.62
   },
   "snow": {
    "date": "2026-01-25",
@@ -380,9 +380,9 @@
  },
  "NV": {
   "rain": {
-   "date": "2026-12-02",
-   "name": "MOUNT CHARLESTON",
-   "v": 0.88
+   "date": "2026-12-03",
+   "name": "GLENBROOK",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-01",
