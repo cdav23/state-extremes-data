@@ -27,7 +27,7 @@
   "rain": {
    "date": "2026-12-03",
    "name": "EL DORADO",
-   "v": 2.37
+   "v": 2.38
   },
   "snow": {
    "date": "2026-11-26",
@@ -63,7 +63,7 @@
   "rain": {
    "date": "2026-12-03",
    "name": "MERINO",
-   "v": 1.38
+   "v": 1.4
   },
   "snow": {
    "date": "2026-12-03",
@@ -273,8 +273,8 @@
  "MO": {
   "rain": {
    "date": "2026-12-03",
-   "name": "NR KISSEE MILLS",
-   "v": 0.67
+   "name": "NR SPRINGFIELD",
+   "v": 0.78
   },
   "snow": {
    "date": "2026-11-27",
@@ -382,7 +382,7 @@
   "rain": {
    "date": "2026-12-03",
    "name": "NR DENIO",
-   "v": 0.18
+   "v": 0.23
   },
   "snow": {
    "date": "2026-12-01",
