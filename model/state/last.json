@@ -51,7 +51,7 @@
   "rain": {
    "date": "2026-12-02",
    "name": "NR BEAUMONT",
-   "v": 1.76
+   "v": 1.78
   },
   "snow": {
    "date": "2026-12-01",
@@ -63,7 +63,7 @@
   "rain": {
    "date": "2026-12-02",
    "name": "NR DURANGO",
-   "v": 0.56
+   "v": 0.59
   },
   "snow": {
    "date": "2026-11-29",
@@ -369,8 +369,8 @@
  "NM": {
   "rain": {
    "date": "2026-12-02",
-   "name": "MOGOLLON",
-   "v": 1.22
+   "name": "LUNA",
+   "v": 1.24
   },
   "snow": {
    "date": "2026-12-02",
@@ -513,8 +513,8 @@
  "UT": {
   "rain": {
    "date": "2026-12-02",
-   "name": "BRYCE CANYON CITY",
-   "v": 0.69
+   "name": "NR OAKLEY",
+   "v": 0.8
   },
   "snow": {
    "date": "2026-11-20",
