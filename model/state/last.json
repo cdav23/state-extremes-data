@@ -51,7 +51,7 @@
   "rain": {
    "date": "2026-12-03",
    "name": "NR TRINITY CENTER",
-   "v": 1.8
+   "v": 1.9
   },
   "snow": {
    "date": "2026-12-01",
@@ -62,8 +62,8 @@
  "CO": {
   "rain": {
    "date": "2026-12-03",
-   "name": "NR SOMERSET",
-   "v": 0.96
+   "name": "SHERIDAN",
+   "v": 0.99
   },
   "snow": {
    "date": "2026-12-03",
@@ -111,7 +111,7 @@
   "rain": {
    "date": "2026-12-03",
    "name": "THOMASVILLE",
-   "v": 0.12
+   "v": 0.13
   },
   "snow": {
    "date": "2026-11-27",
@@ -178,7 +178,7 @@
   "rain": {
    "date": "2026-12-03",
    "name": "OBERLIN",
-   "v": 0.84
+   "v": 0.88
   },
   "snow": {
    "date": "2026-05-06",
@@ -308,9 +308,9 @@
  },
  "NC": {
   "rain": {
-   "date": "2026-12-02",
-   "name": "SYLVA",
-   "v": 0.1
+   "date": "2026-12-03",
+   "name": "NR ROBBINSVILLE",
+   "v": 0.16
   },
   "snow": {
    "date": "2026-11-27",
@@ -333,8 +333,8 @@
  "NE": {
   "rain": {
    "date": "2026-12-03",
-   "name": "GRANT",
-   "v": 0.61
+   "name": "KEARNEY",
+   "v": 0.67
   },
   "snow": {
    "date": "2026-11-29",
@@ -373,9 +373,9 @@
    "v": 0.2
   },
   "snow": {
-   "date": "2026-12-02",
-   "name": "NR BONITO LAKE",
-   "v": 4.0
+   "date": "2026-12-03",
+   "name": "NR MOGOLLON",
+   "v": 7.0
   }
  },
  "NV": {
@@ -418,7 +418,7 @@
   "rain": {
    "date": "2026-12-03",
    "name": "PAULS VALLEY",
-   "v": 0.83
+   "v": 0.85
   },
   "snow": {
    "date": "2026-01-26",
@@ -502,7 +502,7 @@
   "rain": {
    "date": "2026-12-03",
    "name": "KENNARD",
-   "v": 3.88
+   "v": 4.24
   },
   "snow": {
    "date": "2026-11-24",
@@ -586,7 +586,7 @@
   "rain": {
    "date": "2026-12-03",
    "name": "CHEYENNE",
-   "v": 0.39
+   "v": 0.42
   },
   "snow": {
    "date": "2026-12-03",
