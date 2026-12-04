@@ -7,8 +7,8 @@
   },
   "snow": {
    "date": "2026-12-04",
-   "name": "HYDER",
-   "v": 8.0
+   "name": "NR WHITE PASS",
+   "v": 12.0
   }
  },
  "AL": {
@@ -249,8 +249,8 @@
  "MI": {
   "rain": {
    "date": "2026-12-04",
-   "name": "FENNVILLE",
-   "v": 7.9
+   "name": "NR ITHACA",
+   "v": 9.6
   },
   "snow": {
    "date": "2026-11-27",
@@ -370,7 +370,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "CHAMA",
-   "v": 0.05
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-03",
@@ -442,7 +442,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "CAMBRIDGE SPRINGS",
-   "v": 0.08
+   "v": 0.09
   },
   "snow": {
    "date": "2026-11-13",
