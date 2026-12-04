@@ -62,7 +62,7 @@
  "CO": {
   "rain": {
    "date": "2026-12-04",
-   "name": "ERIE",
+   "name": "NR LYONS",
    "v": 0.09
   },
   "snow": {
@@ -98,8 +98,8 @@
  "FL": {
   "rain": {
    "date": "2026-12-04",
-   "name": "PLANT CITY",
-   "v": 0.07
+   "name": "GULF BREEZE",
+   "v": 0.13
   },
   "snow": {
    "date": "2026-01-18",
@@ -110,8 +110,8 @@
  "GA": {
   "rain": {
    "date": "2026-12-04",
-   "name": "LA GRANGE",
-   "v": 1.5
+   "name": "FAIRPLAY",
+   "v": 1.79
   },
   "snow": {
    "date": "2026-11-27",
@@ -286,7 +286,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "NR ISOLA",
-   "v": 14.54
+   "v": 15.95
   },
   "snow": {
    "date": "2026-01-24",
@@ -466,7 +466,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "NR CAESARS HEAD",
-   "v": 0.24
+   "v": 0.26
   },
   "snow": {
    "date": "2026-02-08",
