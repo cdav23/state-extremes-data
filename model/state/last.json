@@ -15,7 +15,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "FAIRHOPE",
-   "v": 1.5
+   "v": 3.11
   },
   "snow": {
    "date": "2026-03-16",
@@ -38,8 +38,8 @@
  "AZ": {
   "rain": {
    "date": "2026-12-04",
-   "name": "NR SCENIC",
-   "v": 0.34
+   "name": "NR LITTLEFIELD",
+   "v": 0.51
   },
   "snow": {
    "date": "2026-12-03",
@@ -51,7 +51,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "ARCATA",
-   "v": 1.26
+   "v": 1.27
   },
   "snow": {
    "date": "2026-12-01",
@@ -123,14 +123,14 @@
   "rain": {
    "date": "2026-12-04",
    "name": "NR MOUNTAIN VIEW",
-   "v": 0.4
+   "v": 0.42
   }
  },
  "IA": {
   "rain": {
    "date": "2026-12-04",
-   "name": "DIKE",
-   "v": 0.75
+   "name": "DUBUQUE",
+   "v": 0.76
   },
   "snow": {
    "date": "2026-11-26",
@@ -154,7 +154,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "LAWRENCEVILLE",
-   "v": 1.03
+   "v": 1.05
   },
   "snow": {
    "date": "2026-11-26",
@@ -190,7 +190,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "GLASGOW",
-   "v": 1.8
+   "v": 1.89
   },
   "snow": {
    "date": "2026-11-27",
@@ -202,7 +202,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "DEQUINCY",
-   "v": 2.69
+   "v": 3.01
   },
   "snow": {
    "date": "2026-01-25",
@@ -262,7 +262,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "PIPESTONE",
-   "v": 0.69
+   "v": 0.72
   },
   "snow": {
    "date": "2026-11-25",
@@ -381,8 +381,8 @@
  "NV": {
   "rain": {
    "date": "2026-12-04",
-   "name": "NR PRESTON",
-   "v": 0.22
+   "name": "NR CALIENTE",
+   "v": 1.11
   },
   "snow": {
    "date": "2026-12-01",
@@ -406,7 +406,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "GEORGETOWN",
-   "v": 0.2
+   "v": 0.24
   },
   "snow": {
    "date": "2026-03-28",
@@ -465,8 +465,8 @@
  "SC": {
   "rain": {
    "date": "2026-12-04",
-   "name": "DEBORDIEU COLONY",
-   "v": 0.11
+   "name": "NORTH MYRTLE BEACH",
+   "v": 0.13
   },
   "snow": {
    "date": "2026-02-08",
@@ -513,8 +513,8 @@
  "UT": {
   "rain": {
    "date": "2026-12-04",
-   "name": "NR VERNON",
-   "v": 0.34
+   "name": "INTERLAKEN",
+   "v": 0.69
   },
   "snow": {
    "date": "2026-11-20",
@@ -562,7 +562,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "PRAIRIE DU CHIEN",
-   "v": 0.67
+   "v": 0.74
   },
   "snow": {
    "date": "2026-11-23",
