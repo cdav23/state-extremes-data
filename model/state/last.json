@@ -14,8 +14,8 @@
  "AL": {
   "rain": {
    "date": "2026-12-04",
-   "name": "FAIRHOPE",
-   "v": 3.11
+   "name": "SILVERHILL",
+   "v": 3.31
   },
   "snow": {
    "date": "2026-03-16",
@@ -38,8 +38,8 @@
  "AZ": {
   "rain": {
    "date": "2026-12-04",
-   "name": "NR LITTLEFIELD",
-   "v": 0.51
+   "name": "NR SCENIC",
+   "v": 0.68
   },
   "snow": {
    "date": "2026-12-03",
@@ -99,7 +99,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "LAKEWOOD RANCH",
-   "v": 0.07
+   "v": 0.09
   },
   "snow": {
    "date": "2026-01-18",
@@ -111,7 +111,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "NR MORGANTON",
-   "v": 0.28
+   "v": 0.29
   },
   "snow": {
    "date": "2026-11-27",
@@ -141,8 +141,8 @@
  "ID": {
   "rain": {
    "date": "2026-12-04",
-   "name": "NR DECLO",
-   "v": 0.29
+   "name": "NR MALTA",
+   "v": 0.41
   },
   "snow": {
    "date": "2026-11-28",
@@ -190,7 +190,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "GLASGOW",
-   "v": 1.89
+   "v": 1.93
   },
   "snow": {
    "date": "2026-11-27",
@@ -405,7 +405,7 @@
  "OH": {
   "rain": {
    "date": "2026-12-04",
-   "name": "GEORGETOWN",
+   "name": "NR FRIENDSHIP",
    "v": 0.24
   },
   "snow": {
@@ -478,7 +478,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "NR BALTIC",
-   "v": 0.65
+   "v": 0.73
   },
   "snow": {
    "date": "2026-11-29",
