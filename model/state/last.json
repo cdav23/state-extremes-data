@@ -62,8 +62,8 @@
  "CO": {
   "rain": {
    "date": "2026-12-04",
-   "name": "FRANKTOWN",
-   "v": 0.1
+   "name": "NR LOMA",
+   "v": 0.26
   },
   "snow": {
    "date": "2026-12-04",
@@ -466,7 +466,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "NR CAESARS HEAD",
-   "v": 0.3
+   "v": 0.35
   },
   "snow": {
    "date": "2026-02-08",
@@ -514,7 +514,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "NR SNOWVILLE",
-   "v": 0.89
+   "v": 0.95
   },
   "snow": {
    "date": "2026-11-20",
@@ -562,7 +562,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "NR PARK FALLS",
-   "v": 0.87
+   "v": 0.94
   },
   "snow": {
    "date": "2026-11-23",
