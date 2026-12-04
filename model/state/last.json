@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "METLAKATLA",
-   "v": 1.4
+   "v": 1.48
   },
   "snow": {
    "date": "2026-12-01",
@@ -249,8 +249,8 @@
  "MI": {
   "rain": {
    "date": "2026-12-04",
-   "name": "FENNVILLE",
-   "v": 6.8
+   "name": "DOWLING",
+   "v": 7.7
   },
   "snow": {
    "date": "2026-11-27",
