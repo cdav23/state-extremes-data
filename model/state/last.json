@@ -62,8 +62,8 @@
  "CO": {
   "rain": {
    "date": "2026-12-04",
-   "name": "NR LOMA",
-   "v": 0.26
+   "name": "ROXBOROUGH PARK",
+   "v": 0.37
   },
   "snow": {
    "date": "2026-12-04",
@@ -141,8 +141,8 @@
  "ID": {
   "rain": {
    "date": "2026-12-04",
-   "name": "TWIN FALLS",
-   "v": 0.54
+   "name": "NR GLENNS FERRY",
+   "v": 0.64
   },
   "snow": {
    "date": "2026-11-28",
@@ -224,9 +224,9 @@
  },
  "MD": {
   "rain": {
-   "date": "2026-11-30",
-   "name": "OCEAN CITY",
-   "v": 0.78
+   "date": "2026-12-04",
+   "name": "OAKLAND",
+   "v": 0.13
   },
   "snow": {
    "date": "2026-11-15",
@@ -393,8 +393,8 @@
  "NY": {
   "rain": {
    "date": "2026-12-04",
-   "name": "DUNKIRK",
-   "v": 0.17
+   "name": "NIAGARA FALLS",
+   "v": 0.2
   },
   "snow": {
    "date": "2026-11-14",
@@ -441,8 +441,8 @@
  "PA": {
   "rain": {
    "date": "2026-12-04",
-   "name": "JOHNSTOWN",
-   "v": 0.09
+   "name": "ZELIENOPLE",
+   "v": 0.18
   },
   "snow": {
    "date": "2026-11-13",
@@ -466,7 +466,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "ANDERSON",
-   "v": 0.78
+   "v": 0.84
   },
   "snow": {
    "date": "2026-02-08",
@@ -573,8 +573,8 @@
  "WV": {
   "rain": {
    "date": "2026-12-04",
-   "name": "MOUNT GAY-SHAMROCK",
-   "v": 0.29
+   "name": "SARAH ANN",
+   "v": 0.32
   },
   "snow": {
    "date": "2026-11-28",
@@ -586,7 +586,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "NR ALTA",
-   "v": 0.22
+   "v": 0.26
   },
   "snow": {
    "date": "2026-12-03",
