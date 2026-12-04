@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-03",
    "name": "NR CORDOVA",
-   "v": 3.96
+   "v": 4.04
   },
   "snow": {
    "date": "2026-12-01",
@@ -25,9 +25,9 @@
  },
  "AR": {
   "rain": {
-   "date": "2026-12-03",
-   "name": "EL DORADO",
-   "v": 3.75
+   "date": "2026-12-04",
+   "name": "MONTICELLO",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-11-26",
@@ -50,8 +50,8 @@
  "CA": {
   "rain": {
    "date": "2026-12-03",
-   "name": "NR ORICK",
-   "v": 2.67
+   "name": "NR TRINITY CENTER",
+   "v": 2.7
   },
   "snow": {
    "date": "2026-12-01",
@@ -128,9 +128,9 @@
  },
  "IA": {
   "rain": {
-   "date": "2026-12-03",
-   "name": "LAMONI",
-   "v": 0.63
+   "date": "2026-12-04",
+   "name": "AMES",
+   "v": 0.12
   },
   "snow": {
    "date": "2026-11-26",
@@ -152,9 +152,9 @@
  },
  "IL": {
   "rain": {
-   "date": "2026-12-03",
-   "name": "MACOMB",
-   "v": 0.26
+   "date": "2026-12-04",
+   "name": "THEBES",
+   "v": 0.21
   },
   "snow": {
    "date": "2026-11-26",
@@ -190,7 +190,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "GLASGOW",
-   "v": 0.22
+   "v": 0.54
   },
   "snow": {
    "date": "2026-11-27",
@@ -200,9 +200,9 @@
  },
  "LA": {
   "rain": {
-   "date": "2026-12-03",
-   "name": "SHREVEPORT",
-   "v": 5.04
+   "date": "2026-12-04",
+   "name": "PEASON RIDGE",
+   "v": 0.15
   },
   "snow": {
    "date": "2026-01-25",
@@ -236,8 +236,8 @@
  },
  "ME": {
   "rain": {
-   "date": "2026-12-03",
-   "name": "NR EAGLE LAKE",
+   "date": "2026-12-04",
+   "name": "FRENCHVILLE",
    "v": 0.06
   },
   "snow": {
@@ -272,9 +272,9 @@
  },
  "MO": {
   "rain": {
-   "date": "2026-12-03",
-   "name": "WEST PLAINS",
-   "v": 1.92
+   "date": "2026-12-04",
+   "name": "CAPE GIRARDEAU",
+   "v": 0.23
   },
   "snow": {
    "date": "2026-11-27",
@@ -284,9 +284,9 @@
  },
  "MS": {
   "rain": {
-   "date": "2026-12-03",
-   "name": "NR ISOLA",
-   "v": 31.48
+   "date": "2026-12-04",
+   "name": "NR WIGGINS",
+   "v": 1.12
   },
   "snow": {
    "date": "2026-01-24",
@@ -298,7 +298,7 @@
   "rain": {
    "date": "2026-12-03",
    "name": "NR VALIER",
-   "v": 0.09
+   "v": 0.1
   },
   "snow": {
    "date": "2026-11-28",
@@ -488,9 +488,9 @@
  },
  "TN": {
   "rain": {
-   "date": "2026-12-03",
-   "name": "MEMPHIS",
-   "v": 1.25
+   "date": "2026-12-04",
+   "name": "NR BRENTWOOD",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-11-28",
@@ -500,9 +500,9 @@
  },
  "TX": {
   "rain": {
-   "date": "2026-12-03",
-   "name": "THE WOODLANDS",
-   "v": 8.84
+   "date": "2026-12-04",
+   "name": "BEAUMONT",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-11-24",
