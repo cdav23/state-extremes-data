@@ -116,13 +116,15 @@ def fetch_asos(stores, sts, ets, day_of):
 
 
 def fetch_hads(ids, stores, sts, ets, day_of):
-    n = 0
+    """-> (readings, failed batches, batches)"""
+    n = bad = 0
     for i in range(0, len(ids), HADS_BATCH):
         qs = "&".join("stations=" + s for s in ids[i:i + HADS_BATCH])
         try:
             txt = get(f"{IEM}/cgi-bin/request/hads.py?{qs}&sts={iso(sts)}&ets={iso(ets)}&what=txt&delim=comma")
         except Exception as e:
             log("  hads batch failed", i, e)
+            bad += 1
             continue
         rd = csv.reader(io.StringIO(txt))
         head = next(rd, None)
@@ -150,7 +152,7 @@ def fetch_hads(ids, stores, sts, ets, day_of):
                     hk = t.strftime("%d%H")
                     s["R"][hk] = max(s["R"].get(hk, 0), float(row[j]))
                     break
-    return n
+    return n, bad, (len(ids) + HADS_BATCH - 1) // HADS_BATCH
 
 
 def fetch_snow(sts, ets):
@@ -493,21 +495,38 @@ def main():
         t = datetime.fromisoformat(t) - timedelta(hours=back) if t else earliest
         return max(t, earliest)
 
+    # A source that fails is skipped for this run: the feed still publishes
+    # from everything already stored, and its "fetched up to" mark stays put
+    # so the next run asks for the missed window again.
     sa = since("asos_to", ASOS_LOOKBACK)
-    n = fetch_asos(stores, sa, now + timedelta(minutes=1), day_of)
-    store["asos_to"] = now.isoformat()
-    log(f"asos {n} obs since {sa:%H:%MZ}")
+    asos_ok = True
+    try:
+        n = fetch_asos(stores, sa, now + timedelta(minutes=1), day_of)
+        store["asos_to"] = now.isoformat()
+        log(f"asos {n} obs since {sa:%H:%MZ}")
+    except Exception as e:
+        asos_ok = False
+        log(f"asos FAILED this run, kept stored readings: {e}")
     dcp = sorted(s for s, m in stns.items() if m["net"] == "DCP")
     sh = since("hads_to", HADS_LOOKBACK)
-    n = fetch_hads(dcp, stores, sh, now + timedelta(minutes=1), day_of)
-    store["hads_to"] = now.isoformat()
-    log(f"hads {n} obs since {sh:%H:%MZ} ({len(dcp)} gauges)")
+    n, bad, nb = fetch_hads(dcp, stores, sh, now + timedelta(minutes=1), day_of)
+    if bad == 0:
+        store["hads_to"] = now.isoformat()
+    log(f"hads {n} obs since {sh:%H:%MZ} ({len(dcp)} gauges, {bad}/{nb} batches failed)")
+    if not asos_ok and bad == nb:
+        raise SystemExit("IEM unreachable: airport and gauge requests all failed")
     # dedupe readings that came in twice (overlapping windows)
     for s in store["stn"].values():
         s["T"] = sorted({m: v for m, v in s["T"]}.items())
         s["T"] = [list(x) for x in s["T"]]
+    try:
+        snow = fetch_snow(earliest, now + timedelta(minutes=1))
+        store["snow"] = snow
+    except Exception as e:
+        # keep the last reports we had rather than showing no snow
+        log(f"snow reports FAILED this run, kept the last ones: {e}")
+        snow = store.get("snow") or {}
     save_store(Path(a.store), store)
-    snow = fetch_snow(earliest, now + timedelta(minutes=1))
     snow = {ab: [r for r in L if r["t"] and datetime.fromisoformat(r["t"].replace("Z", "+00:00")) >= start[ab]]
             for ab, L in snow.items()}
     log("snow reports", {k: len(v) for k, v in snow.items() if v})
