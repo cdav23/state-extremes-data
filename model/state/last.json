@@ -63,7 +63,7 @@
   "rain": {
    "date": "2026-12-03",
    "name": "MERINO",
-   "v": 1.44
+   "v": 1.45
   },
   "snow": {
    "date": "2026-12-03",
@@ -237,8 +237,8 @@
  "ME": {
   "rain": {
    "date": "2026-12-03",
-   "name": "NR WOODLAND",
-   "v": 0.05
+   "name": "NR EAGLE LAKE",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-10-16",
@@ -369,8 +369,8 @@
  "NM": {
   "rain": {
    "date": "2026-12-03",
-   "name": "NR COYOTE",
-   "v": 0.23
+   "name": "NR GALLINA",
+   "v": 0.24
   },
   "snow": {
    "date": "2026-12-03",
