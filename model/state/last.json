@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "KETCHIKAN",
-   "v": 1.09
+   "v": 1.23
   },
   "snow": {
    "date": "2026-12-01",
@@ -249,8 +249,8 @@
  "MI": {
   "rain": {
    "date": "2026-12-04",
-   "name": "BENTON HARBOR",
-   "v": 0.05
+   "name": "SOUTH HAVEN",
+   "v": 0.8
   },
   "snow": {
    "date": "2026-11-27",
@@ -526,7 +526,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "NORTON",
-   "v": 0.06
+   "v": 0.08
   },
   "snow": {
    "date": "2026-11-27",
