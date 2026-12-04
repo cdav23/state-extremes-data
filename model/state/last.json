@@ -37,9 +37,9 @@
  },
  "AZ": {
   "rain": {
-   "date": "2026-12-03",
-   "name": "NR ELEPHANT HEAD",
-   "v": 1.02
+   "date": "2026-12-04",
+   "name": "NR TAT MOMOLI",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-03",
@@ -165,8 +165,8 @@
  "IN": {
   "rain": {
    "date": "2026-12-04",
-   "name": "CANNELTON",
-   "v": 0.14
+   "name": "LEOPOLD",
+   "v": 0.19
   },
   "snow": {
    "date": "2026-03-17",
@@ -356,9 +356,9 @@
  },
  "NJ": {
   "rain": {
-   "date": "2026-12-03",
+   "date": "2026-12-04",
    "name": "MILLSTONE",
-   "v": 0.09
+   "v": 0.06
   },
   "snow": {
    "date": "2026-03-12",
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-03",
    "name": "BROOKINGS",
-   "v": 2.36
+   "v": 2.54
   },
   "snow": {
    "date": "2026-11-22",
@@ -489,8 +489,8 @@
  "TN": {
   "rain": {
    "date": "2026-12-04",
-   "name": "CARTHAGE",
-   "v": 0.61
+   "name": "LAKELAND",
+   "v": 0.67
   },
   "snow": {
    "date": "2026-11-28",
@@ -512,9 +512,9 @@
  },
  "UT": {
   "rain": {
-   "date": "2026-12-03",
-   "name": "NR TABIONA",
-   "v": 2.0
+   "date": "2026-12-04",
+   "name": "NR WOODLAND HILLS",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-11-20",
