@@ -62,8 +62,8 @@
  "CO": {
   "rain": {
    "date": "2026-12-04",
-   "name": "NR RANGELY",
-   "v": 0.09
+   "name": "FRANKTOWN",
+   "v": 0.1
   },
   "snow": {
    "date": "2026-12-04",
@@ -141,8 +141,8 @@
  "ID": {
   "rain": {
    "date": "2026-12-04",
-   "name": "NR MALTA",
-   "v": 0.46
+   "name": "NR LOST RIVER",
+   "v": 0.47
   },
   "snow": {
    "date": "2026-11-28",
@@ -286,7 +286,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "NR ISOLA",
-   "v": 15.95
+   "v": 17.36
   },
   "snow": {
    "date": "2026-01-24",
@@ -466,7 +466,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "NR CAESARS HEAD",
-   "v": 0.29
+   "v": 0.3
   },
   "snow": {
    "date": "2026-02-08",
@@ -490,7 +490,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "COLLINWOOD",
-   "v": 2.48
+   "v": 2.49
   },
   "snow": {
    "date": "2026-11-28",
