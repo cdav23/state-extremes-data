@@ -15,7 +15,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "SILVERHILL",
-   "v": 3.42
+   "v": 3.61
   },
   "snow": {
    "date": "2026-03-16",
@@ -39,7 +39,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "NR SCENIC",
-   "v": 0.74
+   "v": 0.75
   },
   "snow": {
    "date": "2026-12-03",
@@ -110,8 +110,8 @@
  "GA": {
   "rain": {
    "date": "2026-12-04",
-   "name": "NR MORGANTON",
-   "v": 0.33
+   "name": "HELEN",
+   "v": 0.42
   },
   "snow": {
    "date": "2026-11-27",
@@ -122,8 +122,8 @@
  "HI": {
   "rain": {
    "date": "2026-12-04",
-   "name": "NR MOUNTAIN VIEW",
-   "v": 0.49
+   "name": "NR WAILUA HOMESTEADS",
+   "v": 0.63
   }
  },
  "IA": {
@@ -165,8 +165,8 @@
  "IN": {
   "rain": {
    "date": "2026-12-04",
-   "name": "JASPER",
-   "v": 1.17
+   "name": "VINCENNES",
+   "v": 1.2
   },
   "snow": {
    "date": "2026-03-17",
@@ -298,7 +298,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "WEST YELLOWSTONE",
-   "v": 0.11
+   "v": 0.14
   },
   "snow": {
    "date": "2026-11-28",
@@ -405,8 +405,8 @@
  "OH": {
   "rain": {
    "date": "2026-12-04",
-   "name": "HAMILTON",
-   "v": 0.53
+   "name": "SIDNEY",
+   "v": 1.04
   },
   "snow": {
    "date": "2026-03-28",
@@ -478,7 +478,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "NR BALTIC",
-   "v": 0.76
+   "v": 0.79
   },
   "snow": {
    "date": "2026-11-29",
@@ -525,8 +525,8 @@
  "VA": {
   "rain": {
    "date": "2026-12-04",
-   "name": "CLINTWOOD",
-   "v": 0.2
+   "name": "POUND",
+   "v": 0.23
   },
   "snow": {
    "date": "2026-11-27",
