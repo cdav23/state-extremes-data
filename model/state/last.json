@@ -14,8 +14,8 @@
  "AL": {
   "rain": {
    "date": "2026-12-04",
-   "name": "NR WATERLOO",
-   "v": 1.35
+   "name": "FAIRHOPE",
+   "v": 1.5
   },
   "snow": {
    "date": "2026-03-16",
@@ -38,8 +38,8 @@
  "AZ": {
   "rain": {
    "date": "2026-12-04",
-   "name": "NR LITTLEFIELD",
-   "v": 0.25
+   "name": "NR SCENIC",
+   "v": 0.34
   },
   "snow": {
    "date": "2026-12-03",
@@ -110,8 +110,8 @@
  "GA": {
   "rain": {
    "date": "2026-12-04",
-   "name": "NR BLAIRSVILLE",
-   "v": 0.18
+   "name": "NR MORGANTON",
+   "v": 0.28
   },
   "snow": {
    "date": "2026-11-27",
@@ -141,8 +141,8 @@
  "ID": {
   "rain": {
    "date": "2026-12-04",
-   "name": "NR DECLO",
-   "v": 0.22
+   "name": "NR MALTA",
+   "v": 0.28
   },
   "snow": {
    "date": "2026-11-28",
@@ -165,8 +165,8 @@
  "IN": {
   "rain": {
    "date": "2026-12-04",
-   "name": "JASPER",
-   "v": 1.12
+   "name": "VINCENNES",
+   "v": 1.13
   },
   "snow": {
    "date": "2026-03-17",
@@ -477,8 +477,8 @@
  "SD": {
   "rain": {
    "date": "2026-12-04",
-   "name": "SIOUX FALLS",
-   "v": 0.54
+   "name": "NR BALTIC",
+   "v": 0.65
   },
   "snow": {
    "date": "2026-11-29",
@@ -514,7 +514,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "NR VERNON",
-   "v": 0.25
+   "v": 0.34
   },
   "snow": {
    "date": "2026-11-20",
