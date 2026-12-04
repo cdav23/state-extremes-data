@@ -73,9 +73,9 @@
  },
  "CT": {
   "rain": {
-   "date": "2026-12-02",
-   "name": "NORWICH",
-   "v": 0.08
+   "date": "2026-12-04",
+   "name": "WILLIMANTIC",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-03-03",
@@ -98,8 +98,8 @@
  "FL": {
   "rain": {
    "date": "2026-12-04",
-   "name": "HURLBURT",
-   "v": 0.23
+   "name": "EGLIN",
+   "v": 0.55
   },
   "snow": {
    "date": "2026-01-18",
@@ -123,7 +123,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "NR LAUNIUPOKO",
-   "v": 1.28
+   "v": 1.36
   }
  },
  "IA": {
@@ -202,7 +202,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "MARKSVILLE",
-   "v": 5.2
+   "v": 5.27
   },
   "snow": {
    "date": "2026-01-25",
@@ -262,7 +262,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "ARLINGTON",
-   "v": 1.07
+   "v": 1.09
   },
   "snow": {
    "date": "2026-11-25",
@@ -382,19 +382,19 @@
   "rain": {
    "date": "2026-12-04",
    "name": "NR CALIENTE",
-   "v": 2.73
+   "v": 2.8
   },
   "snow": {
-   "date": "2026-12-01",
-   "name": "MOUNT ROSE SUMMIT",
-   "v": 2.0
+   "date": "2026-12-04",
+   "name": "NR SPRING CREEK",
+   "v": 10.0
   }
  },
  "NY": {
   "rain": {
    "date": "2026-12-04",
    "name": "DUNKIRK",
-   "v": 0.05
+   "v": 0.1
   },
   "snow": {
    "date": "2026-11-14",
@@ -465,8 +465,8 @@
  "SC": {
   "rain": {
    "date": "2026-12-04",
-   "name": "NR CAESARS HEAD",
-   "v": 0.44
+   "name": "ANDERSON",
+   "v": 0.55
   },
   "snow": {
    "date": "2026-02-08",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "AUBURN",
-   "v": 0.21
+   "v": 0.23
   },
   "snow": {
    "date": "2026-11-26",
@@ -585,8 +585,8 @@
  "WY": {
   "rain": {
    "date": "2026-12-04",
-   "name": "BONDURANT",
-   "v": 0.16
+   "name": "NR ALTA",
+   "v": 0.19
   },
   "snow": {
    "date": "2026-12-03",
