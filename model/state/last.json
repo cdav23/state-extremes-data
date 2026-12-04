@@ -122,8 +122,8 @@
  "HI": {
   "rain": {
    "date": "2026-12-04",
-   "name": "NR WAILUA HOMESTEADS",
-   "v": 0.71
+   "name": "NR LAUNIUPOKO",
+   "v": 0.74
   }
  },
  "IA": {
@@ -202,7 +202,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "MARKSVILLE",
-   "v": 3.24
+   "v": 3.88
   },
   "snow": {
    "date": "2026-01-25",
@@ -262,7 +262,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "PIPESTONE",
-   "v": 0.95
+   "v": 1.02
   },
   "snow": {
    "date": "2026-11-25",
@@ -274,7 +274,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "WYATT",
-   "v": 0.7
+   "v": 0.71
   },
   "snow": {
    "date": "2026-11-27",
@@ -382,7 +382,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "NR CALIENTE",
-   "v": 2.41
+   "v": 2.5
   },
   "snow": {
    "date": "2026-12-01",
@@ -525,7 +525,7 @@
  "VA": {
   "rain": {
    "date": "2026-12-04",
-   "name": "POUND",
+   "name": "CLINTWOOD",
    "v": 0.24
   },
   "snow": {
@@ -573,8 +573,8 @@
  "WV": {
   "rain": {
    "date": "2026-12-04",
-   "name": "DELBARTON",
-   "v": 0.16
+   "name": "CLIFTON",
+   "v": 0.24
   },
   "snow": {
    "date": "2026-11-28",
@@ -585,8 +585,8 @@
  "WY": {
   "rain": {
    "date": "2026-12-04",
-   "name": "NR MAMMOTH",
-   "v": 0.11
+   "name": "NR ALTA",
+   "v": 0.12
   },
   "snow": {
    "date": "2026-12-03",
