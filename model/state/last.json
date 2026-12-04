@@ -62,8 +62,8 @@
  "CO": {
   "rain": {
    "date": "2026-12-04",
-   "name": "NR LOMA",
-   "v": 0.16
+   "name": "ERIE",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-04",
@@ -110,8 +110,8 @@
  "GA": {
   "rain": {
    "date": "2026-12-04",
-   "name": "ATLANTA",
-   "v": 1.0
+   "name": "LA GRANGE",
+   "v": 1.5
   },
   "snow": {
    "date": "2026-11-27",
@@ -122,15 +122,15 @@
  "HI": {
   "rain": {
    "date": "2026-12-04",
-   "name": "HAIKU-PAUWELA",
-   "v": 0.81
+   "name": "NR LAUNIUPOKO",
+   "v": 0.97
   }
  },
  "IA": {
   "rain": {
    "date": "2026-12-04",
    "name": "DUBUQUE",
-   "v": 0.85
+   "v": 0.89
   },
   "snow": {
    "date": "2026-11-26",
@@ -190,7 +190,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "BOWLING GREEN",
-   "v": 2.42
+   "v": 2.49
   },
   "snow": {
    "date": "2026-11-27",
@@ -202,7 +202,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "MARKSVILLE",
-   "v": 3.88
+   "v": 4.42
   },
   "snow": {
    "date": "2026-01-25",
@@ -262,7 +262,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "PIPESTONE",
-   "v": 1.02
+   "v": 1.03
   },
   "snow": {
    "date": "2026-11-25",
@@ -382,7 +382,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "NR CALIENTE",
-   "v": 2.5
+   "v": 2.65
   },
   "snow": {
    "date": "2026-12-01",
@@ -526,7 +526,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "CLINTWOOD",
-   "v": 0.33
+   "v": 0.43
   },
   "snow": {
    "date": "2026-11-27",
@@ -573,8 +573,8 @@
  "WV": {
   "rain": {
    "date": "2026-12-04",
-   "name": "CLIFTON",
-   "v": 0.24
+   "name": "POINT PLEASANT",
+   "v": 0.29
   },
   "snow": {
    "date": "2026-11-28",
@@ -585,7 +585,7 @@
  "WY": {
   "rain": {
    "date": "2026-12-04",
-   "name": "NR ALTA",
+   "name": "BONDURANT",
    "v": 0.12
   },
   "snow": {
