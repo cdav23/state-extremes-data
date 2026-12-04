@@ -6,9 +6,9 @@
    "v": 1.48
   },
   "snow": {
-   "date": "2026-12-01",
-   "name": "NR HAINES",
-   "v": 3.0
+   "date": "2026-12-04",
+   "name": "HYDER",
+   "v": 8.0
   }
  },
  "AL": {
@@ -62,7 +62,7 @@
  "CO": {
   "rain": {
    "date": "2026-12-04",
-   "name": "NR LYONS",
+   "name": "NR RANGELY",
    "v": 0.09
   },
   "snow": {
@@ -110,8 +110,8 @@
  "GA": {
   "rain": {
    "date": "2026-12-04",
-   "name": "FAIRPLAY",
-   "v": 1.79
+   "name": "ATLANTA",
+   "v": 2.23
   },
   "snow": {
    "date": "2026-11-27",
@@ -123,14 +123,14 @@
   "rain": {
    "date": "2026-12-04",
    "name": "NR LAUNIUPOKO",
-   "v": 0.97
+   "v": 1.16
   }
  },
  "IA": {
   "rain": {
    "date": "2026-12-04",
    "name": "DUBUQUE",
-   "v": 0.89
+   "v": 0.9
   },
   "snow": {
    "date": "2026-11-26",
@@ -202,7 +202,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "MARKSVILLE",
-   "v": 4.42
+   "v": 4.87
   },
   "snow": {
    "date": "2026-01-25",
@@ -261,7 +261,7 @@
  "MN": {
   "rain": {
    "date": "2026-12-04",
-   "name": "PIPESTONE",
+   "name": "ARLINGTON",
    "v": 1.03
   },
   "snow": {
@@ -382,7 +382,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "NR CALIENTE",
-   "v": 2.65
+   "v": 2.73
   },
   "snow": {
    "date": "2026-12-01",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "AUBURN",
-   "v": 0.2
+   "v": 0.21
   },
   "snow": {
    "date": "2026-11-26",
@@ -586,7 +586,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "BONDURANT",
-   "v": 0.12
+   "v": 0.13
   },
   "snow": {
    "date": "2026-12-03",
