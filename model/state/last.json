@@ -2,8 +2,8 @@
  "AK": {
   "rain": {
    "date": "2026-12-04",
-   "name": "NR GUSTAVUS",
-   "v": 0.1
+   "name": "NR WRANGELL",
+   "v": 0.29
   },
   "snow": {
    "date": "2026-12-01",
@@ -39,7 +39,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "NR LITTLEFIELD",
-   "v": 0.15
+   "v": 0.19
   },
   "snow": {
    "date": "2026-12-03",
@@ -51,7 +51,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "ARCATA",
-   "v": 0.69
+   "v": 1.11
   },
   "snow": {
    "date": "2026-12-01",
@@ -63,7 +63,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "ERIE",
-   "v": 0.08
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-04",
@@ -110,8 +110,8 @@
  "GA": {
   "rain": {
    "date": "2026-12-04",
-   "name": "CEDARTOWN",
-   "v": 0.09
+   "name": "DALTON",
+   "v": 0.11
   },
   "snow": {
    "date": "2026-11-27",
@@ -121,16 +121,16 @@
  },
  "HI": {
   "rain": {
-   "date": "2026-12-03",
-   "name": "NR WAILUA HOMESTEADS",
-   "v": 2.89
+   "date": "2026-12-04",
+   "name": "NR MOUNTAIN VIEW",
+   "v": 0.07
   }
  },
  "IA": {
   "rain": {
    "date": "2026-12-04",
-   "name": "MARSHALLTOWN",
-   "v": 0.62
+   "name": "HAMPTON",
+   "v": 0.69
   },
   "snow": {
    "date": "2026-11-26",
@@ -154,7 +154,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "LAWRENCEVILLE",
-   "v": 0.83
+   "v": 0.96
   },
   "snow": {
    "date": "2026-11-26",
@@ -190,7 +190,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "MARION",
-   "v": 1.2
+   "v": 1.45
   },
   "snow": {
    "date": "2026-11-27",
@@ -202,7 +202,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "NR DELHI",
-   "v": 1.8
+   "v": 1.86
   },
   "snow": {
    "date": "2026-01-25",
@@ -262,7 +262,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "PIPESTONE",
-   "v": 0.59
+   "v": 0.65
   },
   "snow": {
    "date": "2026-11-25",
@@ -274,7 +274,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "WYATT",
-   "v": 0.61
+   "v": 0.65
   },
   "snow": {
    "date": "2026-11-27",
@@ -297,8 +297,8 @@
  "MT": {
   "rain": {
    "date": "2026-12-04",
-   "name": "NR BABB",
-   "v": 0.05
+   "name": "ST. REGIS",
+   "v": 0.1
   },
   "snow": {
    "date": "2026-11-28",
@@ -382,7 +382,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "NR PRESTON",
-   "v": 0.11
+   "v": 0.22
   },
   "snow": {
    "date": "2026-12-01",
@@ -406,7 +406,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "GEORGETOWN",
-   "v": 0.08
+   "v": 0.16
   },
   "snow": {
    "date": "2026-03-28",
@@ -502,7 +502,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "NR TAYLOR LANDING",
-   "v": 0.53
+   "v": 0.88
   },
   "snow": {
    "date": "2026-11-24",
@@ -513,8 +513,8 @@
  "UT": {
   "rain": {
    "date": "2026-12-04",
-   "name": "NR VERNON",
-   "v": 0.17
+   "name": "GLENDALE",
+   "v": 0.18
   },
   "snow": {
    "date": "2026-11-20",
@@ -561,8 +561,8 @@
  "WI": {
   "rain": {
    "date": "2026-12-04",
-   "name": "LANCASTER",
-   "v": 0.38
+   "name": "PRAIRIE DU CHIEN",
+   "v": 0.51
   },
   "snow": {
    "date": "2026-11-23",
