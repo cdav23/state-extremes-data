@@ -2,8 +2,8 @@
  "AK": {
   "rain": {
    "date": "2026-12-04",
-   "name": "NR CORDOVA",
-   "v": 0.09
+   "name": "NR GUSTAVUS",
+   "v": 0.1
   },
   "snow": {
    "date": "2026-12-01",
@@ -110,8 +110,8 @@
  "GA": {
   "rain": {
    "date": "2026-12-04",
-   "name": "THOMASVILLE",
-   "v": 0.05
+   "name": "CEDARTOWN",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-11-27",
@@ -141,8 +141,8 @@
  "ID": {
   "rain": {
    "date": "2026-12-04",
-   "name": "NR OAKLEY",
-   "v": 0.1
+   "name": "NR DECLO",
+   "v": 0.14
   },
   "snow": {
    "date": "2026-11-28",
@@ -165,8 +165,8 @@
  "IN": {
   "rain": {
    "date": "2026-12-04",
-   "name": "NEWBURGH",
-   "v": 0.52
+   "name": "JASPER",
+   "v": 0.56
   },
   "snow": {
    "date": "2026-03-17",
@@ -285,8 +285,8 @@
  "MS": {
   "rain": {
    "date": "2026-12-04",
-   "name": "CLARKSDALE",
-   "v": 2.26
+   "name": "NR ISOLA",
+   "v": 5.2
   },
   "snow": {
    "date": "2026-01-24",
@@ -358,7 +358,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "MILLSTONE",
-   "v": 0.07
+   "v": 0.08
   },
   "snow": {
    "date": "2026-03-12",
@@ -429,8 +429,8 @@
  "OR": {
   "rain": {
    "date": "2026-12-04",
-   "name": "BROOKINGS",
-   "v": 0.13
+   "name": "GOLD BEACH",
+   "v": 0.64
   },
   "snow": {
    "date": "2026-11-22",
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2026-12-04",
-   "name": "NR MOSSYROCK",
-   "v": 0.08
+   "name": "AUBURN",
+   "v": 0.12
   },
   "snow": {
    "date": "2026-11-26",
@@ -584,9 +584,9 @@
  },
  "WY": {
   "rain": {
-   "date": "2026-12-03",
-   "name": "CHEYENNE",
-   "v": 0.47
+   "date": "2026-12-04",
+   "name": "NR MAMMOTH",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-03",
