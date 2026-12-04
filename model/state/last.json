@@ -2,8 +2,8 @@
  "AK": {
   "rain": {
    "date": "2026-12-04",
-   "name": "NR LORING",
-   "v": 0.38
+   "name": "KETCHIKAN",
+   "v": 0.6
   },
   "snow": {
    "date": "2026-12-01",
@@ -129,8 +129,8 @@
  "IA": {
   "rain": {
    "date": "2026-12-04",
-   "name": "DUBUQUE",
-   "v": 0.74
+   "name": "DIKE",
+   "v": 0.75
   },
   "snow": {
    "date": "2026-11-26",
@@ -286,7 +286,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "LEAKESVILLE",
-   "v": 8.17
+   "v": 8.44
   },
   "snow": {
    "date": "2026-01-24",
@@ -309,8 +309,8 @@
  "NC": {
   "rain": {
    "date": "2026-12-04",
-   "name": "NR MURPHY",
-   "v": 0.16
+   "name": "HAYESVILLE",
+   "v": 0.59
   },
   "snow": {
    "date": "2026-11-27",
@@ -478,7 +478,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "SIOUX FALLS",
-   "v": 0.53
+   "v": 0.54
   },
   "snow": {
    "date": "2026-11-29",
