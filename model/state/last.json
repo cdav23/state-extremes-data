@@ -123,14 +123,14 @@
   "rain": {
    "date": "2026-12-03",
    "name": "NR WAILUA HOMESTEADS",
-   "v": 1.57
+   "v": 1.74
   }
  },
  "IA": {
   "rain": {
    "date": "2026-12-03",
    "name": "NR CALIFORNIA JUNCTION",
-   "v": 0.55
+   "v": 0.57
   },
   "snow": {
    "date": "2026-11-26",
@@ -429,8 +429,8 @@
  "OR": {
   "rain": {
    "date": "2026-12-03",
-   "name": "BROOKINGS",
-   "v": 1.68
+   "name": "NR BROOKINGS",
+   "v": 1.78
   },
   "snow": {
    "date": "2026-11-22",
