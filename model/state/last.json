@@ -123,7 +123,7 @@
   "rain": {
    "date": "2026-12-03",
    "name": "NR WAILUA HOMESTEADS",
-   "v": 1.74
+   "v": 2.02
   }
  },
  "IA": {
@@ -261,8 +261,8 @@
  "MN": {
   "rain": {
    "date": "2026-12-03",
-   "name": "NR JASPER",
-   "v": 0.12
+   "name": "LUVERNE",
+   "v": 0.17
   },
   "snow": {
    "date": "2026-11-25",
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-03",
    "name": "NR BROOKINGS",
-   "v": 1.78
+   "v": 1.85
   },
   "snow": {
    "date": "2026-11-22",
