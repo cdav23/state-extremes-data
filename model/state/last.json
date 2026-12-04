@@ -51,7 +51,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "ARCATA",
-   "v": 1.33
+   "v": 1.34
   },
   "snow": {
    "date": "2026-12-01",
@@ -154,7 +154,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "LAWRENCEVILLE",
-   "v": 1.08
+   "v": 1.09
   },
   "snow": {
    "date": "2026-11-26",
@@ -201,8 +201,8 @@
  "LA": {
   "rain": {
    "date": "2026-12-04",
-   "name": "DEQUINCY",
-   "v": 3.01
+   "name": "MARKSVILLE",
+   "v": 3.24
   },
   "snow": {
    "date": "2026-01-25",
@@ -262,7 +262,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "PIPESTONE",
-   "v": 0.89
+   "v": 0.94
   },
   "snow": {
    "date": "2026-11-25",
@@ -274,7 +274,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "WYATT",
-   "v": 0.68
+   "v": 0.7
   },
   "snow": {
    "date": "2026-11-27",
@@ -297,8 +297,8 @@
  "MT": {
   "rain": {
    "date": "2026-12-04",
-   "name": "WEST YELLOWSTONE",
-   "v": 0.14
+   "name": "ST. REGIS",
+   "v": 0.2
   },
   "snow": {
    "date": "2026-11-28",
@@ -382,7 +382,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "NR CALIENTE",
-   "v": 2.1
+   "v": 2.41
   },
   "snow": {
    "date": "2026-12-01",
@@ -573,8 +573,8 @@
  "WV": {
   "rain": {
    "date": "2026-12-04",
-   "name": "HUNTINGTON",
-   "v": 0.09
+   "name": "DELBARTON",
+   "v": 0.16
   },
   "snow": {
    "date": "2026-11-28",
@@ -585,8 +585,8 @@
  "WY": {
   "rain": {
    "date": "2026-12-04",
-   "name": "NR MAMMOTH",
-   "v": 0.09
+   "name": "NR ALTA",
+   "v": 0.1
   },
   "snow": {
    "date": "2026-12-03",
