@@ -129,8 +129,8 @@
  "IA": {
   "rain": {
    "date": "2026-12-04",
-   "name": "DUBUQUE",
-   "v": 0.91
+   "name": "PALO",
+   "v": 0.95
   },
   "snow": {
    "date": "2026-11-26",
@@ -225,8 +225,8 @@
  "MD": {
   "rain": {
    "date": "2026-12-04",
-   "name": "NR ACCIDENT",
-   "v": 0.16
+   "name": "GAITHERSBURG",
+   "v": 0.23
   },
   "snow": {
    "date": "2026-11-15",
@@ -320,9 +320,9 @@
  },
  "ND": {
   "rain": {
-   "date": "2026-12-03",
+   "date": "2026-12-04",
    "name": "NR BEACH",
-   "v": 0.06
+   "v": 0.08
   },
   "snow": {
    "date": "2026-11-22",
@@ -441,8 +441,8 @@
  "PA": {
   "rain": {
    "date": "2026-12-04",
-   "name": "ZELIENOPLE",
-   "v": 0.2
+   "name": "SANDY LAKE",
+   "v": 0.22
   },
   "snow": {
    "date": "2026-11-13",
