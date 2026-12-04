@@ -286,7 +286,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "NR ISOLA",
-   "v": 10.4
+   "v": 11.72
   },
   "snow": {
    "date": "2026-01-24",
@@ -465,8 +465,8 @@
  "SC": {
   "rain": {
    "date": "2026-12-04",
-   "name": "NORTH MYRTLE BEACH",
-   "v": 0.13
+   "name": "NR CAESARS HEAD",
+   "v": 0.16
   },
   "snow": {
    "date": "2026-02-08",
@@ -490,7 +490,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "COLLINWOOD",
-   "v": 2.47
+   "v": 2.48
   },
   "snow": {
    "date": "2026-11-28",
@@ -502,7 +502,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "ORANGE",
-   "v": 1.63
+   "v": 1.69
   },
   "snow": {
    "date": "2026-11-24",
@@ -514,7 +514,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "INTERLAKEN",
-   "v": 0.8
+   "v": 0.84
   },
   "snow": {
    "date": "2026-11-20",
@@ -585,8 +585,8 @@
  "WY": {
   "rain": {
    "date": "2026-12-04",
-   "name": "NR ALTA",
-   "v": 0.08
+   "name": "NR MAMMOTH",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-03",
