@@ -142,7 +142,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "NR MALTA",
-   "v": 0.45
+   "v": 0.46
   },
   "snow": {
    "date": "2026-11-28",
@@ -466,7 +466,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "NR CAESARS HEAD",
-   "v": 0.26
+   "v": 0.29
   },
   "snow": {
    "date": "2026-02-08",
@@ -513,8 +513,8 @@
  "UT": {
   "rain": {
    "date": "2026-12-04",
-   "name": "INTERLAKEN",
-   "v": 0.84
+   "name": "NR SNOWVILLE",
+   "v": 0.89
   },
   "snow": {
    "date": "2026-11-20",
@@ -561,8 +561,8 @@
  "WI": {
   "rain": {
    "date": "2026-12-04",
-   "name": "PRAIRIE DU CHIEN",
-   "v": 0.78
+   "name": "NR PARK FALLS",
+   "v": 0.87
   },
   "snow": {
    "date": "2026-11-23",
