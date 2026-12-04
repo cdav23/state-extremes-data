@@ -39,7 +39,7 @@
   "rain": {
    "date": "2026-12-03",
    "name": "NR ELEPHANT HEAD",
-   "v": 0.99
+   "v": 1.01
   },
   "snow": {
    "date": "2026-12-03",
@@ -260,9 +260,9 @@
  },
  "MN": {
   "rain": {
-   "date": "2026-11-25",
-   "name": "WORTHINGTON",
-   "v": 0.05
+   "date": "2026-12-03",
+   "name": "NR JASPER",
+   "v": 0.12
   },
   "snow": {
    "date": "2026-11-25",
@@ -274,7 +274,7 @@
   "rain": {
    "date": "2026-12-03",
    "name": "WEST PLAINS",
-   "v": 1.14
+   "v": 1.2
   },
   "snow": {
    "date": "2026-11-27",
@@ -286,7 +286,7 @@
   "rain": {
    "date": "2026-12-03",
    "name": "NR ISOLA",
-   "v": 27.58
+   "v": 28.88
   },
   "snow": {
    "date": "2026-01-24",
@@ -297,7 +297,7 @@
  "MT": {
   "rain": {
    "date": "2026-12-03",
-   "name": "SILVER GATE",
+   "name": "LIBBY",
    "v": 0.06
   },
   "snow": {
