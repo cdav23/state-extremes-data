@@ -141,8 +141,8 @@
  "ID": {
   "rain": {
    "date": "2026-12-04",
-   "name": "NR LOST RIVER",
-   "v": 0.52
+   "name": "TWIN FALLS",
+   "v": 0.54
   },
   "snow": {
    "date": "2026-11-28",
@@ -394,7 +394,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "DUNKIRK",
-   "v": 0.11
+   "v": 0.17
   },
   "snow": {
    "date": "2026-11-14",
@@ -441,7 +441,7 @@
  "PA": {
   "rain": {
    "date": "2026-12-04",
-   "name": "CAMBRIDGE SPRINGS",
+   "name": "JOHNSTOWN",
    "v": 0.09
   },
   "snow": {
@@ -466,7 +466,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "ANDERSON",
-   "v": 0.55
+   "v": 0.78
   },
   "snow": {
    "date": "2026-02-08",
@@ -586,7 +586,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "NR ALTA",
-   "v": 0.19
+   "v": 0.22
   },
   "snow": {
    "date": "2026-12-03",
