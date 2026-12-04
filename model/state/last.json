@@ -50,8 +50,8 @@
  "CA": {
   "rain": {
    "date": "2026-12-03",
-   "name": "NR TRINITY CENTER",
-   "v": 2.6
+   "name": "NR ORICK",
+   "v": 2.67
   },
   "snow": {
    "date": "2026-12-01",
@@ -123,7 +123,7 @@
   "rain": {
    "date": "2026-12-03",
    "name": "NR WAILUA HOMESTEADS",
-   "v": 2.28
+   "v": 2.47
   }
  },
  "IA": {
@@ -189,8 +189,8 @@
  "KY": {
   "rain": {
    "date": "2026-12-04",
-   "name": "NR CADIZ",
-   "v": 0.14
+   "name": "GLASGOW",
+   "v": 0.22
   },
   "snow": {
    "date": "2026-11-27",
