@@ -27,7 +27,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "DELL",
-   "v": 1.36
+   "v": 1.37
   },
   "snow": {
    "date": "2026-11-26",
@@ -165,8 +165,8 @@
  "IN": {
   "rain": {
    "date": "2026-12-04",
-   "name": "EVANSVILLE",
-   "v": 0.43
+   "name": "NEWBURGH",
+   "v": 0.52
   },
   "snow": {
    "date": "2026-03-17",
@@ -285,8 +285,8 @@
  "MS": {
   "rain": {
    "date": "2026-12-04",
-   "name": "NR WIGGINS",
-   "v": 2.1
+   "name": "CLARKSDALE",
+   "v": 2.26
   },
   "snow": {
    "date": "2026-01-24",
@@ -429,8 +429,8 @@
  "OR": {
   "rain": {
    "date": "2026-12-04",
-   "name": "GOLD BEACH",
-   "v": 0.49
+   "name": "BROOKINGS",
+   "v": 0.13
   },
   "snow": {
    "date": "2026-11-22",
@@ -478,7 +478,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "SIOUX FALLS",
-   "v": 0.36
+   "v": 0.5
   },
   "snow": {
    "date": "2026-11-29",
@@ -513,8 +513,8 @@
  "UT": {
   "rain": {
    "date": "2026-12-04",
-   "name": "NR EUREKA",
-   "v": 0.09
+   "name": "GLENDALE",
+   "v": 0.12
   },
   "snow": {
    "date": "2026-11-20",
