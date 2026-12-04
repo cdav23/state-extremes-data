@@ -122,8 +122,8 @@
  "HI": {
   "rain": {
    "date": "2026-12-04",
-   "name": "NR LAUNIUPOKO",
-   "v": 1.36
+   "name": "NR WAILUA HOMESTEADS",
+   "v": 1.53
   }
  },
  "IA": {
@@ -394,7 +394,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "DUNKIRK",
-   "v": 0.1
+   "v": 0.11
   },
   "snow": {
    "date": "2026-11-14",
@@ -513,8 +513,8 @@
  "UT": {
   "rain": {
    "date": "2026-12-04",
-   "name": "INTERLAKEN",
-   "v": 1.07
+   "name": "NR SNOWVILLE",
+   "v": 1.1
   },
   "snow": {
    "date": "2026-11-20",
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2026-12-04",
-   "name": "AUBURN",
-   "v": 0.23
+   "name": "TWISP",
+   "v": 0.27
   },
   "snow": {
    "date": "2026-11-26",
@@ -562,7 +562,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "NR PARK FALLS",
-   "v": 0.98
+   "v": 1.03
   },
   "snow": {
    "date": "2026-11-23",
