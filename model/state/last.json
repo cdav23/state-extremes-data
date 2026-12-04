@@ -51,7 +51,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "ARCATA",
-   "v": 1.27
+   "v": 1.31
   },
   "snow": {
    "date": "2026-12-01",
@@ -123,14 +123,14 @@
   "rain": {
    "date": "2026-12-04",
    "name": "NR MOUNTAIN VIEW",
-   "v": 0.42
+   "v": 0.44
   }
  },
  "IA": {
   "rain": {
    "date": "2026-12-04",
    "name": "DUBUQUE",
-   "v": 0.77
+   "v": 0.83
   },
   "snow": {
    "date": "2026-11-26",
@@ -189,8 +189,8 @@
  "KY": {
   "rain": {
    "date": "2026-12-04",
-   "name": "GLASGOW",
-   "v": 1.93
+   "name": "BOWLING GREEN",
+   "v": 2.32
   },
   "snow": {
    "date": "2026-11-27",
@@ -248,9 +248,9 @@
  },
  "MI": {
   "rain": {
-   "date": "2026-12-02",
-   "name": "STURGIS",
-   "v": 0.08
+   "date": "2026-12-04",
+   "name": "BENTON HARBOR",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-11-27",
@@ -262,7 +262,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "PIPESTONE",
-   "v": 0.76
+   "v": 0.84
   },
   "snow": {
    "date": "2026-11-25",
@@ -274,7 +274,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "WYATT",
-   "v": 0.65
+   "v": 0.66
   },
   "snow": {
    "date": "2026-11-27",
@@ -382,7 +382,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "NR CALIENTE",
-   "v": 1.11
+   "v": 1.78
   },
   "snow": {
    "date": "2026-12-01",
@@ -405,8 +405,8 @@
  "OH": {
   "rain": {
    "date": "2026-12-04",
-   "name": "NR FRIENDSHIP",
-   "v": 0.24
+   "name": "OXFORD",
+   "v": 0.38
   },
   "snow": {
    "date": "2026-03-28",
@@ -524,9 +524,9 @@
  },
  "VA": {
   "rain": {
-   "date": "2026-12-02",
-   "name": "GORDONSVILLE",
-   "v": 0.07
+   "date": "2026-12-04",
+   "name": "NORTON",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-11-27",
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2026-12-04",
-   "name": "NR RIVERPOINT",
-   "v": 0.13
+   "name": "AUBURN",
+   "v": 0.2
   },
   "snow": {
    "date": "2026-11-26",
@@ -562,7 +562,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "PRAIRIE DU CHIEN",
-   "v": 0.74
+   "v": 0.77
   },
   "snow": {
    "date": "2026-11-23",
@@ -572,9 +572,9 @@
  },
  "WV": {
   "rain": {
-   "date": "2026-12-02",
-   "name": "FENWICK",
-   "v": 0.24
+   "date": "2026-12-04",
+   "name": "HUNTINGTON",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-11-28",
@@ -585,8 +585,8 @@
  "WY": {
   "rain": {
    "date": "2026-12-04",
-   "name": "NR MAMMOTH",
-   "v": 0.06
+   "name": "NR ALTA",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-03",
