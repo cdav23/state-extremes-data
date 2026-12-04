@@ -26,8 +26,8 @@
  "AR": {
   "rain": {
    "date": "2026-12-04",
-   "name": "MONTICELLO",
-   "v": 0.05
+   "name": "DELL",
+   "v": 0.79
   },
   "snow": {
    "date": "2026-11-26",
@@ -129,8 +129,8 @@
  "IA": {
   "rain": {
    "date": "2026-12-04",
-   "name": "AMES",
-   "v": 0.12
+   "name": "BURLINGTON",
+   "v": 0.21
   },
   "snow": {
    "date": "2026-11-26",
@@ -164,9 +164,9 @@
  },
  "IN": {
   "rain": {
-   "date": "2026-12-03",
-   "name": "HARRODSBURG",
-   "v": 0.09
+   "date": "2026-12-04",
+   "name": "NEWBURGH",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-03-17",
@@ -201,8 +201,8 @@
  "LA": {
   "rain": {
    "date": "2026-12-04",
-   "name": "PEASON RIDGE",
-   "v": 0.15
+   "name": "FULLERTON",
+   "v": 0.36
   },
   "snow": {
    "date": "2026-01-25",
@@ -260,9 +260,9 @@
  },
  "MN": {
   "rain": {
-   "date": "2026-12-03",
-   "name": "PIPESTONE",
-   "v": 0.38
+   "date": "2026-12-04",
+   "name": "JACKSON",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-11-25",
@@ -489,8 +489,8 @@
  "TN": {
   "rain": {
    "date": "2026-12-04",
-   "name": "NR BRENTWOOD",
-   "v": 0.08
+   "name": "NR MEMPHIS",
+   "v": 0.35
   },
   "snow": {
    "date": "2026-11-28",
@@ -513,8 +513,8 @@
  "UT": {
   "rain": {
    "date": "2026-12-03",
-   "name": "NR CANNONVILLE",
-   "v": 0.29
+   "name": "NR TABIONA",
+   "v": 2.0
   },
   "snow": {
    "date": "2026-11-20",
