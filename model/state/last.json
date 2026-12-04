@@ -98,8 +98,8 @@
  "FL": {
   "rain": {
    "date": "2026-12-04",
-   "name": "LAKEWOOD RANCH",
-   "v": 0.09
+   "name": "PLANT CITY",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-01-18",
@@ -111,7 +111,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "HELEN",
-   "v": 0.42
+   "v": 0.49
   },
   "snow": {
    "date": "2026-11-27",
@@ -122,8 +122,8 @@
  "HI": {
   "rain": {
    "date": "2026-12-04",
-   "name": "HAIKU-PAUWELA",
-   "v": 0.63
+   "name": "NR WAILUA HOMESTEADS",
+   "v": 0.71
   }
  },
  "IA": {
@@ -405,8 +405,8 @@
  "OH": {
   "rain": {
    "date": "2026-12-04",
-   "name": "SIDNEY",
-   "v": 1.04
+   "name": "NR FRIENDSHIP",
+   "v": 0.8
   },
   "snow": {
    "date": "2026-03-28",
@@ -478,7 +478,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "NR BALTIC",
-   "v": 0.79
+   "v": 0.81
   },
   "snow": {
    "date": "2026-11-29",
@@ -526,7 +526,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "POUND",
-   "v": 0.23
+   "v": 0.24
   },
   "snow": {
    "date": "2026-11-27",
