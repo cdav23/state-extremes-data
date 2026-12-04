@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-03",
    "name": "NR CORDOVA",
-   "v": 3.77
+   "v": 3.9
   },
   "snow": {
    "date": "2026-12-01",
@@ -15,7 +15,7 @@
   "rain": {
    "date": "2026-12-03",
    "name": "MUSCLE SHOALS",
-   "v": 0.52
+   "v": 0.53
   },
   "snow": {
    "date": "2026-03-16",
@@ -27,7 +27,7 @@
   "rain": {
    "date": "2026-12-03",
    "name": "EL DORADO",
-   "v": 3.49
+   "v": 3.62
   },
   "snow": {
    "date": "2026-11-26",
@@ -111,7 +111,7 @@
   "rain": {
    "date": "2026-12-03",
    "name": "THOMASVILLE",
-   "v": 0.23
+   "v": 0.24
   },
   "snow": {
    "date": "2026-11-27",
@@ -141,8 +141,8 @@
  "ID": {
   "rain": {
    "date": "2026-12-03",
-   "name": "BOISE",
-   "v": 0.17
+   "name": "NR GRAND VIEW",
+   "v": 0.19
   },
   "snow": {
    "date": "2026-11-28",
@@ -274,7 +274,7 @@
   "rain": {
    "date": "2026-12-03",
    "name": "WEST PLAINS",
-   "v": 1.2
+   "v": 1.71
   },
   "snow": {
    "date": "2026-11-27",
@@ -333,8 +333,8 @@
  "NE": {
   "rain": {
    "date": "2026-12-03",
-   "name": "NORTH LOUP",
-   "v": 0.98
+   "name": "POOLE",
+   "v": 1.12
   },
   "snow": {
    "date": "2026-11-29",
@@ -381,8 +381,8 @@
  "NV": {
   "rain": {
    "date": "2026-12-03",
-   "name": "NR DENIO",
-   "v": 0.3
+   "name": "AUSTIN",
+   "v": 0.32
   },
   "snow": {
    "date": "2026-12-01",
@@ -502,7 +502,7 @@
   "rain": {
    "date": "2026-12-03",
    "name": "THE WOODLANDS",
-   "v": 8.72
+   "v": 8.84
   },
   "snow": {
    "date": "2026-11-24",
@@ -560,8 +560,8 @@
  },
  "WI": {
   "rain": {
-   "date": "2026-12-02",
-   "name": "NORTHPORT",
+   "date": "2026-12-03",
+   "name": "STOCKBRIDGE",
    "v": 0.05
   },
   "snow": {
