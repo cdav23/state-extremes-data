@@ -54,9 +54,9 @@
    "v": 1.34
   },
   "snow": {
-   "date": "2026-12-01",
-   "name": "NR DONNER PEAK",
-   "v": 4.0
+   "date": "2026-12-04",
+   "name": "NR SODA SPRINGS",
+   "v": 16.3
   }
  },
  "CO": {
@@ -249,8 +249,8 @@
  "MI": {
   "rain": {
    "date": "2026-12-04",
-   "name": "DOWLING",
-   "v": 7.7
+   "name": "FENNVILLE",
+   "v": 7.9
   },
   "snow": {
    "date": "2026-11-27",
@@ -368,9 +368,9 @@
  },
  "NM": {
   "rain": {
-   "date": "2026-12-03",
-   "name": "NR GALLINA",
-   "v": 0.25
+   "date": "2026-12-04",
+   "name": "CHAMA",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-03",
@@ -441,8 +441,8 @@
  "PA": {
   "rain": {
    "date": "2026-12-04",
-   "name": "ERIE",
-   "v": 0.05
+   "name": "CAMBRIDGE SPRINGS",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-11-13",
