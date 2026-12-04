@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-03",
    "name": "NR CORDOVA",
-   "v": 3.9
+   "v": 3.96
   },
   "snow": {
    "date": "2026-12-01",
@@ -15,7 +15,7 @@
   "rain": {
    "date": "2026-12-03",
    "name": "MUSCLE SHOALS",
-   "v": 0.56
+   "v": 0.62
   },
   "snow": {
    "date": "2026-03-16",
@@ -27,7 +27,7 @@
   "rain": {
    "date": "2026-12-03",
    "name": "EL DORADO",
-   "v": 3.62
+   "v": 3.75
   },
   "snow": {
    "date": "2026-11-26",
@@ -129,8 +129,8 @@
  "IA": {
   "rain": {
    "date": "2026-12-03",
-   "name": "NR CALIFORNIA JUNCTION",
-   "v": 0.57
+   "name": "LAMONI",
+   "v": 0.63
   },
   "snow": {
    "date": "2026-11-26",
@@ -153,8 +153,8 @@
  "IL": {
   "rain": {
    "date": "2026-12-03",
-   "name": "MOUNT STERLING",
-   "v": 0.19
+   "name": "QUINCY",
+   "v": 0.26
   },
   "snow": {
    "date": "2026-11-26",
@@ -188,9 +188,9 @@
  },
  "KY": {
   "rain": {
-   "date": "2026-12-03",
-   "name": "MAYFIELD",
-   "v": 0.26
+   "date": "2026-12-04",
+   "name": "NR BROWNSVILLE",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-11-27",
@@ -202,7 +202,7 @@
   "rain": {
    "date": "2026-12-03",
    "name": "SHREVEPORT",
-   "v": 5.0
+   "v": 5.04
   },
   "snow": {
    "date": "2026-01-25",
@@ -261,8 +261,8 @@
  "MN": {
   "rain": {
    "date": "2026-12-03",
-   "name": "HARDWICK",
-   "v": 0.27
+   "name": "PIPESTONE",
+   "v": 0.38
   },
   "snow": {
    "date": "2026-11-25",
@@ -274,7 +274,7 @@
   "rain": {
    "date": "2026-12-03",
    "name": "WEST PLAINS",
-   "v": 1.71
+   "v": 1.92
   },
   "snow": {
    "date": "2026-11-27",
@@ -297,8 +297,8 @@
  "MT": {
   "rain": {
    "date": "2026-12-03",
-   "name": "LIBBY",
-   "v": 0.07
+   "name": "NR VALIER",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-11-28",
@@ -334,7 +334,7 @@
   "rain": {
    "date": "2026-12-03",
    "name": "POOLE",
-   "v": 1.12
+   "v": 1.2
   },
   "snow": {
    "date": "2026-11-29",
