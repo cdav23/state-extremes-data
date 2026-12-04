@@ -386,8 +386,8 @@
   },
   "snow": {
    "date": "2026-12-04",
-   "name": "NR SPRING CREEK",
-   "v": 10.0
+   "name": "NR LAMOILLE",
+   "v": 11.1
   }
  },
  "NY": {
@@ -513,8 +513,8 @@
  "UT": {
   "rain": {
    "date": "2026-12-04",
-   "name": "NR SNOWVILLE",
-   "v": 1.1
+   "name": "INTERLAKEN",
+   "v": 1.11
   },
   "snow": {
    "date": "2026-11-20",
