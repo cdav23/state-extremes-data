@@ -14,8 +14,8 @@
  "AL": {
   "rain": {
    "date": "2026-12-03",
-   "name": "BREWTON",
-   "v": 0.08
+   "name": "NR HALEYVILLE",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-03-16",
@@ -285,8 +285,8 @@
  "MS": {
   "rain": {
    "date": "2026-12-03",
-   "name": "NR BELZONI",
-   "v": 4.0
+   "name": "NR ISOLA",
+   "v": 24.96
   },
   "snow": {
    "date": "2026-01-24",
@@ -429,8 +429,8 @@
  "OR": {
   "rain": {
    "date": "2026-12-03",
-   "name": "NR BROOKINGS",
-   "v": 1.53
+   "name": "BROOKINGS",
+   "v": 1.57
   },
   "snow": {
    "date": "2026-11-22",
