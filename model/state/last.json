@@ -129,7 +129,7 @@
  "IA": {
   "rain": {
    "date": "2026-12-04",
-   "name": "DIKE",
+   "name": "DUBUQUE",
    "v": 0.77
   },
   "snow": {
@@ -141,8 +141,8 @@
  "ID": {
   "rain": {
    "date": "2026-12-04",
-   "name": "NR MALTA",
-   "v": 0.28
+   "name": "NR DECLO",
+   "v": 0.29
   },
   "snow": {
    "date": "2026-11-28",
@@ -165,8 +165,8 @@
  "IN": {
   "rain": {
    "date": "2026-12-04",
-   "name": "VINCENNES",
-   "v": 1.13
+   "name": "JASPER",
+   "v": 1.17
   },
   "snow": {
    "date": "2026-03-17",
@@ -262,7 +262,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "PIPESTONE",
-   "v": 0.74
+   "v": 0.76
   },
   "snow": {
    "date": "2026-11-25",
@@ -285,8 +285,8 @@
  "MS": {
   "rain": {
    "date": "2026-12-04",
-   "name": "LEAKESVILLE",
-   "v": 8.51
+   "name": "NR ISOLA",
+   "v": 9.1
   },
   "snow": {
    "date": "2026-01-24",
@@ -489,8 +489,8 @@
  "TN": {
   "rain": {
    "date": "2026-12-04",
-   "name": "MEMPHIS",
-   "v": 1.99
+   "name": "COLLINWOOD",
+   "v": 2.29
   },
   "snow": {
    "date": "2026-11-28",
@@ -502,7 +502,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "ORANGE",
-   "v": 1.19
+   "v": 1.62
   },
   "snow": {
    "date": "2026-11-24",
@@ -514,7 +514,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "INTERLAKEN",
-   "v": 0.69
+   "v": 0.73
   },
   "snow": {
    "date": "2026-11-20",
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2026-12-04",
-   "name": "AUBURN",
-   "v": 0.12
+   "name": "NR RIVERPOINT",
+   "v": 0.13
   },
   "snow": {
    "date": "2026-11-26",
