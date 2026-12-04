@@ -141,8 +141,8 @@
  "ID": {
   "rain": {
    "date": "2026-12-04",
-   "name": "NR MALTA",
-   "v": 0.19
+   "name": "NR DECLO",
+   "v": 0.22
   },
   "snow": {
    "date": "2026-11-28",
@@ -165,8 +165,8 @@
  "IN": {
   "rain": {
    "date": "2026-12-04",
-   "name": "VINCENNES",
-   "v": 1.05
+   "name": "JASPER",
+   "v": 1.12
   },
   "snow": {
    "date": "2026-03-17",
@@ -429,8 +429,8 @@
  "OR": {
   "rain": {
    "date": "2026-12-04",
-   "name": "GOLD BEACH",
-   "v": 0.66
+   "name": "BROOKINGS",
+   "v": 0.72
   },
   "snow": {
    "date": "2026-11-22",
@@ -501,8 +501,8 @@
  "TX": {
   "rain": {
    "date": "2026-12-04",
-   "name": "NR TAYLOR LANDING",
-   "v": 0.92
+   "name": "ORANGE",
+   "v": 1.19
   },
   "snow": {
    "date": "2026-11-24",
