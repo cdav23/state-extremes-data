@@ -15,7 +15,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "NR WATERLOO",
-   "v": 0.75
+   "v": 1.35
   },
   "snow": {
    "date": "2026-03-16",
@@ -38,8 +38,8 @@
  "AZ": {
   "rain": {
    "date": "2026-12-04",
-   "name": "NR LITTLEFIELD",
-   "v": 0.19
+   "name": "NR SCENIC",
+   "v": 0.2
   },
   "snow": {
    "date": "2026-12-03",
@@ -122,8 +122,8 @@
  "HI": {
   "rain": {
    "date": "2026-12-04",
-   "name": "KALIHIWAI",
-   "v": 0.15
+   "name": "NR WAILUA HOMESTEADS",
+   "v": 0.22
   }
  },
  "IA": {
@@ -141,8 +141,8 @@
  "ID": {
   "rain": {
    "date": "2026-12-04",
-   "name": "NR DECLO",
-   "v": 0.17
+   "name": "NR MALTA",
+   "v": 0.19
   },
   "snow": {
    "date": "2026-11-28",
@@ -166,7 +166,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "VINCENNES",
-   "v": 0.88
+   "v": 1.05
   },
   "snow": {
    "date": "2026-03-17",
@@ -285,8 +285,8 @@
  "MS": {
   "rain": {
    "date": "2026-12-04",
-   "name": "NR ISOLA",
-   "v": 6.5
+   "name": "LEAKESVILLE",
+   "v": 8.17
   },
   "snow": {
    "date": "2026-01-24",
@@ -308,9 +308,9 @@
  },
  "NC": {
   "rain": {
-   "date": "2026-12-03",
-   "name": "NR MAGGIE VALLEY",
-   "v": 0.24
+   "date": "2026-12-04",
+   "name": "NR MURPHY",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-11-27",
@@ -513,8 +513,8 @@
  "UT": {
   "rain": {
    "date": "2026-12-04",
-   "name": "GLENDALE",
-   "v": 0.18
+   "name": "NR VERNON",
+   "v": 0.25
   },
   "snow": {
    "date": "2026-11-20",
@@ -561,8 +561,8 @@
  "WI": {
   "rain": {
    "date": "2026-12-04",
-   "name": "PRAIRIE DU CHIEN",
-   "v": 0.51
+   "name": "LANCASTER",
+   "v": 0.56
   },
   "snow": {
    "date": "2026-11-23",
