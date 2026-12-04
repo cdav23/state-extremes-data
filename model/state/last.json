@@ -2,8 +2,8 @@
  "AK": {
   "rain": {
    "date": "2026-12-04",
-   "name": "KETCHIKAN",
-   "v": 0.31
+   "name": "NR LORING",
+   "v": 0.38
   },
   "snow": {
    "date": "2026-12-01",
@@ -38,8 +38,8 @@
  "AZ": {
   "rain": {
    "date": "2026-12-04",
-   "name": "NR SCENIC",
-   "v": 0.2
+   "name": "NR LITTLEFIELD",
+   "v": 0.25
   },
   "snow": {
    "date": "2026-12-03",
@@ -51,7 +51,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "ARCATA",
-   "v": 1.11
+   "v": 1.26
   },
   "snow": {
    "date": "2026-12-01",
@@ -110,8 +110,8 @@
  "GA": {
   "rain": {
    "date": "2026-12-04",
-   "name": "CALHOUN",
-   "v": 0.12
+   "name": "NR BLAIRSVILLE",
+   "v": 0.18
   },
   "snow": {
    "date": "2026-11-27",
@@ -122,15 +122,15 @@
  "HI": {
   "rain": {
    "date": "2026-12-04",
-   "name": "NR WAILUA HOMESTEADS",
-   "v": 0.22
+   "name": "NR MOUNTAIN VIEW",
+   "v": 0.4
   }
  },
  "IA": {
   "rain": {
    "date": "2026-12-04",
-   "name": "DIKE",
-   "v": 0.71
+   "name": "DUBUQUE",
+   "v": 0.74
   },
   "snow": {
    "date": "2026-11-26",
@@ -154,7 +154,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "LAWRENCEVILLE",
-   "v": 0.96
+   "v": 1.03
   },
   "snow": {
    "date": "2026-11-26",
@@ -189,8 +189,8 @@
  "KY": {
   "rain": {
    "date": "2026-12-04",
-   "name": "MARION",
-   "v": 1.45
+   "name": "GLASGOW",
+   "v": 1.8
   },
   "snow": {
    "date": "2026-11-27",
@@ -201,8 +201,8 @@
  "LA": {
   "rain": {
    "date": "2026-12-04",
-   "name": "NR DELHI",
-   "v": 1.86
+   "name": "DEQUINCY",
+   "v": 2.69
   },
   "snow": {
    "date": "2026-01-25",
@@ -262,7 +262,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "PIPESTONE",
-   "v": 0.65
+   "v": 0.69
   },
   "snow": {
    "date": "2026-11-25",
@@ -310,7 +310,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "NR MURPHY",
-   "v": 0.09
+   "v": 0.16
   },
   "snow": {
    "date": "2026-11-27",
@@ -406,7 +406,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "GEORGETOWN",
-   "v": 0.16
+   "v": 0.2
   },
   "snow": {
    "date": "2026-03-28",
@@ -502,7 +502,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "NR TAYLOR LANDING",
-   "v": 0.88
+   "v": 0.92
   },
   "snow": {
    "date": "2026-11-24",
@@ -561,8 +561,8 @@
  "WI": {
   "rain": {
    "date": "2026-12-04",
-   "name": "LANCASTER",
-   "v": 0.56
+   "name": "PRAIRIE DU CHIEN",
+   "v": 0.67
   },
   "snow": {
    "date": "2026-11-23",
