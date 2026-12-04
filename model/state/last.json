@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "METLAKATLA",
-   "v": 1.48
+   "v": 1.49
   },
   "snow": {
    "date": "2026-12-04",
@@ -38,8 +38,8 @@
  "AZ": {
   "rain": {
    "date": "2026-12-04",
-   "name": "NR SCENIC",
-   "v": 0.75
+   "name": "PRESCOTT",
+   "v": 2.0
   },
   "snow": {
    "date": "2026-12-03",
@@ -573,7 +573,7 @@
  "WV": {
   "rain": {
    "date": "2026-12-04",
-   "name": "POINT PLEASANT",
+   "name": "MOUNT GAY-SHAMROCK",
    "v": 0.29
   },
   "snow": {
