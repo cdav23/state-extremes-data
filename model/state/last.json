@@ -142,7 +142,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "NR LOST RIVER",
-   "v": 0.51
+   "v": 0.52
   },
   "snow": {
    "date": "2026-11-28",
@@ -285,8 +285,8 @@
  "MS": {
   "rain": {
    "date": "2026-12-04",
-   "name": "NR ISOLA",
-   "v": 18.72
+   "name": "LEAKESVILLE",
+   "v": 8.75
   },
   "snow": {
    "date": "2026-01-24",
@@ -490,7 +490,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "COLLINWOOD",
-   "v": 2.54
+   "v": 2.55
   },
   "snow": {
    "date": "2026-11-28",
@@ -513,8 +513,8 @@
  "UT": {
   "rain": {
    "date": "2026-12-04",
-   "name": "NR SNOWVILLE",
-   "v": 0.96
+   "name": "INTERLAKEN",
+   "v": 1.07
   },
   "snow": {
    "date": "2026-11-20",
