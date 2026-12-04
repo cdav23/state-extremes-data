@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-03",
    "name": "PORTAGE GLACIER CENTER",
-   "v": 1.76
+   "v": 1.78
   },
   "snow": {
    "date": "2026-12-01",
@@ -15,7 +15,7 @@
   "rain": {
    "date": "2026-12-03",
    "name": "MUSCLE SHOALS",
-   "v": 0.08
+   "v": 0.21
   },
   "snow": {
    "date": "2026-03-16",
@@ -27,7 +27,7 @@
   "rain": {
    "date": "2026-12-03",
    "name": "EL DORADO",
-   "v": 3.29
+   "v": 3.31
   },
   "snow": {
    "date": "2026-11-26",
@@ -129,8 +129,8 @@
  "IA": {
   "rain": {
    "date": "2026-12-03",
-   "name": "LAMONI",
-   "v": 0.25
+   "name": "NR CALIFORNIA JUNCTION",
+   "v": 0.55
   },
   "snow": {
    "date": "2026-11-26",
@@ -141,7 +141,7 @@
  "ID": {
   "rain": {
    "date": "2026-12-03",
-   "name": "NR NEW MEADOWS",
+   "name": "NR GRAND VIEW",
    "v": 0.11
   },
   "snow": {
@@ -190,7 +190,7 @@
   "rain": {
    "date": "2026-12-03",
    "name": "MAYFIELD",
-   "v": 0.06
+   "v": 0.07
   },
   "snow": {
    "date": "2026-11-27",
@@ -202,7 +202,7 @@
   "rain": {
    "date": "2026-12-03",
    "name": "SHREVEPORT",
-   "v": 4.68
+   "v": 4.69
   },
   "snow": {
    "date": "2026-01-25",
@@ -273,8 +273,8 @@
  "MO": {
   "rain": {
    "date": "2026-12-03",
-   "name": "LEBANON",
-   "v": 1.0
+   "name": "JEFFERSON CITY",
+   "v": 1.05
   },
   "snow": {
    "date": "2026-11-27",
@@ -333,8 +333,8 @@
  "NE": {
   "rain": {
    "date": "2026-12-03",
-   "name": "ORD",
-   "v": 0.96
+   "name": "NORTH LOUP",
+   "v": 0.97
   },
   "snow": {
    "date": "2026-11-29",
@@ -478,7 +478,7 @@
   "rain": {
    "date": "2026-12-03",
    "name": "WAGNER",
-   "v": 0.36
+   "v": 0.48
   },
   "snow": {
    "date": "2026-11-29",
@@ -490,7 +490,7 @@
   "rain": {
    "date": "2026-12-03",
    "name": "MEMPHIS",
-   "v": 0.81
+   "v": 0.85
   },
   "snow": {
    "date": "2026-11-28",
@@ -502,7 +502,7 @@
   "rain": {
    "date": "2026-12-03",
    "name": "THE WOODLANDS",
-   "v": 6.96
+   "v": 8.48
   },
   "snow": {
    "date": "2026-11-24",
