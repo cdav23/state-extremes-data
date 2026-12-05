@@ -2,8 +2,8 @@
  "AK": {
   "rain": {
    "date": "2026-12-05",
-   "name": "NR CORDOVA",
-   "v": 0.08
+   "name": "NR PLEASANT VALLEY",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-04",
@@ -51,7 +51,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "NR LEWISTON",
-   "v": 0.16
+   "v": 0.2
   },
   "snow": {
    "date": "2026-12-04",
@@ -441,8 +441,8 @@
  "PA": {
   "rain": {
    "date": "2026-12-05",
-   "name": "WASHINGTON",
-   "v": 0.28
+   "name": "PENN",
+   "v": 0.44
   },
   "snow": {
    "date": "2026-11-13",
@@ -586,7 +586,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "LANDER",
-   "v": 0.17
+   "v": 0.18
   },
   "snow": {
    "date": "2026-12-03",
