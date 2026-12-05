@@ -2,8 +2,8 @@
  "AK": {
   "rain": {
    "date": "2026-12-05",
-   "name": "PETERSBURG",
-   "v": 0.11
+   "name": "HYDABURG",
+   "v": 0.23
   },
   "snow": {
    "date": "2026-12-04",
@@ -26,8 +26,8 @@
  "AR": {
   "rain": {
    "date": "2026-12-05",
-   "name": "NR SARATOGA",
-   "v": 0.38
+   "name": "NR LOCKESBURG",
+   "v": 0.41
   },
   "snow": {
    "date": "2026-11-26",
@@ -123,7 +123,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "NR WAIMEA",
-   "v": 0.6
+   "v": 0.64
   }
  },
  "IA": {
@@ -141,8 +141,8 @@
  "ID": {
   "rain": {
    "date": "2026-12-05",
-   "name": "NR LAVA HOT SPRINGS",
-   "v": 0.08
+   "name": "DRIGGS",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-11-28",
@@ -153,7 +153,7 @@
  "IL": {
   "rain": {
    "date": "2026-12-05",
-   "name": "WADSWORTH",
+   "name": "LACON",
    "v": 0.05
   },
   "snow": {
@@ -322,7 +322,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "BOWMAN",
-   "v": 0.06
+   "v": 0.07
   },
   "snow": {
    "date": "2026-11-22",
@@ -406,7 +406,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "LINCOLN VILLAGE",
-   "v": 0.77
+   "v": 0.78
   },
   "snow": {
    "date": "2026-03-28",
@@ -514,7 +514,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "HILL",
-   "v": 0.33
+   "v": 0.37
   },
   "snow": {
    "date": "2026-11-20",
