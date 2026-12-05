@@ -122,8 +122,8 @@
  "HI": {
   "rain": {
    "date": "2026-12-05",
-   "name": "HILO",
-   "v": 0.25
+   "name": "NR MOUNTAIN VIEW",
+   "v": 0.31
   }
  },
  "IA": {
@@ -201,8 +201,8 @@
  "LA": {
   "rain": {
    "date": "2026-12-05",
-   "name": "NR HACKBERRY",
-   "v": 0.42
+   "name": "NR LAKE CHARLES",
+   "v": 0.98
   },
   "snow": {
    "date": "2026-01-25",
@@ -213,8 +213,8 @@
  "MA": {
   "rain": {
    "date": "2026-12-05",
-   "name": "WORCESTER",
-   "v": 0.57
+   "name": "BOSTON",
+   "v": 0.59
   },
   "snow": {
    "date": "2026-11-13",
@@ -238,7 +238,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "BETHEL",
-   "v": 0.28
+   "v": 0.35
   },
   "snow": {
    "date": "2026-10-16",
@@ -285,8 +285,8 @@
  "MS": {
   "rain": {
    "date": "2026-12-05",
-   "name": "TUNICA",
-   "v": 0.09
+   "name": "NR CHALYBEATE",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-01-24",
@@ -298,7 +298,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "EKALAKA",
-   "v": 0.07
+   "v": 0.08
   },
   "snow": {
    "date": "2026-11-28",
@@ -320,9 +320,9 @@
  },
  "ND": {
   "rain": {
-   "date": "2026-12-04",
-   "name": "NR BEACH",
-   "v": 0.09
+   "date": "2026-12-05",
+   "name": "HETTINGER",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-11-22",
@@ -346,7 +346,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "MANCHESTER",
-   "v": 0.39
+   "v": 0.5
   },
   "snow": {
    "date": "2026-11-15",
@@ -382,7 +382,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "NR EUREKA",
-   "v": 0.1
+   "v": 0.15
   },
   "snow": {
    "date": "2026-12-04",
@@ -454,7 +454,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "WESTERLY",
-   "v": 0.67
+   "v": 0.73
   },
   "snow": {
    "date": "2026-03-03",
@@ -490,7 +490,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "MADISONVILLE",
-   "v": 0.46
+   "v": 0.47
   },
   "snow": {
    "date": "2026-11-28",
@@ -502,7 +502,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "ROSE HILL ACRES",
-   "v": 0.41
+   "v": 0.42
   },
   "snow": {
    "date": "2026-11-24",
@@ -513,7 +513,7 @@
  "UT": {
   "rain": {
    "date": "2026-12-05",
-   "name": "HILL",
+   "name": "NR WHITEROCKS",
    "v": 0.18
   },
   "snow": {
@@ -525,8 +525,8 @@
  "VA": {
   "rain": {
    "date": "2026-12-05",
-   "name": "AMELIA COURT HOUSE",
-   "v": 1.08
+   "name": "NR CLARKSVILLE",
+   "v": 1.2
   },
   "snow": {
    "date": "2026-11-27",
@@ -538,7 +538,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "SPRINGFIELD",
-   "v": 0.38
+   "v": 0.4
   },
   "snow": {
    "date": "2026-11-13",
@@ -573,7 +573,7 @@
  "WV": {
   "rain": {
    "date": "2026-12-05",
-   "name": "NR HELVETIA",
+   "name": "VALLEY GROVE",
    "v": 0.28
   },
   "snow": {
