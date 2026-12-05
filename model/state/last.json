@@ -86,8 +86,8 @@
  "DE": {
   "rain": {
    "date": "2026-12-04",
-   "name": "NR TOWNSEND",
-   "v": 0.28
+   "name": "WILMINGTON",
+   "v": 0.38
   },
   "snow": {
    "date": "2026-03-12",
@@ -130,7 +130,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "PALO",
-   "v": 1.13
+   "v": 1.18
   },
   "snow": {
    "date": "2026-11-26",
@@ -322,7 +322,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "NR BEACH",
-   "v": 0.08
+   "v": 0.09
   },
   "snow": {
    "date": "2026-11-22",
@@ -441,8 +441,8 @@
  "PA": {
   "rain": {
    "date": "2026-12-04",
-   "name": "GUYS MILLS",
-   "v": 0.33
+   "name": "JOHNSTOWN",
+   "v": 0.36
   },
   "snow": {
    "date": "2026-11-13",
