@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "NR SAXMAN",
-   "v": 1.53
+   "v": 1.56
   },
   "snow": {
    "date": "2026-12-04",
@@ -86,8 +86,8 @@
  "DE": {
   "rain": {
    "date": "2026-12-04",
-   "name": "WILMINGTON",
-   "v": 0.21
+   "name": "NR TOWNSEND",
+   "v": 0.28
   },
   "snow": {
    "date": "2026-03-12",
@@ -249,8 +249,8 @@
  "MI": {
   "rain": {
    "date": "2026-12-04",
-   "name": "NR ITHACA",
-   "v": 10.2
+   "name": "NR MEARS",
+   "v": 11.0
   },
   "snow": {
    "date": "2026-11-27",
@@ -357,8 +357,8 @@
  "NJ": {
   "rain": {
    "date": "2026-12-04",
-   "name": "TRENTON",
-   "v": 0.05
+   "name": "MILLSTONE",
+   "v": 0.24
   },
   "snow": {
    "date": "2026-03-12",
@@ -394,7 +394,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "JAMESTOWN",
-   "v": 0.26
+   "v": 0.27
   },
   "snow": {
    "date": "2026-11-14",
@@ -441,8 +441,8 @@
  "PA": {
   "rain": {
    "date": "2026-12-04",
-   "name": "BRADFORD",
-   "v": 0.31
+   "name": "GUYS MILLS",
+   "v": 0.33
   },
   "snow": {
    "date": "2026-11-13",
