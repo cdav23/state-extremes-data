@@ -26,8 +26,8 @@
  "AR": {
   "rain": {
    "date": "2026-12-05",
-   "name": "NR OLA",
-   "v": 0.88
+   "name": "SILOAM SPRINGS",
+   "v": 0.94
   },
   "snow": {
    "date": "2026-11-26",
@@ -241,9 +241,9 @@
    "v": 0.47
   },
   "snow": {
-   "date": "2026-10-16",
-   "name": "NR MADAWASKA",
-   "v": 2.5
+   "date": "2026-12-05",
+   "name": "NR CARIBOU",
+   "v": 2.2
   }
  },
  "MI": {
@@ -502,7 +502,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "NR BUNA",
-   "v": 1.07
+   "v": 1.09
   },
   "snow": {
    "date": "2026-11-24",
