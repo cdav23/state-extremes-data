@@ -128,9 +128,9 @@
  },
  "IA": {
   "rain": {
-   "date": "2026-12-04",
-   "name": "PALO",
-   "v": 1.6
+   "date": "2026-12-05",
+   "name": "MARQUETTE",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-11-26",
@@ -250,7 +250,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "NR COOPERSVILLE",
-   "v": 6.2
+   "v": 6.5
   },
   "snow": {
    "date": "2026-11-27",
@@ -297,8 +297,8 @@
  "MT": {
   "rain": {
    "date": "2026-12-05",
-   "name": "EKALAKA",
-   "v": 0.08
+   "name": "BAKER",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-11-28",
@@ -478,7 +478,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "NR BUFFALO",
-   "v": 0.13
+   "v": 0.16
   },
   "snow": {
    "date": "2026-11-29",
@@ -514,7 +514,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "NR WHITEROCKS",
-   "v": 0.18
+   "v": 0.21
   },
   "snow": {
    "date": "2026-11-20",
@@ -573,8 +573,8 @@
  "WV": {
   "rain": {
    "date": "2026-12-05",
-   "name": "VALLEY GROVE",
-   "v": 0.28
+   "name": "BETHLEHEM",
+   "v": 0.35
   },
   "snow": {
    "date": "2026-11-28",
