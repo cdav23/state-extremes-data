@@ -27,7 +27,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "SILOAM SPRINGS",
-   "v": 0.94
+   "v": 0.97
   },
   "snow": {
    "date": "2026-11-26",
@@ -130,7 +130,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "MARQUETTE",
-   "v": 0.07
+   "v": 0.08
   },
   "snow": {
    "date": "2026-11-26",
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2026-12-05",
-   "name": "AUBURN",
-   "v": 0.07
+   "name": "NR BUCKLEY",
+   "v": 0.1
   },
   "snow": {
    "date": "2026-11-26",
