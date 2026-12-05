@@ -63,7 +63,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "ROXBOROUGH PARK",
-   "v": 0.49
+   "v": 0.51
   },
   "snow": {
    "date": "2026-12-04",
@@ -226,7 +226,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "GAITHERSBURG",
-   "v": 0.27
+   "v": 0.53
   },
   "snow": {
    "date": "2026-11-15",
@@ -441,8 +441,8 @@
  "PA": {
   "rain": {
    "date": "2026-12-04",
-   "name": "SANDY LAKE",
-   "v": 0.22
+   "name": "DU BOIS",
+   "v": 0.24
   },
   "snow": {
    "date": "2026-11-13",
@@ -465,8 +465,8 @@
  "SC": {
   "rain": {
    "date": "2026-12-04",
-   "name": "ANDERSON",
-   "v": 0.84
+   "name": "LAURENS",
+   "v": 0.85
   },
   "snow": {
    "date": "2026-02-08",
@@ -573,7 +573,7 @@
  "WV": {
   "rain": {
    "date": "2026-12-04",
-   "name": "SARAH ANN",
+   "name": "APPLE GROVE",
    "v": 0.32
   },
   "snow": {
