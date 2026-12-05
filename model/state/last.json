@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "HYDABURG",
-   "v": 1.31
+   "v": 1.46
   },
   "snow": {
    "date": "2026-12-04",
@@ -50,8 +50,8 @@
  "CA": {
   "rain": {
    "date": "2026-12-05",
-   "name": "NR THREE RIVERS",
-   "v": 0.4
+   "name": "NR FORT BIDWELL",
+   "v": 0.47
   },
   "snow": {
    "date": "2026-12-04",
@@ -62,8 +62,8 @@
  "CO": {
   "rain": {
    "date": "2026-12-05",
-   "name": "MARVEL",
-   "v": 0.71
+   "name": "JOHNSON VILLAGE",
+   "v": 0.3
   },
   "snow": {
    "date": "2026-12-05",
@@ -141,8 +141,8 @@
  "ID": {
   "rain": {
    "date": "2026-12-05",
-   "name": "POCATELLO",
-   "v": 0.09
+   "name": "PIERCE",
+   "v": 0.22
   },
   "snow": {
    "date": "2026-11-28",
@@ -310,7 +310,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "HAYESVILLE",
-   "v": 2.05
+   "v": 2.09
   },
   "snow": {
    "date": "2026-11-27",
@@ -321,8 +321,8 @@
  "ND": {
   "rain": {
    "date": "2026-12-05",
-   "name": "HETTINGER",
-   "v": 0.2
+   "name": "BOWMAN",
+   "v": 0.21
   },
   "snow": {
    "date": "2026-11-22",
@@ -333,8 +333,8 @@
  "NE": {
   "rain": {
    "date": "2026-12-05",
-   "name": "SCOTTSBLUFF",
-   "v": 0.08
+   "name": "KIMBALL",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-11-29",
@@ -345,8 +345,8 @@
  "NH": {
   "rain": {
    "date": "2026-12-05",
-   "name": "MANCHESTER",
-   "v": 0.52
+   "name": "BRISTOL",
+   "v": 1.12
   },
   "snow": {
    "date": "2026-11-15",
@@ -501,8 +501,8 @@
  "TX": {
   "rain": {
    "date": "2026-12-05",
-   "name": "NR BUNA",
-   "v": 1.09
+   "name": "NACOGDOCHES",
+   "v": 1.65
   },
   "snow": {
    "date": "2026-11-24",
@@ -585,8 +585,8 @@
  "WY": {
   "rain": {
    "date": "2026-12-05",
-   "name": "CHEYENNE",
-   "v": 0.38
+   "name": "TORRINGTON",
+   "v": 0.43
   },
   "snow": {
    "date": "2026-12-05",
