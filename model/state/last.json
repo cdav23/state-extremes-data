@@ -51,7 +51,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "NR LEWISTON",
-   "v": 0.2
+   "v": 0.24
   },
   "snow": {
    "date": "2026-12-04",
@@ -62,8 +62,8 @@
  "CO": {
   "rain": {
    "date": "2026-12-05",
-   "name": "ASPEN",
-   "v": 0.23
+   "name": "NR BONANZA",
+   "v": 0.28
   },
   "snow": {
    "date": "2026-12-04",
@@ -152,9 +152,9 @@
  },
  "IL": {
   "rain": {
-   "date": "2026-12-04",
-   "name": "LAWRENCEVILLE",
-   "v": 1.09
+   "date": "2026-12-05",
+   "name": "WADSWORTH",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-11-26",
