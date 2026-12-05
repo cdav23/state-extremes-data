@@ -381,7 +381,7 @@
  "NV": {
   "rain": {
    "date": "2026-12-05",
-   "name": "NR GERLACH",
+   "name": "NR BATTLE MOUNTAIN",
    "v": 0.24
   },
   "snow": {
@@ -590,8 +590,8 @@
   },
   "snow": {
    "date": "2026-12-05",
-   "name": "NR DWTN GILLETTE",
-   "v": 1.0
+   "name": "NR LYMAN",
+   "v": 4.0
   }
  }
 }
