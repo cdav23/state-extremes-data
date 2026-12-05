@@ -39,7 +39,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "NR SAN CARLOS",
-   "v": 0.87
+   "v": 0.96
   },
   "snow": {
    "date": "2026-12-03",
@@ -63,7 +63,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "ASPEN",
-   "v": 0.19
+   "v": 0.23
   },
   "snow": {
    "date": "2026-12-04",
@@ -237,8 +237,8 @@
  "ME": {
   "rain": {
    "date": "2026-12-05",
-   "name": "BETHEL",
-   "v": 0.35
+   "name": "NR NORTH BERWICK",
+   "v": 0.36
   },
   "snow": {
    "date": "2026-10-16",
@@ -297,8 +297,8 @@
  "MT": {
   "rain": {
    "date": "2026-12-05",
-   "name": "BAKER",
-   "v": 0.09
+   "name": "EKALAKA",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-11-28",
@@ -526,7 +526,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "NR CLARKSVILLE",
-   "v": 1.2
+   "v": 1.4
   },
   "snow": {
    "date": "2026-11-27",
