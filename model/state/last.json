@@ -98,8 +98,8 @@
  "FL": {
   "rain": {
    "date": "2026-12-04",
-   "name": "NR JENNINGS",
-   "v": 0.71
+   "name": "NR LIVE OAK",
+   "v": 0.89
   },
   "snow": {
    "date": "2026-01-18",
@@ -514,7 +514,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "NR SNOWVILLE",
-   "v": 1.41
+   "v": 1.43
   },
   "snow": {
    "date": "2026-11-20",
@@ -525,8 +525,8 @@
  "VA": {
   "rain": {
    "date": "2026-12-04",
-   "name": "STAFFORD",
-   "v": 0.54
+   "name": "NR TROUTDALE",
+   "v": 0.57
   },
   "snow": {
    "date": "2026-11-27",
