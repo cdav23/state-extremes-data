@@ -74,8 +74,8 @@
  "CT": {
   "rain": {
    "date": "2026-12-05",
-   "name": "STAMFORD",
-   "v": 0.26
+   "name": "NEW HAVEN",
+   "v": 0.5
   },
   "snow": {
    "date": "2026-03-03",
@@ -87,7 +87,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "DAGSBORO",
-   "v": 0.25
+   "v": 0.28
   },
   "snow": {
    "date": "2026-03-12",
@@ -111,7 +111,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "ROME",
-   "v": 0.36
+   "v": 0.49
   },
   "snow": {
    "date": "2026-11-27",
@@ -123,7 +123,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "NR LAUNIUPOKO",
-   "v": 3.98
+   "v": 4.73
   }
  },
  "IA": {
@@ -165,8 +165,8 @@
  "IN": {
   "rain": {
    "date": "2026-12-05",
-   "name": "FORT WAYNE",
-   "v": 0.05
+   "name": "SHELBYVILLE",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-03-17",
@@ -214,7 +214,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "WESTFIELD",
-   "v": 0.15
+   "v": 0.27
   },
   "snow": {
    "date": "2026-11-13",
@@ -225,8 +225,8 @@
  "MD": {
   "rain": {
    "date": "2026-12-05",
-   "name": "COTTAGE CITY",
-   "v": 0.24
+   "name": "UPPER MARLBORO",
+   "v": 0.39
   },
   "snow": {
    "date": "2026-11-15",
@@ -344,9 +344,9 @@
  },
  "NH": {
   "rain": {
-   "date": "2026-12-03",
-   "name": "NR WEST STEWARTSTOWN",
-   "v": 0.18
+   "date": "2026-12-05",
+   "name": "NASHUA",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-11-15",
@@ -393,8 +393,8 @@
  "NY": {
   "rain": {
    "date": "2026-12-05",
-   "name": "MANHATTAN",
-   "v": 0.59
+   "name": "ISLIP",
+   "v": 0.67
   },
   "snow": {
    "date": "2026-11-14",
@@ -405,8 +405,8 @@
  "OH": {
   "rain": {
    "date": "2026-12-05",
-   "name": "COLUMBUS",
-   "v": 0.32
+   "name": "LAKE DARBY",
+   "v": 0.71
   },
   "snow": {
    "date": "2026-03-28",
@@ -441,8 +441,8 @@
  "PA": {
   "rain": {
    "date": "2026-12-05",
-   "name": "BLANCHARD",
-   "v": 0.24
+   "name": "MIDDLETOWN",
+   "v": 0.25
   },
   "snow": {
    "date": "2026-11-13",
@@ -476,9 +476,9 @@
  },
  "SD": {
   "rain": {
-   "date": "2026-12-04",
-   "name": "NR BALTIC",
-   "v": 0.83
+   "date": "2026-12-05",
+   "name": "NR FAITH",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-11-29",
@@ -490,7 +490,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "PIGEON FORGE",
-   "v": 0.43
+   "v": 0.46
   },
   "snow": {
    "date": "2026-11-28",
@@ -512,9 +512,9 @@
  },
  "UT": {
   "rain": {
-   "date": "2026-12-04",
-   "name": "NR SNOWVILLE",
-   "v": 1.43
+   "date": "2026-12-05",
+   "name": "NR ALTAMONT",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-11-20",
@@ -525,8 +525,8 @@
  "VA": {
   "rain": {
    "date": "2026-12-05",
-   "name": "BELLE HAVEN",
-   "v": 0.24
+   "name": "NR CLARKSVILLE",
+   "v": 0.4
   },
   "snow": {
    "date": "2026-11-27",
@@ -560,9 +560,9 @@
  },
  "WI": {
   "rain": {
-   "date": "2026-12-04",
-   "name": "NR PARK FALLS",
-   "v": 1.16
+   "date": "2026-12-05",
+   "name": "WEST BEND",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-11-23",
@@ -573,8 +573,8 @@
  "WV": {
   "rain": {
    "date": "2026-12-05",
-   "name": "BOLT",
-   "v": 0.24
+   "name": "NR HELVETIA",
+   "v": 0.28
   },
   "snow": {
    "date": "2026-11-28",
