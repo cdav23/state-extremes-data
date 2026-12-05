@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "HYDABURG",
-   "v": 0.81
+   "v": 1.02
   },
   "snow": {
    "date": "2026-12-04",
@@ -297,8 +297,8 @@
  "MT": {
   "rain": {
    "date": "2026-12-05",
-   "name": "TERRY",
-   "v": 0.09
+   "name": "BOZEMAN",
+   "v": 0.13
   },
   "snow": {
    "date": "2026-11-28",
@@ -322,7 +322,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "BOWMAN",
-   "v": 0.1
+   "v": 0.12
   },
   "snow": {
    "date": "2026-11-22",
@@ -333,8 +333,8 @@
  "NE": {
   "rain": {
    "date": "2026-12-05",
-   "name": "NR WOOD LAKE",
-   "v": 0.05
+   "name": "LONG SPRINGS",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-11-29",
@@ -369,8 +369,8 @@
  "NM": {
   "rain": {
    "date": "2026-12-05",
-   "name": "RUIDOSO",
-   "v": 0.19
+   "name": "NOGAL",
+   "v": 0.29
   },
   "snow": {
    "date": "2026-12-05",
@@ -382,7 +382,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "NR EUREKA",
-   "v": 0.18
+   "v": 0.19
   },
   "snow": {
    "date": "2026-12-04",
@@ -538,7 +538,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "MORRISVILLE",
-   "v": 0.44
+   "v": 0.46
   },
   "snow": {
    "date": "2026-11-13",
@@ -549,7 +549,7 @@
  "WA": {
   "rain": {
    "date": "2026-12-05",
-   "name": "HOQUIAM",
+   "name": "AUBURN",
    "v": 0.06
   },
   "snow": {
@@ -586,12 +586,12 @@
   "rain": {
    "date": "2026-12-05",
    "name": "CHEYENNE",
-   "v": 0.24
+   "v": 0.36
   },
   "snow": {
    "date": "2026-12-05",
-   "name": "WRIGHT",
-   "v": 0.9
+   "name": "NR DWTN GILLETTE",
+   "v": 1.0
   }
  }
 }
