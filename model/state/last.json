@@ -212,9 +212,9 @@
  },
  "MA": {
   "rain": {
-   "date": "2026-11-30",
-   "name": "CHATHAM",
-   "v": 0.98
+   "date": "2026-12-05",
+   "name": "WESTFIELD",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-11-13",
@@ -225,8 +225,8 @@
  "MD": {
   "rain": {
    "date": "2026-12-05",
-   "name": "NR ACCIDENT",
-   "v": 0.08
+   "name": "GRANTSVILLE",
+   "v": 0.1
   },
   "snow": {
    "date": "2026-11-15",
@@ -357,8 +357,8 @@
  "NJ": {
   "rain": {
    "date": "2026-12-05",
-   "name": "MIDDLESEX",
-   "v": 0.23
+   "name": "LINDEN",
+   "v": 0.42
   },
   "snow": {
    "date": "2026-03-12",
@@ -370,7 +370,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "GALLUP",
-   "v": 0.25
+   "v": 0.26
   },
   "snow": {
    "date": "2026-12-03",
@@ -404,9 +404,9 @@
  },
  "OH": {
   "rain": {
-   "date": "2026-12-04",
-   "name": "GEORGETOWN",
-   "v": 0.96
+   "date": "2026-12-05",
+   "name": "CAMDEN",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-03-28",
@@ -441,7 +441,7 @@
  "PA": {
   "rain": {
    "date": "2026-12-05",
-   "name": "MIDDLETOWN",
+   "name": "WILLIAMSPORT",
    "v": 0.12
   },
   "snow": {
@@ -536,9 +536,9 @@
  },
  "VT": {
   "rain": {
-   "date": "2026-12-03",
-   "name": "UNDERHILL CENTER",
-   "v": 0.06
+   "date": "2026-12-05",
+   "name": "BENNINGTON MORE STATE",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-11-13",
