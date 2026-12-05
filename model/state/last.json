@@ -63,7 +63,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "ASPEN",
-   "v": 0.11
+   "v": 0.13
   },
   "snow": {
    "date": "2026-12-04",
@@ -75,7 +75,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "PLAINVILLE",
-   "v": 0.61
+   "v": 0.63
   },
   "snow": {
    "date": "2026-03-03",
@@ -285,8 +285,8 @@
  "MS": {
   "rain": {
    "date": "2026-12-05",
-   "name": "POTTS CAMP",
-   "v": 0.06
+   "name": "TUNICA",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-01-24",
@@ -309,8 +309,8 @@
  "NC": {
   "rain": {
    "date": "2026-12-05",
-   "name": "NR ROBBINSVILLE",
-   "v": 0.95
+   "name": "WADESBORO",
+   "v": 1.06
   },
   "snow": {
    "date": "2026-11-27",
@@ -454,7 +454,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "WESTERLY",
-   "v": 0.48
+   "v": 0.53
   },
   "snow": {
    "date": "2026-03-03",
@@ -562,7 +562,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "CEDARBURG",
-   "v": 0.39
+   "v": 0.42
   },
   "snow": {
    "date": "2026-11-23",
@@ -585,8 +585,8 @@
  "WY": {
   "rain": {
    "date": "2026-12-05",
-   "name": "LANDER",
-   "v": 0.11
+   "name": "NR LANDER",
+   "v": 0.12
   },
   "snow": {
    "date": "2026-12-03",
