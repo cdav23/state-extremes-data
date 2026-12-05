@@ -50,8 +50,8 @@
  "CA": {
   "rain": {
    "date": "2026-12-05",
-   "name": "NR LONE PINE",
-   "v": 0.14
+   "name": "NR INDEPENDENCE",
+   "v": 0.17
   },
   "snow": {
    "date": "2026-12-04",
@@ -130,7 +130,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "MARQUETTE",
-   "v": 0.06
+   "v": 0.07
   },
   "snow": {
    "date": "2026-11-26",
@@ -213,8 +213,8 @@
  "MA": {
   "rain": {
    "date": "2026-12-05",
-   "name": "BOSTON",
-   "v": 0.6
+   "name": "DEDHAM",
+   "v": 0.69
   },
   "snow": {
    "date": "2026-11-13",
@@ -285,8 +285,8 @@
  "MS": {
   "rain": {
    "date": "2026-12-05",
-   "name": "NR CHALYBEATE",
-   "v": 0.08
+   "name": "TUNICA",
+   "v": 0.16
   },
   "snow": {
    "date": "2026-01-24",
