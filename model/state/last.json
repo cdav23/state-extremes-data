@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "NR SAXMAN",
-   "v": 1.65
+   "v": 1.69
   },
   "snow": {
    "date": "2026-12-04",
@@ -248,9 +248,9 @@
  },
  "MI": {
   "rain": {
-   "date": "2026-12-04",
-   "name": "NR MEARS",
-   "v": 11.0
+   "date": "2026-12-05",
+   "name": "NR LUDINGTON",
+   "v": 1.8
   },
   "snow": {
    "date": "2026-11-27",
@@ -357,8 +357,8 @@
  "NJ": {
   "rain": {
    "date": "2026-12-05",
-   "name": "NR ATCO",
-   "v": 0.15
+   "name": "MIDDLESEX",
+   "v": 0.23
   },
   "snow": {
    "date": "2026-03-12",
@@ -392,9 +392,9 @@
  },
  "NY": {
   "rain": {
-   "date": "2026-12-04",
-   "name": "JAMESTOWN",
-   "v": 0.35
+   "date": "2026-12-05",
+   "name": "COLD BROOK",
+   "v": 0.18
   },
   "snow": {
    "date": "2026-11-14",
@@ -440,9 +440,9 @@
  },
  "PA": {
   "rain": {
-   "date": "2026-12-04",
-   "name": "JOHNSTOWN",
-   "v": 0.71
+   "date": "2026-12-05",
+   "name": "HUNTINGDON",
+   "v": 0.1
   },
   "snow": {
    "date": "2026-11-13",
@@ -465,8 +465,8 @@
  "SC": {
   "rain": {
    "date": "2026-12-05",
-   "name": "CALHOUN FALLS",
-   "v": 0.08
+   "name": "NEWBERRY",
+   "v": 0.13
   },
   "snow": {
    "date": "2026-02-08",
