@@ -122,8 +122,8 @@
  "HI": {
   "rain": {
    "date": "2026-12-05",
-   "name": "NR WAINIHA",
-   "v": 1.07
+   "name": "NR WAILUA HOMESTEADS",
+   "v": 1.2
   }
  },
  "IA": {
@@ -154,7 +154,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "WADSWORTH",
-   "v": 0.07
+   "v": 0.08
   },
   "snow": {
    "date": "2026-11-26",
