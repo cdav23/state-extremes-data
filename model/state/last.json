@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "HYDABURG",
-   "v": 1.17
+   "v": 1.25
   },
   "snow": {
    "date": "2026-12-04",
@@ -141,7 +141,7 @@
  "ID": {
   "rain": {
    "date": "2026-12-05",
-   "name": "LEWISTON",
+   "name": "POCATELLO",
    "v": 0.09
   },
   "snow": {
@@ -273,8 +273,8 @@
  "MO": {
   "rain": {
    "date": "2026-12-05",
-   "name": "NR LANAGAN",
-   "v": 0.17
+   "name": "NR EAGLE ROCK",
+   "v": 0.59
   },
   "snow": {
    "date": "2026-11-27",
@@ -333,8 +333,8 @@
  "NE": {
   "rain": {
    "date": "2026-12-05",
-   "name": "NR WOOD LAKE",
-   "v": 0.05
+   "name": "SCOTTSBLUFF",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-11-29",
