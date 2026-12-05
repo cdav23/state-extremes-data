@@ -14,8 +14,8 @@
  "AL": {
   "rain": {
    "date": "2026-12-05",
-   "name": "FAIRFIELD",
-   "v": 0.55
+   "name": "MOUNTAIN BROOK",
+   "v": 0.66
   },
   "snow": {
    "date": "2026-03-16",
@@ -87,7 +87,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "NR TOWNSEND",
-   "v": 0.29
+   "v": 0.43
   },
   "snow": {
    "date": "2026-03-12",
@@ -165,8 +165,8 @@
  "IN": {
   "rain": {
    "date": "2026-12-05",
-   "name": "SHELBYVILLE",
-   "v": 0.06
+   "name": "FORT WAYNE",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-03-17",
@@ -249,8 +249,8 @@
  "MI": {
   "rain": {
    "date": "2026-12-05",
-   "name": "NR HESPERIA",
-   "v": 2.3
+   "name": "NR COOPERSVILLE",
+   "v": 2.9
   },
   "snow": {
    "date": "2026-11-27",
@@ -428,9 +428,9 @@
  },
  "OR": {
   "rain": {
-   "date": "2026-12-04",
-   "name": "BROOKINGS",
-   "v": 0.73
+   "date": "2026-12-05",
+   "name": "NR COQUILLE",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-11-22",
@@ -453,8 +453,8 @@
  "RI": {
   "rain": {
    "date": "2026-12-05",
-   "name": "PAWTUCKET",
-   "v": 0.32
+   "name": "WESTERLY",
+   "v": 0.46
   },
   "snow": {
    "date": "2026-03-03",
@@ -465,8 +465,8 @@
  "SC": {
   "rain": {
    "date": "2026-12-05",
-   "name": "LAURENS",
-   "v": 0.72
+   "name": "BATESBURG-LEESVILLE",
+   "v": 0.74
   },
   "snow": {
    "date": "2026-02-08",
@@ -477,7 +477,7 @@
  "SD": {
   "rain": {
    "date": "2026-12-05",
-   "name": "NR FAITH",
+   "name": "NR BUFFALO",
    "v": 0.07
   },
   "snow": {
@@ -514,7 +514,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "NR WHITEROCKS",
-   "v": 0.13
+   "v": 0.15
   },
   "snow": {
    "date": "2026-11-20",
@@ -537,8 +537,8 @@
  "VT": {
   "rain": {
    "date": "2026-12-05",
-   "name": "NR UNDERHILL CENTER",
-   "v": 0.9
+   "name": "ESSEX JUNCTION",
+   "v": 0.23
   },
   "snow": {
    "date": "2026-11-13",
