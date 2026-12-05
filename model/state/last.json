@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "NR SAXMAN",
-   "v": 1.69
+   "v": 1.73
   },
   "snow": {
    "date": "2026-12-04",
@@ -164,9 +164,9 @@
  },
  "IN": {
   "rain": {
-   "date": "2026-12-04",
-   "name": "JASPER",
-   "v": 1.27
+   "date": "2026-12-05",
+   "name": "FORT WAYNE",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-03-17",
@@ -250,7 +250,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "NR LUDINGTON",
-   "v": 1.8
+   "v": 2.3
   },
   "snow": {
    "date": "2026-11-27",
@@ -405,8 +405,8 @@
  "OH": {
   "rain": {
    "date": "2026-12-05",
-   "name": "HILLIARD",
-   "v": 0.24
+   "name": "COLUMBUS",
+   "v": 0.32
   },
   "snow": {
    "date": "2026-03-28",
