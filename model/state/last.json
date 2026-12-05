@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "HYDABURG",
-   "v": 1.49
+   "v": 1.79
   },
   "snow": {
    "date": "2026-12-04",
@@ -142,12 +142,12 @@
   "rain": {
    "date": "2026-12-05",
    "name": "NR KOOSKIA",
-   "v": 0.23
+   "v": 0.3
   },
   "snow": {
-   "date": "2026-11-28",
-   "name": "NR LOLO HOT SPRINGS",
-   "v": 3.0
+   "date": "2026-12-05",
+   "name": "NR VICTOR",
+   "v": 3.1
   }
  },
  "IL": {
@@ -188,9 +188,9 @@
  },
  "KY": {
   "rain": {
-   "date": "2026-12-04",
-   "name": "BOWLING GREEN",
-   "v": 2.49
+   "date": "2026-12-05",
+   "name": "SOMERSET",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-11-27",
@@ -261,8 +261,8 @@
  "MN": {
   "rain": {
    "date": "2026-12-05",
-   "name": "ALVARADO",
-   "v": 0.06
+   "name": "CROOKSTON",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-11-25",
@@ -334,7 +334,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "LONG SPRINGS",
-   "v": 0.3
+   "v": 0.31
   },
   "snow": {
    "date": "2026-11-29",
@@ -346,7 +346,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "BRISTOL",
-   "v": 1.16
+   "v": 1.97
   },
   "snow": {
    "date": "2026-11-15",
@@ -381,8 +381,8 @@
  "NV": {
   "rain": {
    "date": "2026-12-05",
-   "name": "NR BATTLE MOUNTAIN",
-   "v": 0.24
+   "name": "BATTLE MOUNTAIN",
+   "v": 0.28
   },
   "snow": {
    "date": "2026-12-04",
@@ -429,7 +429,7 @@
  "OR": {
   "rain": {
    "date": "2026-12-05",
-   "name": "NR DAYVILLE",
+   "name": "NR PROSPECT",
    "v": 0.2
   },
   "snow": {
