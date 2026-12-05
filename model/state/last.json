@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "NR SAXMAN",
-   "v": 1.78
+   "v": 1.8
   },
   "snow": {
    "date": "2026-12-04",
@@ -63,7 +63,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "ASPEN",
-   "v": 0.05
+   "v": 0.1
   },
   "snow": {
    "date": "2026-12-04",
@@ -98,8 +98,8 @@
  "FL": {
   "rain": {
    "date": "2026-12-05",
-   "name": "NR WATERTOWN",
-   "v": 1.03
+   "name": "NR KEYSTONE HEIGHTS",
+   "v": 1.33
   },
   "snow": {
    "date": "2026-01-18",
@@ -237,8 +237,8 @@
  "ME": {
   "rain": {
    "date": "2026-12-05",
-   "name": "SANFORD",
-   "v": 0.07
+   "name": "BETHEL",
+   "v": 0.1
   },
   "snow": {
    "date": "2026-10-16",
@@ -501,7 +501,7 @@
  "TX": {
   "rain": {
    "date": "2026-12-05",
-   "name": "SHAVANO PARK",
+   "name": "NR PASADENA",
    "v": 0.08
   },
   "snow": {
@@ -538,7 +538,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "ESSEX JUNCTION",
-   "v": 0.23
+   "v": 0.27
   },
   "snow": {
    "date": "2026-11-13",
@@ -561,8 +561,8 @@
  "WI": {
   "rain": {
    "date": "2026-12-05",
-   "name": "WEST BEND",
-   "v": 0.08
+   "name": "CEDARBURG",
+   "v": 0.39
   },
   "snow": {
    "date": "2026-11-23",
