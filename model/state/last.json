@@ -15,7 +15,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "NR BIRMINGHAM",
-   "v": 1.04
+   "v": 1.33
   },
   "snow": {
    "date": "2026-03-16",
@@ -39,7 +39,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "NR SAN CARLOS",
-   "v": 0.98
+   "v": 0.99
   },
   "snow": {
    "date": "2026-12-03",
@@ -66,9 +66,9 @@
    "v": 0.28
   },
   "snow": {
-   "date": "2026-12-04",
-   "name": "NR BLACK FOREST",
-   "v": 8.0
+   "date": "2026-12-05",
+   "name": "NR CHROMO",
+   "v": 4.5
   }
  },
  "CT": {
@@ -122,8 +122,8 @@
  "HI": {
   "rain": {
    "date": "2026-12-05",
-   "name": "NR WAILUA HOMESTEADS",
-   "v": 0.74
+   "name": "NR WAINIHA",
+   "v": 0.98
   }
  },
  "IA": {
@@ -517,9 +517,9 @@
    "v": 0.39
   },
   "snow": {
-   "date": "2026-11-20",
-   "name": "NR VERNAL",
-   "v": 2.8
+   "date": "2026-12-05",
+   "name": "NR LA SAL JCT ARPT",
+   "v": 1.5
   }
  },
  "VA": {
@@ -585,8 +585,8 @@
  "WY": {
   "rain": {
    "date": "2026-12-05",
-   "name": "LANDER",
-   "v": 0.19
+   "name": "NR KELLY",
+   "v": 0.2
   },
   "snow": {
    "date": "2026-12-05",
