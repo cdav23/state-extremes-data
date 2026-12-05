@@ -13,9 +13,9 @@
  },
  "AL": {
   "rain": {
-   "date": "2026-12-04",
-   "name": "SILVERHILL",
-   "v": 3.67
+   "date": "2026-12-05",
+   "name": "FAIRFIELD",
+   "v": 0.48
   },
   "snow": {
    "date": "2026-03-16",
@@ -110,8 +110,8 @@
  "GA": {
   "rain": {
    "date": "2026-12-05",
-   "name": "THOMSON",
-   "v": 0.21
+   "name": "ROME",
+   "v": 0.36
   },
   "snow": {
    "date": "2026-11-27",
@@ -213,8 +213,8 @@
  "MA": {
   "rain": {
    "date": "2026-12-05",
-   "name": "PITTSFIELD",
-   "v": 0.11
+   "name": "WESTFIELD",
+   "v": 0.15
   },
   "snow": {
    "date": "2026-11-13",
@@ -358,7 +358,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "LINDEN",
-   "v": 0.42
+   "v": 0.43
   },
   "snow": {
    "date": "2026-03-12",
