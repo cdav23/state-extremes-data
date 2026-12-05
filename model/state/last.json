@@ -87,7 +87,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "WILMINGTON",
-   "v": 0.09
+   "v": 0.21
   },
   "snow": {
    "date": "2026-03-12",
@@ -226,7 +226,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "GAITHERSBURG",
-   "v": 0.57
+   "v": 0.59
   },
   "snow": {
    "date": "2026-11-15",
@@ -357,8 +357,8 @@
  "NJ": {
   "rain": {
    "date": "2026-12-04",
-   "name": "MILLSTONE",
-   "v": 0.08
+   "name": "TRENTON",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-03-12",
@@ -382,7 +382,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "NR CALIENTE",
-   "v": 2.8
+   "v": 2.82
   },
   "snow": {
    "date": "2026-12-04",
@@ -394,7 +394,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "JAMESTOWN",
-   "v": 0.24
+   "v": 0.26
   },
   "snow": {
    "date": "2026-11-14",
@@ -441,7 +441,7 @@
  "PA": {
   "rain": {
    "date": "2026-12-04",
-   "name": "NR MARIENVILLE",
+   "name": "BRADFORD",
    "v": 0.31
   },
   "snow": {
@@ -465,8 +465,8 @@
  "SC": {
   "rain": {
    "date": "2026-12-04",
-   "name": "LAURENS",
-   "v": 0.86
+   "name": "CLEMSON",
+   "v": 1.03
   },
   "snow": {
    "date": "2026-02-08",
@@ -525,8 +525,8 @@
  "VA": {
   "rain": {
    "date": "2026-12-04",
-   "name": "NR LAKE MONTICELLO",
-   "v": 0.44
+   "name": "STAFFORD",
+   "v": 0.5
   },
   "snow": {
    "date": "2026-11-27",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "AUBURN",
-   "v": 0.38
+   "v": 0.44
   },
   "snow": {
    "date": "2026-11-26",
@@ -585,7 +585,7 @@
  "WY": {
   "rain": {
    "date": "2026-12-04",
-   "name": "NR MAMMOTH",
+   "name": "LANDER",
    "v": 0.28
   },
   "snow": {
