@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "HYDABURG",
-   "v": 1.25
+   "v": 1.26
   },
   "snow": {
    "date": "2026-12-04",
@@ -62,8 +62,8 @@
  "CO": {
   "rain": {
    "date": "2026-12-05",
-   "name": "JOHNSON VILLAGE",
-   "v": 0.29
+   "name": "MARVEL",
+   "v": 0.71
   },
   "snow": {
    "date": "2026-12-05",
