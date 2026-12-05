@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "NR SAXMAN",
-   "v": 1.73
+   "v": 1.78
   },
   "snow": {
    "date": "2026-12-04",
@@ -14,8 +14,8 @@
  "AL": {
   "rain": {
    "date": "2026-12-05",
-   "name": "FAIRFIELD",
-   "v": 0.48
+   "name": "MOUNTAIN BROOK",
+   "v": 0.53
   },
   "snow": {
    "date": "2026-03-16",
@@ -86,8 +86,8 @@
  "DE": {
   "rain": {
    "date": "2026-12-05",
-   "name": "DAGSBORO",
-   "v": 0.28
+   "name": "NR TOWNSEND",
+   "v": 0.29
   },
   "snow": {
    "date": "2026-03-12",
@@ -249,7 +249,7 @@
  "MI": {
   "rain": {
    "date": "2026-12-05",
-   "name": "NR LUDINGTON",
+   "name": "NR HESPERIA",
    "v": 2.3
   },
   "snow": {
@@ -345,8 +345,8 @@
  "NH": {
   "rain": {
    "date": "2026-12-05",
-   "name": "NASHUA",
-   "v": 0.07
+   "name": "KEENE",
+   "v": 0.12
   },
   "snow": {
    "date": "2026-11-15",
@@ -477,8 +477,8 @@
  "SD": {
   "rain": {
    "date": "2026-12-05",
-   "name": "NR FAITH",
-   "v": 0.05
+   "name": "KEYSTONE",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-11-29",
@@ -513,8 +513,8 @@
  "UT": {
   "rain": {
    "date": "2026-12-05",
-   "name": "NR ALTAMONT",
-   "v": 0.05
+   "name": "NR WHITEROCKS",
+   "v": 0.13
   },
   "snow": {
    "date": "2026-11-20",
@@ -537,8 +537,8 @@
  "VT": {
   "rain": {
    "date": "2026-12-05",
-   "name": "NR UNDERHILL CENTER",
-   "v": 0.21
+   "name": "BURLINGTON",
+   "v": 0.19
   },
   "snow": {
    "date": "2026-11-13",
