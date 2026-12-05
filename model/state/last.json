@@ -49,9 +49,9 @@
  },
  "CA": {
   "rain": {
-   "date": "2026-12-04",
-   "name": "NR TRINITY CENTER",
-   "v": 2.4
+   "date": "2026-12-05",
+   "name": "NR COFFEE CREEK",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-04",
@@ -86,8 +86,8 @@
  "DE": {
   "rain": {
    "date": "2026-12-05",
-   "name": "NR TOWNSEND",
-   "v": 0.43
+   "name": "SMYRNA",
+   "v": 0.46
   },
   "snow": {
    "date": "2026-03-12",
@@ -111,7 +111,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "ROME",
-   "v": 1.48
+   "v": 1.49
   },
   "snow": {
    "date": "2026-11-27",
@@ -123,7 +123,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "NR LAUNIUPOKO",
-   "v": 5.83
+   "v": 6.94
   }
  },
  "IA": {
@@ -201,8 +201,8 @@
  "LA": {
   "rain": {
    "date": "2026-12-05",
-   "name": "NR CARLYSS",
-   "v": 0.05
+   "name": "NR DEQUINCY",
+   "v": 0.2
   },
   "snow": {
    "date": "2026-01-25",
@@ -214,7 +214,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "WESTFIELD",
-   "v": 0.33
+   "v": 0.45
   },
   "snow": {
    "date": "2026-11-13",
@@ -238,7 +238,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "BETHEL",
-   "v": 0.1
+   "v": 0.22
   },
   "snow": {
    "date": "2026-10-16",
@@ -285,8 +285,8 @@
  "MS": {
   "rain": {
    "date": "2026-12-05",
-   "name": "TUNICA",
-   "v": 0.05
+   "name": "POTTS CAMP",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-01-24",
@@ -296,9 +296,9 @@
  },
  "MT": {
   "rain": {
-   "date": "2026-12-04",
-   "name": "ST. REGIS",
-   "v": 0.2
+   "date": "2026-12-05",
+   "name": "EKALAKA",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-11-28",
@@ -309,8 +309,8 @@
  "NC": {
   "rain": {
    "date": "2026-12-05",
-   "name": "NR WAYNESVILLE",
-   "v": 0.39
+   "name": "NR ROBBINSVILLE",
+   "v": 0.95
   },
   "snow": {
    "date": "2026-11-27",
@@ -346,7 +346,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "MANCHESTER",
-   "v": 0.28
+   "v": 0.3
   },
   "snow": {
    "date": "2026-11-15",
@@ -357,8 +357,8 @@
  "NJ": {
   "rain": {
    "date": "2026-12-05",
-   "name": "LINDEN",
-   "v": 0.5
+   "name": "MILLVILLE",
+   "v": 0.6
   },
   "snow": {
    "date": "2026-03-12",
@@ -369,8 +369,8 @@
  "NM": {
   "rain": {
    "date": "2026-12-05",
-   "name": "GALLUP",
-   "v": 0.08
+   "name": "CHAMA",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-03",
@@ -380,9 +380,9 @@
  },
  "NV": {
   "rain": {
-   "date": "2026-12-04",
-   "name": "NR CALIENTE",
-   "v": 2.82
+   "date": "2026-12-05",
+   "name": "NR EUREKA",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-04",
@@ -394,7 +394,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "ISLIP",
-   "v": 0.78
+   "v": 0.88
   },
   "snow": {
    "date": "2026-11-14",
@@ -454,7 +454,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "WESTERLY",
-   "v": 0.46
+   "v": 0.48
   },
   "snow": {
    "date": "2026-03-03",
@@ -501,8 +501,8 @@
  "TX": {
   "rain": {
    "date": "2026-12-05",
-   "name": "NR PASADENA",
-   "v": 0.08
+   "name": "NR FANNETT",
+   "v": 0.29
   },
   "snow": {
    "date": "2026-11-24",
@@ -525,8 +525,8 @@
  "VA": {
   "rain": {
    "date": "2026-12-05",
-   "name": "NR CLARKSVILLE",
-   "v": 0.8
+   "name": "FARMVILLE",
+   "v": 0.94
   },
   "snow": {
    "date": "2026-11-27",
@@ -537,8 +537,8 @@
  "VT": {
   "rain": {
    "date": "2026-12-05",
-   "name": "ESSEX JUNCTION",
-   "v": 0.27
+   "name": "NR UNDERHILL CENTER",
+   "v": 1.1
   },
   "snow": {
    "date": "2026-11-13",
@@ -586,7 +586,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "LANDER",
-   "v": 0.09
+   "v": 0.1
   },
   "snow": {
    "date": "2026-12-03",
