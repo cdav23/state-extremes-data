@@ -73,9 +73,9 @@
  },
  "CT": {
   "rain": {
-   "date": "2026-12-04",
-   "name": "WILLIMANTIC",
-   "v": 0.05
+   "date": "2026-12-05",
+   "name": "STAMFORD",
+   "v": 0.26
   },
   "snow": {
    "date": "2026-03-03",
@@ -85,9 +85,9 @@
  },
  "DE": {
   "rain": {
-   "date": "2026-12-04",
-   "name": "SMYRNA",
-   "v": 0.59
+   "date": "2026-12-05",
+   "name": "DAGSBORO",
+   "v": 0.25
   },
   "snow": {
    "date": "2026-03-12",
@@ -98,8 +98,8 @@
  "FL": {
   "rain": {
    "date": "2026-12-05",
-   "name": "NR LIVE OAK",
-   "v": 0.39
+   "name": "LAKE CITY",
+   "v": 0.63
   },
   "snow": {
    "date": "2026-01-18",
@@ -110,8 +110,8 @@
  "GA": {
   "rain": {
    "date": "2026-12-05",
-   "name": "NR QUITMAN",
-   "v": 0.12
+   "name": "THOMSON",
+   "v": 0.21
   },
   "snow": {
    "date": "2026-11-27",
@@ -123,7 +123,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "NR LAUNIUPOKO",
-   "v": 3.31
+   "v": 3.98
   }
  },
  "IA": {
@@ -214,7 +214,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "WESTFIELD",
-   "v": 0.05
+   "v": 0.11
   },
   "snow": {
    "date": "2026-11-13",
@@ -225,8 +225,8 @@
  "MD": {
   "rain": {
    "date": "2026-12-05",
-   "name": "GRANTSVILLE",
-   "v": 0.1
+   "name": "COTTAGE CITY",
+   "v": 0.24
   },
   "snow": {
    "date": "2026-11-15",
@@ -310,7 +310,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "NR WAYNESVILLE",
-   "v": 0.35
+   "v": 0.39
   },
   "snow": {
    "date": "2026-11-27",
@@ -370,7 +370,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "GALLUP",
-   "v": 0.26
+   "v": 0.33
   },
   "snow": {
    "date": "2026-12-03",
@@ -394,7 +394,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "MANHATTAN",
-   "v": 0.27
+   "v": 0.59
   },
   "snow": {
    "date": "2026-11-14",
@@ -405,8 +405,8 @@
  "OH": {
   "rain": {
    "date": "2026-12-05",
-   "name": "CAMDEN",
-   "v": 0.05
+   "name": "HILLIARD",
+   "v": 0.24
   },
   "snow": {
    "date": "2026-03-28",
@@ -441,8 +441,8 @@
  "PA": {
   "rain": {
    "date": "2026-12-05",
-   "name": "WILLIAMSPORT",
-   "v": 0.12
+   "name": "BLANCHARD",
+   "v": 0.24
   },
   "snow": {
    "date": "2026-11-13",
@@ -466,7 +466,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "LAURENS",
-   "v": 0.35
+   "v": 0.72
   },
   "snow": {
    "date": "2026-02-08",
@@ -488,9 +488,9 @@
  },
  "TN": {
   "rain": {
-   "date": "2026-12-04",
-   "name": "COLLINWOOD",
-   "v": 2.55
+   "date": "2026-12-05",
+   "name": "PIGEON FORGE",
+   "v": 0.43
   },
   "snow": {
    "date": "2026-11-28",
@@ -525,8 +525,8 @@
  "VA": {
   "rain": {
    "date": "2026-12-05",
-   "name": "NR WYTHEVILLE",
-   "v": 0.18
+   "name": "BELLE HAVEN",
+   "v": 0.24
   },
   "snow": {
    "date": "2026-11-27",
@@ -538,7 +538,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "BENNINGTON MORE STATE",
-   "v": 0.08
+   "v": 0.17
   },
   "snow": {
    "date": "2026-11-13",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "AUBURN",
-   "v": 0.46
+   "v": 0.49
   },
   "snow": {
    "date": "2026-11-26",
@@ -586,7 +586,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "LANDER",
-   "v": 0.33
+   "v": 0.34
   },
   "snow": {
    "date": "2026-12-03",
