@@ -274,7 +274,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "NR LANAGAN",
-   "v": 0.1
+   "v": 0.17
   },
   "snow": {
    "date": "2026-11-27",
@@ -369,8 +369,8 @@
  "NM": {
   "rain": {
    "date": "2026-12-05",
-   "name": "ZUNI",
-   "v": 0.47
+   "name": "NR ZUNI PUEBLO",
+   "v": 0.54
   },
   "snow": {
    "date": "2026-12-05",
@@ -429,8 +429,8 @@
  "OR": {
   "rain": {
    "date": "2026-12-05",
-   "name": "EUGENE",
-   "v": 0.08
+   "name": "NR PROSPECT",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-11-22",
@@ -513,8 +513,8 @@
  "UT": {
   "rain": {
    "date": "2026-12-05",
-   "name": "NR TABIONA",
-   "v": 2.3
+   "name": "NR OAKLEY",
+   "v": 3.4
   },
   "snow": {
    "date": "2026-12-05",
