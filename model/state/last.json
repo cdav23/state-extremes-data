@@ -62,8 +62,8 @@
  "CO": {
   "rain": {
    "date": "2026-12-05",
-   "name": "JOHNSON VILLAGE",
-   "v": 0.3
+   "name": "MANCOS",
+   "v": 0.31
   },
   "snow": {
    "date": "2026-12-05",
@@ -154,7 +154,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "WADSWORTH",
-   "v": 0.11
+   "v": 0.12
   },
   "snow": {
    "date": "2026-11-26",
@@ -242,8 +242,8 @@
   },
   "snow": {
    "date": "2026-12-05",
-   "name": "NR CARIBOU",
-   "v": 2.2
+   "name": "NR DAIGLE",
+   "v": 3.0
   }
  },
  "MI": {
@@ -274,7 +274,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "PINEVILLE",
-   "v": 0.93
+   "v": 1.25
   },
   "snow": {
    "date": "2026-11-27",
@@ -370,7 +370,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "NR ZUNI PUEBLO",
-   "v": 0.58
+   "v": 0.59
   },
   "snow": {
    "date": "2026-12-05",
@@ -381,8 +381,8 @@
  "NV": {
   "rain": {
    "date": "2026-12-05",
-   "name": "NR EUREKA",
-   "v": 0.19
+   "name": "NR BATTLE MOUNTAIN",
+   "v": 0.2
   },
   "snow": {
    "date": "2026-12-04",
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "NR PROSPECT",
-   "v": 0.14
+   "v": 0.16
   },
   "snow": {
    "date": "2026-11-22",
