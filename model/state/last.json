@@ -63,7 +63,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "ASPEN",
-   "v": 0.1
+   "v": 0.11
   },
   "snow": {
    "date": "2026-12-04",
@@ -74,8 +74,8 @@
  "CT": {
   "rain": {
    "date": "2026-12-05",
-   "name": "WILLIMANTIC",
-   "v": 0.58
+   "name": "PLAINVILLE",
+   "v": 0.61
   },
   "snow": {
    "date": "2026-03-03",
@@ -165,8 +165,8 @@
  "IN": {
   "rain": {
    "date": "2026-12-05",
-   "name": "FORT WAYNE",
-   "v": 0.08
+   "name": "SHELBYVILLE",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-03-17",
@@ -250,7 +250,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "NR COOPERSVILLE",
-   "v": 2.9
+   "v": 3.9
   },
   "snow": {
    "date": "2026-11-27",
@@ -369,7 +369,7 @@
  "NM": {
   "rain": {
    "date": "2026-12-05",
-   "name": "CHAMA",
+   "name": "NR DULCE",
    "v": 0.05
   },
   "snow": {
@@ -466,7 +466,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "BATESBURG-LEESVILLE",
-   "v": 0.74
+   "v": 0.76
   },
   "snow": {
    "date": "2026-02-08",
@@ -478,7 +478,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "NR BUFFALO",
-   "v": 0.07
+   "v": 0.1
   },
   "snow": {
    "date": "2026-11-29",
@@ -514,7 +514,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "NR WHITEROCKS",
-   "v": 0.15
+   "v": 0.17
   },
   "snow": {
    "date": "2026-11-20",
@@ -537,8 +537,8 @@
  "VT": {
   "rain": {
    "date": "2026-12-05",
-   "name": "NR UNDERHILL CENTER",
-   "v": 1.1
+   "name": "BURLINGTON",
+   "v": 0.32
   },
   "snow": {
    "date": "2026-11-13",
@@ -586,7 +586,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "LANDER",
-   "v": 0.1
+   "v": 0.11
   },
   "snow": {
    "date": "2026-12-03",
