@@ -123,7 +123,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "NR WAILUA HOMESTEADS",
-   "v": 1.49
+   "v": 1.54
   }
  },
  "IA": {
@@ -261,8 +261,8 @@
  "MN": {
   "rain": {
    "date": "2026-12-05",
-   "name": "CROOKSTON",
-   "v": 0.05
+   "name": "ALVARADO",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-11-25",
@@ -274,7 +274,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "PINEVILLE",
-   "v": 1.25
+   "v": 1.27
   },
   "snow": {
    "date": "2026-11-27",
@@ -321,7 +321,7 @@
  "ND": {
   "rain": {
    "date": "2026-12-05",
-   "name": "BOWMAN",
+   "name": "NR GASCOYNE",
    "v": 0.22
   },
   "snow": {
@@ -381,8 +381,8 @@
  "NV": {
   "rain": {
    "date": "2026-12-05",
-   "name": "BATTLE MOUNTAIN",
-   "v": 0.22
+   "name": "NR GERLACH",
+   "v": 0.24
   },
   "snow": {
    "date": "2026-12-04",
@@ -562,7 +562,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "CEDARBURG",
-   "v": 0.46
+   "v": 0.48
   },
   "snow": {
    "date": "2026-11-23",
