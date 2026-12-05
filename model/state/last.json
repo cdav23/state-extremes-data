@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "HYDABURG",
-   "v": 1.26
+   "v": 1.31
   },
   "snow": {
    "date": "2026-12-04",
@@ -123,7 +123,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "NR WAILUA HOMESTEADS",
-   "v": 1.46
+   "v": 1.49
   }
  },
  "IA": {
@@ -154,7 +154,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "WADSWORTH",
-   "v": 0.1
+   "v": 0.11
   },
   "snow": {
    "date": "2026-11-26",
@@ -273,8 +273,8 @@
  "MO": {
   "rain": {
    "date": "2026-12-05",
-   "name": "NR EAGLE ROCK",
-   "v": 0.59
+   "name": "PINEVILLE",
+   "v": 0.93
   },
   "snow": {
    "date": "2026-11-27",
@@ -297,7 +297,7 @@
  "MT": {
   "rain": {
    "date": "2026-12-05",
-   "name": "BOZEMAN",
+   "name": "BAKER",
    "v": 0.13
   },
   "snow": {
@@ -370,7 +370,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "NR ZUNI PUEBLO",
-   "v": 0.54
+   "v": 0.58
   },
   "snow": {
    "date": "2026-12-05",
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "NR PROSPECT",
-   "v": 0.09
+   "v": 0.14
   },
   "snow": {
    "date": "2026-11-22",
