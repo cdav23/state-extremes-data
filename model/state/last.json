@@ -42,16 +42,16 @@
    "v": 0.99
   },
   "snow": {
-   "date": "2026-12-03",
-   "name": "NR THREE FORKS",
-   "v": 9.0
+   "date": "2026-12-05",
+   "name": "NR ARIZONA SNOWBOWL",
+   "v": 7.0
   }
  },
  "CA": {
   "rain": {
    "date": "2026-12-05",
    "name": "NR MARKLEEVILLE",
-   "v": 0.34
+   "v": 0.36
   },
   "snow": {
    "date": "2026-12-04",
@@ -297,7 +297,7 @@
  "MT": {
   "rain": {
    "date": "2026-12-05",
-   "name": "EKALAKA",
+   "name": "TERRY",
    "v": 0.09
   },
   "snow": {
@@ -478,7 +478,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "NR BUFFALO",
-   "v": 0.22
+   "v": 0.23
   },
   "snow": {
    "date": "2026-11-29",
@@ -513,8 +513,8 @@
  "UT": {
   "rain": {
    "date": "2026-12-05",
-   "name": "NR HOWELL",
-   "v": 0.44
+   "name": "NR TABIONA",
+   "v": 2.3
   },
   "snow": {
    "date": "2026-12-05",
