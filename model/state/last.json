@@ -39,7 +39,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "NR SAN CARLOS",
-   "v": 0.96
+   "v": 0.97
   },
   "snow": {
    "date": "2026-12-03",
@@ -122,8 +122,8 @@
  "HI": {
   "rain": {
    "date": "2026-12-05",
-   "name": "NR MOUNTAIN VIEW",
-   "v": 0.53
+   "name": "NR WAIMEA",
+   "v": 0.54
   }
  },
  "IA": {
@@ -237,8 +237,8 @@
  "ME": {
   "rain": {
    "date": "2026-12-05",
-   "name": "BETHEL",
-   "v": 0.4
+   "name": "NR NORTH BERWICK",
+   "v": 0.42
   },
   "snow": {
    "date": "2026-10-16",
@@ -286,7 +286,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "NR CHALYBEATE",
-   "v": 0.07
+   "v": 0.08
   },
   "snow": {
    "date": "2026-01-24",
@@ -525,8 +525,8 @@
  "VA": {
   "rain": {
    "date": "2026-12-05",
-   "name": "NR CLARKSVILLE",
-   "v": 1.4
+   "name": "AMELIA COURT HOUSE",
+   "v": 1.08
   },
   "snow": {
    "date": "2026-11-27",
