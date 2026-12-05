@@ -98,8 +98,8 @@
  "FL": {
   "rain": {
    "date": "2026-12-05",
-   "name": "LAKE CITY",
-   "v": 0.63
+   "name": "NR WATERTOWN",
+   "v": 1.03
   },
   "snow": {
    "date": "2026-01-18",
@@ -213,7 +213,7 @@
  "MA": {
   "rain": {
    "date": "2026-12-05",
-   "name": "WESTFIELD",
+   "name": "PITTSFIELD",
    "v": 0.11
   },
   "snow": {
@@ -284,9 +284,9 @@
  },
  "MS": {
   "rain": {
-   "date": "2026-12-04",
-   "name": "LEAKESVILLE",
-   "v": 8.75
+   "date": "2026-12-05",
+   "name": "NR REDWOOD",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-01-24",
@@ -537,8 +537,8 @@
  "VT": {
   "rain": {
    "date": "2026-12-05",
-   "name": "BENNINGTON MORE STATE",
-   "v": 0.17
+   "name": "NR UNDERHILL CENTER",
+   "v": 0.21
   },
   "snow": {
    "date": "2026-11-13",
@@ -586,7 +586,7 @@
   "rain": {
    "date": "2026-12-04",
    "name": "LANDER",
-   "v": 0.34
+   "v": 0.35
   },
   "snow": {
    "date": "2026-12-03",
