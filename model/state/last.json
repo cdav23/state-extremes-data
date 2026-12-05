@@ -14,8 +14,8 @@
  "AL": {
   "rain": {
    "date": "2026-12-05",
-   "name": "NR BIRMINGHAM",
-   "v": 1.33
+   "name": "ANNISTON",
+   "v": 1.01
   },
   "snow": {
    "date": "2026-03-16",
@@ -122,8 +122,8 @@
  "HI": {
   "rain": {
    "date": "2026-12-05",
-   "name": "NR WAILUA HOMESTEADS",
-   "v": 1.04
+   "name": "NR WAINIHA",
+   "v": 1.07
   }
  },
  "IA": {
@@ -214,7 +214,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "DEDHAM",
-   "v": 0.69
+   "v": 1.07
   },
   "snow": {
    "date": "2026-11-13",
@@ -374,7 +374,7 @@
   },
   "snow": {
    "date": "2026-12-05",
-   "name": "NR CHAMA",
+   "name": "NR RAMAH LAKE",
    "v": 4.0
   }
  },
@@ -514,7 +514,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "NR HOWELL",
-   "v": 0.43
+   "v": 0.44
   },
   "snow": {
    "date": "2026-12-05",
@@ -537,7 +537,7 @@
  "VT": {
   "rain": {
    "date": "2026-12-05",
-   "name": "SPRINGFIELD",
+   "name": "MORRISVILLE",
    "v": 0.41
   },
   "snow": {
@@ -586,7 +586,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "NR KELLY",
-   "v": 0.2
+   "v": 0.22
   },
   "snow": {
    "date": "2026-12-05",
