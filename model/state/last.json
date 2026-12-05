@@ -26,8 +26,8 @@
  "AR": {
   "rain": {
    "date": "2026-12-05",
-   "name": "OGDEN",
-   "v": 0.23
+   "name": "NR SARATOGA",
+   "v": 0.38
   },
   "snow": {
    "date": "2026-11-26",
@@ -39,7 +39,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "NR SAN CARLOS",
-   "v": 0.97
+   "v": 0.98
   },
   "snow": {
    "date": "2026-12-03",
@@ -417,8 +417,8 @@
  "OK": {
   "rain": {
    "date": "2026-12-05",
-   "name": "NR HOCHATOWN",
-   "v": 0.2
+   "name": "ANTLERS",
+   "v": 0.85
   },
   "snow": {
    "date": "2026-01-26",
@@ -513,8 +513,8 @@
  "UT": {
   "rain": {
    "date": "2026-12-05",
-   "name": "OGDEN",
-   "v": 0.29
+   "name": "HILL",
+   "v": 0.33
   },
   "snow": {
    "date": "2026-11-20",
