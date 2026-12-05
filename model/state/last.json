@@ -61,9 +61,9 @@
  },
  "CO": {
   "rain": {
-   "date": "2026-12-04",
-   "name": "ROXBOROUGH PARK",
-   "v": 0.51
+   "date": "2026-12-05",
+   "name": "ASPEN",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-04",
@@ -200,9 +200,9 @@
  },
  "LA": {
   "rain": {
-   "date": "2026-12-04",
-   "name": "MARKSVILLE",
-   "v": 5.27
+   "date": "2026-12-05",
+   "name": "GEORGETOWN",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-01-25",
@@ -357,8 +357,8 @@
  "NJ": {
   "rain": {
    "date": "2026-12-05",
-   "name": "RAMTOWN",
-   "v": 0.43
+   "name": "LINDEN",
+   "v": 0.5
   },
   "snow": {
    "date": "2026-03-12",
