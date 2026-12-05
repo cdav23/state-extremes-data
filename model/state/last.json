@@ -50,7 +50,7 @@
  "CA": {
   "rain": {
    "date": "2026-12-05",
-   "name": "NR MARKLEEVILLE",
+   "name": "NR THREE RIVERS",
    "v": 0.36
   },
   "snow": {
@@ -123,7 +123,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "NR WAILUA HOMESTEADS",
-   "v": 1.36
+   "v": 1.46
   }
  },
  "IA": {
@@ -562,7 +562,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "CEDARBURG",
-   "v": 0.43
+   "v": 0.44
   },
   "snow": {
    "date": "2026-11-23",
