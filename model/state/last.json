@@ -1,9 +1,9 @@
 {
  "AK": {
   "rain": {
-   "date": "2026-12-04",
-   "name": "NR SAXMAN",
-   "v": 1.8
+   "date": "2026-12-05",
+   "name": "NR JUNEAU",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-04",
@@ -14,8 +14,8 @@
  "AL": {
   "rain": {
    "date": "2026-12-05",
-   "name": "MOUNTAIN BROOK",
-   "v": 0.66
+   "name": "ANNISTON",
+   "v": 1.01
   },
   "snow": {
    "date": "2026-03-16",
@@ -63,7 +63,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "ASPEN",
-   "v": 0.13
+   "v": 0.18
   },
   "snow": {
    "date": "2026-12-04",
@@ -74,8 +74,8 @@
  "CT": {
   "rain": {
    "date": "2026-12-05",
-   "name": "WILLIMANTIC",
-   "v": 0.64
+   "name": "PLAINVILLE",
+   "v": 0.79
   },
   "snow": {
    "date": "2026-03-03",
@@ -87,7 +87,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "SMYRNA",
-   "v": 0.46
+   "v": 0.51
   },
   "snow": {
    "date": "2026-03-12",
@@ -121,9 +121,9 @@
  },
  "HI": {
   "rain": {
-   "date": "2026-12-04",
-   "name": "NR LAUNIUPOKO",
-   "v": 6.94
+   "date": "2026-12-05",
+   "name": "HONOKAA",
+   "v": 0.18
   }
  },
  "IA": {
@@ -201,8 +201,8 @@
  "LA": {
   "rain": {
    "date": "2026-12-05",
-   "name": "NR DEQUINCY",
-   "v": 0.2
+   "name": "NR HACKBERRY",
+   "v": 0.42
   },
   "snow": {
    "date": "2026-01-25",
@@ -213,8 +213,8 @@
  "MA": {
   "rain": {
    "date": "2026-12-05",
-   "name": "WESTFIELD",
-   "v": 0.45
+   "name": "WORCESTER",
+   "v": 0.57
   },
   "snow": {
    "date": "2026-11-13",
@@ -238,7 +238,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "BETHEL",
-   "v": 0.22
+   "v": 0.24
   },
   "snow": {
    "date": "2026-10-16",
@@ -286,7 +286,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "TUNICA",
-   "v": 0.07
+   "v": 0.09
   },
   "snow": {
    "date": "2026-01-24",
@@ -298,7 +298,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "EKALAKA",
-   "v": 0.06
+   "v": 0.07
   },
   "snow": {
    "date": "2026-11-28",
@@ -309,8 +309,8 @@
  "NC": {
   "rain": {
    "date": "2026-12-05",
-   "name": "WADESBORO",
-   "v": 1.06
+   "name": "HAYESVILLE",
+   "v": 2.05
   },
   "snow": {
    "date": "2026-11-27",
@@ -346,7 +346,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "MANCHESTER",
-   "v": 0.3
+   "v": 0.33
   },
   "snow": {
    "date": "2026-11-15",
@@ -382,7 +382,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "NR EUREKA",
-   "v": 0.07
+   "v": 0.1
   },
   "snow": {
    "date": "2026-12-04",
@@ -394,7 +394,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "ISLIP",
-   "v": 0.88
+   "v": 0.9
   },
   "snow": {
    "date": "2026-11-14",
@@ -454,7 +454,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "WESTERLY",
-   "v": 0.56
+   "v": 0.67
   },
   "snow": {
    "date": "2026-03-03",
@@ -489,7 +489,7 @@
  "TN": {
   "rain": {
    "date": "2026-12-05",
-   "name": "PIGEON FORGE",
+   "name": "MADISONVILLE",
    "v": 0.46
   },
   "snow": {
@@ -501,8 +501,8 @@
  "TX": {
   "rain": {
    "date": "2026-12-05",
-   "name": "NR FANNETT",
-   "v": 0.29
+   "name": "ROSE HILL ACRES",
+   "v": 0.41
   },
   "snow": {
    "date": "2026-11-24",
@@ -513,8 +513,8 @@
  "UT": {
   "rain": {
    "date": "2026-12-05",
-   "name": "NR WHITEROCKS",
-   "v": 0.17
+   "name": "HILL",
+   "v": 0.18
   },
   "snow": {
    "date": "2026-11-20",
@@ -525,8 +525,8 @@
  "VA": {
   "rain": {
    "date": "2026-12-05",
-   "name": "NR CLARKSVILLE",
-   "v": 1.0
+   "name": "AMELIA COURT HOUSE",
+   "v": 1.08
   },
   "snow": {
    "date": "2026-11-27",
@@ -537,8 +537,8 @@
  "VT": {
   "rain": {
    "date": "2026-12-05",
-   "name": "NR CHIMNEY HILL",
-   "v": 0.33
+   "name": "SPRINGFIELD",
+   "v": 0.38
   },
   "snow": {
    "date": "2026-11-13",
@@ -586,7 +586,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "LANDER",
-   "v": 0.12
+   "v": 0.17
   },
   "snow": {
    "date": "2026-12-03",
