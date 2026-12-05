@@ -2,8 +2,8 @@
  "AK": {
   "rain": {
    "date": "2026-12-05",
-   "name": "NR PLEASANT VALLEY",
-   "v": 0.09
+   "name": "PETERSBURG",
+   "v": 0.11
   },
   "snow": {
    "date": "2026-12-04",
@@ -25,9 +25,9 @@
  },
  "AR": {
   "rain": {
-   "date": "2026-12-04",
-   "name": "DELL",
-   "v": 1.37
+   "date": "2026-12-05",
+   "name": "OGDEN",
+   "v": 0.23
   },
   "snow": {
    "date": "2026-11-26",
@@ -130,7 +130,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "MARQUETTE",
-   "v": 0.05
+   "v": 0.06
   },
   "snow": {
    "date": "2026-11-26",
@@ -417,8 +417,8 @@
  "OK": {
   "rain": {
    "date": "2026-12-05",
-   "name": "BROKEN BOW",
-   "v": 0.19
+   "name": "NR HOCHATOWN",
+   "v": 0.2
   },
   "snow": {
    "date": "2026-01-26",
@@ -478,7 +478,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "NR BUFFALO",
-   "v": 0.19
+   "v": 0.2
   },
   "snow": {
    "date": "2026-11-29",
@@ -502,7 +502,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "NR BUNA",
-   "v": 1.06
+   "v": 1.07
   },
   "snow": {
    "date": "2026-11-24",
