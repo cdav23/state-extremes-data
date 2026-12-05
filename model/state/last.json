@@ -97,9 +97,9 @@
  },
  "FL": {
   "rain": {
-   "date": "2026-12-04",
+   "date": "2026-12-05",
    "name": "NR LIVE OAK",
-   "v": 0.89
+   "v": 0.39
   },
   "snow": {
    "date": "2026-01-18",
@@ -109,9 +109,9 @@
  },
  "GA": {
   "rain": {
-   "date": "2026-12-04",
-   "name": "ATLANTA",
-   "v": 2.4
+   "date": "2026-12-05",
+   "name": "NR QUITMAN",
+   "v": 0.12
   },
   "snow": {
    "date": "2026-11-27",
@@ -225,7 +225,7 @@
  "MD": {
   "rain": {
    "date": "2026-12-05",
-   "name": "LARGO",
+   "name": "NR ACCIDENT",
    "v": 0.08
   },
   "snow": {
@@ -393,8 +393,8 @@
  "NY": {
   "rain": {
    "date": "2026-12-05",
-   "name": "COLD BROOK",
-   "v": 0.18
+   "name": "MANHATTAN",
+   "v": 0.27
   },
   "snow": {
    "date": "2026-11-14",
@@ -441,8 +441,8 @@
  "PA": {
   "rain": {
    "date": "2026-12-05",
-   "name": "HUNTINGDON",
-   "v": 0.1
+   "name": "MIDDLETOWN",
+   "v": 0.12
   },
   "snow": {
    "date": "2026-11-13",
@@ -465,8 +465,8 @@
  "SC": {
   "rain": {
    "date": "2026-12-05",
-   "name": "NEWBERRY",
-   "v": 0.13
+   "name": "LAURENS",
+   "v": 0.35
   },
   "snow": {
    "date": "2026-02-08",
@@ -525,8 +525,8 @@
  "VA": {
   "rain": {
    "date": "2026-12-05",
-   "name": "FAIR LAKES",
-   "v": 0.16
+   "name": "NR WYTHEVILLE",
+   "v": 0.18
   },
   "snow": {
    "date": "2026-11-27",
