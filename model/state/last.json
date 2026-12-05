@@ -38,8 +38,8 @@
  "AZ": {
   "rain": {
    "date": "2026-12-05",
-   "name": "PINETOP-LAKESIDE",
-   "v": 0.3
+   "name": "NR SAN CARLOS",
+   "v": 0.62
   },
   "snow": {
    "date": "2026-12-03",
@@ -74,8 +74,8 @@
  "CT": {
   "rain": {
    "date": "2026-12-05",
-   "name": "BRIDGEPORT",
-   "v": 0.54
+   "name": "WILLIMANTIC",
+   "v": 0.58
   },
   "snow": {
    "date": "2026-03-03",
@@ -140,9 +140,9 @@
  },
  "ID": {
   "rain": {
-   "date": "2026-12-04",
-   "name": "NR GLENNS FERRY",
-   "v": 0.8
+   "date": "2026-12-05",
+   "name": "NR LAVA HOT SPRINGS",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-11-28",
@@ -201,8 +201,8 @@
  "LA": {
   "rain": {
    "date": "2026-12-05",
-   "name": "GEORGETOWN",
-   "v": 0.07
+   "name": "NR CARLYSS",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-01-25",
@@ -370,7 +370,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "GALLUP",
-   "v": 0.07
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-03",
@@ -526,7 +526,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "NR CLARKSVILLE",
-   "v": 0.6
+   "v": 0.8
   },
   "snow": {
    "date": "2026-11-27",
