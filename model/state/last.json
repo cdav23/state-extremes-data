@@ -62,8 +62,8 @@
  "CO": {
   "rain": {
    "date": "2026-12-06",
-   "name": "NR LAS ANIMAS",
-   "v": 0.12
+   "name": "NR FOWLER",
+   "v": 0.17
   },
   "snow": {
    "date": "2026-12-06",
@@ -190,7 +190,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "MAYFIELD",
-   "v": 0.54
+   "v": 0.69
   },
   "snow": {
    "date": "2026-11-27",
@@ -285,8 +285,8 @@
  "MS": {
   "rain": {
    "date": "2026-12-06",
-   "name": "NR ISOLA",
-   "v": 2.62
+   "name": "NR BELZONI",
+   "v": 6.0
   },
   "snow": {
    "date": "2026-01-24",
@@ -418,7 +418,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "CALVIN",
-   "v": 1.55
+   "v": 1.56
   },
   "snow": {
    "date": "2026-01-26",
@@ -585,8 +585,8 @@
  "WY": {
   "rain": {
    "date": "2026-12-06",
-   "name": "LANDER",
-   "v": 0.08
+   "name": "NR LANDER",
+   "v": 0.11
   },
   "snow": {
    "date": "2026-12-05",
