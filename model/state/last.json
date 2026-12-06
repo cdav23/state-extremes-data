@@ -15,7 +15,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "DECATUR",
-   "v": 4.53
+   "v": 4.58
   },
   "snow": {
    "date": "2026-03-16",
@@ -50,8 +50,8 @@
  "CA": {
   "rain": {
    "date": "2026-12-06",
-   "name": "NR BEAR VALLEY",
-   "v": 0.22
+   "name": "NR MARKLEEVILLE",
+   "v": 0.29
   },
   "snow": {
    "date": "2026-12-04",
@@ -110,8 +110,8 @@
  "GA": {
   "rain": {
    "date": "2026-12-06",
-   "name": "NR HELEN",
-   "v": 0.78
+   "name": "LAFAYETTE",
+   "v": 1.23
   },
   "snow": {
    "date": "2026-11-27",
@@ -224,9 +224,9 @@
  },
  "MD": {
   "rain": {
-   "date": "2026-12-05",
-   "name": "UPPER MARLBORO",
-   "v": 0.39
+   "date": "2026-12-06",
+   "name": "OAKLAND",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-11-15",
@@ -274,7 +274,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "COLUMBIA",
-   "v": 2.7
+   "v": 2.73
   },
   "snow": {
    "date": "2026-11-27",
@@ -301,16 +301,16 @@
    "v": 0.08
   },
   "snow": {
-   "date": "2026-12-05",
-   "name": "NR WESTMORE",
-   "v": 2.1
+   "date": "2026-12-06",
+   "name": "NR COALWOOD",
+   "v": 1.0
   }
  },
  "NC": {
   "rain": {
    "date": "2026-12-06",
-   "name": "HIGHLANDS",
-   "v": 0.71
+   "name": "ANDREWS",
+   "v": 1.43
   },
   "snow": {
    "date": "2026-11-27",
@@ -441,8 +441,8 @@
  "PA": {
   "rain": {
    "date": "2026-12-06",
-   "name": "LENAPE HEIGHTS",
-   "v": 0.05
+   "name": "PITTSBURGH",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-11-13",
@@ -513,8 +513,8 @@
  "UT": {
   "rain": {
    "date": "2026-12-06",
-   "name": "NR BONANZA",
-   "v": 0.08
+   "name": "NR FILLMORE",
+   "v": 0.13
   },
   "snow": {
    "date": "2026-12-06",
@@ -525,8 +525,8 @@
  "VA": {
   "rain": {
    "date": "2026-12-06",
-   "name": "NORTON",
-   "v": 0.35
+   "name": "APPALACHIA",
+   "v": 0.75
   },
   "snow": {
    "date": "2026-11-27",
@@ -561,8 +561,8 @@
  "WI": {
   "rain": {
    "date": "2026-12-06",
-   "name": "BELLEVILLE",
-   "v": 0.56
+   "name": "RACINE",
+   "v": 0.6
   },
   "snow": {
    "date": "2026-11-23",
@@ -573,7 +573,7 @@
  "WV": {
   "rain": {
    "date": "2026-12-06",
-   "name": "SARAH ANN",
+   "name": "HINTON",
    "v": 0.36
   },
   "snow": {
