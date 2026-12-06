@@ -465,8 +465,8 @@
  "SC": {
   "rain": {
    "date": "2026-12-06",
-   "name": "NR CAESARS HEAD",
-   "v": 0.13
+   "name": "NR WALHALLA",
+   "v": 0.14
   },
   "snow": {
    "date": "2026-02-08",
@@ -561,7 +561,7 @@
  "WI": {
   "rain": {
    "date": "2026-12-06",
-   "name": "RACINE",
+   "name": "ST. FRANCIS",
    "v": 0.36
   },
   "snow": {
