@@ -26,8 +26,8 @@
  "AR": {
   "rain": {
    "date": "2026-12-05",
-   "name": "NEWPORT",
-   "v": 1.01
+   "name": "ODEN",
+   "v": 2.38
   },
   "snow": {
    "date": "2026-11-26",
@@ -99,7 +99,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "NR KEYSTONE HEIGHTS",
-   "v": 1.34
+   "v": 1.45
   },
   "snow": {
    "date": "2026-01-18",
@@ -129,8 +129,8 @@
  "IA": {
   "rain": {
    "date": "2026-12-05",
-   "name": "SIOUX CITY",
-   "v": 0.09
+   "name": "PALO",
+   "v": 0.11
   },
   "snow": {
    "date": "2026-11-26",
@@ -477,8 +477,8 @@
  "SD": {
   "rain": {
    "date": "2026-12-05",
-   "name": "NR RAPID CITY",
-   "v": 0.27
+   "name": "COLONIAL PINE HILLS",
+   "v": 0.28
   },
   "snow": {
    "date": "2026-11-29",
@@ -562,7 +562,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "CEDARBURG",
-   "v": 0.49
+   "v": 0.52
   },
   "snow": {
    "date": "2026-11-23",
