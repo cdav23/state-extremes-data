@@ -129,8 +129,8 @@
  "IA": {
   "rain": {
    "date": "2026-12-06",
-   "name": "RED OAK",
-   "v": 0.17
+   "name": "FORT MADISON",
+   "v": 0.18
   },
   "snow": {
    "date": "2026-11-26",
@@ -201,8 +201,8 @@
  "LA": {
   "rain": {
    "date": "2026-12-06",
-   "name": "NR PIONEER",
-   "v": 2.3
+   "name": "COLFAX",
+   "v": 4.48
   },
   "snow": {
    "date": "2026-01-25",
