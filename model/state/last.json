@@ -13,9 +13,9 @@
  },
  "AL": {
   "rain": {
-   "date": "2026-12-05",
-   "name": "ANNISTON",
-   "v": 1.01
+   "date": "2026-12-06",
+   "name": "BREWTON",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-03-16",
@@ -51,7 +51,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "KIRKWOOD",
-   "v": 0.74
+   "v": 0.75
   },
   "snow": {
    "date": "2026-12-04",
@@ -128,9 +128,9 @@
  },
  "IA": {
   "rain": {
-   "date": "2026-12-05",
-   "name": "PALO",
-   "v": 0.14
+   "date": "2026-12-06",
+   "name": "RED OAK",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-11-26",
@@ -153,8 +153,8 @@
  "IL": {
   "rain": {
    "date": "2026-12-06",
-   "name": "ELLIS GROVE",
-   "v": 0.42
+   "name": "SPARTA",
+   "v": 0.45
   },
   "snow": {
    "date": "2026-11-26",
@@ -177,8 +177,8 @@
  "KS": {
   "rain": {
    "date": "2026-12-06",
-   "name": "NR MCCUNE",
-   "v": 0.43
+   "name": "OSWEGO",
+   "v": 0.66
   },
   "snow": {
    "date": "2026-05-06",
@@ -189,8 +189,8 @@
  "KY": {
   "rain": {
    "date": "2026-12-06",
-   "name": "BENTON",
-   "v": 0.05
+   "name": "NR PADUCAH",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-11-27",
@@ -201,8 +201,8 @@
  "LA": {
   "rain": {
    "date": "2026-12-06",
-   "name": "VINTON",
-   "v": 0.17
+   "name": "DEQUINCY",
+   "v": 0.24
   },
   "snow": {
    "date": "2026-01-25",
@@ -260,9 +260,9 @@
  },
  "MN": {
   "rain": {
-   "date": "2026-12-05",
-   "name": "NR MENTOR",
-   "v": 0.16
+   "date": "2026-12-06",
+   "name": "CANBY",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-11-25",
@@ -273,8 +273,8 @@
  "MO": {
   "rain": {
    "date": "2026-12-06",
-   "name": "HARRISONVILLE",
-   "v": 0.76
+   "name": "JEFFERSON CITY",
+   "v": 1.31
   },
   "snow": {
    "date": "2026-11-27",
@@ -332,9 +332,9 @@
  },
  "NE": {
   "rain": {
-   "date": "2026-12-05",
-   "name": "SIDNEY",
-   "v": 0.41
+   "date": "2026-12-06",
+   "name": "NEBRASKA CITY",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-11-29",
@@ -417,8 +417,8 @@
  "OK": {
   "rain": {
    "date": "2026-12-06",
-   "name": "CALVIN",
-   "v": 0.95
+   "name": "IRON POST",
+   "v": 1.34
   },
   "snow": {
    "date": "2026-01-26",
@@ -502,7 +502,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "PERRYTON",
-   "v": 0.31
+   "v": 0.75
   },
   "snow": {
    "date": "2026-11-24",
