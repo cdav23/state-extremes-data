@@ -27,7 +27,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "NR FAYETTEVILLE",
-   "v": 1.88
+   "v": 1.99
   },
   "snow": {
    "date": "2026-11-26",
@@ -50,7 +50,7 @@
  "CA": {
   "rain": {
    "date": "2026-12-06",
-   "name": "NR INDEPENDENCE",
+   "name": "NR LONE PINE",
    "v": 0.05
   },
   "snow": {
@@ -202,7 +202,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "NR PIONEER",
-   "v": 2.29
+   "v": 2.3
   },
   "snow": {
    "date": "2026-01-25",
@@ -249,7 +249,7 @@
  "MI": {
   "rain": {
    "date": "2026-12-06",
-   "name": "WATERVLIET",
+   "name": "FENNVILLE",
    "v": 0.9
   },
   "snow": {
