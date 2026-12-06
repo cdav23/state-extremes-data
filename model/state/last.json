@@ -14,8 +14,8 @@
  "AL": {
   "rain": {
    "date": "2026-12-06",
-   "name": "HALEYVILLE",
-   "v": 0.11
+   "name": "NR HODGES",
+   "v": 0.2
   },
   "snow": {
    "date": "2026-03-16",
@@ -27,7 +27,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "NR FAYETTEVILLE",
-   "v": 2.05
+   "v": 2.06
   },
   "snow": {
    "date": "2026-11-26",
@@ -99,7 +99,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "ROEVILLE",
-   "v": 0.06
+   "v": 0.09
   },
   "snow": {
    "date": "2026-01-18",
@@ -249,8 +249,8 @@
  "MI": {
   "rain": {
    "date": "2026-12-06",
-   "name": "FENNVILLE",
-   "v": 0.9
+   "name": "SPARTA",
+   "v": 1.4
   },
   "snow": {
    "date": "2026-11-27",
