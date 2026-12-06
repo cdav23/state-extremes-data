@@ -67,8 +67,8 @@
   },
   "snow": {
    "date": "2026-12-05",
-   "name": "SILVERTON",
-   "v": 5.4
+   "name": "NR GENESEE",
+   "v": 11.6
   }
  },
  "CT": {
@@ -478,7 +478,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "COLONIAL PINE HILLS",
-   "v": 0.3
+   "v": 0.31
   },
   "snow": {
    "date": "2026-11-29",
