@@ -14,8 +14,8 @@
  "AL": {
   "rain": {
    "date": "2026-12-06",
-   "name": "BREWTON",
-   "v": 0.08
+   "name": "NR BIRMINGHAM",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-03-16",
@@ -26,8 +26,8 @@
  "AR": {
   "rain": {
    "date": "2026-12-06",
-   "name": "JOHNSON",
-   "v": 1.51
+   "name": "EGYPT",
+   "v": 1.63
   },
   "snow": {
    "date": "2026-11-26",
@@ -62,8 +62,8 @@
  "CO": {
   "rain": {
    "date": "2026-12-06",
-   "name": "NR LAS ANIMAS",
-   "v": 0.07
+   "name": "LAMAR",
+   "v": 0.1
   },
   "snow": {
    "date": "2026-12-06",
@@ -130,7 +130,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "RED OAK",
-   "v": 0.06
+   "v": 0.09
   },
   "snow": {
    "date": "2026-11-26",
@@ -153,8 +153,8 @@
  "IL": {
   "rain": {
    "date": "2026-12-06",
-   "name": "ELLIS GROVE",
-   "v": 0.55
+   "name": "GRAND TOWER",
+   "v": 0.72
   },
   "snow": {
    "date": "2026-11-26",
@@ -177,8 +177,8 @@
  "KS": {
   "rain": {
    "date": "2026-12-06",
-   "name": "BAXTER SPRINGS",
-   "v": 0.86
+   "name": "OSWEGO",
+   "v": 1.06
   },
   "snow": {
    "date": "2026-05-06",
@@ -190,7 +190,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "MAYFIELD",
-   "v": 0.16
+   "v": 0.54
   },
   "snow": {
    "date": "2026-11-27",
@@ -201,8 +201,8 @@
  "LA": {
   "rain": {
    "date": "2026-12-06",
-   "name": "FULLERTON",
-   "v": 0.88
+   "name": "MONROE",
+   "v": 1.03
   },
   "snow": {
    "date": "2026-01-25",
@@ -261,8 +261,8 @@
  "MN": {
   "rain": {
    "date": "2026-12-06",
-   "name": "CANBY",
-   "v": 0.06
+   "name": "FALLS",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-11-25",
@@ -274,7 +274,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "JEFFERSON CITY",
-   "v": 1.31
+   "v": 1.68
   },
   "snow": {
    "date": "2026-11-27",
@@ -308,9 +308,9 @@
  },
  "NC": {
   "rain": {
-   "date": "2026-12-05",
-   "name": "HAYESVILLE",
-   "v": 2.09
+   "date": "2026-12-06",
+   "name": "CAROLINA BEACH",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-11-27",
@@ -334,7 +334,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "NEBRASKA CITY",
-   "v": 0.08
+   "v": 0.12
   },
   "snow": {
    "date": "2026-11-29",
@@ -476,9 +476,9 @@
  },
  "SD": {
   "rain": {
-   "date": "2026-12-05",
-   "name": "COLONIAL PINE HILLS",
-   "v": 0.31
+   "date": "2026-12-06",
+   "name": "HOT SPRINGS",
+   "v": 0.1
   },
   "snow": {
    "date": "2026-11-29",
@@ -490,7 +490,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "FOWLKES",
-   "v": 0.62
+   "v": 0.8
   },
   "snow": {
    "date": "2026-11-28",
@@ -502,7 +502,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "PERRYTON",
-   "v": 0.75
+   "v": 0.83
   },
   "snow": {
    "date": "2026-11-24",
@@ -584,9 +584,9 @@
  },
  "WY": {
   "rain": {
-   "date": "2026-12-05",
-   "name": "TORRINGTON",
-   "v": 0.48
+   "date": "2026-12-06",
+   "name": "LANDER",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-05",
