@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "METLAKATLA",
-   "v": 3.44
+   "v": 3.48
   },
   "snow": {
    "date": "2026-12-04",
@@ -26,8 +26,8 @@
  "AR": {
   "rain": {
    "date": "2026-12-06",
-   "name": "EGYPT",
-   "v": 1.63
+   "name": "NR FAYETTEVILLE",
+   "v": 1.88
   },
   "snow": {
    "date": "2026-11-26",
@@ -49,9 +49,9 @@
  },
  "CA": {
   "rain": {
-   "date": "2026-12-05",
-   "name": "KIRKWOOD",
-   "v": 0.75
+   "date": "2026-12-06",
+   "name": "NR INDEPENDENCE",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-04",
@@ -62,8 +62,8 @@
  "CO": {
   "rain": {
    "date": "2026-12-06",
-   "name": "LAMAR",
-   "v": 0.1
+   "name": "NR LAS ANIMAS",
+   "v": 0.12
   },
   "snow": {
    "date": "2026-12-06",
@@ -249,8 +249,8 @@
  "MI": {
   "rain": {
    "date": "2026-12-06",
-   "name": "NEW ERA",
-   "v": 0.6
+   "name": "WATERVLIET",
+   "v": 0.9
   },
   "snow": {
    "date": "2026-11-27",
