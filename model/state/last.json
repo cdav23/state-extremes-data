@@ -1,9 +1,9 @@
 {
  "AK": {
   "rain": {
-   "date": "2026-12-05",
+   "date": "2026-12-06",
    "name": "METLAKATLA",
-   "v": 3.48
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-04",
@@ -130,7 +130,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "RED OAK",
-   "v": 0.09
+   "v": 0.12
   },
   "snow": {
    "date": "2026-11-26",
@@ -153,8 +153,8 @@
  "IL": {
   "rain": {
    "date": "2026-12-06",
-   "name": "GRAND TOWER",
-   "v": 0.72
+   "name": "THEBES",
+   "v": 0.97
   },
   "snow": {
    "date": "2026-11-26",
@@ -164,9 +164,9 @@
  },
  "IN": {
   "rain": {
-   "date": "2026-12-05",
-   "name": "JEFFERSON",
-   "v": 0.08
+   "date": "2026-12-06",
+   "name": "DAVIESS CITY",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-03-17",
@@ -177,8 +177,8 @@
  "KS": {
   "rain": {
    "date": "2026-12-06",
-   "name": "BAXTER SPRINGS",
-   "v": 1.14
+   "name": "OSWEGO",
+   "v": 1.29
   },
   "snow": {
    "date": "2026-05-06",
@@ -190,7 +190,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "MAYFIELD",
-   "v": 0.69
+   "v": 1.28
   },
   "snow": {
    "date": "2026-11-27",
@@ -201,8 +201,8 @@
  "LA": {
   "rain": {
    "date": "2026-12-06",
-   "name": "MONROE",
-   "v": 1.03
+   "name": "NR PIONEER",
+   "v": 2.29
   },
   "snow": {
    "date": "2026-01-25",
@@ -261,8 +261,8 @@
  "MN": {
   "rain": {
    "date": "2026-12-06",
-   "name": "FALLS",
-   "v": 0.08
+   "name": "LONGVILLE",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-11-25",
@@ -274,7 +274,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "JEFFERSON CITY",
-   "v": 1.68
+   "v": 2.0
   },
   "snow": {
    "date": "2026-11-27",
@@ -334,7 +334,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "NEBRASKA CITY",
-   "v": 0.12
+   "v": 0.16
   },
   "snow": {
    "date": "2026-11-29",
@@ -368,9 +368,9 @@
  },
  "NM": {
   "rain": {
-   "date": "2026-12-05",
-   "name": "NR ZUNI PUEBLO",
-   "v": 0.59
+   "date": "2026-12-06",
+   "name": "CLAYTON",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-05",
@@ -404,9 +404,9 @@
  },
  "OH": {
   "rain": {
-   "date": "2026-12-05",
-   "name": "LINCOLN VILLAGE",
-   "v": 0.78
+   "date": "2026-12-06",
+   "name": "SPRINGFIELD",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-03-28",
@@ -417,8 +417,8 @@
  "OK": {
   "rain": {
    "date": "2026-12-06",
-   "name": "CALVIN",
-   "v": 1.56
+   "name": "IRON POST",
+   "v": 1.62
   },
   "snow": {
    "date": "2026-01-26",
@@ -440,9 +440,9 @@
  },
  "PA": {
   "rain": {
-   "date": "2026-12-05",
-   "name": "PENN",
-   "v": 0.44
+   "date": "2026-12-06",
+   "name": "HERMITAGE",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-11-13",
@@ -478,7 +478,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "HOT SPRINGS",
-   "v": 0.1
+   "v": 0.13
   },
   "snow": {
    "date": "2026-11-29",
@@ -489,8 +489,8 @@
  "TN": {
   "rain": {
    "date": "2026-12-06",
-   "name": "FOWLKES",
-   "v": 0.8
+   "name": "DYERSBURG",
+   "v": 0.87
   },
   "snow": {
    "date": "2026-11-28",
@@ -502,7 +502,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "PERRYTON",
-   "v": 0.83
+   "v": 0.84
   },
   "snow": {
    "date": "2026-11-24",
@@ -548,9 +548,9 @@
  },
  "WA": {
   "rain": {
-   "date": "2026-12-05",
+   "date": "2026-12-06",
    "name": "AUBURN",
-   "v": 0.22
+   "v": 0.07
   },
   "snow": {
    "date": "2026-11-26",
