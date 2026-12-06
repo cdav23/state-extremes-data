@@ -14,8 +14,8 @@
  "AL": {
   "rain": {
    "date": "2026-12-06",
-   "name": "MUSCLE SHOALS",
-   "v": 0.37
+   "name": "NR HODGES",
+   "v": 0.72
   },
   "snow": {
    "date": "2026-03-16",
@@ -98,8 +98,8 @@
  "FL": {
   "rain": {
    "date": "2026-12-06",
-   "name": "ROEVILLE",
-   "v": 0.09
+   "name": "LAKEWOOD RANCH",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-01-18",
@@ -190,7 +190,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "MAYFIELD",
-   "v": 1.5
+   "v": 1.52
   },
   "snow": {
    "date": "2026-11-27",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "NR MOSSYROCK",
-   "v": 0.05
+   "v": 0.09
   },
   "snow": {
    "date": "2026-11-26",
