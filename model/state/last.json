@@ -123,7 +123,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "NR WAILUA HOMESTEADS",
-   "v": 1.54
+   "v": 1.55
   }
  },
  "IA": {
@@ -177,8 +177,8 @@
  "KS": {
   "rain": {
    "date": "2026-12-05",
-   "name": "BAXTER SPRINGS",
-   "v": 0.27
+   "name": "WINFIELD",
+   "v": 0.22
   },
   "snow": {
    "date": "2026-05-06",
@@ -302,8 +302,8 @@
   },
   "snow": {
    "date": "2026-12-05",
-   "name": "NR RIDGE",
-   "v": 2.0
+   "name": "NR WESTMORE",
+   "v": 2.1
   }
  },
  "NC": {
@@ -417,8 +417,8 @@
  "OK": {
   "rain": {
    "date": "2026-12-05",
-   "name": "SAWYER",
-   "v": 2.06
+   "name": "STILLWATER",
+   "v": 2.18
   },
   "snow": {
    "date": "2026-01-26",
