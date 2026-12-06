@@ -2,8 +2,8 @@
  "AK": {
   "rain": {
    "date": "2026-12-06",
-   "name": "YAKUTAT",
-   "v": 0.48
+   "name": "NR SAXMAN",
+   "v": 0.5
   },
   "snow": {
    "date": "2026-12-04",
@@ -129,8 +129,8 @@
  "IA": {
   "rain": {
    "date": "2026-12-06",
-   "name": "BURLINGTON",
-   "v": 0.94
+   "name": "FORT MADISON",
+   "v": 1.06
   },
   "snow": {
    "date": "2026-11-26",
@@ -166,7 +166,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "DAVIESS CITY",
-   "v": 1.45
+   "v": 1.56
   },
   "snow": {
    "date": "2026-03-17",
@@ -286,7 +286,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "NR ISOLA",
-   "v": 9.13
+   "v": 10.43
   },
   "snow": {
    "date": "2026-01-24",
