@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "METLAKATLA",
-   "v": 2.63
+   "v": 3.01
   },
   "snow": {
    "date": "2026-12-04",
@@ -177,8 +177,8 @@
  "KS": {
   "rain": {
    "date": "2026-12-05",
-   "name": "WINFIELD",
-   "v": 0.3
+   "name": "FREDONIA",
+   "v": 0.38
   },
   "snow": {
    "date": "2026-05-06",
@@ -501,8 +501,8 @@
  "TX": {
   "rain": {
    "date": "2026-12-05",
-   "name": "NACOGDOCHES",
-   "v": 1.66
+   "name": "NR BUNA",
+   "v": 2.63
   },
   "snow": {
    "date": "2026-11-24",
