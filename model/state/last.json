@@ -130,7 +130,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "FORT MADISON",
-   "v": 1.29
+   "v": 1.34
   },
   "snow": {
    "date": "2026-11-26",
@@ -177,8 +177,8 @@
  "KS": {
   "rain": {
    "date": "2026-12-06",
-   "name": "OSWEGO",
-   "v": 1.33
+   "name": "BAXTER SPRINGS",
+   "v": 1.35
   },
   "snow": {
    "date": "2026-05-06",
@@ -380,9 +380,9 @@
  },
  "NV": {
   "rain": {
-   "date": "2026-12-05",
-   "name": "BATTLE MOUNTAIN",
-   "v": 0.31
+   "date": "2026-12-06",
+   "name": "NR LAMOILLE",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-05",
@@ -405,8 +405,8 @@
  "OH": {
   "rain": {
    "date": "2026-12-06",
-   "name": "TROTWOOD",
-   "v": 0.47
+   "name": "SIDNEY",
+   "v": 0.72
   },
   "snow": {
    "date": "2026-03-28",
@@ -418,7 +418,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "NR SELMAN",
-   "v": 1.74
+   "v": 1.82
   },
   "snow": {
    "date": "2026-01-26",
@@ -489,8 +489,8 @@
  "TN": {
   "rain": {
    "date": "2026-12-06",
-   "name": "MEMPHIS",
-   "v": 2.87
+   "name": "HILLSBORO",
+   "v": 3.13
   },
   "snow": {
    "date": "2026-11-28",
@@ -526,7 +526,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "NORTON",
-   "v": 0.08
+   "v": 0.11
   },
   "snow": {
    "date": "2026-11-27",
@@ -561,8 +561,8 @@
  "WI": {
   "rain": {
    "date": "2026-12-06",
-   "name": "ST. FRANCIS",
-   "v": 0.36
+   "name": "BELLEVILLE",
+   "v": 0.45
   },
   "snow": {
    "date": "2026-11-23",
@@ -574,7 +574,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "NR WAYNE",
-   "v": 0.05
+   "v": 0.06
   },
   "snow": {
    "date": "2026-11-28",
