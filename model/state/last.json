@@ -2,8 +2,8 @@
  "AK": {
   "rain": {
    "date": "2026-12-06",
-   "name": "YAKUTAT",
-   "v": 0.66
+   "name": "NR YAKUTAT",
+   "v": 0.69
   },
   "snow": {
    "date": "2026-12-04",
@@ -39,7 +39,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "WHITE MOUNTAIN LAKE",
-   "v": 0.05
+   "v": 0.11
   },
   "snow": {
    "date": "2026-12-05",
@@ -50,8 +50,8 @@
  "CA": {
   "rain": {
    "date": "2026-12-06",
-   "name": "NR MARKLEEVILLE",
-   "v": 0.29
+   "name": "KIRKWOOD",
+   "v": 0.4
   },
   "snow": {
    "date": "2026-12-04",
@@ -110,8 +110,8 @@
  "GA": {
   "rain": {
    "date": "2026-12-06",
-   "name": "LAFAYETTE",
-   "v": 1.23
+   "name": "NR EPWORTH",
+   "v": 2.21
   },
   "snow": {
    "date": "2026-11-27",
@@ -130,7 +130,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "FORT MADISON",
-   "v": 1.36
+   "v": 1.42
   },
   "snow": {
    "date": "2026-11-26",
@@ -142,7 +142,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "NR GRACE",
-   "v": 0.11
+   "v": 0.15
   },
   "snow": {
    "date": "2026-12-05",
@@ -178,7 +178,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "OSWEGO",
-   "v": 1.65
+   "v": 1.67
   },
   "snow": {
    "date": "2026-05-06",
@@ -225,8 +225,8 @@
  "MD": {
   "rain": {
    "date": "2026-12-06",
-   "name": "OAKLAND",
-   "v": 0.06
+   "name": "NR LITTLE ORLEANS",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-11-15",
@@ -250,7 +250,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "SOUTH HAVEN",
-   "v": 16.6
+   "v": 23.9
   },
   "snow": {
    "date": "2026-11-27",
@@ -285,8 +285,8 @@
  "MS": {
   "rain": {
    "date": "2026-12-06",
-   "name": "NR BELZONI",
-   "v": 18.0
+   "name": "NR ISOLA",
+   "v": 18.66
   },
   "snow": {
    "date": "2026-01-24",
@@ -297,8 +297,8 @@
  "MT": {
   "rain": {
    "date": "2026-12-06",
-   "name": "NR LIMA",
-   "v": 0.08
+   "name": "NR EKALAKA",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-06",
@@ -309,8 +309,8 @@
  "NC": {
   "rain": {
    "date": "2026-12-06",
-   "name": "ANDREWS",
-   "v": 1.43
+   "name": "NR MURPHY",
+   "v": 2.41
   },
   "snow": {
    "date": "2026-11-27",
@@ -346,7 +346,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "BLODGETT LANDING",
-   "v": 0.05
+   "v": 0.07
   },
   "snow": {
    "date": "2026-11-15",
@@ -382,7 +382,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "NR EUREKA",
-   "v": 0.07
+   "v": 0.12
   },
   "snow": {
    "date": "2026-12-05",
@@ -392,9 +392,9 @@
  },
  "NY": {
   "rain": {
-   "date": "2026-12-05",
-   "name": "ISLIP",
-   "v": 0.9
+   "date": "2026-12-06",
+   "name": "EAST AURORA",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-11-14",
@@ -405,8 +405,8 @@
  "OH": {
   "rain": {
    "date": "2026-12-06",
-   "name": "SIDNEY",
-   "v": 1.86
+   "name": "HILLIARD",
+   "v": 1.11
   },
   "snow": {
    "date": "2026-03-28",
@@ -429,8 +429,8 @@
  "OR": {
   "rain": {
    "date": "2026-12-06",
-   "name": "SEVENTH MOUNTAIN",
-   "v": 0.09
+   "name": "NR MOUNT VERNON",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-11-22",
@@ -441,8 +441,8 @@
  "PA": {
   "rain": {
    "date": "2026-12-06",
-   "name": "PITTSBURGH",
-   "v": 0.06
+   "name": "WEST KITTANNING",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-11-13",
@@ -466,7 +466,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "NR CAESARS HEAD",
-   "v": 0.33
+   "v": 0.49
   },
   "snow": {
    "date": "2026-02-08",
@@ -478,7 +478,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "NR DUDLEY",
-   "v": 0.25
+   "v": 0.27
   },
   "snow": {
    "date": "2026-12-06",
@@ -490,7 +490,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "HILLSBORO",
-   "v": 3.9
+   "v": 4.28
   },
   "snow": {
    "date": "2026-11-28",
@@ -513,7 +513,7 @@
  "UT": {
   "rain": {
    "date": "2026-12-06",
-   "name": "NR FILLMORE",
+   "name": "NR HOBBLE CREEK",
    "v": 0.13
   },
   "snow": {
@@ -525,8 +525,8 @@
  "VA": {
   "rain": {
    "date": "2026-12-06",
-   "name": "APPALACHIA",
-   "v": 0.75
+   "name": "NORTON",
+   "v": 1.0
   },
   "snow": {
    "date": "2026-11-27",
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2026-12-06",
-   "name": "NR GREENWATER",
-   "v": 0.06
+   "name": "NR WINTHROP",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-11-26",
@@ -573,8 +573,8 @@
  "WV": {
   "rain": {
    "date": "2026-12-06",
-   "name": "HINTON",
-   "v": 0.36
+   "name": "SARAH ANN",
+   "v": 0.6
   },
   "snow": {
    "date": "2026-11-28",
@@ -586,7 +586,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "NR LANDER",
-   "v": 0.34
+   "v": 0.37
   },
   "snow": {
    "date": "2026-12-06",
