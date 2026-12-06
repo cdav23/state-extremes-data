@@ -51,7 +51,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "NR INDEPENDENCE",
-   "v": 0.13
+   "v": 0.16
   },
   "snow": {
    "date": "2026-12-04",
@@ -250,7 +250,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "WATERVLIET",
-   "v": 1.9
+   "v": 5.5
   },
   "snow": {
    "date": "2026-11-27",
