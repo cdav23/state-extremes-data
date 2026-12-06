@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "METLAKATLA",
-   "v": 3.43
+   "v": 3.44
   },
   "snow": {
    "date": "2026-12-04",
@@ -26,8 +26,8 @@
  "AR": {
   "rain": {
    "date": "2026-12-06",
-   "name": "LAKE CITY",
-   "v": 0.96
+   "name": "NR FAYETTEVILLE",
+   "v": 1.0
   },
   "snow": {
    "date": "2026-11-26",
@@ -61,14 +61,14 @@
  },
  "CO": {
   "rain": {
-   "date": "2026-12-05",
-   "name": "NR LYONS",
-   "v": 0.44
+   "date": "2026-12-06",
+   "name": "NR LAS ANIMAS",
+   "v": 0.07
   },
   "snow": {
-   "date": "2026-12-05",
-   "name": "NR BERGEN PARK",
-   "v": 15.0
+   "date": "2026-12-06",
+   "name": "NR LEADVILLE",
+   "v": 1.9
   }
  },
  "CT": {
@@ -153,8 +153,8 @@
  "IL": {
   "rain": {
    "date": "2026-12-06",
-   "name": "SPARTA",
-   "v": 0.45
+   "name": "ELLIS GROVE",
+   "v": 0.55
   },
   "snow": {
    "date": "2026-11-26",
@@ -285,8 +285,8 @@
  "MS": {
   "rain": {
    "date": "2026-12-06",
-   "name": "NR REDWOOD",
-   "v": 0.06
+   "name": "NR WEBB",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-01-24",
@@ -490,7 +490,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "FOWLKES",
-   "v": 0.17
+   "v": 0.62
   },
   "snow": {
    "date": "2026-11-28",
