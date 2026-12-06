@@ -2,8 +2,8 @@
  "AK": {
   "rain": {
    "date": "2026-12-06",
-   "name": "NR YAKUTAT",
-   "v": 0.54
+   "name": "YAKUTAT",
+   "v": 0.59
   },
   "snow": {
    "date": "2026-12-04",
@@ -15,7 +15,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "MUSCLE SHOALS",
-   "v": 1.84
+   "v": 3.34
   },
   "snow": {
    "date": "2026-03-16",
@@ -26,8 +26,8 @@
  "AR": {
   "rain": {
    "date": "2026-12-06",
-   "name": "BATESVILLE",
-   "v": 2.56
+   "name": "EGYPT",
+   "v": 2.6
   },
   "snow": {
    "date": "2026-11-26",
@@ -67,8 +67,8 @@
   },
   "snow": {
    "date": "2026-12-06",
-   "name": "NR RYE",
-   "v": 6.2
+   "name": "PALMER LAKE",
+   "v": 7.4
   }
  },
  "CT": {
@@ -111,7 +111,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "KINGSTON",
-   "v": 0.31
+   "v": 0.32
   },
   "snow": {
    "date": "2026-11-27",
@@ -122,8 +122,8 @@
  "HI": {
   "rain": {
    "date": "2026-12-06",
-   "name": "NR MOUNTAIN VIEW",
-   "v": 0.72
+   "name": "MILILANI MAUKA",
+   "v": 0.91
   }
  },
  "IA": {
@@ -154,7 +154,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "THEBES",
-   "v": 1.95
+   "v": 1.98
   },
   "snow": {
    "date": "2026-11-26",
@@ -166,7 +166,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "DAVIESS CITY",
-   "v": 2.14
+   "v": 2.33
   },
   "snow": {
    "date": "2026-03-17",
@@ -190,7 +190,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "MAYFIELD",
-   "v": 2.21
+   "v": 2.62
   },
   "snow": {
    "date": "2026-11-27",
@@ -241,8 +241,8 @@
    "v": 0.47
   },
   "snow": {
-   "date": "2026-12-05",
-   "name": "NR DAIGLE",
+   "date": "2026-12-06",
+   "name": "NR VAN BUREN",
    "v": 3.0
   }
  },
@@ -334,7 +334,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "NEBRASKA CITY",
-   "v": 0.47
+   "v": 0.54
   },
   "snow": {
    "date": "2026-12-06",
@@ -405,8 +405,8 @@
  "OH": {
   "rain": {
    "date": "2026-12-06",
-   "name": "SPRINGFIELD",
-   "v": 0.09
+   "name": "OXFORD",
+   "v": 0.1
   },
   "snow": {
    "date": "2026-03-28",
@@ -490,7 +490,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "MEMPHIS",
-   "v": 2.51
+   "v": 2.62
   },
   "snow": {
    "date": "2026-11-28",
@@ -561,8 +561,8 @@
  "WI": {
   "rain": {
    "date": "2026-12-06",
-   "name": "BELLEVILLE",
-   "v": 0.06
+   "name": "MONROE",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-11-23",
