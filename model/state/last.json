@@ -2,8 +2,8 @@
  "AK": {
   "rain": {
    "date": "2026-12-06",
-   "name": "NR SAXMAN",
-   "v": 0.47
+   "name": "YAKUTAT",
+   "v": 0.48
   },
   "snow": {
    "date": "2026-12-04",
@@ -14,8 +14,8 @@
  "AL": {
   "rain": {
    "date": "2026-12-06",
-   "name": "NR HALEYVILLE",
-   "v": 0.75
+   "name": "MUSCLE SHOALS",
+   "v": 1.11
   },
   "snow": {
    "date": "2026-03-16",
@@ -27,7 +27,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "BATESVILLE",
-   "v": 2.19
+   "v": 2.5
   },
   "snow": {
    "date": "2026-11-26",
@@ -123,14 +123,14 @@
   "rain": {
    "date": "2026-12-06",
    "name": "NR MOUNTAIN VIEW",
-   "v": 0.6
+   "v": 0.72
   }
  },
  "IA": {
   "rain": {
    "date": "2026-12-06",
-   "name": "FORT MADISON",
-   "v": 0.9
+   "name": "BURLINGTON",
+   "v": 0.94
   },
   "snow": {
    "date": "2026-11-26",
@@ -154,7 +154,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "THEBES",
-   "v": 1.88
+   "v": 1.95
   },
   "snow": {
    "date": "2026-11-26",
@@ -166,7 +166,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "DAVIESS CITY",
-   "v": 1.22
+   "v": 1.45
   },
   "snow": {
    "date": "2026-03-17",
@@ -190,7 +190,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "MAYFIELD",
-   "v": 1.59
+   "v": 1.8
   },
   "snow": {
    "date": "2026-11-27",
@@ -334,7 +334,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "NEBRASKA CITY",
-   "v": 0.36
+   "v": 0.45
   },
   "snow": {
    "date": "2026-11-29",
@@ -490,7 +490,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "MEMPHIS",
-   "v": 2.33
+   "v": 2.4
   },
   "snow": {
    "date": "2026-11-28",
@@ -501,8 +501,8 @@
  "TX": {
   "rain": {
    "date": "2026-12-06",
-   "name": "TYLER",
-   "v": 1.38
+   "name": "LONGVIEW",
+   "v": 1.41
   },
   "snow": {
    "date": "2026-11-24",
