@@ -27,7 +27,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "NEWPORT",
-   "v": 1.0
+   "v": 1.01
   },
   "snow": {
    "date": "2026-11-26",
@@ -67,8 +67,8 @@
   },
   "snow": {
    "date": "2026-12-05",
-   "name": "NR CHROMO",
-   "v": 4.5
+   "name": "SILVERTON",
+   "v": 5.4
   }
  },
  "CT": {
@@ -165,8 +165,8 @@
  "IN": {
   "rain": {
    "date": "2026-12-05",
-   "name": "SHELBYVILLE",
-   "v": 0.06
+   "name": "JEFFERSON",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-03-17",
@@ -262,7 +262,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "NR MENTOR",
-   "v": 0.11
+   "v": 0.13
   },
   "snow": {
    "date": "2026-11-25",
@@ -382,7 +382,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "BATTLE MOUNTAIN",
-   "v": 0.3
+   "v": 0.31
   },
   "snow": {
    "date": "2026-12-04",
