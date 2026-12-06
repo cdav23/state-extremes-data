@@ -99,7 +99,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "LAKEWOOD RANCH",
-   "v": 0.08
+   "v": 0.09
   },
   "snow": {
    "date": "2026-01-18",
@@ -141,8 +141,8 @@
  "ID": {
   "rain": {
    "date": "2026-12-06",
-   "name": "NR GRACE",
-   "v": 0.15
+   "name": "NR HOLLISTER",
+   "v": 0.17
   },
   "snow": {
    "date": "2026-12-05",
@@ -236,9 +236,9 @@
  },
  "ME": {
   "rain": {
-   "date": "2026-12-05",
-   "name": "BETHEL",
-   "v": 0.47
+   "date": "2026-12-06",
+   "name": "NR EAGLE LAKE",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-06",
@@ -309,8 +309,8 @@
  "NC": {
   "rain": {
    "date": "2026-12-06",
-   "name": "NR ROBBINSVILLE",
-   "v": 2.73
+   "name": "NR MURPHY",
+   "v": 2.99
   },
   "snow": {
    "date": "2026-11-27",
@@ -338,7 +338,7 @@
   },
   "snow": {
    "date": "2026-12-06",
-   "name": "NR DALTON",
+   "name": "HEMINGFORD",
    "v": 8.0
   }
  },
@@ -429,8 +429,8 @@
  "OR": {
   "rain": {
    "date": "2026-12-06",
-   "name": "NR MEACHAM",
-   "v": 0.07
+   "name": "NR MOUNT VERNON",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-11-22",
@@ -441,7 +441,7 @@
  "PA": {
   "rain": {
    "date": "2026-12-06",
-   "name": "CROSS KEYS",
+   "name": "PITTSBURGH",
    "v": 0.14
   },
   "snow": {
@@ -465,8 +465,8 @@
  "SC": {
   "rain": {
    "date": "2026-12-06",
-   "name": "NR WALHALLA",
-   "v": 0.75
+   "name": "NR CAESARS HEAD",
+   "v": 1.01
   },
   "snow": {
    "date": "2026-02-08",
@@ -490,7 +490,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "HILLSBORO",
-   "v": 4.28
+   "v": 4.32
   },
   "snow": {
    "date": "2026-11-28",
@@ -526,7 +526,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "NORTON",
-   "v": 1.24
+   "v": 1.25
   },
   "snow": {
    "date": "2026-11-27",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "NR WINTHROP",
-   "v": 0.07
+   "v": 0.09
   },
   "snow": {
    "date": "2026-11-26",
@@ -573,8 +573,8 @@
  "WV": {
   "rain": {
    "date": "2026-12-06",
-   "name": "SARAH ANN",
-   "v": 0.64
+   "name": "MARLINTON",
+   "v": 0.66
   },
   "snow": {
    "date": "2026-11-28",
@@ -590,8 +590,8 @@
   },
   "snow": {
    "date": "2026-12-06",
-   "name": "NR NORTH CHEYENNE",
-   "v": 5.0
+   "name": "NR GUN BARREL",
+   "v": 5.5
   }
  }
 }
