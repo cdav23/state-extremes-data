@@ -110,8 +110,8 @@
  "GA": {
   "rain": {
    "date": "2026-12-06",
-   "name": "NR HELEN",
-   "v": 0.69
+   "name": "MOUNTAIN CITY",
+   "v": 0.72
   },
   "snow": {
    "date": "2026-11-27",
@@ -202,7 +202,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "COLFAX",
-   "v": 5.12
+   "v": 5.76
   },
   "snow": {
    "date": "2026-01-25",
@@ -285,8 +285,8 @@
  "MS": {
   "rain": {
    "date": "2026-12-06",
-   "name": "NR ISOLA",
-   "v": 15.93
+   "name": "NR BELZONI",
+   "v": 18.0
   },
   "snow": {
    "date": "2026-01-24",
@@ -309,8 +309,8 @@
  "NC": {
   "rain": {
    "date": "2026-12-06",
-   "name": "NR ROBBINSVILLE",
-   "v": 0.52
+   "name": "HIGHLANDS",
+   "v": 0.63
   },
   "snow": {
    "date": "2026-11-27",
@@ -381,7 +381,7 @@
  "NV": {
   "rain": {
    "date": "2026-12-06",
-   "name": "NR LAMOILLE",
+   "name": "NR MCGILL",
    "v": 0.05
   },
   "snow": {
@@ -465,8 +465,8 @@
  "SC": {
   "rain": {
    "date": "2026-12-06",
-   "name": "NR WALHALLA",
-   "v": 0.14
+   "name": "NR CAESARS HEAD",
+   "v": 0.26
   },
   "snow": {
    "date": "2026-02-08",
