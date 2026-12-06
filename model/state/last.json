@@ -2,8 +2,8 @@
  "AK": {
   "rain": {
    "date": "2026-12-05",
-   "name": "HYDABURG",
-   "v": 1.96
+   "name": "METLAKATLA",
+   "v": 2.14
   },
   "snow": {
    "date": "2026-12-04",
@@ -250,7 +250,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "NR COOPERSVILLE",
-   "v": 6.8
+   "v": 7.1
   },
   "snow": {
    "date": "2026-11-27",
@@ -418,7 +418,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "SAWYER",
-   "v": 1.9
+   "v": 2.03
   },
   "snow": {
    "date": "2026-01-26",
@@ -478,7 +478,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "NR RAPID CITY",
-   "v": 0.24
+   "v": 0.27
   },
   "snow": {
    "date": "2026-11-29",
