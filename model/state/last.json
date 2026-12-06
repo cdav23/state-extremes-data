@@ -50,8 +50,8 @@
  "CA": {
   "rain": {
    "date": "2026-12-06",
-   "name": "NR MARKLEEVILLE",
-   "v": 0.2
+   "name": "NR INDEPENDENCE",
+   "v": 0.21
   },
   "snow": {
    "date": "2026-12-04",
@@ -62,8 +62,8 @@
  "CO": {
   "rain": {
    "date": "2026-12-06",
-   "name": "NORTH LA JUNTA",
-   "v": 0.57
+   "name": "NR LAS ANIMAS",
+   "v": 0.71
   },
   "snow": {
    "date": "2026-12-06",
@@ -250,7 +250,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "WATERVLIET",
-   "v": 11.9
+   "v": 13.7
   },
   "snow": {
    "date": "2026-11-27",
@@ -561,8 +561,8 @@
  "WI": {
   "rain": {
    "date": "2026-12-06",
-   "name": "BELLEVILLE",
-   "v": 0.45
+   "name": "EAGLE",
+   "v": 0.47
   },
   "snow": {
    "date": "2026-11-23",
