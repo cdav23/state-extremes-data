@@ -123,7 +123,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "NR WAILUA HOMESTEADS",
-   "v": 1.55
+   "v": 1.57
   }
  },
  "IA": {
@@ -201,8 +201,8 @@
  "LA": {
   "rain": {
    "date": "2026-12-05",
-   "name": "NR HACKBERRY",
-   "v": 1.06
+   "name": "NR LEESVILLE",
+   "v": 1.26
   },
   "snow": {
    "date": "2026-01-25",
@@ -417,8 +417,8 @@
  "OK": {
   "rain": {
    "date": "2026-12-05",
-   "name": "NR KELLYVILLE",
-   "v": 2.38
+   "name": "STILLWATER",
+   "v": 2.85
   },
   "snow": {
    "date": "2026-01-26",
