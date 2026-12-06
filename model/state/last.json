@@ -130,7 +130,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "FORT MADISON",
-   "v": 1.11
+   "v": 1.21
   },
   "snow": {
    "date": "2026-11-26",
@@ -406,7 +406,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "HAMILTON",
-   "v": 0.13
+   "v": 0.15
   },
   "snow": {
    "date": "2026-03-28",
@@ -482,7 +482,7 @@
   },
   "snow": {
    "date": "2026-12-06",
-   "name": "ARGYLE",
+   "name": "NR SHERIDAN LAKE",
    "v": 2.0
   }
  },
@@ -490,7 +490,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "MEMPHIS",
-   "v": 2.62
+   "v": 2.64
   },
   "snow": {
    "date": "2026-11-28",
@@ -561,8 +561,8 @@
  "WI": {
   "rain": {
    "date": "2026-12-06",
-   "name": "RACINE",
-   "v": 0.11
+   "name": "BELLEVILLE",
+   "v": 0.17
   },
   "snow": {
    "date": "2026-11-23",
@@ -572,9 +572,9 @@
  },
  "WV": {
   "rain": {
-   "date": "2026-12-05",
-   "name": "NR PETERSBURG",
-   "v": 0.36
+   "date": "2026-12-06",
+   "name": "NR WAYNE",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-11-28",
