@@ -14,8 +14,8 @@
  "AL": {
   "rain": {
    "date": "2026-12-06",
-   "name": "NR HODGES",
-   "v": 1.13
+   "name": "MUSCLE SHOALS",
+   "v": 1.38
   },
   "snow": {
    "date": "2026-03-16",
@@ -27,7 +27,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "BATESVILLE",
-   "v": 2.5
+   "v": 2.56
   },
   "snow": {
    "date": "2026-11-26",
@@ -67,8 +67,8 @@
   },
   "snow": {
    "date": "2026-12-06",
-   "name": "NR LEADVILLE",
-   "v": 1.9
+   "name": "NR RYE",
+   "v": 6.0
   }
  },
  "CT": {
@@ -109,9 +109,9 @@
  },
  "GA": {
   "rain": {
-   "date": "2026-12-05",
-   "name": "KINGSTON",
-   "v": 1.65
+   "date": "2026-12-06",
+   "name": "CALHOUN",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-11-27",
@@ -166,7 +166,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "DAVIESS CITY",
-   "v": 1.56
+   "v": 2.14
   },
   "snow": {
    "date": "2026-03-17",
@@ -190,7 +190,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "MAYFIELD",
-   "v": 1.8
+   "v": 1.94
   },
   "snow": {
    "date": "2026-11-27",
@@ -334,7 +334,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "NEBRASKA CITY",
-   "v": 0.45
+   "v": 0.47
   },
   "snow": {
    "date": "2026-11-29",
@@ -406,7 +406,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "SPRINGFIELD",
-   "v": 0.08
+   "v": 0.09
   },
   "snow": {
    "date": "2026-03-28",
@@ -490,7 +490,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "MEMPHIS",
-   "v": 2.4
+   "v": 2.42
   },
   "snow": {
    "date": "2026-11-28",
@@ -501,8 +501,8 @@
  "TX": {
   "rain": {
    "date": "2026-12-06",
-   "name": "LONGVIEW",
-   "v": 1.41
+   "name": "MARSHALL",
+   "v": 1.49
   },
   "snow": {
    "date": "2026-11-24",
@@ -561,7 +561,7 @@
  "WI": {
   "rain": {
    "date": "2026-12-06",
-   "name": "LAONA",
+   "name": "ASHLAND",
    "v": 0.05
   },
   "snow": {
