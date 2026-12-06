@@ -2,8 +2,8 @@
  "AK": {
   "rain": {
    "date": "2026-12-06",
-   "name": "NR LORING",
-   "v": 0.22
+   "name": "PETERSBURG",
+   "v": 0.33
   },
   "snow": {
    "date": "2026-12-04",
@@ -27,7 +27,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "NR FAYETTEVILLE",
-   "v": 1.99
+   "v": 2.05
   },
   "snow": {
    "date": "2026-11-26",
@@ -50,7 +50,7 @@
  "CA": {
   "rain": {
    "date": "2026-12-06",
-   "name": "NR LEWISTON",
+   "name": "NR INDEPENDENCE",
    "v": 0.08
   },
   "snow": {
@@ -62,7 +62,7 @@
  "CO": {
   "rain": {
    "date": "2026-12-06",
-   "name": "LAMAR",
+   "name": "NR LAS ANIMAS",
    "v": 0.18
   },
   "snow": {
@@ -97,9 +97,9 @@
  },
  "FL": {
   "rain": {
-   "date": "2026-12-05",
-   "name": "NR KEYSTONE HEIGHTS",
-   "v": 1.45
+   "date": "2026-12-06",
+   "name": "ROEVILLE",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-01-18",
@@ -153,8 +153,8 @@
  "IL": {
   "rain": {
    "date": "2026-12-06",
-   "name": "THEBES",
-   "v": 0.98
+   "name": "CAIRO",
+   "v": 1.17
   },
   "snow": {
    "date": "2026-11-26",
@@ -190,7 +190,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "MAYFIELD",
-   "v": 1.29
+   "v": 1.32
   },
   "snow": {
    "date": "2026-11-27",
