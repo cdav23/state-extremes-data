@@ -50,8 +50,8 @@
  "CA": {
   "rain": {
    "date": "2026-12-06",
-   "name": "NR LONE PINE",
-   "v": 0.05
+   "name": "NR LEWISTON",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-04",
@@ -62,8 +62,8 @@
  "CO": {
   "rain": {
    "date": "2026-12-06",
-   "name": "NR FOWLER",
-   "v": 0.17
+   "name": "NR LAS ANIMAS",
+   "v": 0.16
   },
   "snow": {
    "date": "2026-12-06",
@@ -123,7 +123,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "NR WAILUA HOMESTEADS",
-   "v": 1.59
+   "v": 1.6
   }
  },
  "IA": {
@@ -201,8 +201,8 @@
  "LA": {
   "rain": {
    "date": "2026-12-06",
-   "name": "NR PIONEER",
-   "v": 2.3
+   "name": "COLFAX",
+   "v": 3.2
   },
   "snow": {
    "date": "2026-01-25",
@@ -261,8 +261,8 @@
  "MN": {
   "rain": {
    "date": "2026-12-06",
-   "name": "LONGVILLE",
-   "v": 0.09
+   "name": "FALLS",
+   "v": 0.1
   },
   "snow": {
    "date": "2026-11-25",
@@ -489,8 +489,8 @@
  "TN": {
   "rain": {
    "date": "2026-12-06",
-   "name": "DYERSBURG",
-   "v": 0.87
+   "name": "MEMPHIS",
+   "v": 0.93
   },
   "snow": {
    "date": "2026-11-28",
