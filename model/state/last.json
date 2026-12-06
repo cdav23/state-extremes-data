@@ -50,8 +50,8 @@
  "CA": {
   "rain": {
    "date": "2026-12-06",
-   "name": "NR INDEPENDENCE",
-   "v": 0.16
+   "name": "NR MARKLEEVILLE",
+   "v": 0.2
   },
   "snow": {
    "date": "2026-12-04",
@@ -250,7 +250,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "WATERVLIET",
-   "v": 9.1
+   "v": 11.9
   },
   "snow": {
    "date": "2026-11-27",
@@ -482,8 +482,8 @@
   },
   "snow": {
    "date": "2026-12-06",
-   "name": "NR SHERIDAN LAKE",
-   "v": 2.0
+   "name": "HILL CITY",
+   "v": 3.0
   }
  },
  "TN": {
@@ -526,7 +526,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "NORTON",
-   "v": 0.05
+   "v": 0.08
   },
   "snow": {
    "date": "2026-11-27",
