@@ -153,8 +153,8 @@
  "IL": {
   "rain": {
    "date": "2026-12-05",
-   "name": "WADSWORTH",
-   "v": 0.12
+   "name": "THEBES",
+   "v": 0.17
   },
   "snow": {
    "date": "2026-11-26",
@@ -177,8 +177,8 @@
  "KS": {
   "rain": {
    "date": "2026-12-05",
-   "name": "NR CALDWELL",
-   "v": 0.38
+   "name": "IOLA",
+   "v": 0.68
   },
   "snow": {
    "date": "2026-05-06",
@@ -202,7 +202,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "NR HACKBERRY",
-   "v": 1.02
+   "v": 1.06
   },
   "snow": {
    "date": "2026-01-25",
@@ -334,7 +334,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "SIDNEY",
-   "v": 0.34
+   "v": 0.39
   },
   "snow": {
    "date": "2026-11-29",
@@ -385,9 +385,9 @@
    "v": 0.31
   },
   "snow": {
-   "date": "2026-12-04",
-   "name": "AUSTIN",
-   "v": 14.2
+   "date": "2026-12-05",
+   "name": "CORRAL CANYON SNOTEL",
+   "v": 25.0
   }
  },
  "NY": {
@@ -417,8 +417,8 @@
  "OK": {
   "rain": {
    "date": "2026-12-05",
-   "name": "STILLWATER",
-   "v": 2.34
+   "name": "NR KELLYVILLE",
+   "v": 2.38
   },
   "snow": {
    "date": "2026-01-26",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "AUBURN",
-   "v": 0.15
+   "v": 0.17
   },
   "snow": {
    "date": "2026-11-26",
