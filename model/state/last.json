@@ -25,9 +25,9 @@
  },
  "AR": {
   "rain": {
-   "date": "2026-12-05",
-   "name": "ODEN",
-   "v": 2.51
+   "date": "2026-12-06",
+   "name": "NEWPORT",
+   "v": 0.41
   },
   "snow": {
    "date": "2026-11-26",
@@ -152,9 +152,9 @@
  },
  "IL": {
   "rain": {
-   "date": "2026-12-05",
-   "name": "GRAND TOWER",
-   "v": 0.37
+   "date": "2026-12-06",
+   "name": "CHESTER",
+   "v": 0.18
   },
   "snow": {
    "date": "2026-11-26",
@@ -176,9 +176,9 @@
  },
  "KS": {
   "rain": {
-   "date": "2026-12-05",
-   "name": "BAXTER SPRINGS",
-   "v": 2.44
+   "date": "2026-12-06",
+   "name": "NR OVERLAND PARK",
+   "v": 0.28
   },
   "snow": {
    "date": "2026-05-06",
@@ -200,9 +200,9 @@
  },
  "LA": {
   "rain": {
-   "date": "2026-12-05",
-   "name": "NR LEESVILLE",
-   "v": 2.13
+   "date": "2026-12-06",
+   "name": "VINTON",
+   "v": 0.17
   },
   "snow": {
    "date": "2026-01-25",
@@ -272,9 +272,9 @@
  },
  "MO": {
   "rain": {
-   "date": "2026-12-05",
-   "name": "WACO",
-   "v": 1.87
+   "date": "2026-12-06",
+   "name": "UNITY VILLAGE",
+   "v": 0.28
   },
   "snow": {
    "date": "2026-11-27",
@@ -416,9 +416,9 @@
  },
  "OK": {
   "rain": {
-   "date": "2026-12-05",
-   "name": "TULSA",
-   "v": 3.18
+   "date": "2026-12-06",
+   "name": "NR TULSA",
+   "v": 0.55
   },
   "snow": {
    "date": "2026-01-26",
@@ -464,9 +464,9 @@
  },
  "SC": {
   "rain": {
-   "date": "2026-12-05",
-   "name": "BATESBURG-LEESVILLE",
-   "v": 0.76
+   "date": "2026-12-06",
+   "name": "KEOWEE KEY",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-02-08",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "AUBURN",
-   "v": 0.17
+   "v": 0.22
   },
   "snow": {
    "date": "2026-11-26",
@@ -586,7 +586,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "TORRINGTON",
-   "v": 0.47
+   "v": 0.48
   },
   "snow": {
    "date": "2026-12-05",
