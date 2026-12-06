@@ -123,7 +123,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "NR WAILUA HOMESTEADS",
-   "v": 1.58
+   "v": 1.59
   }
  },
  "IA": {
@@ -177,8 +177,8 @@
  "KS": {
   "rain": {
    "date": "2026-12-06",
-   "name": "NR CHANUTE",
-   "v": 0.38
+   "name": "NR MCCUNE",
+   "v": 0.43
   },
   "snow": {
    "date": "2026-05-06",
