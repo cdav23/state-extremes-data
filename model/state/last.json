@@ -2,8 +2,8 @@
  "AK": {
   "rain": {
    "date": "2026-12-06",
-   "name": "PETERSBURG",
-   "v": 0.33
+   "name": "NR SAXMAN",
+   "v": 0.37
   },
   "snow": {
    "date": "2026-12-04",
@@ -62,8 +62,8 @@
  "CO": {
   "rain": {
    "date": "2026-12-06",
-   "name": "LAMAR",
-   "v": 0.2
+   "name": "NORTH LA JUNTA",
+   "v": 0.22
   },
   "snow": {
    "date": "2026-12-06",
@@ -286,7 +286,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "NR ISOLA",
-   "v": 6.53
+   "v": 7.83
   },
   "snow": {
    "date": "2026-01-24",
@@ -428,9 +428,9 @@
  },
  "OR": {
   "rain": {
-   "date": "2026-12-05",
-   "name": "NR PROSPECT",
-   "v": 0.21
+   "date": "2026-12-06",
+   "name": "SEVENTH MOUNTAIN",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-11-22",
@@ -490,7 +490,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "MEMPHIS",
-   "v": 1.32
+   "v": 1.35
   },
   "snow": {
    "date": "2026-11-28",
@@ -560,9 +560,9 @@
  },
  "WI": {
   "rain": {
-   "date": "2026-12-05",
-   "name": "CEDARBURG",
-   "v": 0.59
+   "date": "2026-12-06",
+   "name": "LAONA",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-11-23",
