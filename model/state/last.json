@@ -62,8 +62,8 @@
  "CO": {
   "rain": {
    "date": "2026-12-06",
-   "name": "NORTH LA JUNTA",
-   "v": 0.32
+   "name": "NR LAS ANIMAS",
+   "v": 0.4
   },
   "snow": {
    "date": "2026-12-06",
@@ -190,7 +190,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "MAYFIELD",
-   "v": 2.62
+   "v": 2.63
   },
   "snow": {
    "date": "2026-11-27",
@@ -250,7 +250,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "WATERVLIET",
-   "v": 5.5
+   "v": 9.1
   },
   "snow": {
    "date": "2026-11-27",
