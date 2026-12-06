@@ -27,7 +27,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "ODEN",
-   "v": 2.38
+   "v": 2.47
   },
   "snow": {
    "date": "2026-11-26",
@@ -177,7 +177,7 @@
  "KS": {
   "rain": {
    "date": "2026-12-05",
-   "name": "FREDONIA",
+   "name": "NR CALDWELL",
    "v": 0.38
   },
   "snow": {
@@ -418,7 +418,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "STILLWATER",
-   "v": 2.18
+   "v": 2.34
   },
   "snow": {
    "date": "2026-01-26",
