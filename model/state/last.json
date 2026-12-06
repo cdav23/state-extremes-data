@@ -15,7 +15,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "DECATUR",
-   "v": 4.34
+   "v": 4.53
   },
   "snow": {
    "date": "2026-03-16",
@@ -38,8 +38,8 @@
  "AZ": {
   "rain": {
    "date": "2026-12-06",
-   "name": "NR THATCHER",
-   "v": 0.06
+   "name": "WHITE MOUNTAIN LAKE",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-05",
@@ -50,8 +50,8 @@
  "CA": {
   "rain": {
    "date": "2026-12-06",
-   "name": "NR INDEPENDENCE",
-   "v": 0.21
+   "name": "NR BEAR VALLEY",
+   "v": 0.22
   },
   "snow": {
    "date": "2026-12-04",
@@ -110,8 +110,8 @@
  "GA": {
   "rain": {
    "date": "2026-12-06",
-   "name": "MOUNTAIN CITY",
-   "v": 0.72
+   "name": "NR HELEN",
+   "v": 0.78
   },
   "snow": {
    "date": "2026-11-27",
@@ -140,9 +140,9 @@
  },
  "ID": {
   "rain": {
-   "date": "2026-12-05",
-   "name": "NR KOOSKIA",
-   "v": 0.32
+   "date": "2026-12-06",
+   "name": "NR GRACE",
+   "v": 0.11
   },
   "snow": {
    "date": "2026-12-05",
@@ -178,7 +178,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "OSWEGO",
-   "v": 1.42
+   "v": 1.65
   },
   "snow": {
    "date": "2026-05-06",
@@ -296,9 +296,9 @@
  },
  "MT": {
   "rain": {
-   "date": "2026-12-05",
-   "name": "BAKER",
-   "v": 0.13
+   "date": "2026-12-06",
+   "name": "NR LIMA",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-05",
@@ -310,7 +310,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "HIGHLANDS",
-   "v": 0.63
+   "v": 0.71
   },
   "snow": {
    "date": "2026-11-27",
@@ -338,15 +338,15 @@
   },
   "snow": {
    "date": "2026-12-06",
-   "name": "HARRISON",
-   "v": 4.0
+   "name": "NR DALTON",
+   "v": 8.0
   }
  },
  "NH": {
   "rain": {
-   "date": "2026-12-05",
-   "name": "MANCHESTER",
-   "v": 0.53
+   "date": "2026-12-06",
+   "name": "BLODGETT LANDING",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-11-15",
@@ -369,8 +369,8 @@
  "NM": {
   "rain": {
    "date": "2026-12-06",
-   "name": "CEDRO",
-   "v": 0.24
+   "name": "NR NOGAL",
+   "v": 0.38
   },
   "snow": {
    "date": "2026-12-06",
@@ -441,8 +441,8 @@
  "PA": {
   "rain": {
    "date": "2026-12-06",
-   "name": "HERMITAGE",
-   "v": 0.09
+   "name": "LENAPE HEIGHTS",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-11-13",
@@ -477,8 +477,8 @@
  "SD": {
   "rain": {
    "date": "2026-12-06",
-   "name": "HOT SPRINGS",
-   "v": 0.17
+   "name": "NR DUDLEY",
+   "v": 0.25
   },
   "snow": {
    "date": "2026-12-06",
@@ -513,7 +513,7 @@
  "UT": {
   "rain": {
    "date": "2026-12-06",
-   "name": "NR GRANTSVILLE",
+   "name": "NR BONANZA",
    "v": 0.08
   },
   "snow": {
@@ -526,7 +526,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "NORTON",
-   "v": 0.23
+   "v": 0.35
   },
   "snow": {
    "date": "2026-11-27",
@@ -573,8 +573,8 @@
  "WV": {
   "rain": {
    "date": "2026-12-06",
-   "name": "NR WAYNE",
-   "v": 0.06
+   "name": "SARAH ANN",
+   "v": 0.36
   },
   "snow": {
    "date": "2026-11-28",
