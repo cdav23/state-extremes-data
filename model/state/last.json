@@ -177,8 +177,8 @@
  "KS": {
   "rain": {
    "date": "2026-12-06",
-   "name": "OSWEGO",
-   "v": 0.66
+   "name": "BAXTER SPRINGS",
+   "v": 0.86
   },
   "snow": {
    "date": "2026-05-06",
@@ -202,7 +202,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "FULLERTON",
-   "v": 0.72
+   "v": 0.88
   },
   "snow": {
    "date": "2026-01-25",
