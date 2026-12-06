@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "HYDABURG",
-   "v": 1.79
+   "v": 1.96
   },
   "snow": {
    "date": "2026-12-04",
@@ -26,8 +26,8 @@
  "AR": {
   "rain": {
    "date": "2026-12-05",
-   "name": "SILOAM SPRINGS",
-   "v": 0.97
+   "name": "NEWPORT",
+   "v": 1.0
   },
   "snow": {
    "date": "2026-11-26",
@@ -129,7 +129,7 @@
  "IA": {
   "rain": {
    "date": "2026-12-05",
-   "name": "PALO",
+   "name": "SIOUX CITY",
    "v": 0.09
   },
   "snow": {
@@ -142,7 +142,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "NR KOOSKIA",
-   "v": 0.3
+   "v": 0.32
   },
   "snow": {
    "date": "2026-12-05",
@@ -261,8 +261,8 @@
  "MN": {
   "rain": {
    "date": "2026-12-05",
-   "name": "ALVARADO",
-   "v": 0.09
+   "name": "NR MENTOR",
+   "v": 0.11
   },
   "snow": {
    "date": "2026-11-25",
@@ -345,8 +345,8 @@
  "NH": {
   "rain": {
    "date": "2026-12-05",
-   "name": "BRISTOL",
-   "v": 1.97
+   "name": "MANCHESTER",
+   "v": 0.53
   },
   "snow": {
    "date": "2026-11-15",
@@ -382,7 +382,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "BATTLE MOUNTAIN",
-   "v": 0.28
+   "v": 0.3
   },
   "snow": {
    "date": "2026-12-04",
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2026-12-05",
-   "name": "NR BUCKLEY",
-   "v": 0.1
+   "name": "AUBURN",
+   "v": 0.11
   },
   "snow": {
    "date": "2026-11-26",
