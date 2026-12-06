@@ -2,8 +2,8 @@
  "AK": {
   "rain": {
    "date": "2026-12-06",
-   "name": "NR SAXMAN",
-   "v": 0.5
+   "name": "YAKUTAT",
+   "v": 0.53
   },
   "snow": {
    "date": "2026-12-04",
@@ -14,8 +14,8 @@
  "AL": {
   "rain": {
    "date": "2026-12-06",
-   "name": "NR HODGES",
-   "v": 1.65
+   "name": "MUSCLE SHOALS",
+   "v": 1.84
   },
   "snow": {
    "date": "2026-03-16",
@@ -99,7 +99,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "LAKEWOOD RANCH",
-   "v": 0.05
+   "v": 0.06
   },
   "snow": {
    "date": "2026-01-18",
@@ -110,8 +110,8 @@
  "GA": {
   "rain": {
    "date": "2026-12-06",
-   "name": "CALHOUN",
-   "v": 0.07
+   "name": "KINGSTON",
+   "v": 0.31
   },
   "snow": {
    "date": "2026-11-27",
@@ -190,7 +190,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "MAYFIELD",
-   "v": 2.14
+   "v": 2.21
   },
   "snow": {
    "date": "2026-11-27",
@@ -286,7 +286,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "NR ISOLA",
-   "v": 10.43
+   "v": 11.74
   },
   "snow": {
    "date": "2026-01-24",
@@ -481,9 +481,9 @@
    "v": 0.17
   },
   "snow": {
-   "date": "2026-11-29",
-   "name": "NR JEWEL CAVE",
-   "v": 2.8
+   "date": "2026-12-06",
+   "name": "ARGYLE",
+   "v": 2.0
   }
  },
  "TN": {
@@ -561,8 +561,8 @@
  "WI": {
   "rain": {
    "date": "2026-12-06",
-   "name": "ASHLAND",
-   "v": 0.05
+   "name": "GLIDDEN",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-11-23",
