@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "METLAKATLA",
-   "v": 3.41
+   "v": 3.43
   },
   "snow": {
    "date": "2026-12-04",
@@ -26,8 +26,8 @@
  "AR": {
   "rain": {
    "date": "2026-12-06",
-   "name": "NEWPORT",
-   "v": 0.41
+   "name": "NR FAYETTEVILLE",
+   "v": 0.94
   },
   "snow": {
    "date": "2026-11-26",
@@ -153,8 +153,8 @@
  "IL": {
   "rain": {
    "date": "2026-12-06",
-   "name": "CHESTER",
-   "v": 0.18
+   "name": "ELLIS GROVE",
+   "v": 0.42
   },
   "snow": {
    "date": "2026-11-26",
@@ -248,9 +248,9 @@
  },
  "MI": {
   "rain": {
-   "date": "2026-12-05",
-   "name": "NR COOPERSVILLE",
-   "v": 7.4
+   "date": "2026-12-06",
+   "name": "NEW ERA",
+   "v": 0.6
   },
   "snow": {
    "date": "2026-11-27",
@@ -273,8 +273,8 @@
  "MO": {
   "rain": {
    "date": "2026-12-06",
-   "name": "UNITY VILLAGE",
-   "v": 0.28
+   "name": "HARRISONVILLE",
+   "v": 0.76
   },
   "snow": {
    "date": "2026-11-27",
@@ -417,8 +417,8 @@
  "OK": {
   "rain": {
    "date": "2026-12-06",
-   "name": "NR TULSA",
-   "v": 0.55
+   "name": "OLD EUCHA",
+   "v": 0.86
   },
   "snow": {
    "date": "2026-01-26",
@@ -488,9 +488,9 @@
  },
  "TN": {
   "rain": {
-   "date": "2026-12-05",
-   "name": "MADISONVILLE",
-   "v": 0.5
+   "date": "2026-12-06",
+   "name": "FOWLKES",
+   "v": 0.17
   },
   "snow": {
    "date": "2026-11-28",
@@ -500,9 +500,9 @@
  },
  "TX": {
   "rain": {
-   "date": "2026-12-05",
-   "name": "NR BUNA",
-   "v": 2.86
+   "date": "2026-12-06",
+   "name": "NR MARQUEZ",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-11-24",
