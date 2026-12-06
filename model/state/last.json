@@ -2,8 +2,8 @@
  "AK": {
   "rain": {
    "date": "2026-12-06",
-   "name": "YAKUTAT",
-   "v": 0.6
+   "name": "NR YAKUTAT",
+   "v": 0.61
   },
   "snow": {
    "date": "2026-12-04",
@@ -130,7 +130,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "FORT MADISON",
-   "v": 1.21
+   "v": 1.29
   },
   "snow": {
    "date": "2026-11-26",
@@ -405,8 +405,8 @@
  "OH": {
   "rain": {
    "date": "2026-12-06",
-   "name": "HAMILTON",
-   "v": 0.27
+   "name": "SIDNEY",
+   "v": 0.31
   },
   "snow": {
    "date": "2026-03-28",
@@ -417,8 +417,8 @@
  "OK": {
   "rain": {
    "date": "2026-12-06",
-   "name": "IRON POST",
-   "v": 1.69
+   "name": "NR SELMAN",
+   "v": 1.74
   },
   "snow": {
    "date": "2026-01-26",
@@ -561,8 +561,8 @@
  "WI": {
   "rain": {
    "date": "2026-12-06",
-   "name": "RACINE",
-   "v": 0.24
+   "name": "BELLEVILLE",
+   "v": 0.31
   },
   "snow": {
    "date": "2026-11-23",
