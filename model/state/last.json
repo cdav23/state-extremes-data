@@ -50,8 +50,8 @@
  "CA": {
   "rain": {
    "date": "2026-12-05",
-   "name": "NR FORT BIDWELL",
-   "v": 0.64
+   "name": "KIRKWOOD",
+   "v": 0.74
   },
   "snow": {
    "date": "2026-12-04",
@@ -153,8 +153,8 @@
  "IL": {
   "rain": {
    "date": "2026-12-05",
-   "name": "THEBES",
-   "v": 0.17
+   "name": "GRAND TOWER",
+   "v": 0.31
   },
   "snow": {
    "date": "2026-11-26",
@@ -166,7 +166,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "JEFFERSON",
-   "v": 0.07
+   "v": 0.08
   },
   "snow": {
    "date": "2026-03-17",
@@ -177,8 +177,8 @@
  "KS": {
   "rain": {
    "date": "2026-12-05",
-   "name": "NR CHANUTE",
-   "v": 0.88
+   "name": "BAXTER SPRINGS",
+   "v": 1.19
   },
   "snow": {
    "date": "2026-05-06",
@@ -190,7 +190,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "MAYFIELD",
-   "v": 0.15
+   "v": 0.28
   },
   "snow": {
    "date": "2026-11-27",
@@ -201,8 +201,8 @@
  "LA": {
   "rain": {
    "date": "2026-12-05",
-   "name": "NR LEESVILLE",
-   "v": 1.26
+   "name": "PEASON RIDGE",
+   "v": 1.56
   },
   "snow": {
    "date": "2026-01-25",
@@ -334,7 +334,7 @@
   "rain": {
    "date": "2026-12-05",
    "name": "SIDNEY",
-   "v": 0.39
+   "v": 0.4
   },
   "snow": {
    "date": "2026-11-29",
@@ -417,8 +417,8 @@
  "OK": {
   "rain": {
    "date": "2026-12-05",
-   "name": "STILLWATER",
-   "v": 2.85
+   "name": "TULSA",
+   "v": 3.01
   },
   "snow": {
    "date": "2026-01-26",
