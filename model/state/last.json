@@ -2,8 +2,8 @@
  "AK": {
   "rain": {
    "date": "2026-12-06",
-   "name": "NR YAKUTAT",
-   "v": 0.69
+   "name": "NR SAXMAN",
+   "v": 0.75
   },
   "snow": {
    "date": "2026-12-04",
@@ -250,7 +250,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "SOUTH HAVEN",
-   "v": 23.9
+   "v": 24.7
   },
   "snow": {
    "date": "2026-11-27",
@@ -393,8 +393,8 @@
  "NY": {
   "rain": {
    "date": "2026-12-06",
-   "name": "NIAGARA FALLS",
-   "v": 0.07
+   "name": "EAST AURORA",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-11-14",
@@ -441,8 +441,8 @@
  "PA": {
   "rain": {
    "date": "2026-12-06",
-   "name": "ALTOONA",
-   "v": 0.12
+   "name": "WIND RIDGE",
+   "v": 0.14
   },
   "snow": {
    "date": "2026-11-13",
@@ -514,7 +514,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "NR HOBBLE CREEK",
-   "v": 0.13
+   "v": 0.14
   },
   "snow": {
    "date": "2026-12-06",
@@ -526,7 +526,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "NORTON",
-   "v": 1.23
+   "v": 1.24
   },
   "snow": {
    "date": "2026-11-27",
