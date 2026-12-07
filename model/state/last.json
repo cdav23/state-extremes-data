@@ -122,8 +122,8 @@
  "HI": {
   "rain": {
    "date": "2026-12-07",
-   "name": "HANAPEPE",
-   "v": 0.09
+   "name": "NR WAINIHA",
+   "v": 0.13
   }
  },
  "IA": {
@@ -345,8 +345,8 @@
  "NH": {
   "rain": {
    "date": "2026-12-07",
-   "name": "CONWAY",
-   "v": 0.59
+   "name": "ROCHESTER",
+   "v": 0.63
   },
   "snow": {
    "date": "2026-11-15",
@@ -453,8 +453,8 @@
  "RI": {
   "rain": {
    "date": "2026-12-07",
-   "name": "KINGSTON",
-   "v": 0.55
+   "name": "PROVIDENCE",
+   "v": 0.58
   },
   "snow": {
    "date": "2026-03-03",
@@ -562,7 +562,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "JUNEAU",
-   "v": 0.08
+   "v": 0.09
   },
   "snow": {
    "date": "2026-11-23",
@@ -585,8 +585,8 @@
  "WY": {
   "rain": {
    "date": "2026-12-07",
-   "name": "NR CODY",
-   "v": 0.05
+   "name": "NR LANDER",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-06",
