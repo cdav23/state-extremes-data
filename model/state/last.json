@@ -51,7 +51,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "KIRKWOOD",
-   "v": 0.4
+   "v": 0.41
   },
   "snow": {
    "date": "2026-12-04",
@@ -123,7 +123,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "NR MOUNTAIN VIEW",
-   "v": 1.01
+   "v": 1.06
   }
  },
  "IA": {
@@ -154,7 +154,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "THEBES",
-   "v": 2.05
+   "v": 2.14
   },
   "snow": {
    "date": "2026-11-26",
@@ -250,7 +250,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "SOUTH HAVEN",
-   "v": 24.7
+   "v": 25.0
   },
   "snow": {
    "date": "2026-11-27",
@@ -309,8 +309,8 @@
  "NC": {
   "rain": {
    "date": "2026-12-06",
-   "name": "ANDREWS",
-   "v": 3.12
+   "name": "NR ROBBINSVILLE",
+   "v": 3.16
   },
   "snow": {
    "date": "2026-11-27",
@@ -346,7 +346,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "BLODGETT LANDING",
-   "v": 0.07
+   "v": 0.08
   },
   "snow": {
    "date": "2026-11-15",
@@ -393,8 +393,8 @@
  "NY": {
   "rain": {
    "date": "2026-12-06",
-   "name": "NIAGARA FALLS",
-   "v": 0.08
+   "name": "EAST AURORA",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-11-14",
@@ -526,7 +526,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "NORTON",
-   "v": 1.5
+   "v": 1.54
   },
   "snow": {
    "date": "2026-11-27",
@@ -573,8 +573,8 @@
  "WV": {
   "rain": {
    "date": "2026-12-06",
-   "name": "BOLT",
-   "v": 0.72
+   "name": "SARAH ANN",
+   "v": 0.8
   },
   "snow": {
    "date": "2026-11-28",
