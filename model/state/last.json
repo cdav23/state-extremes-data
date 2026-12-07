@@ -2,8 +2,8 @@
  "AK": {
   "rain": {
    "date": "2026-12-07",
-   "name": "NR EXCURSION INLET",
-   "v": 0.05
+   "name": "NR YAKUTAT",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-06",
@@ -111,7 +111,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "BLAKELY",
-   "v": 2.8
+   "v": 2.81
   },
   "snow": {
    "date": "2026-11-27",
@@ -214,7 +214,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "DEDHAM",
-   "v": 0.71
+   "v": 0.76
   },
   "snow": {
    "date": "2026-11-13",
@@ -453,8 +453,8 @@
  "RI": {
   "rain": {
    "date": "2026-12-07",
-   "name": "WESTERLY",
-   "v": 0.35
+   "name": "PROVIDENCE",
+   "v": 0.4
   },
   "snow": {
    "date": "2026-03-03",
@@ -574,7 +574,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "NEW CUMBERLAND",
-   "v": 0.32
+   "v": 0.34
   },
   "snow": {
    "date": "2026-11-28",
