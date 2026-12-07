@@ -15,7 +15,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "SELMONT-WEST SELMONT",
-   "v": 4.63
+   "v": 4.91
   },
   "snow": {
    "date": "2026-03-16",
@@ -85,9 +85,9 @@
  },
  "DE": {
   "rain": {
-   "date": "2026-12-05",
-   "name": "SMYRNA",
-   "v": 0.51
+   "date": "2026-12-06",
+   "name": "WILMINGTON",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-03-12",
@@ -238,7 +238,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "NR EAGLE LAKE",
-   "v": 0.06
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-06",
@@ -465,8 +465,8 @@
  "SC": {
   "rain": {
    "date": "2026-12-06",
-   "name": "THE CLIFFS VALLEY",
-   "v": 1.99
+   "name": "NR THE CLIFFS VALLEY",
+   "v": 3.34
   },
   "snow": {
    "date": "2026-02-08",
