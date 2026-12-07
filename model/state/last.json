@@ -2,8 +2,8 @@
  "AK": {
   "rain": {
    "date": "2026-12-07",
-   "name": "PORTAGE GLACIER CENTER",
-   "v": 0.15
+   "name": "NR SAXMAN",
+   "v": 0.21
   },
   "snow": {
    "date": "2026-12-06",
@@ -50,8 +50,8 @@
  "CA": {
   "rain": {
    "date": "2026-12-07",
-   "name": "NR LEWISTON",
-   "v": 0.08
+   "name": "NR LONE PINE",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-04",
@@ -74,8 +74,8 @@
  "CT": {
   "rain": {
    "date": "2026-12-07",
-   "name": "PLAINVILLE",
-   "v": 0.9
+   "name": "HARTFORD",
+   "v": 0.99
   },
   "snow": {
    "date": "2026-03-03",
@@ -122,8 +122,8 @@
  "HI": {
   "rain": {
    "date": "2026-12-07",
-   "name": "MOUNTAIN VIEW",
-   "v": 0.07
+   "name": "HANAPEPE",
+   "v": 0.09
   }
  },
  "IA": {
@@ -345,7 +345,7 @@
  "NH": {
   "rain": {
    "date": "2026-12-07",
-   "name": "KEENE",
+   "name": "CONWAY",
    "v": 0.59
   },
   "snow": {
@@ -453,8 +453,8 @@
  "RI": {
   "rain": {
    "date": "2026-12-07",
-   "name": "WESTERLY",
-   "v": 0.48
+   "name": "KINGSTON",
+   "v": 0.55
   },
   "snow": {
    "date": "2026-03-03",
@@ -560,9 +560,9 @@
  },
  "WI": {
   "rain": {
-   "date": "2026-12-06",
-   "name": "RACINE",
-   "v": 0.62
+   "date": "2026-12-07",
+   "name": "JUNEAU",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-11-23",
