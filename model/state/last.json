@@ -2,8 +2,8 @@
  "AK": {
   "rain": {
    "date": "2026-12-07",
-   "name": "PORTAGE GLACIER CENTER",
-   "v": 0.31
+   "name": "NR SAXMAN",
+   "v": 0.35
   },
   "snow": {
    "date": "2026-12-06",
@@ -75,7 +75,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "WILLIMANTIC",
-   "v": 1.18
+   "v": 1.5
   },
   "snow": {
    "date": "2026-03-03",
@@ -122,8 +122,8 @@
  "HI": {
   "rain": {
    "date": "2026-12-07",
-   "name": "NR WAINIHA",
-   "v": 0.15
+   "name": "NR WAILUA HOMESTEADS",
+   "v": 0.18
   }
  },
  "IA": {
@@ -237,8 +237,8 @@
  "ME": {
   "rain": {
    "date": "2026-12-07",
-   "name": "FRYEBERG",
-   "v": 0.86
+   "name": "NR NORTH BERWICK",
+   "v": 0.92
   },
   "snow": {
    "date": "2026-12-06",
@@ -274,7 +274,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "NR HARRISBURG",
-   "v": 0.16
+   "v": 0.19
   },
   "snow": {
    "date": "2026-11-27",
@@ -286,7 +286,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "NR FLOWOOD",
-   "v": 0.07
+   "v": 0.08
   },
   "snow": {
    "date": "2026-01-24",
@@ -310,7 +310,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "NR GREENSBORO",
-   "v": 3.44
+   "v": 3.45
   },
   "snow": {
    "date": "2026-11-27",
@@ -345,8 +345,8 @@
  "NH": {
   "rain": {
    "date": "2026-12-07",
-   "name": "CONWAY",
-   "v": 0.86
+   "name": "CONTOOCOOK",
+   "v": 1.11
   },
   "snow": {
    "date": "2026-11-15",
@@ -453,7 +453,7 @@
  "RI": {
   "rain": {
    "date": "2026-12-07",
-   "name": "KINGSTON",
+   "name": "CHARLESTOWN",
    "v": 0.81
   },
   "snow": {
@@ -537,8 +537,8 @@
  "VT": {
   "rain": {
    "date": "2026-12-07",
-   "name": "NR CHIMNEY HILL",
-   "v": 0.98
+   "name": "HARMONYVILLE",
+   "v": 1.02
   },
   "snow": {
    "date": "2026-11-13",
