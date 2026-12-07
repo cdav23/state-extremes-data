@@ -2,8 +2,8 @@
  "AK": {
   "rain": {
    "date": "2026-12-07",
-   "name": "NR YAKUTAT",
-   "v": 0.56
+   "name": "YAKUTAT",
+   "v": 0.73
   },
   "snow": {
    "date": "2026-12-06",
@@ -26,7 +26,7 @@
  "AR": {
   "rain": {
    "date": "2026-12-07",
-   "name": "MAYFLOWER",
+   "name": "CAMDEN",
    "v": 0.07
   },
   "snow": {
@@ -99,7 +99,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "MARIANA",
-   "v": 2.94
+   "v": 3.25
   },
   "snow": {
    "date": "2026-01-18",
@@ -111,7 +111,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "BLAKELY",
-   "v": 2.89
+   "v": 2.9
   },
   "snow": {
    "date": "2026-11-27",
@@ -123,7 +123,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "NR MOUNTAIN VIEW",
-   "v": 0.25
+   "v": 0.26
   }
  },
  "IA": {
@@ -214,7 +214,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "NEW BEDFORD",
-   "v": 1.13
+   "v": 1.37
   },
   "snow": {
    "date": "2026-11-13",
@@ -238,7 +238,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "FRYEBERG",
-   "v": 1.4
+   "v": 1.61
   },
   "snow": {
    "date": "2026-12-06",
@@ -345,7 +345,7 @@
  "NH": {
   "rain": {
    "date": "2026-12-07",
-   "name": "FRANKLIN",
+   "name": "NR CENTER SANDWICH",
    "v": 1.44
   },
   "snow": {
@@ -418,7 +418,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "BLACKWELL",
-   "v": 0.08
+   "v": 0.09
   },
   "snow": {
    "date": "2026-01-26",
@@ -454,7 +454,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "PROVIDENCE",
-   "v": 1.41
+   "v": 1.54
   },
   "snow": {
    "date": "2026-03-03",
