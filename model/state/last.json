@@ -237,8 +237,8 @@
  "ME": {
   "rain": {
    "date": "2026-12-07",
-   "name": "KENNEBUNK",
-   "v": 0.11
+   "name": "NR NORTH BERWICK",
+   "v": 0.2
   },
   "snow": {
    "date": "2026-12-06",
@@ -273,8 +273,8 @@
  "MO": {
   "rain": {
    "date": "2026-12-07",
-   "name": "WINDSOR PLACE",
-   "v": 0.09
+   "name": "NR HARRISBURG",
+   "v": 0.11
   },
   "snow": {
    "date": "2026-11-27",
@@ -310,7 +310,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "NR GREENSBORO",
-   "v": 3.22
+   "v": 3.37
   },
   "snow": {
    "date": "2026-11-27",
@@ -345,8 +345,8 @@
  "NH": {
   "rain": {
    "date": "2026-12-07",
-   "name": "JAFFREY",
-   "v": 0.26
+   "name": "CONTOOCOOK",
+   "v": 0.38
   },
   "snow": {
    "date": "2026-11-15",
@@ -442,7 +442,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "CHADDS FORD",
-   "v": 0.75
+   "v": 0.78
   },
   "snow": {
    "date": "2026-11-13",
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2026-12-07",
-   "name": "QUILLAYUTE STATE",
-   "v": 0.08
+   "name": "NR SWEDE HEAVEN",
+   "v": 0.1
   },
   "snow": {
    "date": "2026-11-26",
