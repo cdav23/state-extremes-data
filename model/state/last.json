@@ -73,9 +73,9 @@
  },
  "CT": {
   "rain": {
-   "date": "2026-12-05",
-   "name": "WILLIMANTIC",
-   "v": 0.96
+   "date": "2026-12-06",
+   "name": "MERIDEN MARKHAM",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-03-03",
@@ -466,7 +466,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "NR THE CLIFFS VALLEY",
-   "v": 3.42
+   "v": 3.43
   },
   "snow": {
    "date": "2026-02-08",
@@ -525,8 +525,8 @@
  "VA": {
   "rain": {
    "date": "2026-12-06",
-   "name": "NR MEADOWS OF DAN",
-   "v": 2.42
+   "name": "NR CLARKSVILLE",
+   "v": 4.4
   },
   "snow": {
    "date": "2026-11-27",
