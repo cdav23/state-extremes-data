@@ -27,7 +27,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "MAYFLOWER",
-   "v": 0.05
+   "v": 0.06
   },
   "snow": {
    "date": "2026-11-26",
@@ -74,8 +74,8 @@
  "CT": {
   "rain": {
    "date": "2026-12-07",
-   "name": "HARTFORD",
-   "v": 0.99
+   "name": "WILLIMANTIC",
+   "v": 1.18
   },
   "snow": {
    "date": "2026-03-03",
@@ -154,7 +154,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "CARMI",
-   "v": 0.08
+   "v": 0.09
   },
   "snow": {
    "date": "2026-11-26",
@@ -202,7 +202,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "LACOMBE",
-   "v": 0.05
+   "v": 0.06
   },
   "snow": {
    "date": "2026-01-25",
@@ -238,7 +238,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "NR NORTH BERWICK",
-   "v": 0.4
+   "v": 0.71
   },
   "snow": {
    "date": "2026-12-06",
@@ -274,7 +274,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "NR HARRISBURG",
-   "v": 0.14
+   "v": 0.16
   },
   "snow": {
    "date": "2026-11-27",
@@ -310,7 +310,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "NR GREENSBORO",
-   "v": 3.39
+   "v": 3.44
   },
   "snow": {
    "date": "2026-11-27",
@@ -345,8 +345,8 @@
  "NH": {
   "rain": {
    "date": "2026-12-07",
-   "name": "ROCHESTER",
-   "v": 0.63
+   "name": "NR NORTH WOODSTOCK",
+   "v": 0.85
   },
   "snow": {
    "date": "2026-11-15",
@@ -525,8 +525,8 @@
  "VA": {
   "rain": {
    "date": "2026-12-07",
-   "name": "CREWE",
-   "v": 1.9
+   "name": "HALIFAX",
+   "v": 1.96
   },
   "snow": {
    "date": "2026-11-27",
@@ -538,7 +538,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "NR CHIMNEY HILL",
-   "v": 0.89
+   "v": 0.98
   },
   "snow": {
    "date": "2026-11-13",
