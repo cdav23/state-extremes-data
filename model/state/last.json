@@ -226,7 +226,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "CUMBERLAND",
-   "v": 0.73
+   "v": 0.74
   },
   "snow": {
    "date": "2026-11-15",
@@ -286,7 +286,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "NR BELZONI",
-   "v": 28.0
+   "v": 29.0
   },
   "snow": {
    "date": "2026-01-24",
@@ -357,8 +357,8 @@
  "NJ": {
   "rain": {
    "date": "2026-12-06",
-   "name": "NR CRANDON LAKES",
-   "v": 0.06
+   "name": "MILLSTONE",
+   "v": 0.25
   },
   "snow": {
    "date": "2026-03-12",
@@ -526,7 +526,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "NR MEADOWS OF DAN",
-   "v": 2.31
+   "v": 2.38
   },
   "snow": {
    "date": "2026-11-27",
@@ -586,7 +586,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "NR LANDER",
-   "v": 0.74
+   "v": 0.76
   },
   "snow": {
    "date": "2026-12-06",
