@@ -74,8 +74,8 @@
  "CT": {
   "rain": {
    "date": "2026-12-07",
-   "name": "BRIDGEPORT",
-   "v": 0.25
+   "name": "PLAINVILLE",
+   "v": 0.3
   },
   "snow": {
    "date": "2026-03-03",
@@ -98,8 +98,8 @@
  "FL": {
   "rain": {
    "date": "2026-12-07",
-   "name": "EGLIN",
-   "v": 0.89
+   "name": "PENSACOLA",
+   "v": 1.02
   },
   "snow": {
    "date": "2026-01-18",
@@ -128,9 +128,9 @@
  },
  "IA": {
   "rain": {
-   "date": "2026-12-06",
-   "name": "FORT MADISON",
-   "v": 1.42
+   "date": "2026-12-07",
+   "name": "CLARINDA",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-11-26",
@@ -441,8 +441,8 @@
  "PA": {
   "rain": {
    "date": "2026-12-07",
-   "name": "ALLENTOWN",
-   "v": 0.66
+   "name": "POTTSTOWN",
+   "v": 0.69
   },
   "snow": {
    "date": "2026-11-13",
@@ -500,9 +500,9 @@
  },
  "TX": {
   "rain": {
-   "date": "2026-12-06",
-   "name": "GANADO",
-   "v": 1.57
+   "date": "2026-12-07",
+   "name": "SHAVANO PARK",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-11-24",
