@@ -2,8 +2,8 @@
  "AK": {
   "rain": {
    "date": "2026-12-07",
-   "name": "NR YAKUTAT",
-   "v": 0.08
+   "name": "PORTAGE GLACIER CENTER",
+   "v": 0.15
   },
   "snow": {
    "date": "2026-12-06",
@@ -15,7 +15,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "FORT RUCKER",
-   "v": 0.13
+   "v": 0.14
   },
   "snow": {
    "date": "2026-03-16",
@@ -26,7 +26,7 @@
  "AR": {
   "rain": {
    "date": "2026-12-07",
-   "name": "NR SMITHVILLE",
+   "name": "MAYFLOWER",
    "v": 0.05
   },
   "snow": {
@@ -74,8 +74,8 @@
  "CT": {
   "rain": {
    "date": "2026-12-07",
-   "name": "WILLIMANTIC",
-   "v": 0.8
+   "name": "PLAINVILLE",
+   "v": 0.9
   },
   "snow": {
    "date": "2026-03-03",
@@ -99,7 +99,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "MARIANA",
-   "v": 2.43
+   "v": 2.54
   },
   "snow": {
    "date": "2026-01-18",
@@ -111,7 +111,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "BLAKELY",
-   "v": 2.81
+   "v": 2.87
   },
   "snow": {
    "date": "2026-11-27",
@@ -121,15 +121,15 @@
  },
  "HI": {
   "rain": {
-   "date": "2026-12-06",
-   "name": "NR WAILUA HOMESTEADS",
-   "v": 2.09
+   "date": "2026-12-07",
+   "name": "MOUNTAIN VIEW",
+   "v": 0.07
   }
  },
  "IA": {
   "rain": {
    "date": "2026-12-07",
-   "name": "ANKENY",
+   "name": "RUSSELL",
    "v": 0.08
   },
   "snow": {
@@ -153,8 +153,8 @@
  "IL": {
   "rain": {
    "date": "2026-12-07",
-   "name": "LACON",
-   "v": 0.09
+   "name": "CARMI",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-11-26",
@@ -177,7 +177,7 @@
  "KS": {
   "rain": {
    "date": "2026-12-07",
-   "name": "NR EMPORIA",
+   "name": "SABETHA",
    "v": 0.08
   },
   "snow": {
@@ -190,7 +190,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "BEATTYVILLE",
-   "v": 0.17
+   "v": 0.2
   },
   "snow": {
    "date": "2026-11-27",
@@ -200,9 +200,9 @@
  },
  "LA": {
   "rain": {
-   "date": "2026-12-06",
-   "name": "COLFAX",
-   "v": 5.76
+   "date": "2026-12-07",
+   "name": "LACOMBE",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-01-25",
@@ -226,7 +226,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "SALISBURY",
-   "v": 1.15
+   "v": 1.21
   },
   "snow": {
    "date": "2026-11-15",
@@ -345,7 +345,7 @@
  "NH": {
   "rain": {
    "date": "2026-12-07",
-   "name": "CONTOOCOOK",
+   "name": "KEENE",
    "v": 0.59
   },
   "snow": {
@@ -418,7 +418,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "BLACKWELL",
-   "v": 0.05
+   "v": 0.06
   },
   "snow": {
    "date": "2026-01-26",
@@ -453,8 +453,8 @@
  "RI": {
   "rain": {
    "date": "2026-12-07",
-   "name": "PROVIDENCE",
-   "v": 0.4
+   "name": "WESTERLY",
+   "v": 0.48
   },
   "snow": {
    "date": "2026-03-03",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "QUILLAYUTE STATE",
-   "v": 0.22
+   "v": 0.25
   },
   "snow": {
    "date": "2026-11-26",
@@ -573,8 +573,8 @@
  "WV": {
   "rain": {
    "date": "2026-12-07",
-   "name": "NEW CUMBERLAND",
-   "v": 0.34
+   "name": "DESPARD",
+   "v": 0.47
   },
   "snow": {
    "date": "2026-11-28",
