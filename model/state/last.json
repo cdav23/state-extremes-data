@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "NR CORDOVA",
-   "v": 1.22
+   "v": 1.32
   },
   "snow": {
    "date": "2026-12-06",
@@ -37,9 +37,9 @@
  },
  "AZ": {
   "rain": {
-   "date": "2026-12-06",
-   "name": "WHITE MOUNTAIN LAKE",
-   "v": 0.15
+   "date": "2026-12-07",
+   "name": "NR THATCHER",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-05",
@@ -51,7 +51,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "KIRKWOOD",
-   "v": 0.57
+   "v": 0.79
   },
   "snow": {
    "date": "2026-12-04",
@@ -261,8 +261,8 @@
  "MN": {
   "rain": {
    "date": "2026-12-07",
-   "name": "NR BABBITT",
-   "v": 0.09
+   "name": "NR ELY",
+   "v": 0.11
   },
   "snow": {
    "date": "2026-12-06",
@@ -346,7 +346,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "ASHLAND",
-   "v": 1.92
+   "v": 1.93
   },
   "snow": {
    "date": "2026-11-15",
@@ -373,9 +373,9 @@
    "v": 0.38
   },
   "snow": {
-   "date": "2026-12-06",
-   "name": "NR BONITO LAKE",
-   "v": 6.0
+   "date": "2026-12-07",
+   "name": "NR CEDAR CREST",
+   "v": 2.8
   }
  },
  "NV": {
