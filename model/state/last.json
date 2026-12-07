@@ -2,8 +2,8 @@
  "AK": {
   "rain": {
    "date": "2026-12-07",
-   "name": "NR YAKUTAT",
-   "v": 0.87
+   "name": "YAKUTAT",
+   "v": 0.92
   },
   "snow": {
    "date": "2026-12-06",
@@ -27,7 +27,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "MAYFLOWER",
-   "v": 0.08
+   "v": 0.09
   },
   "snow": {
    "date": "2026-11-26",
@@ -50,7 +50,7 @@
  "CA": {
   "rain": {
    "date": "2026-12-07",
-   "name": "KIRKWOOD",
+   "name": "LAKE OF THE WOODS",
    "v": 0.23
   },
   "snow": {
@@ -123,13 +123,13 @@
   "rain": {
    "date": "2026-12-07",
    "name": "NR MOUNTAIN VIEW",
-   "v": 0.27
+   "v": 0.34
   }
  },
  "IA": {
   "rain": {
    "date": "2026-12-07",
-   "name": "ANKENY",
+   "name": "DES MOINES",
    "v": 0.08
   },
   "snow": {
@@ -201,7 +201,7 @@
  "LA": {
   "rain": {
    "date": "2026-12-07",
-   "name": "RUSTON",
+   "name": "LACOMBE",
    "v": 0.09
   },
   "snow": {
@@ -238,7 +238,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "FRYEBERG",
-   "v": 1.75
+   "v": 1.89
   },
   "snow": {
    "date": "2026-12-06",
@@ -273,8 +273,8 @@
  "MO": {
   "rain": {
    "date": "2026-12-07",
-   "name": "WINDSOR PLACE",
-   "v": 0.09
+   "name": "PLATTE CITY",
+   "v": 0.1
   },
   "snow": {
    "date": "2026-11-27",
@@ -346,7 +346,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "ASHLAND",
-   "v": 1.72
+   "v": 1.91
   },
   "snow": {
    "date": "2026-11-15",
@@ -573,8 +573,8 @@
  "WV": {
   "rain": {
    "date": "2026-12-07",
-   "name": "DESPARD",
-   "v": 0.47
+   "name": "GARY",
+   "v": 0.49
   },
   "snow": {
    "date": "2026-11-28",
