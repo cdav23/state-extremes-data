@@ -86,8 +86,8 @@
  "DE": {
   "rain": {
    "date": "2026-12-07",
-   "name": "GEORGETOWN",
-   "v": 0.83
+   "name": "NR FELTON",
+   "v": 1.19
   },
   "snow": {
    "date": "2026-03-12",
@@ -123,14 +123,14 @@
   "rain": {
    "date": "2026-12-06",
    "name": "MOUNTAIN VIEW",
-   "v": 1.87
+   "v": 1.99
   }
  },
  "IA": {
   "rain": {
    "date": "2026-12-07",
-   "name": "CLARINDA",
-   "v": 0.05
+   "name": "ANKENY",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-11-26",
@@ -190,7 +190,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "BEATTYVILLE",
-   "v": 0.1
+   "v": 0.14
   },
   "snow": {
    "date": "2026-11-27",
@@ -237,8 +237,8 @@
  "ME": {
   "rain": {
    "date": "2026-12-07",
-   "name": "PORTLAND JET",
-   "v": 0.08
+   "name": "NR ANSON",
+   "v": 0.1
   },
   "snow": {
    "date": "2026-12-06",
@@ -285,8 +285,8 @@
  "MS": {
   "rain": {
    "date": "2026-12-07",
-   "name": "NR REDWOOD",
-   "v": 0.09
+   "name": "PHILADELPHIA",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-01-24",
@@ -548,9 +548,9 @@
  },
  "WA": {
   "rain": {
-   "date": "2026-12-06",
-   "name": "QUILLAYUTE STATE",
-   "v": 0.57
+   "date": "2026-12-07",
+   "name": "ARLINGTON",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-11-26",
@@ -573,8 +573,8 @@
  "WV": {
   "rain": {
    "date": "2026-12-07",
-   "name": "NR ROMNEY",
-   "v": 0.13
+   "name": "NEW CUMBERLAND",
+   "v": 0.26
   },
   "snow": {
    "date": "2026-11-28",
