@@ -50,8 +50,8 @@
  "CA": {
   "rain": {
    "date": "2026-12-07",
-   "name": "KIRKWOOD",
-   "v": 0.05
+   "name": "NR LEWISTON",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-04",
@@ -74,8 +74,8 @@
  "CT": {
   "rain": {
    "date": "2026-12-07",
-   "name": "HARTFORD",
-   "v": 0.66
+   "name": "WILLIMANTIC",
+   "v": 0.8
   },
   "snow": {
    "date": "2026-03-03",
@@ -122,8 +122,8 @@
  "HI": {
   "rain": {
    "date": "2026-12-06",
-   "name": "MOUNTAIN VIEW",
-   "v": 2.01
+   "name": "NR WAILUA HOMESTEADS",
+   "v": 2.09
   }
  },
  "IA": {
@@ -237,8 +237,8 @@
  "ME": {
   "rain": {
    "date": "2026-12-07",
-   "name": "KENNEBUNK",
-   "v": 0.21
+   "name": "NR NORTH BERWICK",
+   "v": 0.4
   },
   "snow": {
    "date": "2026-12-06",
@@ -274,7 +274,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "NR HARRISBURG",
-   "v": 0.11
+   "v": 0.14
   },
   "snow": {
    "date": "2026-11-27",
@@ -286,7 +286,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "NR FLOWOOD",
-   "v": 0.06
+   "v": 0.07
   },
   "snow": {
    "date": "2026-01-24",
@@ -310,7 +310,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "NR GREENSBORO",
-   "v": 3.37
+   "v": 3.39
   },
   "snow": {
    "date": "2026-11-27",
@@ -345,8 +345,8 @@
  "NH": {
   "rain": {
    "date": "2026-12-07",
-   "name": "KEENE",
-   "v": 0.41
+   "name": "CONTOOCOOK",
+   "v": 0.59
   },
   "snow": {
    "date": "2026-11-15",
@@ -537,8 +537,8 @@
  "VT": {
   "rain": {
    "date": "2026-12-07",
-   "name": "NR UNDERHILL CENTER",
-   "v": 0.7
+   "name": "NR CHIMNEY HILL",
+   "v": 0.89
   },
   "snow": {
    "date": "2026-11-13",
