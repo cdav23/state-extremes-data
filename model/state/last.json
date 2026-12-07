@@ -225,8 +225,8 @@
  "MD": {
   "rain": {
    "date": "2026-12-06",
-   "name": "CUMBERLAND",
-   "v": 0.27
+   "name": "NR LITTLE ORLEANS",
+   "v": 0.31
   },
   "snow": {
    "date": "2026-11-15",
@@ -286,7 +286,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "NR BELZONI",
-   "v": 22.0
+   "v": 24.0
   },
   "snow": {
    "date": "2026-01-24",
@@ -526,7 +526,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "NORTON",
-   "v": 1.54
+   "v": 1.55
   },
   "snow": {
    "date": "2026-11-27",
