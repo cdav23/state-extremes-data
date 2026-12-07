@@ -123,7 +123,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "NR WAILUA HOMESTEADS",
-   "v": 0.61
+   "v": 0.63
   }
  },
  "IA": {
@@ -334,7 +334,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "GERING",
-   "v": 0.15
+   "v": 0.16
   },
   "snow": {
    "date": "2026-12-06",
@@ -526,7 +526,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "NR CLARKSVILLE",
-   "v": 3.99
+   "v": 4.23
   },
   "snow": {
    "date": "2026-11-27",
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2026-12-07",
-   "name": "NR NEILTON",
-   "v": 0.5
+   "name": "QUILLAYUTE STATE",
+   "v": 0.52
   },
   "snow": {
    "date": "2026-11-26",
