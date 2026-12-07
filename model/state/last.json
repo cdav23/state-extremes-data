@@ -111,7 +111,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "BLAKELY",
-   "v": 2.87
+   "v": 2.88
   },
   "snow": {
    "date": "2026-11-27",
@@ -345,8 +345,8 @@
  "NH": {
   "rain": {
    "date": "2026-12-07",
-   "name": "CONTOOCOOK",
-   "v": 1.11
+   "name": "CONWAY",
+   "v": 1.19
   },
   "snow": {
    "date": "2026-11-15",
@@ -453,8 +453,8 @@
  "RI": {
   "rain": {
    "date": "2026-12-07",
-   "name": "PROVIDENCE",
-   "v": 0.96
+   "name": "KINGSTON",
+   "v": 1.06
   },
   "snow": {
    "date": "2026-03-03",
