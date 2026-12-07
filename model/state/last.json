@@ -61,9 +61,9 @@
  },
  "CO": {
   "rain": {
-   "date": "2026-12-06",
-   "name": "NR LAS ANIMAS",
-   "v": 0.85
+   "date": "2026-12-07",
+   "name": "NR LYONS",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-06",
@@ -213,8 +213,8 @@
  "MA": {
   "rain": {
    "date": "2026-12-07",
-   "name": "WESTFIELD",
-   "v": 0.33
+   "name": "DEDHAM",
+   "v": 0.71
   },
   "snow": {
    "date": "2026-11-13",
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2026-12-07",
-   "name": "ARLINGTON",
-   "v": 0.07
+   "name": "QUILLAYUTE STATE",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-11-26",
@@ -574,7 +574,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "NEW CUMBERLAND",
-   "v": 0.26
+   "v": 0.3
   },
   "snow": {
    "date": "2026-11-28",
