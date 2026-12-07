@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "NR CORDOVA",
-   "v": 1.61
+   "v": 1.75
   },
   "snow": {
    "date": "2026-12-06",
@@ -63,7 +63,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "UPPER BEAR CREEK",
-   "v": 0.22
+   "v": 0.24
   },
   "snow": {
    "date": "2026-12-07",
@@ -165,7 +165,7 @@
  "IN": {
   "rain": {
    "date": "2026-12-07",
-   "name": "LAWRENCEBURG",
+   "name": "HUNTINGTON",
    "v": 0.14
   },
   "snow": {
@@ -238,7 +238,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "MILLINOCKET",
-   "v": 2.0
+   "v": 2.04
   },
   "snow": {
    "date": "2026-12-06",
@@ -346,7 +346,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "ASHLAND",
-   "v": 1.93
+   "v": 1.94
   },
   "snow": {
    "date": "2026-11-15",
@@ -381,8 +381,8 @@
  "NV": {
   "rain": {
    "date": "2026-12-07",
-   "name": "NR JACKPOT",
-   "v": 0.07
+   "name": "AUSTIN",
+   "v": 0.11
   },
   "snow": {
    "date": "2026-12-05",
@@ -477,8 +477,8 @@
  "SD": {
   "rain": {
    "date": "2026-12-07",
-   "name": "NR HILL CITY",
-   "v": 0.07
+   "name": "NR OGLALA",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-06",
