@@ -122,8 +122,8 @@
  "HI": {
   "rain": {
    "date": "2026-12-07",
-   "name": "MOUNTAIN VIEW",
-   "v": 0.13
+   "name": "NR WAINIHA",
+   "v": 0.15
   }
  },
  "IA": {
@@ -213,8 +213,8 @@
  "MA": {
   "rain": {
    "date": "2026-12-07",
-   "name": "WESTFIELD",
-   "v": 0.76
+   "name": "DEDHAM",
+   "v": 0.77
   },
   "snow": {
    "date": "2026-11-13",
