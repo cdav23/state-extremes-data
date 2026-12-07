@@ -75,7 +75,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "PLAINVILLE",
-   "v": 0.3
+   "v": 0.43
   },
   "snow": {
    "date": "2026-03-03",
@@ -86,8 +86,8 @@
  "DE": {
   "rain": {
    "date": "2026-12-07",
-   "name": "MAGNOLIA",
-   "v": 0.73
+   "name": "GEORGETOWN",
+   "v": 0.83
   },
   "snow": {
    "date": "2026-03-12",
@@ -98,8 +98,8 @@
  "FL": {
   "rain": {
    "date": "2026-12-07",
-   "name": "PENSACOLA",
-   "v": 1.02
+   "name": "DESTIN",
+   "v": 2.26
   },
   "snow": {
    "date": "2026-01-18",
@@ -111,7 +111,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "AUGUSTA",
-   "v": 2.65
+   "v": 2.66
   },
   "snow": {
    "date": "2026-11-27",
@@ -154,7 +154,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "LACON",
-   "v": 0.05
+   "v": 0.07
   },
   "snow": {
    "date": "2026-11-26",
@@ -176,9 +176,9 @@
  },
  "KS": {
   "rain": {
-   "date": "2026-12-06",
-   "name": "OSWEGO",
-   "v": 1.68
+   "date": "2026-12-07",
+   "name": "SABETHA",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-05-06",
@@ -189,7 +189,7 @@
  "KY": {
   "rain": {
    "date": "2026-12-07",
-   "name": "FALMOUTH",
+   "name": "BEATTYVILLE",
    "v": 0.1
   },
   "snow": {
@@ -214,7 +214,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "WESTFIELD",
-   "v": 0.26
+   "v": 0.33
   },
   "snow": {
    "date": "2026-11-13",
@@ -226,7 +226,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "PATUXENT RIVER",
-   "v": 1.06
+   "v": 1.09
   },
   "snow": {
    "date": "2026-11-15",
@@ -237,7 +237,7 @@
  "ME": {
   "rain": {
    "date": "2026-12-07",
-   "name": "NR NORTH BERWICK",
+   "name": "PORTLAND JET",
    "v": 0.08
   },
   "snow": {
@@ -345,8 +345,8 @@
  "NH": {
   "rain": {
    "date": "2026-12-07",
-   "name": "NR NORTH WOODSTOCK",
-   "v": 0.24
+   "name": "JAFFREY",
+   "v": 0.26
   },
   "snow": {
    "date": "2026-11-15",
@@ -357,8 +357,8 @@
  "NJ": {
   "rain": {
    "date": "2026-12-07",
-   "name": "NR CRANDON LAKES",
-   "v": 0.8
+   "name": "ATLANTIC CITY",
+   "v": 1.18
   },
   "snow": {
    "date": "2026-03-12",
@@ -393,8 +393,8 @@
  "NY": {
   "rain": {
    "date": "2026-12-07",
-   "name": "NORTHVILLE",
-   "v": 0.54
+   "name": "GLEN FALLS",
+   "v": 0.64
   },
   "snow": {
    "date": "2026-11-14",
@@ -454,7 +454,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "WESTERLY",
-   "v": 0.15
+   "v": 0.22
   },
   "snow": {
    "date": "2026-03-03",
