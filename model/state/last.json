@@ -345,8 +345,8 @@
  "NH": {
   "rain": {
    "date": "2026-12-07",
-   "name": "ASHLAND",
-   "v": 1.94
+   "name": "BRISTOL",
+   "v": 2.63
   },
   "snow": {
    "date": "2026-11-15",
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "NR JUNIPER CANYON",
-   "v": 0.12
+   "v": 0.16
   },
   "snow": {
    "date": "2026-11-22",
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2026-12-07",
-   "name": "MARBLEMOUNT",
-   "v": 0.48
+   "name": "NR NEILTON",
+   "v": 0.5
   },
   "snow": {
    "date": "2026-11-26",
