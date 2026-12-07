@@ -74,8 +74,8 @@
  "CT": {
   "rain": {
    "date": "2026-12-07",
-   "name": "PLAINVILLE",
-   "v": 0.19
+   "name": "WILLIMANTIC",
+   "v": 0.2
   },
   "snow": {
    "date": "2026-03-03",
@@ -111,7 +111,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "AUGUSTA",
-   "v": 1.71
+   "v": 1.72
   },
   "snow": {
    "date": "2026-11-27",
@@ -225,8 +225,8 @@
  "MD": {
   "rain": {
    "date": "2026-12-07",
-   "name": "CEDARVILLE",
-   "v": 0.47
+   "name": "PATUXENT RIVER",
+   "v": 0.55
   },
   "snow": {
    "date": "2026-11-15",
@@ -273,8 +273,8 @@
  "MO": {
   "rain": {
    "date": "2026-12-07",
-   "name": "FISK",
-   "v": 0.06
+   "name": "WINDSOR PLACE",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-11-27",
@@ -346,7 +346,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "KEENE",
-   "v": 0.09
+   "v": 0.11
   },
   "snow": {
    "date": "2026-11-15",
@@ -441,8 +441,8 @@
  "PA": {
   "rain": {
    "date": "2026-12-07",
-   "name": "LANCASTER",
-   "v": 0.51
+   "name": "CHADDS FORD",
+   "v": 0.63
   },
   "snow": {
    "date": "2026-11-13",
@@ -525,8 +525,8 @@
  "VA": {
   "rain": {
    "date": "2026-12-07",
-   "name": "CREWE",
-   "v": 1.52
+   "name": "NR VICTORIA",
+   "v": 1.61
   },
   "snow": {
    "date": "2026-11-27",
@@ -537,8 +537,8 @@
  "VT": {
   "rain": {
    "date": "2026-12-07",
-   "name": "SPRINGFIELD",
-   "v": 0.18
+   "name": "NR CHIMNEY HILL",
+   "v": 0.35
   },
   "snow": {
    "date": "2026-11-13",
