@@ -27,7 +27,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "MAYFLOWER",
-   "v": 0.1
+   "v": 0.11
   },
   "snow": {
    "date": "2026-11-26",
@@ -261,8 +261,8 @@
  "MN": {
   "rain": {
    "date": "2026-12-07",
-   "name": "NR ELY",
-   "v": 0.11
+   "name": "NR BABBITT",
+   "v": 0.13
   },
   "snow": {
    "date": "2026-12-06",
@@ -298,7 +298,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "SWAN LAKE",
-   "v": 0.06
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-06",
@@ -526,7 +526,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "NR CLARKSVILLE",
-   "v": 3.27
+   "v": 3.51
   },
   "snow": {
    "date": "2026-11-27",
@@ -561,8 +561,8 @@
  "WI": {
   "rain": {
    "date": "2026-12-07",
-   "name": "JUNEAU",
-   "v": 0.09
+   "name": "NR EAGLE RIVER",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-11-23",
