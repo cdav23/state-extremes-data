@@ -74,8 +74,8 @@
  "CT": {
   "rain": {
    "date": "2026-12-07",
-   "name": "NEW PRESTON",
-   "v": 0.09
+   "name": "THOMASTON",
+   "v": 0.1
   },
   "snow": {
    "date": "2026-03-03",
@@ -99,7 +99,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "PENSACOLA",
-   "v": 0.22
+   "v": 0.34
   },
   "snow": {
    "date": "2026-01-18",
@@ -111,7 +111,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "AUGUSTA",
-   "v": 0.65
+   "v": 0.66
   },
   "snow": {
    "date": "2026-11-27",
@@ -188,9 +188,9 @@
  },
  "KY": {
   "rain": {
-   "date": "2026-12-06",
-   "name": "MAYFIELD",
-   "v": 2.69
+   "date": "2026-12-07",
+   "name": "FALMOUTH",
+   "v": 0.1
   },
   "snow": {
    "date": "2026-11-27",
@@ -212,9 +212,9 @@
  },
  "MA": {
   "rain": {
-   "date": "2026-12-05",
-   "name": "DEDHAM",
-   "v": 1.49
+   "date": "2026-12-07",
+   "name": "WESTFIELD",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-11-13",
@@ -309,8 +309,8 @@
  "NC": {
   "rain": {
    "date": "2026-12-07",
-   "name": "GREENSBORO",
-   "v": 1.35
+   "name": "NR GREENSBORO",
+   "v": 1.8
   },
   "snow": {
    "date": "2026-11-27",
@@ -441,8 +441,8 @@
  "PA": {
   "rain": {
    "date": "2026-12-07",
-   "name": "FORT INDIANTOWN GAP",
-   "v": 0.25
+   "name": "CHADDS FORD",
+   "v": 0.27
   },
   "snow": {
    "date": "2026-11-13",
@@ -536,9 +536,9 @@
  },
  "VT": {
   "rain": {
-   "date": "2026-12-05",
-   "name": "MORRISVILLE",
-   "v": 0.5
+   "date": "2026-12-07",
+   "name": "NR CHIMNEY HILL",
+   "v": 0.15
   },
   "snow": {
    "date": "2026-11-13",
