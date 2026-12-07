@@ -26,7 +26,7 @@
  "AR": {
   "rain": {
    "date": "2026-12-07",
-   "name": "CAMDEN",
+   "name": "MAYFLOWER",
    "v": 0.07
   },
   "snow": {
@@ -50,8 +50,8 @@
  "CA": {
   "rain": {
    "date": "2026-12-07",
-   "name": "NR LEWISTON",
-   "v": 0.24
+   "name": "NR TRINITY CENTER",
+   "v": 0.1
   },
   "snow": {
    "date": "2026-12-04",
@@ -99,7 +99,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "MARIANA",
-   "v": 3.25
+   "v": 3.27
   },
   "snow": {
    "date": "2026-01-18",
@@ -214,7 +214,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "NEW BEDFORD",
-   "v": 1.37
+   "v": 1.39
   },
   "snow": {
    "date": "2026-11-13",
@@ -238,7 +238,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "FRYEBERG",
-   "v": 1.61
+   "v": 1.67
   },
   "snow": {
    "date": "2026-12-06",
@@ -454,7 +454,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "PROVIDENCE",
-   "v": 1.54
+   "v": 1.55
   },
   "snow": {
    "date": "2026-03-03",
