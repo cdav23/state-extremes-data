@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "NR SAXMAN",
-   "v": 1.83
+   "v": 2.08
   },
   "snow": {
    "date": "2026-12-06",
@@ -86,8 +86,8 @@
  "DE": {
   "rain": {
    "date": "2026-12-07",
-   "name": "GREENVILLE",
-   "v": 0.31
+   "name": "NR TOWNSEND",
+   "v": 0.47
   },
   "snow": {
    "date": "2026-03-12",
@@ -122,8 +122,8 @@
  "HI": {
   "rain": {
    "date": "2026-12-06",
-   "name": "NR MOUNTAIN VIEW",
-   "v": 1.67
+   "name": "MOUNTAIN VIEW",
+   "v": 1.74
   }
  },
  "IA": {
@@ -357,8 +357,8 @@
  "NJ": {
   "rain": {
    "date": "2026-12-07",
-   "name": "GREAT NOTCH",
-   "v": 0.32
+   "name": "BOONTON",
+   "v": 0.38
   },
   "snow": {
    "date": "2026-03-12",
@@ -393,8 +393,8 @@
  "NY": {
   "rain": {
    "date": "2026-12-07",
-   "name": "GLEN FALLS",
-   "v": 0.27
+   "name": "NORTHVILLE",
+   "v": 0.32
   },
   "snow": {
    "date": "2026-11-14",
