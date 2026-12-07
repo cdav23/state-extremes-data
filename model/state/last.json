@@ -345,8 +345,8 @@
  "NH": {
   "rain": {
    "date": "2026-12-07",
-   "name": "NR NORTH WOODSTOCK",
-   "v": 0.85
+   "name": "CONWAY",
+   "v": 0.86
   },
   "snow": {
    "date": "2026-11-15",
@@ -453,8 +453,8 @@
  "RI": {
   "rain": {
    "date": "2026-12-07",
-   "name": "WESTERLY",
-   "v": 0.73
+   "name": "KINGSTON",
+   "v": 0.81
   },
   "snow": {
    "date": "2026-03-03",
