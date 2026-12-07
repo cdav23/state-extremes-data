@@ -2,8 +2,8 @@
  "AK": {
   "rain": {
    "date": "2026-12-06",
-   "name": "NR LORING",
-   "v": 0.95
+   "name": "NR SAXMAN",
+   "v": 1.0
   },
   "snow": {
    "date": "2026-12-04",
@@ -14,8 +14,8 @@
  "AL": {
   "rain": {
    "date": "2026-12-06",
-   "name": "DECATUR",
-   "v": 4.6
+   "name": "SELMONT-WEST SELMONT",
+   "v": 4.63
   },
   "snow": {
    "date": "2026-03-16",
@@ -238,7 +238,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "NR EAGLE LAKE",
-   "v": 0.05
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-06",
@@ -394,7 +394,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "NIAGARA FALLS",
-   "v": 0.18
+   "v": 0.19
   },
   "snow": {
    "date": "2026-11-14",
@@ -466,7 +466,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "NR THE CLIFFS VALLEY",
-   "v": 1.31
+   "v": 1.93
   },
   "snow": {
    "date": "2026-02-08",
