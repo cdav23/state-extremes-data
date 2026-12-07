@@ -140,9 +140,9 @@
  },
  "ID": {
   "rain": {
-   "date": "2026-12-06",
-   "name": "NR HOLLISTER",
-   "v": 0.17
+   "date": "2026-12-07",
+   "name": "NR MALAD CITY",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-05",
@@ -153,8 +153,8 @@
  "IL": {
   "rain": {
    "date": "2026-12-07",
-   "name": "NR SIMPSON",
-   "v": 0.09
+   "name": "SAVANNA",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-11-26",
@@ -381,8 +381,8 @@
  "NV": {
   "rain": {
    "date": "2026-12-07",
-   "name": "GLENBROOK",
-   "v": 0.07
+   "name": "MOUNTAIN CITY",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-05",
@@ -429,8 +429,8 @@
  "OR": {
   "rain": {
    "date": "2026-12-07",
-   "name": "NR CASCADE LOCKS",
-   "v": 0.06
+   "name": "NR JUNIPER CANYON",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-11-22",
@@ -478,7 +478,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "NR HILL CITY",
-   "v": 0.05
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-06",
