@@ -213,8 +213,8 @@
  "MA": {
   "rain": {
    "date": "2026-12-07",
-   "name": "NEW BEDFORD",
-   "v": 1.39
+   "name": "DEDHAM",
+   "v": 1.99
   },
   "snow": {
    "date": "2026-11-13",
@@ -273,8 +273,8 @@
  "MO": {
   "rain": {
    "date": "2026-12-07",
-   "name": "PLATTE CITY",
-   "v": 0.1
+   "name": "OTTERVILLE",
+   "v": 0.12
   },
   "snow": {
    "date": "2026-11-27",
