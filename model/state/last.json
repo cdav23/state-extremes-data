@@ -38,8 +38,8 @@
  "AZ": {
   "rain": {
    "date": "2026-12-07",
-   "name": "NR THATCHER",
-   "v": 0.05
+   "name": "NR GRAND CANYON VILLAGE",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-05",
@@ -130,7 +130,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "CLARINDA",
-   "v": 0.2
+   "v": 0.21
   },
   "snow": {
    "date": "2026-11-26",
@@ -154,7 +154,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "NR SIMPSON",
-   "v": 0.08
+   "v": 0.09
   },
   "snow": {
    "date": "2026-11-26",
@@ -333,8 +333,8 @@
  "NE": {
   "rain": {
    "date": "2026-12-07",
-   "name": "NR HARRISON",
-   "v": 0.06
+   "name": "NR CHADRON",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-06",
@@ -476,9 +476,9 @@
  },
  "SD": {
   "rain": {
-   "date": "2026-12-06",
-   "name": "NR DUDLEY",
-   "v": 0.27
+   "date": "2026-12-07",
+   "name": "NR HILL CITY",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-06",
