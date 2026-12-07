@@ -97,9 +97,9 @@
  },
  "FL": {
   "rain": {
-   "date": "2026-12-06",
-   "name": "ROEVILLE",
-   "v": 1.17
+   "date": "2026-12-07",
+   "name": "CRESTVIEW",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-01-18",
@@ -248,9 +248,9 @@
  },
  "MI": {
   "rain": {
-   "date": "2026-12-06",
-   "name": "SOUTH HAVEN",
-   "v": 28.1
+   "date": "2026-12-07",
+   "name": "BREEDSVILLE",
+   "v": 1.0
   },
   "snow": {
    "date": "2026-11-27",
@@ -357,8 +357,8 @@
  "NJ": {
   "rain": {
    "date": "2026-12-07",
-   "name": "FOLSOM",
-   "v": 0.05
+   "name": "BOONTON",
+   "v": 0.2
   },
   "snow": {
    "date": "2026-03-12",
@@ -392,9 +392,9 @@
  },
  "NY": {
   "rain": {
-   "date": "2026-12-06",
-   "name": "NIAGARA FALLS",
-   "v": 0.37
+   "date": "2026-12-07",
+   "name": "NR LONG LAKE",
+   "v": 0.17
   },
   "snow": {
    "date": "2026-11-14",
@@ -441,8 +441,8 @@
  "PA": {
   "rain": {
    "date": "2026-12-07",
-   "name": "BLANCHARD",
-   "v": 0.07
+   "name": "FORT INDIANTOWN GAP",
+   "v": 0.25
   },
   "snow": {
    "date": "2026-11-13",
@@ -465,8 +465,8 @@
  "SC": {
   "rain": {
    "date": "2026-12-07",
-   "name": "NR RUBY",
-   "v": 0.07
+   "name": "NEWBERRY",
+   "v": 0.69
   },
   "snow": {
    "date": "2026-02-08",
@@ -526,7 +526,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "HALIFAX",
-   "v": 0.77
+   "v": 0.82
   },
   "snow": {
    "date": "2026-11-27",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "QUILLAYUTE STATE",
-   "v": 0.45
+   "v": 0.48
   },
   "snow": {
    "date": "2026-11-26",
