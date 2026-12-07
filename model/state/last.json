@@ -38,8 +38,8 @@
  "AZ": {
   "rain": {
    "date": "2026-12-07",
-   "name": "NR GRAND CANYON VILLAGE",
-   "v": 0.09
+   "name": "WHITE MOUNTAIN LAKE",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-05",
@@ -62,7 +62,7 @@
  "CO": {
   "rain": {
    "date": "2026-12-07",
-   "name": "UPPER BEAR CREEK",
+   "name": "NR ASPEN PARK",
    "v": 0.15
   },
   "snow": {
@@ -333,7 +333,7 @@
  "NE": {
   "rain": {
    "date": "2026-12-07",
-   "name": "NR CHADRON",
+   "name": "NR LISCO",
    "v": 0.08
   },
   "snow": {
@@ -526,7 +526,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "NR CLARKSVILLE",
-   "v": 3.51
+   "v": 3.75
   },
   "snow": {
    "date": "2026-11-27",
