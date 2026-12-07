@@ -2,8 +2,8 @@
  "AK": {
   "rain": {
    "date": "2026-12-07",
-   "name": "YAKUTAT",
-   "v": 0.73
+   "name": "NR CORDOVA",
+   "v": 0.89
   },
   "snow": {
    "date": "2026-12-06",
@@ -154,7 +154,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "NR SIMPSON",
-   "v": 0.05
+   "v": 0.06
   },
   "snow": {
    "date": "2026-11-26",
@@ -345,8 +345,8 @@
  "NH": {
   "rain": {
    "date": "2026-12-07",
-   "name": "NR CENTER SANDWICH",
-   "v": 1.44
+   "name": "CONWAY",
+   "v": 1.52
   },
   "snow": {
    "date": "2026-11-15",
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2026-12-07",
-   "name": "NR SWEDE HEAVEN",
-   "v": 0.31
+   "name": "MARBLEMOUNT",
+   "v": 0.36
   },
   "snow": {
    "date": "2026-11-26",
