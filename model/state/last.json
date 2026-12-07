@@ -250,7 +250,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "SOUTH HAVEN",
-   "v": 25.0
+   "v": 26.0
   },
   "snow": {
    "date": "2026-11-27",
@@ -441,7 +441,7 @@
  "PA": {
   "rain": {
    "date": "2026-12-06",
-   "name": "WASHINGTON",
+   "name": "NR PLYMPTONVILLE",
    "v": 0.42
   },
   "snow": {
