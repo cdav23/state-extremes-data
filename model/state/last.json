@@ -122,8 +122,8 @@
  "HI": {
   "rain": {
    "date": "2026-12-07",
-   "name": "MOUNTAIN VIEW",
-   "v": 0.45
+   "name": "NR WAILUA HOMESTEADS",
+   "v": 0.53
   }
  },
  "IA": {
@@ -333,8 +333,8 @@
  "NE": {
   "rain": {
    "date": "2026-12-07",
-   "name": "NR LISCO",
-   "v": 0.08
+   "name": "GERING",
+   "v": 0.12
   },
   "snow": {
    "date": "2026-12-06",
@@ -368,9 +368,9 @@
  },
  "NM": {
   "rain": {
-   "date": "2026-12-06",
-   "name": "NR NOGAL",
-   "v": 0.38
+   "date": "2026-12-07",
+   "name": "NR CRYSTAL",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-07",
