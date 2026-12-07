@@ -123,7 +123,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "NR WAILUA HOMESTEADS",
-   "v": 0.53
+   "v": 0.61
   }
  },
  "IA": {
@@ -285,7 +285,7 @@
  "MS": {
   "rain": {
    "date": "2026-12-07",
-   "name": "NR FLOWOOD",
+   "name": "NR POPE",
    "v": 0.08
   },
   "snow": {
@@ -334,7 +334,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "GERING",
-   "v": 0.12
+   "v": 0.15
   },
   "snow": {
    "date": "2026-12-06",
@@ -526,7 +526,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "NR CLARKSVILLE",
-   "v": 3.75
+   "v": 3.99
   },
   "snow": {
    "date": "2026-11-27",
