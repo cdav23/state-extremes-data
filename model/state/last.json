@@ -130,7 +130,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "CLARINDA",
-   "v": 0.16
+   "v": 0.2
   },
   "snow": {
    "date": "2026-11-26",
@@ -214,7 +214,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "DEDHAM",
-   "v": 2.02
+   "v": 2.15
   },
   "snow": {
    "date": "2026-11-13",
@@ -274,7 +274,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "OTTERVILLE",
-   "v": 0.16
+   "v": 0.19
   },
   "snow": {
    "date": "2026-11-27",
@@ -332,9 +332,9 @@
  },
  "NE": {
   "rain": {
-   "date": "2026-12-06",
-   "name": "NEBRASKA CITY",
-   "v": 0.6
+   "date": "2026-12-07",
+   "name": "NR HARRISON",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-06",
@@ -429,8 +429,8 @@
  "OR": {
   "rain": {
    "date": "2026-12-07",
-   "name": "SEVENTH MOUNTAIN",
-   "v": 0.07
+   "name": "NR CASCADE LOCKS",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-11-22",
