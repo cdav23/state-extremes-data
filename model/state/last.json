@@ -2,8 +2,8 @@
  "AK": {
   "rain": {
    "date": "2026-12-07",
-   "name": "NR SAXMAN",
-   "v": 0.35
+   "name": "PORTAGE GLACIER CENTER",
+   "v": 0.43
   },
   "snow": {
    "date": "2026-12-06",
@@ -99,7 +99,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "MARIANA",
-   "v": 2.59
+   "v": 2.64
   },
   "snow": {
    "date": "2026-01-18",
@@ -190,7 +190,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "BEATTYVILLE",
-   "v": 0.22
+   "v": 0.24
   },
   "snow": {
    "date": "2026-11-27",
@@ -201,8 +201,8 @@
  "LA": {
   "rain": {
    "date": "2026-12-07",
-   "name": "NR SORRENTO",
-   "v": 0.09
+   "name": "RUSTON",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-01-25",
@@ -213,8 +213,8 @@
  "MA": {
   "rain": {
    "date": "2026-12-07",
-   "name": "DEDHAM",
-   "v": 0.77
+   "name": "NEW BEDFORD",
+   "v": 1.01
   },
   "snow": {
    "date": "2026-11-13",
@@ -237,8 +237,8 @@
  "ME": {
   "rain": {
    "date": "2026-12-07",
-   "name": "NR NORTH BERWICK",
-   "v": 0.92
+   "name": "FRYEBERG",
+   "v": 1.22
   },
   "snow": {
    "date": "2026-12-06",
@@ -418,7 +418,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "BLACKWELL",
-   "v": 0.07
+   "v": 0.08
   },
   "snow": {
    "date": "2026-01-26",
@@ -453,8 +453,8 @@
  "RI": {
   "rain": {
    "date": "2026-12-07",
-   "name": "CHARLESTOWN",
-   "v": 0.81
+   "name": "PROVIDENCE",
+   "v": 0.96
   },
   "snow": {
    "date": "2026-03-03",
@@ -466,7 +466,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "GREAT FALLS",
-   "v": 1.48
+   "v": 1.54
   },
   "snow": {
    "date": "2026-02-08",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "QUILLAYUTE STATE",
-   "v": 0.25
+   "v": 0.27
   },
   "snow": {
    "date": "2026-11-26",
