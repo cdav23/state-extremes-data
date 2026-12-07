@@ -86,8 +86,8 @@
  "DE": {
   "rain": {
    "date": "2026-12-06",
-   "name": "NR TOWNSEND",
-   "v": 0.14
+   "name": "WILMINGTON",
+   "v": 0.31
   },
   "snow": {
    "date": "2026-03-12",
@@ -99,7 +99,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "CRESTVIEW",
-   "v": 0.1
+   "v": 0.11
   },
   "snow": {
    "date": "2026-01-18",
@@ -123,7 +123,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "NR MOUNTAIN VIEW",
-   "v": 1.48
+   "v": 1.58
   }
  },
  "IA": {
@@ -310,7 +310,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "BREVARD",
-   "v": 4.18
+   "v": 4.19
   },
   "snow": {
    "date": "2026-11-27",
@@ -345,8 +345,8 @@
  "NH": {
   "rain": {
    "date": "2026-12-06",
-   "name": "CONCORD",
-   "v": 0.05
+   "name": "MILTON",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-11-15",
@@ -406,7 +406,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "HILLIARD",
-   "v": 1.35
+   "v": 2.14
   },
   "snow": {
    "date": "2026-03-28",
