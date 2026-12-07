@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "NR SAXMAN",
-   "v": 1.29
+   "v": 1.52
   },
   "snow": {
    "date": "2026-12-04",
@@ -86,8 +86,8 @@
  "DE": {
   "rain": {
    "date": "2026-12-06",
-   "name": "WILMINGTON",
-   "v": 0.1
+   "name": "NR TOWNSEND",
+   "v": 0.14
   },
   "snow": {
    "date": "2026-03-12",
@@ -250,7 +250,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "SOUTH HAVEN",
-   "v": 26.8
+   "v": 27.6
   },
   "snow": {
    "date": "2026-11-27",
@@ -357,8 +357,8 @@
  "NJ": {
   "rain": {
    "date": "2026-12-06",
-   "name": "MILLSTONE",
-   "v": 0.08
+   "name": "NR CRANDON LAKES",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-03-12",
@@ -442,7 +442,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "NR PLYMPTONVILLE",
-   "v": 0.77
+   "v": 1.01
   },
   "snow": {
    "date": "2026-11-13",
