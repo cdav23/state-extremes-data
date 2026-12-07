@@ -465,8 +465,8 @@
  "SC": {
   "rain": {
    "date": "2026-12-06",
-   "name": "NR CAESARS HEAD",
-   "v": 1.01
+   "name": "NR THE CLIFFS VALLEY",
+   "v": 1.31
   },
   "snow": {
    "date": "2026-02-08",
@@ -490,7 +490,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "HILLSBORO",
-   "v": 4.32
+   "v": 4.33
   },
   "snow": {
    "date": "2026-11-28",
@@ -573,8 +573,8 @@
  "WV": {
   "rain": {
    "date": "2026-12-06",
-   "name": "SARAH ANN",
-   "v": 0.8
+   "name": "MARLINTON",
+   "v": 0.84
   },
   "snow": {
    "date": "2026-11-28",
@@ -586,7 +586,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "NR LANDER",
-   "v": 0.44
+   "v": 0.61
   },
   "snow": {
    "date": "2026-12-06",
