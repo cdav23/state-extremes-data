@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "NR SAXMAN",
-   "v": 1.68
+   "v": 1.83
   },
   "snow": {
    "date": "2026-12-06",
@@ -74,8 +74,8 @@
  "CT": {
   "rain": {
    "date": "2026-12-07",
-   "name": "STAMFORD",
-   "v": 0.07
+   "name": "NEW PRESTON",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-03-03",
@@ -85,9 +85,9 @@
  },
  "DE": {
   "rain": {
-   "date": "2026-12-06",
-   "name": "WILMINGTON",
-   "v": 0.31
+   "date": "2026-12-07",
+   "name": "NR TOWNSEND",
+   "v": 0.28
   },
   "snow": {
    "date": "2026-03-12",
@@ -98,8 +98,8 @@
  "FL": {
   "rain": {
    "date": "2026-12-07",
-   "name": "CRESTVIEW",
-   "v": 0.08
+   "name": "PENSACOLA",
+   "v": 0.22
   },
   "snow": {
    "date": "2026-01-18",
@@ -110,8 +110,8 @@
  "GA": {
   "rain": {
    "date": "2026-12-07",
-   "name": "NR EVANS",
-   "v": 0.26
+   "name": "AUGUSTA",
+   "v": 0.65
   },
   "snow": {
    "date": "2026-11-27",
@@ -225,8 +225,8 @@
  "MD": {
   "rain": {
    "date": "2026-12-07",
-   "name": "PARKVILLE",
-   "v": 0.16
+   "name": "CEDARVILLE",
+   "v": 0.41
   },
   "snow": {
    "date": "2026-11-15",
@@ -286,7 +286,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "NR BELZONI",
-   "v": 30.0
+   "v": 31.0
   },
   "snow": {
    "date": "2026-01-24",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "QUILLAYUTE STATE",
-   "v": 0.48
+   "v": 0.5
   },
   "snow": {
    "date": "2026-11-26",
