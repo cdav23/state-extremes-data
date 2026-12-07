@@ -142,7 +142,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "NR MALAD CITY",
-   "v": 0.07
+   "v": 0.1
   },
   "snow": {
    "date": "2026-12-05",
@@ -154,7 +154,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "SAVANNA",
-   "v": 0.08
+   "v": 0.09
   },
   "snow": {
    "date": "2026-11-26",
@@ -381,8 +381,8 @@
  "NV": {
   "rain": {
    "date": "2026-12-07",
-   "name": "MOUNTAIN CITY",
-   "v": 0.09
+   "name": "AUSTIN",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-05",
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "NR JUNIPER CANYON",
-   "v": 0.07
+   "v": 0.12
   },
   "snow": {
    "date": "2026-11-22",
