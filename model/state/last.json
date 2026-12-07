@@ -75,7 +75,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "WILLIMANTIC",
-   "v": 2.11
+   "v": 2.15
   },
   "snow": {
    "date": "2026-03-03",
@@ -345,8 +345,8 @@
  "NH": {
   "rain": {
    "date": "2026-12-07",
-   "name": "CONWAY",
-   "v": 1.52
+   "name": "FRANKLIN",
+   "v": 1.56
   },
   "snow": {
    "date": "2026-11-15",
@@ -538,7 +538,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "HARMONYVILLE",
-   "v": 1.2
+   "v": 1.34
   },
   "snow": {
    "date": "2026-11-13",
