@@ -2,8 +2,8 @@
  "AK": {
   "rain": {
    "date": "2026-12-06",
-   "name": "NR LORING",
-   "v": 1.08
+   "name": "NR SAXMAN",
+   "v": 1.29
   },
   "snow": {
    "date": "2026-12-04",
@@ -286,7 +286,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "NR BELZONI",
-   "v": 26.0
+   "v": 28.0
   },
   "snow": {
    "date": "2026-01-24",
@@ -465,8 +465,8 @@
  "SC": {
   "rain": {
    "date": "2026-12-06",
-   "name": "NR THE CLIFFS VALLEY",
-   "v": 1.93
+   "name": "THE CLIFFS VALLEY",
+   "v": 1.99
   },
   "snow": {
    "date": "2026-02-08",
@@ -525,8 +525,8 @@
  "VA": {
   "rain": {
    "date": "2026-12-06",
-   "name": "CANA",
-   "v": 2.26
+   "name": "NR MEADOWS OF DAN",
+   "v": 2.31
   },
   "snow": {
    "date": "2026-11-27",
@@ -586,12 +586,12 @@
   "rain": {
    "date": "2026-12-06",
    "name": "NR LANDER",
-   "v": 0.72
+   "v": 0.74
   },
   "snow": {
    "date": "2026-12-06",
-   "name": "NR GUN BARREL",
-   "v": 5.5
+   "name": "TOWNSEND CREEK",
+   "v": 13.0
   }
  }
 }
