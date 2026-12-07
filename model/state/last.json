@@ -110,8 +110,8 @@
  "GA": {
   "rain": {
    "date": "2026-12-07",
-   "name": "AUGUSTA",
-   "v": 2.66
+   "name": "BLAKELY",
+   "v": 2.78
   },
   "snow": {
    "date": "2026-11-27",
@@ -237,8 +237,8 @@
  "ME": {
   "rain": {
    "date": "2026-12-07",
-   "name": "NR ANSON",
-   "v": 0.1
+   "name": "KENNEBUNK",
+   "v": 0.11
   },
   "snow": {
    "date": "2026-12-06",
@@ -249,8 +249,8 @@
  "MI": {
   "rain": {
    "date": "2026-12-07",
-   "name": "PAW PAW",
-   "v": 1.3
+   "name": "BREEDSVILLE",
+   "v": 2.0
   },
   "snow": {
    "date": "2026-11-27",
@@ -393,8 +393,8 @@
  "NY": {
   "rain": {
    "date": "2026-12-07",
-   "name": "GLEN FALLS",
-   "v": 0.64
+   "name": "POINT LOOKOUT",
+   "v": 2.3
   },
   "snow": {
    "date": "2026-11-14",
@@ -537,8 +537,8 @@
  "VT": {
   "rain": {
    "date": "2026-12-07",
-   "name": "NR CHIMNEY HILL",
-   "v": 0.46
+   "name": "NR UNDERHILL CENTER",
+   "v": 0.7
   },
   "snow": {
    "date": "2026-11-13",
@@ -584,9 +584,9 @@
  },
  "WY": {
   "rain": {
-   "date": "2026-12-06",
-   "name": "NR LANDER",
-   "v": 0.8
+   "date": "2026-12-07",
+   "name": "NR CODY",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-06",
