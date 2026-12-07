@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "NR CORDOVA",
-   "v": 1.45
+   "v": 1.61
   },
   "snow": {
    "date": "2026-12-06",
@@ -27,7 +27,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "MAYFLOWER",
-   "v": 0.11
+   "v": 0.12
   },
   "snow": {
    "date": "2026-11-26",
@@ -39,7 +39,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "WHITE MOUNTAIN LAKE",
-   "v": 0.08
+   "v": 0.12
   },
   "snow": {
    "date": "2026-12-05",
@@ -51,7 +51,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "KIRKWOOD",
-   "v": 0.79
+   "v": 1.06
   },
   "snow": {
    "date": "2026-12-04",
@@ -62,8 +62,8 @@
  "CO": {
   "rain": {
    "date": "2026-12-07",
-   "name": "NR ASPEN PARK",
-   "v": 0.15
+   "name": "UPPER BEAR CREEK",
+   "v": 0.22
   },
   "snow": {
    "date": "2026-12-07",
@@ -202,7 +202,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "LACOMBE",
-   "v": 0.12
+   "v": 0.13
   },
   "snow": {
    "date": "2026-01-25",
@@ -237,8 +237,8 @@
  "ME": {
   "rain": {
    "date": "2026-12-07",
-   "name": "FRYEBERG",
-   "v": 1.91
+   "name": "MILLINOCKET",
+   "v": 2.0
   },
   "snow": {
    "date": "2026-12-06",
