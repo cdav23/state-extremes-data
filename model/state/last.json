@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "NR CORDOVA",
-   "v": 1.32
+   "v": 1.45
   },
   "snow": {
    "date": "2026-12-06",
@@ -62,8 +62,8 @@
  "CO": {
   "rain": {
    "date": "2026-12-07",
-   "name": "NR LYONS",
-   "v": 0.14
+   "name": "UPPER BEAR CREEK",
+   "v": 0.15
   },
   "snow": {
    "date": "2026-12-07",
@@ -122,8 +122,8 @@
  "HI": {
   "rain": {
    "date": "2026-12-07",
-   "name": "NR MOUNTAIN VIEW",
-   "v": 0.42
+   "name": "MOUNTAIN VIEW",
+   "v": 0.45
   }
  },
  "IA": {
@@ -202,7 +202,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "LACOMBE",
-   "v": 0.11
+   "v": 0.12
   },
   "snow": {
    "date": "2026-01-25",
