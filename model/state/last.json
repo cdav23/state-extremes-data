@@ -2,8 +2,8 @@
  "AK": {
   "rain": {
    "date": "2026-12-06",
-   "name": "NR SAXMAN",
-   "v": 1.0
+   "name": "NR LORING",
+   "v": 1.08
   },
   "snow": {
    "date": "2026-12-04",
@@ -99,7 +99,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "CRESTVIEW",
-   "v": 0.09
+   "v": 0.1
   },
   "snow": {
    "date": "2026-01-18",
@@ -111,7 +111,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "NR EPWORTH",
-   "v": 3.4
+   "v": 3.42
   },
   "snow": {
    "date": "2026-11-27",
@@ -123,7 +123,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "NR MOUNTAIN VIEW",
-   "v": 1.09
+   "v": 1.3
   }
  },
  "IA": {
@@ -226,7 +226,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "CUMBERLAND",
-   "v": 0.39
+   "v": 0.57
   },
   "snow": {
    "date": "2026-11-15",
@@ -309,8 +309,8 @@
  "NC": {
   "rain": {
    "date": "2026-12-06",
-   "name": "NR ROBBINSVILLE",
-   "v": 3.28
+   "name": "BREVARD",
+   "v": 3.54
   },
   "snow": {
    "date": "2026-11-27",
@@ -345,8 +345,8 @@
  "NH": {
   "rain": {
    "date": "2026-12-06",
-   "name": "BLODGETT LANDING",
-   "v": 0.09
+   "name": "CONCORD",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-11-15",
@@ -394,7 +394,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "NIAGARA FALLS",
-   "v": 0.19
+   "v": 0.31
   },
   "snow": {
    "date": "2026-11-14",
@@ -441,8 +441,8 @@
  "PA": {
   "rain": {
    "date": "2026-12-06",
-   "name": "NR PLYMPTONVILLE",
-   "v": 0.42
+   "name": "ALTOONA",
+   "v": 0.59
   },
   "snow": {
    "date": "2026-11-13",
@@ -525,8 +525,8 @@
  "VA": {
   "rain": {
    "date": "2026-12-06",
-   "name": "DANTE",
-   "v": 1.95
+   "name": "CANA",
+   "v": 2.26
   },
   "snow": {
    "date": "2026-11-27",
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2026-12-06",
-   "name": "NR WINTHROP",
-   "v": 0.09
+   "name": "QUILLAYUTE STATE",
+   "v": 0.41
   },
   "snow": {
    "date": "2026-11-26",
@@ -574,7 +574,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "BOLT",
-   "v": 1.23
+   "v": 1.27
   },
   "snow": {
    "date": "2026-11-28",
