@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "NR LORING",
-   "v": 0.78
+   "v": 0.95
   },
   "snow": {
    "date": "2026-12-04",
@@ -51,7 +51,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "KIRKWOOD",
-   "v": 0.41
+   "v": 0.44
   },
   "snow": {
    "date": "2026-12-04",
@@ -98,7 +98,7 @@
  "FL": {
   "rain": {
    "date": "2026-12-06",
-   "name": "LAKEWOOD RANCH",
+   "name": "CRESTVIEW",
    "v": 0.09
   },
   "snow": {
@@ -111,7 +111,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "NR EPWORTH",
-   "v": 3.36
+   "v": 3.4
   },
   "snow": {
    "date": "2026-11-27",
@@ -123,7 +123,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "NR MOUNTAIN VIEW",
-   "v": 1.06
+   "v": 1.09
   }
  },
  "IA": {
@@ -153,8 +153,8 @@
  "IL": {
   "rain": {
    "date": "2026-12-06",
-   "name": "THEBES",
-   "v": 2.14
+   "name": "HARRISBURG",
+   "v": 2.28
   },
   "snow": {
    "date": "2026-11-26",
@@ -225,7 +225,7 @@
  "MD": {
   "rain": {
    "date": "2026-12-06",
-   "name": "NR LITTLE ORLEANS",
+   "name": "CAMP DAVID",
    "v": 0.31
   },
   "snow": {
@@ -310,7 +310,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "NR ROBBINSVILLE",
-   "v": 3.16
+   "v": 3.28
   },
   "snow": {
    "date": "2026-11-27",
@@ -346,7 +346,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "BLODGETT LANDING",
-   "v": 0.08
+   "v": 0.09
   },
   "snow": {
    "date": "2026-11-15",
@@ -393,8 +393,8 @@
  "NY": {
   "rain": {
    "date": "2026-12-06",
-   "name": "EAST AURORA",
-   "v": 0.09
+   "name": "NIAGARA FALLS",
+   "v": 0.11
   },
   "snow": {
    "date": "2026-11-14",
@@ -442,7 +442,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "WASHINGTON",
-   "v": 0.33
+   "v": 0.42
   },
   "snow": {
    "date": "2026-11-13",
@@ -525,8 +525,8 @@
  "VA": {
   "rain": {
    "date": "2026-12-06",
-   "name": "NORTON",
-   "v": 1.55
+   "name": "DANTE",
+   "v": 1.95
   },
   "snow": {
    "date": "2026-11-27",
@@ -562,7 +562,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "RACINE",
-   "v": 0.61
+   "v": 0.62
   },
   "snow": {
    "date": "2026-11-23",
@@ -573,8 +573,8 @@
  "WV": {
   "rain": {
    "date": "2026-12-06",
-   "name": "MARLINTON",
-   "v": 0.84
+   "name": "BOLT",
+   "v": 1.23
   },
   "snow": {
    "date": "2026-11-28",
