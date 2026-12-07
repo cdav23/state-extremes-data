@@ -15,7 +15,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "FORT RUCKER",
-   "v": 0.12
+   "v": 0.13
   },
   "snow": {
    "date": "2026-03-16",
@@ -49,9 +49,9 @@
  },
  "CA": {
   "rain": {
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "name": "KIRKWOOD",
-   "v": 0.9
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-04",
@@ -75,7 +75,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "PLAINVILLE",
-   "v": 0.43
+   "v": 0.62
   },
   "snow": {
    "date": "2026-03-03",
@@ -87,7 +87,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "NR FELTON",
-   "v": 1.19
+   "v": 1.21
   },
   "snow": {
    "date": "2026-03-12",
@@ -98,8 +98,8 @@
  "FL": {
   "rain": {
    "date": "2026-12-07",
-   "name": "DESTIN",
-   "v": 2.26
+   "name": "MARIANA",
+   "v": 2.43
   },
   "snow": {
    "date": "2026-01-18",
@@ -111,7 +111,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "BLAKELY",
-   "v": 2.78
+   "v": 2.79
   },
   "snow": {
    "date": "2026-11-27",
@@ -123,7 +123,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "MOUNTAIN VIEW",
-   "v": 1.99
+   "v": 2.01
   }
  },
  "IA": {
@@ -154,7 +154,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "LACON",
-   "v": 0.07
+   "v": 0.09
   },
   "snow": {
    "date": "2026-11-26",
@@ -177,8 +177,8 @@
  "KS": {
   "rain": {
    "date": "2026-12-07",
-   "name": "SABETHA",
-   "v": 0.05
+   "name": "NR EMPORIA",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-05-06",
@@ -190,7 +190,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "BEATTYVILLE",
-   "v": 0.14
+   "v": 0.17
   },
   "snow": {
    "date": "2026-11-27",
@@ -225,8 +225,8 @@
  "MD": {
   "rain": {
    "date": "2026-12-07",
-   "name": "PATUXENT RIVER",
-   "v": 1.09
+   "name": "SALISBURY",
+   "v": 1.15
   },
   "snow": {
    "date": "2026-11-15",
@@ -285,8 +285,8 @@
  "MS": {
   "rain": {
    "date": "2026-12-07",
-   "name": "PHILADELPHIA",
-   "v": 0.07
+   "name": "NR FLOWOOD",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-01-24",
@@ -345,8 +345,8 @@
  "NH": {
   "rain": {
    "date": "2026-12-07",
-   "name": "CONTOOCOOK",
-   "v": 0.38
+   "name": "KEENE",
+   "v": 0.41
   },
   "snow": {
    "date": "2026-11-15",
@@ -358,7 +358,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "ATLANTIC CITY",
-   "v": 1.18
+   "v": 1.22
   },
   "snow": {
    "date": "2026-03-12",
@@ -416,9 +416,9 @@
  },
  "OK": {
   "rain": {
-   "date": "2026-12-06",
-   "name": "NR SELMAN",
-   "v": 1.84
+   "date": "2026-12-07",
+   "name": "BLACKWELL",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-01-26",
@@ -454,7 +454,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "WESTERLY",
-   "v": 0.22
+   "v": 0.35
   },
   "snow": {
    "date": "2026-03-03",
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2026-12-07",
-   "name": "NR SWEDE HEAVEN",
-   "v": 0.1
+   "name": "QUILLAYUTE STATE",
+   "v": 0.22
   },
   "snow": {
    "date": "2026-11-26",
@@ -574,7 +574,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "NEW CUMBERLAND",
-   "v": 0.3
+   "v": 0.32
   },
   "snow": {
    "date": "2026-11-28",
