@@ -99,7 +99,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "MARIANA",
-   "v": 2.65
+   "v": 2.67
   },
   "snow": {
    "date": "2026-01-18",
@@ -454,7 +454,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "PROVIDENCE",
-   "v": 1.26
+   "v": 1.41
   },
   "snow": {
    "date": "2026-03-03",
@@ -489,8 +489,8 @@
  "TN": {
   "rain": {
    "date": "2026-12-07",
-   "name": "NR MOUNTAIN CITY",
-   "v": 0.14
+   "name": "LENOIR CITY",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-11-28",
