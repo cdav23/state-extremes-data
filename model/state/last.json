@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "NR CORDOVA",
-   "v": 1.08
+   "v": 1.15
   },
   "snow": {
    "date": "2026-12-06",
@@ -62,8 +62,8 @@
  "CO": {
   "rain": {
    "date": "2026-12-07",
-   "name": "NR LYONS",
-   "v": 0.08
+   "name": "COLORADO CITY",
+   "v": 0.1
   },
   "snow": {
    "date": "2026-12-07",
@@ -123,14 +123,14 @@
   "rain": {
    "date": "2026-12-07",
    "name": "NR MOUNTAIN VIEW",
-   "v": 0.34
+   "v": 0.36
   }
  },
  "IA": {
   "rain": {
    "date": "2026-12-07",
-   "name": "DES MOINES",
-   "v": 0.08
+   "name": "CLARINDA",
+   "v": 0.12
   },
   "snow": {
    "date": "2026-11-26",
@@ -202,7 +202,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "LACOMBE",
-   "v": 0.09
+   "v": 0.1
   },
   "snow": {
    "date": "2026-01-25",
@@ -238,7 +238,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "FRYEBERG",
-   "v": 1.89
+   "v": 1.9
   },
   "snow": {
    "date": "2026-12-06",
@@ -346,7 +346,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "ASHLAND",
-   "v": 1.91
+   "v": 1.92
   },
   "snow": {
    "date": "2026-11-15",
@@ -573,8 +573,8 @@
  "WV": {
   "rain": {
    "date": "2026-12-07",
-   "name": "GARY",
-   "v": 0.49
+   "name": "ADRIAN",
+   "v": 0.91
   },
   "snow": {
    "date": "2026-11-28",
