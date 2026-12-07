@@ -2,8 +2,8 @@
  "AK": {
   "rain": {
    "date": "2026-12-07",
-   "name": "NR CORDOVA",
-   "v": 0.89
+   "name": "YAKUTAT",
+   "v": 0.86
   },
   "snow": {
    "date": "2026-12-06",
@@ -27,7 +27,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "MAYFLOWER",
-   "v": 0.07
+   "v": 0.08
   },
   "snow": {
    "date": "2026-11-26",
@@ -50,8 +50,8 @@
  "CA": {
   "rain": {
    "date": "2026-12-07",
-   "name": "NR TRINITY CENTER",
-   "v": 0.1
+   "name": "KIRKWOOD",
+   "v": 0.23
   },
   "snow": {
    "date": "2026-12-04",
@@ -66,9 +66,9 @@
    "v": 0.08
   },
   "snow": {
-   "date": "2026-12-06",
-   "name": "NR ASPEN PARK",
-   "v": 20.3
+   "date": "2026-12-07",
+   "name": "NR PAGOSA SPRINGS",
+   "v": 0.8
   }
  },
  "CT": {
@@ -123,7 +123,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "NR MOUNTAIN VIEW",
-   "v": 0.26
+   "v": 0.27
   }
  },
  "IA": {
@@ -238,7 +238,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "FRYEBERG",
-   "v": 1.67
+   "v": 1.72
   },
   "snow": {
    "date": "2026-12-06",
@@ -345,8 +345,8 @@
  "NH": {
   "rain": {
    "date": "2026-12-07",
-   "name": "FRANKLIN",
-   "v": 1.56
+   "name": "ASHLAND",
+   "v": 1.72
   },
   "snow": {
    "date": "2026-11-15",
@@ -417,8 +417,8 @@
  "OK": {
   "rain": {
    "date": "2026-12-07",
-   "name": "BLACKWELL",
-   "v": 0.09
+   "name": "WATONGA",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-01-26",
@@ -501,8 +501,8 @@
  "TX": {
   "rain": {
    "date": "2026-12-07",
-   "name": "LAREDO",
-   "v": 0.05
+   "name": "NR THORNTONVILLE",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-11-24",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "MARBLEMOUNT",
-   "v": 0.36
+   "v": 0.39
   },
   "snow": {
    "date": "2026-11-26",
