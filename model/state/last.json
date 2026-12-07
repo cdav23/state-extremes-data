@@ -6,9 +6,9 @@
    "v": 1.68
   },
   "snow": {
-   "date": "2026-12-04",
-   "name": "NR WHITE PASS",
-   "v": 12.0
+   "date": "2026-12-06",
+   "name": "HAINES CUSTOMS",
+   "v": 11.0
   }
  },
  "AL": {
@@ -98,8 +98,8 @@
  "FL": {
   "rain": {
    "date": "2026-12-06",
-   "name": "CRESTVIEW",
-   "v": 0.11
+   "name": "ROEVILLE",
+   "v": 1.17
   },
   "snow": {
    "date": "2026-01-18",
@@ -226,7 +226,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "CUMBERLAND",
-   "v": 0.74
+   "v": 0.75
   },
   "snow": {
    "date": "2026-11-15",
@@ -266,8 +266,8 @@
   },
   "snow": {
    "date": "2026-12-06",
-   "name": "NR KABETOGAMA",
-   "v": 1.2
+   "name": "NR LANCASTER",
+   "v": 1.8
   }
  },
  "MO": {
@@ -286,7 +286,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "NR BELZONI",
-   "v": 29.0
+   "v": 30.0
   },
   "snow": {
    "date": "2026-01-24",
@@ -325,9 +325,9 @@
    "v": 0.22
   },
   "snow": {
-   "date": "2026-11-22",
-   "name": "NR BOTTINEAU",
-   "v": 1.0
+   "date": "2026-12-06",
+   "name": "PEMBINA",
+   "v": 1.5
   }
  },
  "NE": {
@@ -358,7 +358,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "MILLSTONE",
-   "v": 0.25
+   "v": 0.28
   },
   "snow": {
    "date": "2026-03-12",
@@ -482,8 +482,8 @@
   },
   "snow": {
    "date": "2026-12-06",
-   "name": "HILL CITY",
-   "v": 3.0
+   "name": "NR TERRY PEAK",
+   "v": 3.5
   }
  },
  "TN": {
@@ -526,7 +526,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "NR MEADOWS OF DAN",
-   "v": 2.38
+   "v": 2.42
   },
   "snow": {
    "date": "2026-11-27",
@@ -586,7 +586,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "NR LANDER",
-   "v": 0.76
+   "v": 0.8
   },
   "snow": {
    "date": "2026-12-06",
