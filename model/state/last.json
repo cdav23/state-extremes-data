@@ -74,8 +74,8 @@
  "CT": {
   "rain": {
    "date": "2026-12-07",
-   "name": "THOMASTON",
-   "v": 0.1
+   "name": "PLAINVILLE",
+   "v": 0.19
   },
   "snow": {
    "date": "2026-03-03",
@@ -86,8 +86,8 @@
  "DE": {
   "rain": {
    "date": "2026-12-07",
-   "name": "NR TOWNSEND",
-   "v": 0.28
+   "name": "GREENVILLE",
+   "v": 0.31
   },
   "snow": {
    "date": "2026-03-12",
@@ -99,7 +99,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "PENSACOLA",
-   "v": 0.34
+   "v": 0.73
   },
   "snow": {
    "date": "2026-01-18",
@@ -111,7 +111,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "AUGUSTA",
-   "v": 0.66
+   "v": 1.59
   },
   "snow": {
    "date": "2026-11-27",
@@ -164,9 +164,9 @@
  },
  "IN": {
   "rain": {
-   "date": "2026-12-06",
-   "name": "DAVIESS CITY",
-   "v": 2.35
+   "date": "2026-12-07",
+   "name": "LAWRENCEBURG",
+   "v": 0.14
   },
   "snow": {
    "date": "2026-03-17",
@@ -214,7 +214,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "WESTFIELD",
-   "v": 0.09
+   "v": 0.2
   },
   "snow": {
    "date": "2026-11-13",
@@ -236,9 +236,9 @@
  },
  "ME": {
   "rain": {
-   "date": "2026-12-06",
-   "name": "NR EAGLE LAKE",
-   "v": 0.07
+   "date": "2026-12-07",
+   "name": "FRYEBERG",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-06",
@@ -344,9 +344,9 @@
  },
  "NH": {
   "rain": {
-   "date": "2026-12-06",
-   "name": "MILTON",
-   "v": 0.07
+   "date": "2026-12-07",
+   "name": "KEENE",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-11-15",
@@ -357,8 +357,8 @@
  "NJ": {
   "rain": {
    "date": "2026-12-07",
-   "name": "BOONTON",
-   "v": 0.2
+   "name": "GREAT NOTCH",
+   "v": 0.32
   },
   "snow": {
    "date": "2026-03-12",
@@ -393,8 +393,8 @@
  "NY": {
   "rain": {
    "date": "2026-12-07",
-   "name": "NR LONG LAKE",
-   "v": 0.17
+   "name": "GLEN FALLS",
+   "v": 0.27
   },
   "snow": {
    "date": "2026-11-14",
@@ -406,7 +406,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "MINERVA PARK",
-   "v": 0.57
+   "v": 0.88
   },
   "snow": {
    "date": "2026-03-28",
@@ -441,8 +441,8 @@
  "PA": {
   "rain": {
    "date": "2026-12-07",
-   "name": "CHADDS FORD",
-   "v": 0.27
+   "name": "LANCASTER",
+   "v": 0.51
   },
   "snow": {
    "date": "2026-11-13",
@@ -452,9 +452,9 @@
  },
  "RI": {
   "rain": {
-   "date": "2026-12-05",
+   "date": "2026-12-07",
    "name": "WESTERLY",
-   "v": 0.74
+   "v": 0.08
   },
   "snow": {
    "date": "2026-03-03",
@@ -465,8 +465,8 @@
  "SC": {
   "rain": {
    "date": "2026-12-07",
-   "name": "NEWBERRY",
-   "v": 0.69
+   "name": "NR GREAT FALLS",
+   "v": 1.23
   },
   "snow": {
    "date": "2026-02-08",
@@ -525,8 +525,8 @@
  "VA": {
   "rain": {
    "date": "2026-12-07",
-   "name": "HALIFAX",
-   "v": 0.82
+   "name": "CREWE",
+   "v": 1.52
   },
   "snow": {
    "date": "2026-11-27",
@@ -537,8 +537,8 @@
  "VT": {
   "rain": {
    "date": "2026-12-07",
-   "name": "NR CHIMNEY HILL",
-   "v": 0.15
+   "name": "SPRINGFIELD",
+   "v": 0.16
   },
   "snow": {
    "date": "2026-11-13",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-06",
    "name": "QUILLAYUTE STATE",
-   "v": 0.5
+   "v": 0.56
   },
   "snow": {
    "date": "2026-11-26",
