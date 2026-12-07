@@ -262,7 +262,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "NR BABBITT",
-   "v": 0.07
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-06",
@@ -296,8 +296,8 @@
  },
  "MT": {
   "rain": {
-   "date": "2026-12-06",
-   "name": "NR EKALAKA",
+   "date": "2026-12-07",
+   "name": "SWAN LAKE",
    "v": 0.06
   },
   "snow": {
@@ -382,7 +382,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "GLENBROOK",
-   "v": 0.05
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-05",
@@ -526,7 +526,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "NR CLARKSVILLE",
-   "v": 3.03
+   "v": 3.27
   },
   "snow": {
    "date": "2026-11-27",
@@ -537,8 +537,8 @@
  "VT": {
   "rain": {
    "date": "2026-12-07",
-   "name": "HARMONYVILLE",
-   "v": 1.36
+   "name": "NR CHIMNEY HILL",
+   "v": 1.37
   },
   "snow": {
    "date": "2026-11-13",
