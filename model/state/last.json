@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-08",
    "name": "NR SAXMAN",
-   "v": 0.78
+   "v": 0.79
   },
   "snow": {
    "date": "2026-12-07",
@@ -38,8 +38,8 @@
  "AZ": {
   "rain": {
    "date": "2026-12-08",
-   "name": "NR BYLAS",
-   "v": 0.08
+   "name": "NR GRAND CANYON VILLAGE",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-05",
@@ -62,8 +62,8 @@
  "CO": {
   "rain": {
    "date": "2026-12-08",
-   "name": "SEDALIA",
-   "v": 0.05
+   "name": "NR BROOK FOREST",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-07",
@@ -381,8 +381,8 @@
  "NV": {
   "rain": {
    "date": "2026-12-08",
-   "name": "NR CALIENTE",
-   "v": 0.06
+   "name": "NR BAKER",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-05",
@@ -406,7 +406,7 @@
   "rain": {
    "date": "2026-12-08",
    "name": "TIPPECANOE",
-   "v": 0.13
+   "v": 0.15
   },
   "snow": {
    "date": "2026-03-28",
@@ -429,8 +429,8 @@
  "OR": {
   "rain": {
    "date": "2026-12-08",
-   "name": "FAIRVIEW",
-   "v": 1.66
+   "name": "NR HEBO",
+   "v": 1.74
   },
   "snow": {
    "date": "2026-11-22",
