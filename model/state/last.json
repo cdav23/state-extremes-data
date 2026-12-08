@@ -166,7 +166,7 @@
   "rain": {
    "date": "2026-12-08",
    "name": "JEFFERSON",
-   "v": 0.08
+   "v": 0.09
   },
   "snow": {
    "date": "2026-03-17",
@@ -273,8 +273,8 @@
  "MO": {
   "rain": {
    "date": "2026-12-08",
-   "name": "BRANSON",
-   "v": 0.07
+   "name": "BLUE SUMMIT",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-11-27",
@@ -298,7 +298,7 @@
   "rain": {
    "date": "2026-12-08",
    "name": "NR BABB",
-   "v": 0.06
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-06",
@@ -309,8 +309,8 @@
  "NC": {
   "rain": {
    "date": "2026-12-08",
-   "name": "CHEROKEE",
-   "v": 0.16
+   "name": "NR GAMEWELL",
+   "v": 0.18
   },
   "snow": {
    "date": "2026-11-27",
@@ -417,8 +417,8 @@
  "OK": {
   "rain": {
    "date": "2026-12-08",
-   "name": "DICKSON",
-   "v": 0.07
+   "name": "NR CONNERVILLE",
+   "v": 0.12
   },
   "snow": {
    "date": "2026-01-26",
