@@ -39,7 +39,7 @@
   "rain": {
    "date": "2026-12-08",
    "name": "NR ALPINE",
-   "v": 0.06
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-05",
@@ -123,7 +123,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "NR WAILUA HOMESTEADS",
-   "v": 1.1
+   "v": 1.27
   }
  },
  "IA": {
@@ -296,9 +296,9 @@
  },
  "MT": {
   "rain": {
-   "date": "2026-12-07",
-   "name": "NR SEELEY LAKE",
-   "v": 0.08
+   "date": "2026-12-08",
+   "name": "NR BABB",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-06",
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2026-12-08",
-   "name": "HOQUIAM",
-   "v": 0.32
+   "name": "NR AMANDA PARK",
+   "v": 0.45
   },
   "snow": {
    "date": "2026-11-26",
