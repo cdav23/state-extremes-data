@@ -62,8 +62,8 @@
  "CO": {
   "rain": {
    "date": "2026-12-08",
-   "name": "NR BROOK FOREST",
-   "v": 0.07
+   "name": "SEDALIA",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-07",
@@ -122,8 +122,8 @@
  "HI": {
   "rain": {
    "date": "2026-12-08",
-   "name": "NR WAILUA HOMESTEADS",
-   "v": 0.63
+   "name": "NR LAUNIUPOKO",
+   "v": 0.7
   }
  },
  "IA": {
@@ -166,7 +166,7 @@
   "rain": {
    "date": "2026-12-08",
    "name": "MADISON",
-   "v": 0.06
+   "v": 0.07
   },
   "snow": {
    "date": "2026-03-17",
@@ -249,8 +249,8 @@
  "MI": {
   "rain": {
    "date": "2026-12-08",
-   "name": "NR CHATHAM",
-   "v": 0.05
+   "name": "BEAVER ISLAND",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-07",
@@ -261,8 +261,8 @@
  "MN": {
   "rain": {
    "date": "2026-12-08",
-   "name": "LAKE BRONSON",
-   "v": 0.08
+   "name": "NR BAUDETTE",
+   "v": 0.11
   },
   "snow": {
    "date": "2026-12-06",
@@ -273,8 +273,8 @@
  "MO": {
   "rain": {
    "date": "2026-12-08",
-   "name": "BLUE SUMMIT",
-   "v": 0.24
+   "name": "GALENA",
+   "v": 0.21
   },
   "snow": {
    "date": "2026-11-27",
@@ -513,8 +513,8 @@
  "UT": {
   "rain": {
    "date": "2026-12-08",
-   "name": "NR EAST CARBON",
-   "v": 0.06
+   "name": "NR TABIONA",
+   "v": 7.0
   },
   "snow": {
    "date": "2026-12-06",
@@ -585,8 +585,8 @@
  "WY": {
   "rain": {
    "date": "2026-12-08",
-   "name": "NR KELLY",
-   "v": 0.05
+   "name": "NR BONDURANT",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-06",
