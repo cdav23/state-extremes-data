@@ -1,9 +1,9 @@
 {
  "AK": {
   "rain": {
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "name": "NR CORDOVA",
-   "v": 2.88
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-07",
@@ -27,7 +27,7 @@
   "rain": {
    "date": "2026-12-08",
    "name": "CAMDEN",
-   "v": 0.05
+   "v": 0.06
   },
   "snow": {
    "date": "2026-11-26",
@@ -50,8 +50,8 @@
  "CA": {
   "rain": {
    "date": "2026-12-08",
-   "name": "NR LONE PINE",
-   "v": 0.05
+   "name": "KIRKWOOD",
+   "v": 0.1
   },
   "snow": {
    "date": "2026-12-04",
@@ -152,9 +152,9 @@
  },
  "IL": {
   "rain": {
-   "date": "2026-12-07",
-   "name": "CARMI",
-   "v": 0.1
+   "date": "2026-12-08",
+   "name": "GREENVIEW",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-11-26",
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2026-12-08",
-   "name": "NR AMANDA PARK",
-   "v": 0.22
+   "name": "HOQUIAM",
+   "v": 0.32
   },
   "snow": {
    "date": "2026-11-26",
