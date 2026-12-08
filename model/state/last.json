@@ -272,9 +272,9 @@
  },
  "MO": {
   "rain": {
-   "date": "2026-12-07",
-   "name": "PLATTE CITY",
-   "v": 0.21
+   "date": "2026-12-08",
+   "name": "FISK",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-11-27",
@@ -284,9 +284,9 @@
  },
  "MS": {
   "rain": {
-   "date": "2026-12-07",
-   "name": "PHILADELPHIA",
-   "v": 0.23
+   "date": "2026-12-08",
+   "name": "COLLINSVILLE",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-01-24",
@@ -308,9 +308,9 @@
  },
  "NC": {
   "rain": {
-   "date": "2026-12-07",
-   "name": "NR GREENSBORO",
-   "v": 3.5
+   "date": "2026-12-08",
+   "name": "NR MAGGIE VALLEY",
+   "v": 0.16
   },
   "snow": {
    "date": "2026-11-27",
@@ -358,7 +358,7 @@
   "rain": {
    "date": "2026-12-08",
    "name": "MILLSTONE",
-   "v": 0.05
+   "v": 0.09
   },
   "snow": {
    "date": "2026-03-12",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "QUILLAYUTE STATE",
-   "v": 2.19
+   "v": 2.2
   },
   "snow": {
    "date": "2026-11-26",
