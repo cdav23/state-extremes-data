@@ -273,8 +273,8 @@
  "MO": {
   "rain": {
    "date": "2026-12-07",
-   "name": "OTTERVILLE",
-   "v": 0.19
+   "name": "PLATTE CITY",
+   "v": 0.2
   },
   "snow": {
    "date": "2026-11-27",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "QUILLAYUTE STATE",
-   "v": 0.82
+   "v": 0.92
   },
   "snow": {
    "date": "2026-11-26",
