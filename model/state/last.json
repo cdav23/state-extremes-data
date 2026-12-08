@@ -153,8 +153,8 @@
  "IL": {
   "rain": {
    "date": "2026-12-08",
-   "name": "SAVANNA",
-   "v": 0.09
+   "name": "LACON",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-11-26",
@@ -585,8 +585,8 @@
  "WY": {
   "rain": {
    "date": "2026-12-08",
-   "name": "NR LANDER",
-   "v": 0.09
+   "name": "NR KELLY",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-06",
