@@ -122,8 +122,8 @@
  "HI": {
   "rain": {
    "date": "2026-12-08",
-   "name": "NR LAUNIUPOKO",
-   "v": 0.82
+   "name": "NR WAILUA HOMESTEADS",
+   "v": 0.68
   }
  },
  "IA": {
@@ -273,8 +273,8 @@
  "MO": {
   "rain": {
    "date": "2026-12-08",
-   "name": "GALENA",
-   "v": 0.24
+   "name": "BRANSON",
+   "v": 0.19
   },
   "snow": {
    "date": "2026-11-27",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-08",
    "name": "NR AMANDA PARK",
-   "v": 2.01
+   "v": 2.02
   },
   "snow": {
    "date": "2026-11-26",
