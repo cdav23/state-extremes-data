@@ -309,7 +309,7 @@
  "NC": {
   "rain": {
    "date": "2026-12-08",
-   "name": "NR BOONE",
+   "name": "CHEROKEE",
    "v": 0.16
   },
   "snow": {
@@ -332,9 +332,9 @@
  },
  "NE": {
   "rain": {
-   "date": "2026-12-07",
-   "name": "GERING",
-   "v": 0.16
+   "date": "2026-12-08",
+   "name": "RAYMOND",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-06",
@@ -416,8 +416,8 @@
  },
  "OK": {
   "rain": {
-   "date": "2026-12-07",
-   "name": "DRIPPING SPRINGS",
+   "date": "2026-12-08",
+   "name": "SHAWNEE",
    "v": 0.07
   },
   "snow": {
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-08",
    "name": "NR RIVERPOINT",
-   "v": 1.05
+   "v": 1.06
   },
   "snow": {
    "date": "2026-11-26",
