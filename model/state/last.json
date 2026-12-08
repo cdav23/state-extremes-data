@@ -49,9 +49,9 @@
  },
  "CA": {
   "rain": {
-   "date": "2026-12-07",
-   "name": "KIRKWOOD",
-   "v": 1.96
+   "date": "2026-12-08",
+   "name": "NR LONE PINE",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-04",
@@ -110,8 +110,8 @@
  "GA": {
   "rain": {
    "date": "2026-12-08",
-   "name": "TIFTON",
-   "v": 0.06
+   "name": "NR JOHNS CREEK",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-11-27",
@@ -429,8 +429,8 @@
  "OR": {
   "rain": {
    "date": "2026-12-08",
-   "name": "FAIRVIEW",
-   "v": 0.06
+   "name": "NR WESTPORT",
+   "v": 0.1
   },
   "snow": {
    "date": "2026-11-22",
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2026-12-08",
-   "name": "NR AMANDA PARK",
-   "v": 0.12
+   "name": "NR NEILTON",
+   "v": 0.18
   },
   "snow": {
    "date": "2026-11-26",
