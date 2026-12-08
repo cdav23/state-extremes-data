@@ -39,7 +39,7 @@
   "rain": {
    "date": "2026-12-08",
    "name": "NR GRAND CANYON VILLAGE",
-   "v": 0.09
+   "v": 0.13
   },
   "snow": {
    "date": "2026-12-05",
@@ -50,8 +50,8 @@
  "CA": {
   "rain": {
    "date": "2026-12-08",
-   "name": "KIRKWOOD",
-   "v": 0.32
+   "name": "NR LONE PINE",
+   "v": 0.35
   },
   "snow": {
    "date": "2026-12-04",
@@ -62,8 +62,8 @@
  "CO": {
   "rain": {
    "date": "2026-12-08",
-   "name": "SEDALIA",
-   "v": 0.08
+   "name": "NR BROOK FOREST",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-07",
@@ -111,7 +111,7 @@
   "rain": {
    "date": "2026-12-08",
    "name": "NR JOHNS CREEK",
-   "v": 0.13
+   "v": 0.14
   },
   "snow": {
    "date": "2026-11-27",
@@ -141,8 +141,8 @@
  "ID": {
   "rain": {
    "date": "2026-12-08",
-   "name": "NR PIERCE",
-   "v": 0.12
+   "name": "NR COOLIN",
+   "v": 0.17
   },
   "snow": {
    "date": "2026-12-05",
@@ -381,8 +381,8 @@
  "NV": {
   "rain": {
    "date": "2026-12-08",
-   "name": "NR BAKER",
-   "v": 0.08
+   "name": "MOUNTAIN CITY",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-05",
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-08",
    "name": "NR HEBO",
-   "v": 1.74
+   "v": 1.96
   },
   "snow": {
    "date": "2026-11-22",
