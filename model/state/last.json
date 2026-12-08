@@ -98,8 +98,8 @@
  "FL": {
   "rain": {
    "date": "2026-12-08",
-   "name": "LEESBURG",
-   "v": 0.08
+   "name": "RIVER RIDGE",
+   "v": 0.2
   },
   "snow": {
    "date": "2026-01-18",
@@ -123,7 +123,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "NR WAILUA HOMESTEADS",
-   "v": 0.92
+   "v": 1.0
   }
  },
  "IA": {
@@ -297,7 +297,7 @@
  "MT": {
   "rain": {
    "date": "2026-12-07",
-   "name": "SWAN LAKE",
+   "name": "NR SNOWSLIP",
    "v": 0.08
   },
   "snow": {
