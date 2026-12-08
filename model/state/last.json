@@ -123,7 +123,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "NR WAILUA HOMESTEADS",
-   "v": 0.76
+   "v": 0.87
   }
  },
  "IA": {
@@ -274,7 +274,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "PLATTE CITY",
-   "v": 0.2
+   "v": 0.21
   },
   "snow": {
    "date": "2026-11-27",
@@ -526,7 +526,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "NR CLARKSVILLE",
-   "v": 5.19
+   "v": 5.43
   },
   "snow": {
    "date": "2026-11-27",
