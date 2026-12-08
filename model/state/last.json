@@ -123,7 +123,7 @@
   "rain": {
    "date": "2026-12-08",
    "name": "NR WAILUA HOMESTEADS",
-   "v": 0.11
+   "v": 0.16
   }
  },
  "IA": {
@@ -368,9 +368,9 @@
  },
  "NM": {
   "rain": {
-   "date": "2026-12-07",
-   "name": "NR CRYSTAL",
-   "v": 0.08
+   "date": "2026-12-08",
+   "name": "NR DULCE",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-07",
