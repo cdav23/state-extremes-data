@@ -62,8 +62,8 @@
  "CO": {
   "rain": {
    "date": "2026-12-08",
-   "name": "NR BROOK FOREST",
-   "v": 0.09
+   "name": "ROXBOROUGH PARK",
+   "v": 0.1
   },
   "snow": {
    "date": "2026-12-07",
@@ -123,14 +123,14 @@
   "rain": {
    "date": "2026-12-08",
    "name": "NR LAUNIUPOKO",
-   "v": 0.7
+   "v": 0.82
   }
  },
  "IA": {
   "rain": {
    "date": "2026-12-08",
-   "name": "MARQUETTE",
-   "v": 0.09
+   "name": "DECORAH",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-11-26",
@@ -141,8 +141,8 @@
  "ID": {
   "rain": {
    "date": "2026-12-08",
-   "name": "NR COOLIN",
-   "v": 0.17
+   "name": "BONNERS FERRY",
+   "v": 0.21
   },
   "snow": {
    "date": "2026-12-05",
@@ -178,7 +178,7 @@
   "rain": {
    "date": "2026-12-08",
    "name": "CEDAR VALE",
-   "v": 0.06
+   "v": 0.07
   },
   "snow": {
    "date": "2026-05-06",
@@ -285,8 +285,8 @@
  "MS": {
   "rain": {
    "date": "2026-12-08",
-   "name": "PHILADELPHIA",
-   "v": 0.07
+   "name": "CLEVELAND",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-01-24",
@@ -476,9 +476,9 @@
  },
  "SD": {
   "rain": {
-   "date": "2026-12-07",
-   "name": "NR HILL CITY",
-   "v": 0.07
+   "date": "2026-12-08",
+   "name": "NR OGLALA",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-06",
@@ -586,7 +586,7 @@
   "rain": {
    "date": "2026-12-08",
    "name": "NR BONDURANT",
-   "v": 0.07
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-06",
