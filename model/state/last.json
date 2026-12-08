@@ -123,7 +123,7 @@
   "rain": {
    "date": "2026-12-08",
    "name": "NR WAILUA HOMESTEADS",
-   "v": 0.26
+   "v": 0.31
   }
  },
  "IA": {
@@ -370,7 +370,7 @@
   "rain": {
    "date": "2026-12-08",
    "name": "NR DULCE",
-   "v": 0.06
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-07",
@@ -524,9 +524,9 @@
  },
  "VA": {
   "rain": {
-   "date": "2026-12-07",
-   "name": "NR CLARKSVILLE",
-   "v": 5.67
+   "date": "2026-12-08",
+   "name": "POUND",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-11-27",
