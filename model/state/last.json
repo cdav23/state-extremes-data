@@ -98,8 +98,8 @@
  "FL": {
   "rain": {
    "date": "2026-12-08",
-   "name": "LEESBURG",
-   "v": 0.5
+   "name": "NR LAND O' LAKES",
+   "v": 0.62
   },
   "snow": {
    "date": "2026-01-18",
@@ -274,7 +274,7 @@
   "rain": {
    "date": "2026-12-08",
    "name": "FISK",
-   "v": 0.05
+   "v": 0.09
   },
   "snow": {
    "date": "2026-11-27",
@@ -500,9 +500,9 @@
  },
  "TX": {
   "rain": {
-   "date": "2026-12-07",
-   "name": "NR SUNSET",
-   "v": 0.19
+   "date": "2026-12-08",
+   "name": "SHAVANO PARK",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-11-24",
