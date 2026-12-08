@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "NR CORDOVA",
-   "v": 1.89
+   "v": 1.97
   },
   "snow": {
    "date": "2026-12-06",
@@ -98,8 +98,8 @@
  "FL": {
   "rain": {
    "date": "2026-12-07",
-   "name": "MARIANA",
-   "v": 3.27
+   "name": "JACKSONVILLE",
+   "v": 3.45
   },
   "snow": {
    "date": "2026-01-18",
@@ -123,7 +123,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "NR WAILUA HOMESTEADS",
-   "v": 0.63
+   "v": 0.65
   }
  },
  "IA": {
@@ -166,7 +166,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "HUNTINGTON",
-   "v": 0.15
+   "v": 0.16
   },
   "snow": {
    "date": "2026-03-17",
@@ -177,7 +177,7 @@
  "KS": {
   "rain": {
    "date": "2026-12-07",
-   "name": "SABETHA",
+   "name": "ANTHONY",
    "v": 0.09
   },
   "snow": {
@@ -285,8 +285,8 @@
  "MS": {
   "rain": {
    "date": "2026-12-07",
-   "name": "CLEVELAND",
-   "v": 0.09
+   "name": "PHILADELPHIA",
+   "v": 0.23
   },
   "snow": {
    "date": "2026-01-24",
@@ -298,7 +298,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "SWAN LAKE",
-   "v": 0.07
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-06",
@@ -346,7 +346,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "BRISTOL",
-   "v": 3.21
+   "v": 3.52
   },
   "snow": {
    "date": "2026-11-15",
@@ -526,7 +526,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "NR CLARKSVILLE",
-   "v": 4.23
+   "v": 4.47
   },
   "snow": {
    "date": "2026-11-27",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "QUILLAYUTE STATE",
-   "v": 0.66
+   "v": 0.82
   },
   "snow": {
    "date": "2026-11-26",
@@ -585,8 +585,8 @@
  "WY": {
   "rain": {
    "date": "2026-12-07",
-   "name": "NR LANDER",
-   "v": 0.09
+   "name": "NR TEN SLEEP",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-06",
