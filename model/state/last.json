@@ -27,7 +27,7 @@
   "rain": {
    "date": "2026-12-08",
    "name": "MARIANNA",
-   "v": 0.08
+   "v": 0.09
   },
   "snow": {
    "date": "2026-11-26",
@@ -122,8 +122,8 @@
  "HI": {
   "rain": {
    "date": "2026-12-08",
-   "name": "NR LAUNIUPOKO",
-   "v": 0.61
+   "name": "NR WAILUA HOMESTEADS",
+   "v": 0.63
   }
  },
  "IA": {
@@ -141,8 +141,8 @@
  "ID": {
   "rain": {
    "date": "2026-12-08",
-   "name": "BONNERS FERRY",
-   "v": 0.11
+   "name": "NR PIERCE",
+   "v": 0.12
   },
   "snow": {
    "date": "2026-12-05",
@@ -273,8 +273,8 @@
  "MO": {
   "rain": {
    "date": "2026-12-08",
-   "name": "BRANSON",
-   "v": 0.19
+   "name": "BLUE SUMMIT",
+   "v": 0.24
   },
   "snow": {
    "date": "2026-11-27",
@@ -297,8 +297,8 @@
  "MT": {
   "rain": {
    "date": "2026-12-08",
-   "name": "HAUGAN",
-   "v": 0.09
+   "name": "NR SNOWSLIP",
+   "v": 0.1
   },
   "snow": {
    "date": "2026-12-06",
@@ -369,7 +369,7 @@
  "NM": {
   "rain": {
    "date": "2026-12-08",
-   "name": "NR RED RIVER",
+   "name": "NR DULCE",
    "v": 0.08
   },
   "snow": {
@@ -514,7 +514,7 @@
   "rain": {
    "date": "2026-12-08",
    "name": "NR EAST CARBON",
-   "v": 0.05
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-06",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-08",
    "name": "NR AMANDA PARK",
-   "v": 1.89
+   "v": 1.96
   },
   "snow": {
    "date": "2026-11-26",
