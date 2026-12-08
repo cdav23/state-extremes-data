@@ -62,8 +62,8 @@
  "CO": {
   "rain": {
    "date": "2026-12-08",
-   "name": "NR BEULAH VALLEY",
-   "v": 0.09
+   "name": "SEDALIA",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-07",
@@ -122,8 +122,8 @@
  "HI": {
   "rain": {
    "date": "2026-12-08",
-   "name": "NR WAILUA HOMESTEADS",
-   "v": 0.53
+   "name": "NR LAUNIUPOKO",
+   "v": 0.61
   }
  },
  "IA": {
@@ -178,7 +178,7 @@
   "rain": {
    "date": "2026-12-08",
    "name": "CEDAR VALE",
-   "v": 0.05
+   "v": 0.06
   },
   "snow": {
    "date": "2026-05-06",
@@ -201,8 +201,8 @@
  "LA": {
   "rain": {
    "date": "2026-12-08",
-   "name": "OAKDALE",
-   "v": 0.09
+   "name": "NR MONTPELIER",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-01-25",
@@ -273,8 +273,8 @@
  "MO": {
   "rain": {
    "date": "2026-12-08",
-   "name": "BLUE SUMMIT",
-   "v": 0.22
+   "name": "BRANSON",
+   "v": 0.19
   },
   "snow": {
    "date": "2026-11-27",
@@ -405,8 +405,8 @@
  "OH": {
   "rain": {
    "date": "2026-12-08",
-   "name": "WILLIAMSPORT",
-   "v": 0.21
+   "name": "TIPPECANOE",
+   "v": 0.13
   },
   "snow": {
    "date": "2026-03-28",
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-08",
    "name": "FAIRVIEW",
-   "v": 1.59
+   "v": 1.66
   },
   "snow": {
    "date": "2026-11-22",
