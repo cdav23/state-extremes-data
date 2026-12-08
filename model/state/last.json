@@ -26,8 +26,8 @@
  "AR": {
   "rain": {
    "date": "2026-12-08",
-   "name": "HOUSTON",
-   "v": 0.09
+   "name": "MARIANNA",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-11-26",
@@ -38,8 +38,8 @@
  "AZ": {
   "rain": {
    "date": "2026-12-08",
-   "name": "NR ALPINE",
-   "v": 0.07
+   "name": "NR BYLAS",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-05",
@@ -51,7 +51,7 @@
   "rain": {
    "date": "2026-12-08",
    "name": "KIRKWOOD",
-   "v": 0.24
+   "v": 0.27
   },
   "snow": {
    "date": "2026-12-04",
@@ -123,7 +123,7 @@
   "rain": {
    "date": "2026-12-08",
    "name": "NR WAILUA HOMESTEADS",
-   "v": 0.52
+   "v": 0.53
   }
  },
  "IA": {
@@ -273,8 +273,8 @@
  "MO": {
   "rain": {
    "date": "2026-12-08",
-   "name": "BLUE SUMMIT",
-   "v": 0.08
+   "name": "BRANSON",
+   "v": 0.19
   },
   "snow": {
    "date": "2026-11-27",
@@ -381,8 +381,8 @@
  "NV": {
   "rain": {
    "date": "2026-12-08",
-   "name": "GLENBROOK",
-   "v": 0.07
+   "name": "NR CALIENTE",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-05",
@@ -405,8 +405,8 @@
  "OH": {
   "rain": {
    "date": "2026-12-08",
-   "name": "BALLVILLE",
-   "v": 0.15
+   "name": "WILLIAMSPORT",
+   "v": 0.13
   },
   "snow": {
    "date": "2026-03-28",
@@ -526,7 +526,7 @@
   "rain": {
    "date": "2026-12-08",
    "name": "POUND",
-   "v": 0.06
+   "v": 0.07
   },
   "snow": {
    "date": "2026-11-27",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-08",
    "name": "NR AMANDA PARK",
-   "v": 1.4
+   "v": 1.75
   },
   "snow": {
    "date": "2026-11-26",
