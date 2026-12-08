@@ -166,7 +166,7 @@
   "rain": {
    "date": "2026-12-08",
    "name": "HUNTINGTON",
-   "v": 0.08
+   "v": 0.09
   },
   "snow": {
    "date": "2026-03-17",
@@ -201,8 +201,8 @@
  "LA": {
   "rain": {
    "date": "2026-12-08",
-   "name": "NR SORRENTO",
-   "v": 0.06
+   "name": "OAKDALE",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-01-25",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-08",
    "name": "NR RIVERPOINT",
-   "v": 0.89
+   "v": 1.0
   },
   "snow": {
    "date": "2026-11-26",
