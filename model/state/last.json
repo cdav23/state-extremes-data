@@ -27,7 +27,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "MAYFLOWER",
-   "v": 0.13
+   "v": 0.14
   },
   "snow": {
    "date": "2026-11-26",
@@ -123,7 +123,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "NR WAILUA HOMESTEADS",
-   "v": 0.66
+   "v": 0.67
   }
  },
  "IA": {
