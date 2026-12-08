@@ -109,9 +109,9 @@
  },
  "GA": {
   "rain": {
-   "date": "2026-12-07",
-   "name": "BLAKELY",
-   "v": 2.9
+   "date": "2026-12-08",
+   "name": "TIFTON",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-11-27",
@@ -356,9 +356,9 @@
  },
  "NJ": {
   "rain": {
-   "date": "2026-12-07",
-   "name": "ATLANTIC CITY",
-   "v": 1.22
+   "date": "2026-12-08",
+   "name": "MILLSTONE",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-03-12",
