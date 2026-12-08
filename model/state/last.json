@@ -63,7 +63,7 @@
   "rain": {
    "date": "2026-12-08",
    "name": "NR BEULAH VALLEY",
-   "v": 0.07
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-07",
@@ -165,8 +165,8 @@
  "IN": {
   "rain": {
    "date": "2026-12-08",
-   "name": "JEFFERSON",
-   "v": 0.09
+   "name": "MADISON",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-03-17",
@@ -176,9 +176,9 @@
  },
  "KS": {
   "rain": {
-   "date": "2026-12-07",
-   "name": "ANTHONY",
-   "v": 0.09
+   "date": "2026-12-08",
+   "name": "CEDAR VALE",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-05-06",
@@ -202,7 +202,7 @@
   "rain": {
    "date": "2026-12-08",
    "name": "OAKDALE",
-   "v": 0.08
+   "v": 0.09
   },
   "snow": {
    "date": "2026-01-25",
@@ -248,9 +248,9 @@
  },
  "MI": {
   "rain": {
-   "date": "2026-12-07",
-   "name": "BREEDSVILLE",
-   "v": 2.0
+   "date": "2026-12-08",
+   "name": "NEWBERRY",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-07",
@@ -261,8 +261,8 @@
  "MN": {
   "rain": {
    "date": "2026-12-08",
-   "name": "NR BAUDETTE",
-   "v": 0.07
+   "name": "LAKE BRONSON",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-06",
@@ -309,8 +309,8 @@
  "NC": {
   "rain": {
    "date": "2026-12-08",
-   "name": "NR GAMEWELL",
-   "v": 0.24
+   "name": "NR BOONE",
+   "v": 0.16
   },
   "snow": {
    "date": "2026-11-27",
@@ -501,8 +501,8 @@
  "TX": {
   "rain": {
    "date": "2026-12-08",
-   "name": "NR SPRING BRANCH",
-   "v": 0.08
+   "name": "NR SUNSET",
+   "v": 0.2
   },
   "snow": {
    "date": "2026-11-24",
