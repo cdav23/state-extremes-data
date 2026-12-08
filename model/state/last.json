@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "NR CORDOVA",
-   "v": 2.5
+   "v": 2.66
   },
   "snow": {
    "date": "2026-12-07",
@@ -188,9 +188,9 @@
  },
  "KY": {
   "rain": {
-   "date": "2026-12-07",
-   "name": "FALMOUTH",
-   "v": 0.1
+   "date": "2026-12-08",
+   "name": "BEATTYVILLE",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-11-27",
@@ -344,9 +344,9 @@
  },
  "NH": {
   "rain": {
-   "date": "2026-12-07",
-   "name": "BRISTOL",
-   "v": 4.42
+   "date": "2026-12-08",
+   "name": "NR CENTER OSSIPEE",
+   "v": 0.13
   },
   "snow": {
    "date": "2026-11-15",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "QUILLAYUTE STATE",
-   "v": 2.18
+   "v": 2.19
   },
   "snow": {
    "date": "2026-11-26",
