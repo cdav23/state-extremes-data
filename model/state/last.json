@@ -27,7 +27,7 @@
   "rain": {
    "date": "2026-12-08",
    "name": "MARIANNA",
-   "v": 0.07
+   "v": 0.08
   },
   "snow": {
    "date": "2026-11-26",
@@ -273,8 +273,8 @@
  "MO": {
   "rain": {
    "date": "2026-12-08",
-   "name": "BRANSON",
-   "v": 0.19
+   "name": "BLUE SUMMIT",
+   "v": 0.22
   },
   "snow": {
    "date": "2026-11-27",
@@ -298,7 +298,7 @@
   "rain": {
    "date": "2026-12-08",
    "name": "HAUGAN",
-   "v": 0.08
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-06",
@@ -369,7 +369,7 @@
  "NM": {
   "rain": {
    "date": "2026-12-08",
-   "name": "NR DULCE",
+   "name": "NR RED RIVER",
    "v": 0.08
   },
   "snow": {
@@ -512,9 +512,9 @@
  },
  "UT": {
   "rain": {
-   "date": "2026-12-07",
-   "name": "NR OAKLEY",
-   "v": 1.8
+   "date": "2026-12-08",
+   "name": "NR EAST CARBON",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-06",
@@ -526,7 +526,7 @@
   "rain": {
    "date": "2026-12-08",
    "name": "POUND",
-   "v": 0.07
+   "v": 0.08
   },
   "snow": {
    "date": "2026-11-27",
