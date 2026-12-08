@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-08",
    "name": "NR SAXMAN",
-   "v": 0.2
+   "v": 0.4
   },
   "snow": {
    "date": "2026-12-07",
@@ -98,8 +98,8 @@
  "FL": {
   "rain": {
    "date": "2026-12-08",
-   "name": "POLK CITY",
-   "v": 0.68
+   "name": "LAKE ALFRED",
+   "v": 0.97
   },
   "snow": {
    "date": "2026-01-18",
@@ -111,7 +111,7 @@
   "rain": {
    "date": "2026-12-08",
    "name": "NR JOHNS CREEK",
-   "v": 0.06
+   "v": 0.07
   },
   "snow": {
    "date": "2026-11-27",
@@ -121,9 +121,9 @@
  },
  "HI": {
   "rain": {
-   "date": "2026-12-07",
-   "name": "NR WAILUA HOMESTEADS",
-   "v": 1.27
+   "date": "2026-12-08",
+   "name": "KAPAA",
+   "v": 0.08
   }
  },
  "IA": {
@@ -429,8 +429,8 @@
  "OR": {
   "rain": {
    "date": "2026-12-08",
-   "name": "NR BARNESDALE",
-   "v": 0.31
+   "name": "FAIRVIEW",
+   "v": 0.35
   },
   "snow": {
    "date": "2026-11-22",
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2026-12-08",
-   "name": "NR AMANDA PARK",
-   "v": 0.45
+   "name": "NR NEILTON",
+   "v": 0.46
   },
   "snow": {
    "date": "2026-11-26",
