@@ -61,9 +61,9 @@
  },
  "CO": {
   "rain": {
-   "date": "2026-12-07",
-   "name": "UPPER BEAR CREEK",
-   "v": 0.24
+   "date": "2026-12-08",
+   "name": "NR LYONS",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-07",
@@ -123,7 +123,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "NR WAILUA HOMESTEADS",
-   "v": 1.06
+   "v": 1.1
   }
  },
  "IA": {
@@ -429,8 +429,8 @@
  "OR": {
   "rain": {
    "date": "2026-12-08",
-   "name": "NR WESTPORT",
-   "v": 0.1
+   "name": "NR BARNESDALE",
+   "v": 0.21
   },
   "snow": {
    "date": "2026-11-22",
