@@ -6,9 +6,9 @@
    "v": 2.14
   },
   "snow": {
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "name": "HAINES CUSTOMS",
-   "v": 11.0
+   "v": 6.0
   }
  },
  "AL": {
@@ -285,8 +285,8 @@
  "MS": {
   "rain": {
    "date": "2026-12-07",
-   "name": "COLLINSVILLE",
-   "v": 0.24
+   "name": "PHILADELPHIA",
+   "v": 0.23
   },
   "snow": {
    "date": "2026-01-24",
