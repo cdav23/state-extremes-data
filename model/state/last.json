@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-08",
    "name": "NR SAXMAN",
-   "v": 0.79
+   "v": 0.8
   },
   "snow": {
    "date": "2026-12-07",
@@ -39,7 +39,7 @@
   "rain": {
    "date": "2026-12-08",
    "name": "NR GRAND CANYON VILLAGE",
-   "v": 0.13
+   "v": 0.17
   },
   "snow": {
    "date": "2026-12-05",
@@ -51,7 +51,7 @@
   "rain": {
    "date": "2026-12-08",
    "name": "PONDEROSA",
-   "v": 0.38
+   "v": 0.46
   },
   "snow": {
    "date": "2026-12-04",
@@ -62,8 +62,8 @@
  "CO": {
   "rain": {
    "date": "2026-12-08",
-   "name": "ROXBOROUGH PARK",
-   "v": 0.1
+   "name": "NR BROOK FOREST",
+   "v": 0.12
   },
   "snow": {
    "date": "2026-12-07",
@@ -142,7 +142,7 @@
   "rain": {
    "date": "2026-12-08",
    "name": "BONNERS FERRY",
-   "v": 0.21
+   "v": 0.29
   },
   "snow": {
    "date": "2026-12-05",
@@ -297,8 +297,8 @@
  "MT": {
   "rain": {
    "date": "2026-12-08",
-   "name": "NR SNOWSLIP",
-   "v": 0.1
+   "name": "TROY",
+   "v": 0.32
   },
   "snow": {
    "date": "2026-12-06",
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-08",
    "name": "NR HEBO",
-   "v": 1.96
+   "v": 2.14
   },
   "snow": {
    "date": "2026-11-22",
@@ -514,7 +514,7 @@
   "rain": {
    "date": "2026-12-08",
    "name": "NR TABIONA",
-   "v": 7.0
+   "v": 10.87
   },
   "snow": {
    "date": "2026-12-06",
