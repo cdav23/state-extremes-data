@@ -27,7 +27,7 @@
   "rain": {
    "date": "2026-12-08",
    "name": "CAMDEN",
-   "v": 0.08
+   "v": 0.09
   },
   "snow": {
    "date": "2026-11-26",
@@ -50,8 +50,8 @@
  "CA": {
   "rain": {
    "date": "2026-12-08",
-   "name": "KIRKWOOD",
-   "v": 0.22
+   "name": "NR LONE PINE",
+   "v": 0.1
   },
   "snow": {
    "date": "2026-12-04",
@@ -153,8 +153,8 @@
  "IL": {
   "rain": {
    "date": "2026-12-08",
-   "name": "GREENVIEW",
-   "v": 0.09
+   "name": "LACON",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-11-26",
@@ -166,7 +166,7 @@
   "rain": {
    "date": "2026-12-08",
    "name": "HUNTINGTON",
-   "v": 0.05
+   "v": 0.06
   },
   "snow": {
    "date": "2026-03-17",
@@ -429,8 +429,8 @@
  "OR": {
   "rain": {
    "date": "2026-12-08",
-   "name": "NR BARNESDALE",
-   "v": 0.38
+   "name": "FAIRVIEW",
+   "v": 0.45
   },
   "snow": {
    "date": "2026-11-22",
