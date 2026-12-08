@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "NR CORDOVA",
-   "v": 2.42
+   "v": 2.5
   },
   "snow": {
    "date": "2026-12-07",
@@ -97,9 +97,9 @@
  },
  "FL": {
   "rain": {
-   "date": "2026-12-07",
-   "name": "JACKSONVILLE",
-   "v": 4.08
+   "date": "2026-12-08",
+   "name": "LEESBURG",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-01-18",
@@ -202,7 +202,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "LACOMBE",
-   "v": 0.15
+   "v": 0.16
   },
   "snow": {
    "date": "2026-01-25",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-07",
    "name": "QUILLAYUTE STATE",
-   "v": 2.07
+   "v": 2.18
   },
   "snow": {
    "date": "2026-11-26",
