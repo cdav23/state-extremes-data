@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-09",
    "name": "NR LORING",
-   "v": 2.78
+   "v": 2.8
   },
   "snow": {
    "date": "2026-12-07",
@@ -15,7 +15,7 @@
   "rain": {
    "date": "2026-12-09",
    "name": "MOBILE",
-   "v": 1.08
+   "v": 1.17
   },
   "snow": {
    "date": "2026-03-16",
@@ -99,7 +99,7 @@
   "rain": {
    "date": "2026-12-09",
    "name": "PENSACOLA",
-   "v": 1.24
+   "v": 1.32
   },
   "snow": {
    "date": "2026-01-18",
@@ -110,8 +110,8 @@
  "GA": {
   "rain": {
    "date": "2026-12-09",
-   "name": "NR LEARY",
-   "v": 0.38
+   "name": "BLAKELY",
+   "v": 0.5
   },
   "snow": {
    "date": "2026-11-27",
@@ -129,7 +129,7 @@
  "IA": {
   "rain": {
    "date": "2026-12-09",
-   "name": "MARQUETTE",
+   "name": "DECORAH",
    "v": 0.07
   },
   "snow": {
@@ -202,7 +202,7 @@
   "rain": {
    "date": "2026-12-09",
    "name": "GALLIANO",
-   "v": 0.68
+   "v": 0.85
   },
   "snow": {
    "date": "2026-01-25",
@@ -261,8 +261,8 @@
  "MN": {
   "rain": {
    "date": "2026-12-09",
-   "name": "NR LITTLEFORK",
-   "v": 0.07
+   "name": "NR HALLOCK",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-06",
@@ -465,8 +465,8 @@
  "SC": {
   "rain": {
    "date": "2026-12-09",
-   "name": "BATESBURG-LEESVILLE",
-   "v": 0.06
+   "name": "JENKINSVILLE",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-02-08",
@@ -513,8 +513,8 @@
  "UT": {
   "rain": {
    "date": "2026-12-09",
-   "name": "NR WHITEROCKS",
-   "v": 0.08
+   "name": "NR ALTAMONT",
+   "v": 0.1
   },
   "snow": {
    "date": "2026-12-06",
@@ -586,7 +586,7 @@
   "rain": {
    "date": "2026-12-09",
    "name": "NR ALTA",
-   "v": 0.22
+   "v": 0.23
   },
   "snow": {
    "date": "2026-12-06",
