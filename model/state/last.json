@@ -122,8 +122,8 @@
  "HI": {
   "rain": {
    "date": "2026-12-08",
-   "name": "NR MOUNTAIN VIEW",
-   "v": 0.8
+   "name": "NR WAIMEA",
+   "v": 0.88
   }
  },
  "IA": {
@@ -285,8 +285,8 @@
  "MS": {
   "rain": {
    "date": "2026-12-08",
-   "name": "CLEVELAND",
-   "v": 0.09
+   "name": "PHILADELPHIA",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-01-24",
@@ -297,8 +297,8 @@
  "MT": {
   "rain": {
    "date": "2026-12-08",
-   "name": "TROY",
-   "v": 0.59
+   "name": "TROUT CREEK",
+   "v": 0.78
   },
   "snow": {
    "date": "2026-12-06",
