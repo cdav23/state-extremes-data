@@ -110,8 +110,8 @@
  "GA": {
   "rain": {
    "date": "2026-12-09",
-   "name": "CARTERSVILLE",
-   "v": 0.1
+   "name": "WOODSTOCK",
+   "v": 0.14
   },
   "snow": {
    "date": "2026-11-27",
@@ -201,8 +201,8 @@
  "LA": {
   "rain": {
    "date": "2026-12-09",
-   "name": "NR SORRENTO",
-   "v": 0.22
+   "name": "NR CALVIN",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-01-25",
@@ -286,7 +286,7 @@
   "rain": {
    "date": "2026-12-09",
    "name": "NR ISOLA",
-   "v": 9.08
+   "v": 10.37
   },
   "snow": {
    "date": "2026-01-24",
