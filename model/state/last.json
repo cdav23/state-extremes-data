@@ -122,8 +122,8 @@
  "HI": {
   "rain": {
    "date": "2026-12-09",
-   "name": "HILO",
-   "v": 0.21
+   "name": "HONOKAA",
+   "v": 0.39
   }
  },
  "IA": {
@@ -141,8 +141,8 @@
  "ID": {
   "rain": {
    "date": "2026-12-09",
-   "name": "RIRIE",
-   "v": 0.1
+   "name": "NR LOWMAN",
+   "v": 0.11
   },
   "snow": {
    "date": "2026-12-05",
@@ -202,7 +202,7 @@
   "rain": {
    "date": "2026-12-09",
    "name": "NR SORRENTO",
-   "v": 0.09
+   "v": 0.15
   },
   "snow": {
    "date": "2026-01-25",
@@ -418,7 +418,7 @@
   "rain": {
    "date": "2026-12-09",
    "name": "SHAWNEE",
-   "v": 0.08
+   "v": 0.09
   },
   "snow": {
    "date": "2026-01-26",
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-09",
    "name": "FLORENCE",
-   "v": 0.05
+   "v": 0.08
   },
   "snow": {
    "date": "2026-11-22",
@@ -501,8 +501,8 @@
  "TX": {
   "rain": {
    "date": "2026-12-09",
-   "name": "NR HARPER",
-   "v": 0.1
+   "name": "FREDERICKSBURG",
+   "v": 0.11
   },
   "snow": {
    "date": "2026-11-24",
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2026-12-09",
-   "name": "FORKS",
-   "v": 0.18
+   "name": "QUILLAYUTE STATE",
+   "v": 0.28
   },
   "snow": {
    "date": "2026-11-26",
@@ -586,7 +586,7 @@
   "rain": {
    "date": "2026-12-09",
    "name": "NR ALTA",
-   "v": 0.13
+   "v": 0.14
   },
   "snow": {
    "date": "2026-12-06",
