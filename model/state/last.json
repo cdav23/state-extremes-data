@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-09",
    "name": "KETCHIKAN",
-   "v": 2.3
+   "v": 2.39
   },
   "snow": {
    "date": "2026-12-07",
@@ -50,8 +50,8 @@
  "CA": {
   "rain": {
    "date": "2026-12-09",
-   "name": "NR LONE PINE",
-   "v": 0.54
+   "name": "KIRKWOOD",
+   "v": 0.21
   },
   "snow": {
    "date": "2026-12-04",
@@ -62,8 +62,8 @@
  "CO": {
   "rain": {
    "date": "2026-12-09",
-   "name": "LEADVILLE",
-   "v": 0.11
+   "name": "ENGLEWOOD",
+   "v": 0.14
   },
   "snow": {
    "date": "2026-12-07",
@@ -333,8 +333,8 @@
  "NE": {
   "rain": {
    "date": "2026-12-09",
-   "name": "WAHOO",
-   "v": 0.06
+   "name": "NR HEMINGFORD",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-06",
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-09",
    "name": "NR HEBO",
-   "v": 1.38
+   "v": 1.43
   },
   "snow": {
    "date": "2026-11-22",
