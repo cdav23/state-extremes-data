@@ -110,7 +110,7 @@
  "GA": {
   "rain": {
    "date": "2026-12-09",
-   "name": "TIFTON",
+   "name": "WOODSTOCK",
    "v": 0.09
   },
   "snow": {
@@ -123,7 +123,7 @@
   "rain": {
    "date": "2026-12-09",
    "name": "HONOKAA",
-   "v": 0.92
+   "v": 1.33
   }
  },
  "IA": {
@@ -164,9 +164,9 @@
  },
  "IN": {
   "rain": {
-   "date": "2026-12-08",
-   "name": "MADISON",
-   "v": 0.09
+   "date": "2026-12-09",
+   "name": "JEFFERSON",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-03-17",
@@ -248,9 +248,9 @@
  },
  "MI": {
   "rain": {
-   "date": "2026-12-08",
-   "name": "BEAVER ISLAND",
-   "v": 0.06
+   "date": "2026-12-09",
+   "name": "PORT HOPE",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-07",
@@ -322,7 +322,7 @@
   "rain": {
    "date": "2026-12-09",
    "name": "DICKINSON",
-   "v": 0.06
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-06",
@@ -429,8 +429,8 @@
  "OR": {
   "rain": {
    "date": "2026-12-09",
-   "name": "FLORENCE",
-   "v": 0.1
+   "name": "NR MAPLETON",
+   "v": 0.15
   },
   "snow": {
    "date": "2026-11-22",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-09",
    "name": "QUILLAYUTE STATE",
-   "v": 0.36
+   "v": 0.46
   },
   "snow": {
    "date": "2026-11-26",
@@ -586,7 +586,7 @@
   "rain": {
    "date": "2026-12-09",
    "name": "NR ALTA",
-   "v": 0.17
+   "v": 0.21
   },
   "snow": {
    "date": "2026-12-06",
