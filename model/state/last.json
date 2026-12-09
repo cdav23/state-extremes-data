@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-08",
    "name": "YAKUTAT",
-   "v": 1.02
+   "v": 1.09
   },
   "snow": {
    "date": "2026-12-07",
@@ -122,8 +122,8 @@
  "HI": {
   "rain": {
    "date": "2026-12-08",
-   "name": "NR WAIMEA",
-   "v": 1.52
+   "name": "NR OLINDA",
+   "v": 1.91
   }
  },
  "IA": {
