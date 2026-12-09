@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-08",
    "name": "YAKUTAT",
-   "v": 1.39
+   "v": 1.4
   },
   "snow": {
    "date": "2026-12-07",
@@ -200,8 +200,8 @@
  },
  "LA": {
   "rain": {
-   "date": "2026-12-08",
-   "name": "LACOMBE",
+   "date": "2026-12-09",
+   "name": "NR CALVIN",
    "v": 0.06
   },
   "snow": {
