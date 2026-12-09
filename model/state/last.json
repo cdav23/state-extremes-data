@@ -27,7 +27,7 @@
   "rain": {
    "date": "2026-12-08",
    "name": "MARIANNA",
-   "v": 0.13
+   "v": 0.14
   },
   "snow": {
    "date": "2026-11-26",
@@ -122,8 +122,8 @@
  "HI": {
   "rain": {
    "date": "2026-12-08",
-   "name": "NR WAILUA HOMESTEADS",
-   "v": 0.68
+   "name": "TIKI GARDENS",
+   "v": 0.69
   }
  },
  "IA": {
@@ -141,8 +141,8 @@
  "ID": {
   "rain": {
    "date": "2026-12-08",
-   "name": "BONNERS FERRY",
-   "v": 0.55
+   "name": "SANDPOINT",
+   "v": 0.61
   },
   "snow": {
    "date": "2026-12-05",
