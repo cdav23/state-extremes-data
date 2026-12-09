@@ -50,8 +50,8 @@
  "CA": {
   "rain": {
    "date": "2026-12-09",
-   "name": "NR INDEPENDENCE",
-   "v": 0.07
+   "name": "NR LEWISTON",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-04",
@@ -141,8 +141,8 @@
  "ID": {
   "rain": {
    "date": "2026-12-09",
-   "name": "ELK CITY",
-   "v": 0.07
+   "name": "RIRIE",
+   "v": 0.1
   },
   "snow": {
    "date": "2026-12-05",
@@ -202,7 +202,7 @@
   "rain": {
    "date": "2026-12-09",
    "name": "NR CALVIN",
-   "v": 0.06
+   "v": 0.08
   },
   "snow": {
    "date": "2026-01-25",
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2026-12-09",
-   "name": "NR CLALLAM BAY",
-   "v": 0.09
+   "name": "NR SWEDE HEAVEN",
+   "v": 0.1
   },
   "snow": {
    "date": "2026-11-26",
