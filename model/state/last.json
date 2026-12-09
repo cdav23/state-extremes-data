@@ -15,7 +15,7 @@
   "rain": {
    "date": "2026-12-09",
    "name": "MOBILE",
-   "v": 0.95
+   "v": 1.02
   },
   "snow": {
    "date": "2026-03-16",
@@ -37,9 +37,9 @@
  },
  "AZ": {
   "rain": {
-   "date": "2026-12-08",
-   "name": "NR GRAND CANYON VILLAGE",
-   "v": 0.18
+   "date": "2026-12-09",
+   "name": "NR FREDONIA",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-05",
@@ -63,7 +63,7 @@
   "rain": {
    "date": "2026-12-09",
    "name": "LEADVILLE",
-   "v": 0.1
+   "v": 0.11
   },
   "snow": {
    "date": "2026-12-07",
@@ -98,8 +98,8 @@
  "FL": {
   "rain": {
    "date": "2026-12-09",
-   "name": "PENSACOLA",
-   "v": 0.18
+   "name": "WHITING",
+   "v": 0.28
   },
   "snow": {
    "date": "2026-01-18",
@@ -123,7 +123,7 @@
   "rain": {
    "date": "2026-12-09",
    "name": "NR WAIMEA",
-   "v": 2.41
+   "v": 2.67
   }
  },
  "IA": {
@@ -537,8 +537,8 @@
  "VT": {
   "rain": {
    "date": "2026-12-09",
-   "name": "MORRISVILLE",
-   "v": 0.07
+   "name": "WOLCOTT",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-11-13",
