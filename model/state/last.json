@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-09",
    "name": "KETCHIKAN",
-   "v": 1.77
+   "v": 2.05
   },
   "snow": {
    "date": "2026-12-07",
@@ -51,7 +51,7 @@
   "rain": {
    "date": "2026-12-09",
    "name": "NR LONE PINE",
-   "v": 0.39
+   "v": 0.54
   },
   "snow": {
    "date": "2026-12-04",
@@ -332,8 +332,8 @@
  },
  "NE": {
   "rain": {
-   "date": "2026-12-08",
-   "name": "RAYMOND",
+   "date": "2026-12-09",
+   "name": "NR HEMINGFORD",
    "v": 0.05
   },
   "snow": {
@@ -429,8 +429,8 @@
  "OR": {
   "rain": {
    "date": "2026-12-09",
-   "name": "FAIRVIEW",
-   "v": 0.72
+   "name": "NR HEBO",
+   "v": 0.76
   },
   "snow": {
    "date": "2026-11-22",
@@ -502,7 +502,7 @@
   "rain": {
    "date": "2026-12-09",
    "name": "NR MARQUEZ",
-   "v": 0.33
+   "v": 0.34
   },
   "snow": {
    "date": "2026-11-24",
