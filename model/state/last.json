@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-09",
    "name": "KETCHIKAN",
-   "v": 1.4
+   "v": 1.61
   },
   "snow": {
    "date": "2026-12-07",
@@ -51,7 +51,7 @@
   "rain": {
    "date": "2026-12-09",
    "name": "NR LONE PINE",
-   "v": 0.34
+   "v": 0.37
   },
   "snow": {
    "date": "2026-12-04",
@@ -123,7 +123,7 @@
   "rain": {
    "date": "2026-12-09",
    "name": "HONOKAA",
-   "v": 1.33
+   "v": 1.5
   }
  },
  "IA": {
@@ -429,8 +429,8 @@
  "OR": {
   "rain": {
    "date": "2026-12-09",
-   "name": "NR MAPLETON",
-   "v": 0.19
+   "name": "FAIRVIEW",
+   "v": 0.22
   },
   "snow": {
    "date": "2026-11-22",
@@ -502,7 +502,7 @@
   "rain": {
    "date": "2026-12-09",
    "name": "NR MARQUEZ",
-   "v": 0.24
+   "v": 0.32
   },
   "snow": {
    "date": "2026-11-24",
@@ -536,9 +536,9 @@
  },
  "VT": {
   "rain": {
-   "date": "2026-12-07",
-   "name": "NR CHIMNEY HILL",
-   "v": 1.37
+   "date": "2026-12-09",
+   "name": "NR UNDERHILL CENTER",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-11-13",
