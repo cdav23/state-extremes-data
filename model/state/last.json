@@ -98,8 +98,8 @@
  "FL": {
   "rain": {
    "date": "2026-12-09",
-   "name": "WHITING",
-   "v": 0.28
+   "name": "PENSACOLA",
+   "v": 0.34
   },
   "snow": {
    "date": "2026-01-18",
@@ -141,8 +141,8 @@
  "ID": {
   "rain": {
    "date": "2026-12-09",
-   "name": "ELK CITY",
-   "v": 0.17
+   "name": "NR PRINCETON",
+   "v": 0.25
   },
   "snow": {
    "date": "2026-12-05",
@@ -249,7 +249,7 @@
  "MI": {
   "rain": {
    "date": "2026-12-09",
-   "name": "PORT HOPE",
+   "name": "NR COVINGTON",
    "v": 0.07
   },
   "snow": {
@@ -286,7 +286,7 @@
   "rain": {
    "date": "2026-12-09",
    "name": "NR ISOLA",
-   "v": 17.24
+   "v": 18.69
   },
   "snow": {
    "date": "2026-01-24",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-09",
    "name": "NR AMANDA PARK",
-   "v": 1.67
+   "v": 2.03
   },
   "snow": {
    "date": "2026-11-26",
