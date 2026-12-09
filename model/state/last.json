@@ -2,8 +2,8 @@
  "AK": {
   "rain": {
    "date": "2026-12-09",
-   "name": "KETCHIKAN",
-   "v": 0.11
+   "name": "METLAKATLA",
+   "v": 0.2
   },
   "snow": {
    "date": "2026-12-07",
@@ -109,9 +109,9 @@
  },
  "GA": {
   "rain": {
-   "date": "2026-12-08",
-   "name": "NR JOHNS CREEK",
-   "v": 0.2
+   "date": "2026-12-09",
+   "name": "TIFTON",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-11-27",
@@ -121,9 +121,9 @@
  },
  "HI": {
   "rain": {
-   "date": "2026-12-08",
-   "name": "NR WAIMEA",
-   "v": 3.08
+   "date": "2026-12-09",
+   "name": "MOUNTAIN VIEW",
+   "v": 0.1
   }
  },
  "IA": {
@@ -201,8 +201,8 @@
  "LA": {
   "rain": {
    "date": "2026-12-09",
-   "name": "NR CALVIN",
-   "v": 0.08
+   "name": "NR SORRENTO",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-01-25",
@@ -418,7 +418,7 @@
   "rain": {
    "date": "2026-12-09",
    "name": "SHAWNEE",
-   "v": 0.06
+   "v": 0.08
   },
   "snow": {
    "date": "2026-01-26",
@@ -428,9 +428,9 @@
  },
  "OR": {
   "rain": {
-   "date": "2026-12-08",
-   "name": "NR HEBO",
-   "v": 2.29
+   "date": "2026-12-09",
+   "name": "FLORENCE",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-11-22",
@@ -502,7 +502,7 @@
   "rain": {
    "date": "2026-12-09",
    "name": "NR HARPER",
-   "v": 0.09
+   "v": 0.1
   },
   "snow": {
    "date": "2026-11-24",
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2026-12-09",
-   "name": "NR SWEDE HEAVEN",
-   "v": 0.1
+   "name": "QUILLAYUTE STATE",
+   "v": 0.18
   },
   "snow": {
    "date": "2026-11-26",
