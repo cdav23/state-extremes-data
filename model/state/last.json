@@ -286,7 +286,7 @@
   "rain": {
    "date": "2026-12-09",
    "name": "NR ISOLA",
-   "v": 6.5
+   "v": 7.79
   },
   "snow": {
    "date": "2026-01-24",
@@ -549,7 +549,7 @@
  "WA": {
   "rain": {
    "date": "2026-12-09",
-   "name": "QUILLAYUTE STATE",
+   "name": "FORKS",
    "v": 0.28
   },
   "snow": {
