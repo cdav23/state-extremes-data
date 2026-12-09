@@ -27,7 +27,7 @@
   "rain": {
    "date": "2026-12-09",
    "name": "MARIANNA",
-   "v": 0.19
+   "v": 0.2
   },
   "snow": {
    "date": "2026-11-26",
@@ -369,8 +369,8 @@
  "NM": {
   "rain": {
    "date": "2026-12-09",
-   "name": "NR DULCE",
-   "v": 0.08
+   "name": "NR CRYSTAL",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-07",
@@ -381,8 +381,8 @@
  "NV": {
   "rain": {
    "date": "2026-12-09",
-   "name": "NR TONOPAH",
-   "v": 0.09
+   "name": "NR CARLIN",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-05",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-09",
    "name": "NR AMANDA PARK",
-   "v": 2.23
+   "v": 2.62
   },
   "snow": {
    "date": "2026-11-26",
