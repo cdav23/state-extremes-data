@@ -15,7 +15,7 @@
   "rain": {
    "date": "2026-12-09",
    "name": "MOBILE",
-   "v": 1.06
+   "v": 1.08
   },
   "snow": {
    "date": "2026-03-16",
@@ -39,7 +39,7 @@
   "rain": {
    "date": "2026-12-09",
    "name": "NR GRAND CANYON VILLAGE",
-   "v": 0.19
+   "v": 0.15
   },
   "snow": {
    "date": "2026-12-05",
@@ -110,8 +110,8 @@
  "GA": {
   "rain": {
    "date": "2026-12-09",
-   "name": "BLAKELY",
-   "v": 0.29
+   "name": "NR LEARY",
+   "v": 0.38
   },
   "snow": {
    "date": "2026-11-27",
@@ -142,7 +142,7 @@
   "rain": {
    "date": "2026-12-09",
    "name": "NR PRINCETON",
-   "v": 0.43
+   "v": 0.49
   },
   "snow": {
    "date": "2026-12-05",
@@ -286,7 +286,7 @@
   "rain": {
    "date": "2026-12-09",
    "name": "NR ISOLA",
-   "v": 21.56
+   "v": 22.92
   },
   "snow": {
    "date": "2026-01-24",
@@ -310,7 +310,7 @@
   "rain": {
    "date": "2026-12-09",
    "name": "SYLVA",
-   "v": 0.1
+   "v": 0.12
   },
   "snow": {
    "date": "2026-11-27",
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-09",
    "name": "NR HEBO",
-   "v": 1.63
+   "v": 1.7
   },
   "snow": {
    "date": "2026-11-22",
@@ -465,8 +465,8 @@
  "SC": {
   "rain": {
    "date": "2026-12-09",
-   "name": "NR CENTERVILLE",
-   "v": 0.05
+   "name": "BATESBURG-LEESVILLE",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-02-08",
@@ -513,7 +513,7 @@
  "UT": {
   "rain": {
    "date": "2026-12-09",
-   "name": "NR WOODLAND HILLS",
+   "name": "NR VERNON",
    "v": 0.09
   },
   "snow": {
@@ -561,8 +561,8 @@
  "WI": {
   "rain": {
    "date": "2026-12-09",
-   "name": "JUNEAU",
-   "v": 0.09
+   "name": "NORTHPORT",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-11-23",
