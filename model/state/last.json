@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-08",
    "name": "NR CORDOVA",
-   "v": 0.9
+   "v": 0.97
   },
   "snow": {
    "date": "2026-12-07",
@@ -122,8 +122,8 @@
  "HI": {
   "rain": {
    "date": "2026-12-08",
-   "name": "TIKI GARDENS",
-   "v": 0.71
+   "name": "NR MOUNTAIN VIEW",
+   "v": 0.8
   }
  },
  "IA": {
@@ -166,7 +166,7 @@
   "rain": {
    "date": "2026-12-08",
    "name": "MADISON",
-   "v": 0.08
+   "v": 0.09
   },
   "snow": {
    "date": "2026-03-17",
