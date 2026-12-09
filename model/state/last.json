@@ -141,7 +141,7 @@
  "ID": {
   "rain": {
    "date": "2026-12-09",
-   "name": "NR PRINCETON",
+   "name": "ELK CITY",
    "v": 0.17
   },
   "snow": {
@@ -481,9 +481,9 @@
    "v": 0.08
   },
   "snow": {
-   "date": "2026-12-06",
-   "name": "NR TERRY PEAK",
-   "v": 3.5
+   "date": "2026-12-09",
+   "name": "LEAD",
+   "v": 1.0
   }
  },
  "TN": {
