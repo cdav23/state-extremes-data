@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-09",
    "name": "KETCHIKAN",
-   "v": 2.39
+   "v": 2.5
   },
   "snow": {
    "date": "2026-12-07",
@@ -38,8 +38,8 @@
  "AZ": {
   "rain": {
    "date": "2026-12-09",
-   "name": "NR THATCHER",
-   "v": 0.06
+   "name": "NR GRAND CANYON VILLAGE",
+   "v": 0.11
   },
   "snow": {
    "date": "2026-12-05",
@@ -50,8 +50,8 @@
  "CA": {
   "rain": {
    "date": "2026-12-09",
-   "name": "KIRKWOOD",
-   "v": 0.21
+   "name": "NR LONE PINE",
+   "v": 0.61
   },
   "snow": {
    "date": "2026-12-04",
@@ -63,7 +63,7 @@
   "rain": {
    "date": "2026-12-09",
    "name": "ENGLEWOOD",
-   "v": 0.14
+   "v": 0.17
   },
   "snow": {
    "date": "2026-12-07",
@@ -128,9 +128,9 @@
  },
  "IA": {
   "rain": {
-   "date": "2026-12-08",
-   "name": "DECORAH",
-   "v": 0.09
+   "date": "2026-12-09",
+   "name": "MARQUETTE",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-11-26",
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-09",
    "name": "NR HEBO",
-   "v": 1.43
+   "v": 1.5
   },
   "snow": {
    "date": "2026-11-22",
