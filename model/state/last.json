@@ -309,8 +309,8 @@
  "NC": {
   "rain": {
    "date": "2026-12-09",
-   "name": "SYLVA",
-   "v": 0.12
+   "name": "HAYESVILLE",
+   "v": 0.89
   },
   "snow": {
    "date": "2026-11-27",
@@ -370,7 +370,7 @@
   "rain": {
    "date": "2026-12-09",
    "name": "NR CRYSTAL",
-   "v": 0.05
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-07",
@@ -513,8 +513,8 @@
  "UT": {
   "rain": {
    "date": "2026-12-09",
-   "name": "NR VERNON",
-   "v": 0.09
+   "name": "NR WHITEROCKS",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-06",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-09",
    "name": "NR AMANDA PARK",
-   "v": 2.62
+   "v": 2.72
   },
   "snow": {
    "date": "2026-11-26",
