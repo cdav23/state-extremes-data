@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-08",
    "name": "YAKUTAT",
-   "v": 1.09
+   "v": 1.2
   },
   "snow": {
    "date": "2026-12-07",
@@ -122,8 +122,8 @@
  "HI": {
   "rain": {
    "date": "2026-12-08",
-   "name": "NR OLINDA",
-   "v": 1.91
+   "name": "NR WAIMEA",
+   "v": 2.08
   }
  },
  "IA": {
@@ -344,9 +344,9 @@
  },
  "NH": {
   "rain": {
-   "date": "2026-12-08",
-   "name": "MILTON",
-   "v": 0.1
+   "date": "2026-12-09",
+   "name": "NR CENTER OSSIPEE",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-11-15",
