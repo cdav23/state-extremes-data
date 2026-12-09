@@ -111,7 +111,7 @@
   "rain": {
    "date": "2026-12-08",
    "name": "NR JOHNS CREEK",
-   "v": 0.19
+   "v": 0.2
   },
   "snow": {
    "date": "2026-11-27",
@@ -141,8 +141,8 @@
  "ID": {
   "rain": {
    "date": "2026-12-08",
-   "name": "SANDPOINT",
-   "v": 0.62
+   "name": "NR PIERCE",
+   "v": 0.65
   },
   "snow": {
    "date": "2026-12-05",
