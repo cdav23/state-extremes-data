@@ -15,7 +15,7 @@
   "rain": {
    "date": "2026-12-09",
    "name": "MOBILE",
-   "v": 0.9
+   "v": 0.94
   },
   "snow": {
    "date": "2026-03-16",
@@ -62,7 +62,7 @@
  "CO": {
   "rain": {
    "date": "2026-12-09",
-   "name": "BLUE RIVER",
+   "name": "LEADVILLE",
    "v": 0.1
   },
   "snow": {
@@ -98,8 +98,8 @@
  "FL": {
   "rain": {
    "date": "2026-12-09",
-   "name": "NR BUCKHEAD RIDGE",
-   "v": 0.14
+   "name": "PENSACOLA",
+   "v": 0.18
   },
   "snow": {
    "date": "2026-01-18",
@@ -123,7 +123,7 @@
   "rain": {
    "date": "2026-12-09",
    "name": "NR WAIMEA",
-   "v": 2.18
+   "v": 2.41
   }
  },
  "IA": {
@@ -166,7 +166,7 @@
   "rain": {
    "date": "2026-12-09",
    "name": "JEFFERSON",
-   "v": 0.06
+   "v": 0.07
   },
   "snow": {
    "date": "2026-03-17",
@@ -202,7 +202,7 @@
   "rain": {
    "date": "2026-12-09",
    "name": "NEW ORLEANS",
-   "v": 0.3
+   "v": 0.31
   },
   "snow": {
    "date": "2026-01-25",
@@ -477,8 +477,8 @@
  "SD": {
   "rain": {
    "date": "2026-12-09",
-   "name": "NR MORRISTOWN",
-   "v": 0.07
+   "name": "MOBRIDGE",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-06",
