@@ -51,7 +51,7 @@
   "rain": {
    "date": "2026-12-09",
    "name": "NR LONE PINE",
-   "v": 0.7
+   "v": 0.77
   },
   "snow": {
    "date": "2026-12-04",
@@ -63,7 +63,7 @@
   "rain": {
    "date": "2026-12-09",
    "name": "ENGLEWOOD",
-   "v": 0.18
+   "v": 0.19
   },
   "snow": {
    "date": "2026-12-07",
@@ -110,8 +110,8 @@
  "GA": {
   "rain": {
    "date": "2026-12-09",
-   "name": "BLAKELY",
-   "v": 0.5
+   "name": "NR LEARY",
+   "v": 0.68
   },
   "snow": {
    "date": "2026-11-27",
@@ -297,8 +297,8 @@
  "MT": {
   "rain": {
    "date": "2026-12-09",
-   "name": "GLENDIVE",
-   "v": 0.14
+   "name": "NR VICTOR",
+   "v": 0.15
   },
   "snow": {
    "date": "2026-12-06",
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-09",
    "name": "NR HEBO",
-   "v": 1.7
+   "v": 1.74
   },
   "snow": {
    "date": "2026-11-22",
@@ -465,8 +465,8 @@
  "SC": {
   "rain": {
    "date": "2026-12-09",
-   "name": "JENKINSVILLE",
-   "v": 0.07
+   "name": "BATESBURG-LEESVILLE",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-02-08",
