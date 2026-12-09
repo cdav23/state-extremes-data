@@ -61,9 +61,9 @@
  },
  "CO": {
   "rain": {
-   "date": "2026-12-08",
-   "name": "NR BROOK FOREST",
-   "v": 0.13
+   "date": "2026-12-09",
+   "name": "NR LYONS",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-07",
@@ -122,8 +122,8 @@
  "HI": {
   "rain": {
    "date": "2026-12-09",
-   "name": "MOUNTAIN VIEW",
-   "v": 0.1
+   "name": "HAWI",
+   "v": 0.14
   }
  },
  "IA": {
@@ -285,8 +285,8 @@
  "MS": {
   "rain": {
    "date": "2026-12-09",
-   "name": "NR BELZONI",
-   "v": 2.0
+   "name": "NR ISOLA",
+   "v": 6.5
   },
   "snow": {
    "date": "2026-01-24",
@@ -560,9 +560,9 @@
  },
  "WI": {
   "rain": {
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "name": "JUNEAU",
-   "v": 0.06
+   "v": 0.09
   },
   "snow": {
    "date": "2026-11-23",
