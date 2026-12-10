@@ -50,8 +50,8 @@
  "CA": {
   "rain": {
    "date": "2026-12-10",
-   "name": "NR LONE PINE",
-   "v": 0.19
+   "name": "NR MARKLEEVILLE",
+   "v": 0.1
   },
   "snow": {
    "date": "2026-12-04",
@@ -99,7 +99,7 @@
   "rain": {
    "date": "2026-12-10",
    "name": "WESLEY CHAPEL",
-   "v": 1.26
+   "v": 1.31
   },
   "snow": {
    "date": "2026-01-18",
@@ -273,8 +273,8 @@
  "MO": {
   "rain": {
    "date": "2026-12-10",
-   "name": "VANDALIA",
-   "v": 0.11
+   "name": "TROY",
+   "v": 0.13
   },
   "snow": {
    "date": "2026-11-27",
@@ -297,8 +297,8 @@
  "MT": {
   "rain": {
    "date": "2026-12-10",
-   "name": "SNOWSLIP",
-   "v": 0.25
+   "name": "NR YAAK",
+   "v": 0.3
   },
   "snow": {
    "date": "2026-12-06",
@@ -310,7 +310,7 @@
   "rain": {
    "date": "2026-12-10",
    "name": "NR ROBBINSVILLE",
-   "v": 0.31
+   "v": 0.39
   },
   "snow": {
    "date": "2026-11-27",
@@ -573,8 +573,8 @@
  "WV": {
   "rain": {
    "date": "2026-12-10",
-   "name": "MONTROSE",
-   "v": 0.12
+   "name": "PARSONS",
+   "v": 0.13
   },
   "snow": {
    "date": "2026-11-28",
