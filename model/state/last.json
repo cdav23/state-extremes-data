@@ -2,8 +2,8 @@
  "AK": {
   "rain": {
    "date": "2026-12-10",
-   "name": "NR NAUKATI BAY",
-   "v": 0.07
+   "name": "NR SITKA",
+   "v": 0.11
   },
   "snow": {
    "date": "2026-12-07",
@@ -15,7 +15,7 @@
   "rain": {
    "date": "2026-12-10",
    "name": "COLUMBIA",
-   "v": 0.06
+   "v": 0.07
   },
   "snow": {
    "date": "2026-03-16",
@@ -98,8 +98,8 @@
  "FL": {
   "rain": {
    "date": "2026-12-10",
-   "name": "NR GLEN ST. MARY",
-   "v": 1.03
+   "name": "CLEARWATER AIR PARK",
+   "v": 1.11
   },
   "snow": {
    "date": "2026-01-18",
@@ -111,7 +111,7 @@
   "rain": {
    "date": "2026-12-10",
    "name": "NR WAYNESVILLE",
-   "v": 1.54
+   "v": 1.56
   },
   "snow": {
    "date": "2026-11-27",
@@ -273,8 +273,8 @@
  "MO": {
   "rain": {
    "date": "2026-12-10",
-   "name": "EWING",
-   "v": 0.05
+   "name": "NR RUSH HILL",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-11-27",
@@ -404,9 +404,9 @@
  },
  "OH": {
   "rain": {
-   "date": "2026-12-09",
-   "name": "TIFFIN",
-   "v": 0.09
+   "date": "2026-12-10",
+   "name": "VINCENT",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-03-28",
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-10",
    "name": "FLORENCE",
-   "v": 0.09
+   "v": 0.11
   },
   "snow": {
    "date": "2026-11-22",
@@ -466,7 +466,7 @@
   "rain": {
    "date": "2026-12-10",
    "name": "NR ADAMS RUN",
-   "v": 0.55
+   "v": 0.67
   },
   "snow": {
    "date": "2026-02-08",
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2026-12-10",
-   "name": "NR NORTHPORT",
-   "v": 0.27
+   "name": "NR AMANDA PARK",
+   "v": 0.36
   },
   "snow": {
    "date": "2026-11-26",
@@ -573,8 +573,8 @@
  "WV": {
   "rain": {
    "date": "2026-12-10",
-   "name": "JUNIOR",
-   "v": 0.08
+   "name": "PARSONS",
+   "v": 0.11
   },
   "snow": {
    "date": "2026-11-28",
@@ -586,7 +586,7 @@
   "rain": {
    "date": "2026-12-10",
    "name": "NR ALTA",
-   "v": 0.12
+   "v": 0.13
   },
   "snow": {
    "date": "2026-12-06",
