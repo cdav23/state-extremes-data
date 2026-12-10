@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-10",
    "name": "NR SITKA",
-   "v": 0.29
+   "v": 0.3
   },
   "snow": {
    "date": "2026-12-07",
@@ -129,8 +129,8 @@
  "IA": {
   "rain": {
    "date": "2026-12-10",
-   "name": "HAMBURG",
-   "v": 0.07
+   "name": "PALO",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-11-26",
@@ -429,8 +429,8 @@
  "OR": {
   "rain": {
    "date": "2026-12-10",
-   "name": "BROOKINGS",
-   "v": 0.76
+   "name": "NR BARNESDALE",
+   "v": 0.78
   },
   "snow": {
    "date": "2026-11-22",
@@ -501,8 +501,8 @@
  "TX": {
   "rain": {
    "date": "2026-12-10",
-   "name": "MARSHALL",
-   "v": 0.06
+   "name": "ROSE HILL ACRES",
+   "v": 0.11
   },
   "snow": {
    "date": "2026-11-24",
