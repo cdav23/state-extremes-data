@@ -298,7 +298,7 @@
   "rain": {
    "date": "2026-12-09",
    "name": "HAUGAN",
-   "v": 0.21
+   "v": 0.23
   },
   "snow": {
    "date": "2026-12-06",
@@ -309,7 +309,7 @@
  "NC": {
   "rain": {
    "date": "2026-12-10",
-   "name": "NR DURHAM",
+   "name": "ROBERDEL",
    "v": 0.07
   },
   "snow": {
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-09",
    "name": "NR AMANDA PARK",
-   "v": 3.5
+   "v": 3.58
   },
   "snow": {
    "date": "2026-11-26",
