@@ -153,8 +153,8 @@
  "IL": {
   "rain": {
    "date": "2026-12-10",
-   "name": "QUINCY",
-   "v": 0.08
+   "name": "HARDIN",
+   "v": 0.22
   },
   "snow": {
    "date": "2026-11-26",
@@ -225,7 +225,7 @@
  "MD": {
   "rain": {
    "date": "2026-12-10",
-   "name": "NR ACCIDENT",
+   "name": "OAKLAND",
    "v": 0.06
   },
   "snow": {
@@ -309,7 +309,7 @@
  "NC": {
   "rain": {
    "date": "2026-12-10",
-   "name": "NR ROBBINSVILLE",
+   "name": "NR SHALLOTTE",
    "v": 0.39
   },
   "snow": {
@@ -466,7 +466,7 @@
   "rain": {
    "date": "2026-12-10",
    "name": "MOUNT PLEASANT",
-   "v": 0.85
+   "v": 0.86
   },
   "snow": {
    "date": "2026-02-08",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-10",
    "name": "NR AMANDA PARK",
-   "v": 0.92
+   "v": 1.2
   },
   "snow": {
    "date": "2026-11-26",
