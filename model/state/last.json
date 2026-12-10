@@ -15,7 +15,7 @@
   "rain": {
    "date": "2026-12-10",
    "name": "COLUMBIA",
-   "v": 0.07
+   "v": 0.08
   },
   "snow": {
    "date": "2026-03-16",
@@ -111,7 +111,7 @@
   "rain": {
    "date": "2026-12-10",
    "name": "NR WAYNESVILLE",
-   "v": 1.56
+   "v": 1.61
   },
   "snow": {
    "date": "2026-11-27",
@@ -122,8 +122,8 @@
  "HI": {
   "rain": {
    "date": "2026-12-10",
-   "name": "NR HANA",
-   "v": 0.25
+   "name": "NR LAUNIUPOKO",
+   "v": 0.36
   }
  },
  "IA": {
@@ -200,9 +200,9 @@
  },
  "LA": {
   "rain": {
-   "date": "2026-12-09",
-   "name": "GALLIANO",
-   "v": 0.93
+   "date": "2026-12-10",
+   "name": "NR SORRENTO",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-01-25",
@@ -346,7 +346,7 @@
   "rain": {
    "date": "2026-12-10",
    "name": "NR CENTER OSSIPEE",
-   "v": 0.06
+   "v": 0.07
   },
   "snow": {
    "date": "2026-11-15",
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-10",
    "name": "FLORENCE",
-   "v": 0.11
+   "v": 0.13
   },
   "snow": {
    "date": "2026-11-22",
@@ -466,7 +466,7 @@
   "rain": {
    "date": "2026-12-10",
    "name": "NR ADAMS RUN",
-   "v": 0.67
+   "v": 0.73
   },
   "snow": {
    "date": "2026-02-08",
@@ -501,8 +501,8 @@
  "TX": {
   "rain": {
    "date": "2026-12-10",
-   "name": "SHAVANO PARK",
-   "v": 0.07
+   "name": "MARSHALL",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-11-24",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-10",
    "name": "NR AMANDA PARK",
-   "v": 0.36
+   "v": 0.44
   },
   "snow": {
    "date": "2026-11-26",
@@ -573,8 +573,8 @@
  "WV": {
   "rain": {
    "date": "2026-12-10",
-   "name": "NR MIDDLEBOURNE",
-   "v": 0.11
+   "name": "MONTROSE",
+   "v": 0.12
   },
   "snow": {
    "date": "2026-11-28",
@@ -586,7 +586,7 @@
   "rain": {
    "date": "2026-12-10",
    "name": "NR ALTA",
-   "v": 0.13
+   "v": 0.15
   },
   "snow": {
    "date": "2026-12-06",
