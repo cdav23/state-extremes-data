@@ -50,8 +50,8 @@
  "CA": {
   "rain": {
    "date": "2026-12-10",
-   "name": "KIRKWOOD",
-   "v": 0.24
+   "name": "NR LONE PINE",
+   "v": 1.38
   },
   "snow": {
    "date": "2026-12-04",
@@ -142,7 +142,7 @@
   "rain": {
    "date": "2026-12-10",
    "name": "NR BONNERS FERRY",
-   "v": 0.32
+   "v": 0.39
   },
   "snow": {
    "date": "2026-12-05",
@@ -249,8 +249,8 @@
  "MI": {
   "rain": {
    "date": "2026-12-10",
-   "name": "NR LUDINGTON",
-   "v": 0.5
+   "name": "HART",
+   "v": 0.8
   },
   "snow": {
    "date": "2026-12-07",
