@@ -15,7 +15,7 @@
   "rain": {
    "date": "2026-12-09",
    "name": "FLORALA",
-   "v": 1.38
+   "v": 1.46
   },
   "snow": {
    "date": "2026-03-16",
@@ -99,7 +99,7 @@
   "rain": {
    "date": "2026-12-09",
    "name": "PENSACOLA",
-   "v": 1.64
+   "v": 1.67
   },
   "snow": {
    "date": "2026-01-18",
@@ -111,7 +111,7 @@
   "rain": {
    "date": "2026-12-09",
    "name": "VALDOSTA",
-   "v": 1.52
+   "v": 2.03
   },
   "snow": {
    "date": "2026-11-27",
@@ -123,7 +123,7 @@
   "rain": {
    "date": "2026-12-09",
    "name": "NR WAIMEA",
-   "v": 3.52
+   "v": 3.68
   }
  },
  "IA": {
@@ -238,7 +238,7 @@
   "rain": {
    "date": "2026-12-09",
    "name": "NR GREENVILLE",
-   "v": 0.11
+   "v": 0.12
   },
   "snow": {
    "date": "2026-12-06",
@@ -333,8 +333,8 @@
  "NE": {
   "rain": {
    "date": "2026-12-09",
-   "name": "WAHOO",
-   "v": 0.12
+   "name": "AURORA",
+   "v": 0.14
   },
   "snow": {
    "date": "2026-12-06",
@@ -465,8 +465,8 @@
  "SC": {
   "rain": {
    "date": "2026-12-09",
-   "name": "BATESBURG-LEESVILLE",
-   "v": 0.16
+   "name": "COLUMBIA OWENS",
+   "v": 0.19
   },
   "snow": {
    "date": "2026-02-08",
@@ -489,7 +489,7 @@
  "TN": {
   "rain": {
    "date": "2026-12-09",
-   "name": "SEVIERVILLE",
+   "name": "NR SEVIERVILLE",
    "v": 0.08
   },
   "snow": {
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2026-12-09",
-   "name": "NR AMANDA PARK",
-   "v": 3.25
+   "name": "QUILLAYUTE STATE",
+   "v": 3.37
   },
   "snow": {
    "date": "2026-11-26",
@@ -586,7 +586,7 @@
   "rain": {
    "date": "2026-12-09",
    "name": "NR ALTA",
-   "v": 0.29
+   "v": 0.3
   },
   "snow": {
    "date": "2026-12-06",
