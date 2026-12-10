@@ -297,8 +297,8 @@
  "MT": {
   "rain": {
    "date": "2026-12-10",
-   "name": "WEST GLACIER",
-   "v": 0.06
+   "name": "TROUT CREEK",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-06",
@@ -358,7 +358,7 @@
   "rain": {
    "date": "2026-12-10",
    "name": "MILLSTONE",
-   "v": 0.06
+   "v": 0.08
   },
   "snow": {
    "date": "2026-03-12",
