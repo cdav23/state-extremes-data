@@ -62,8 +62,8 @@
  "CO": {
   "rain": {
    "date": "2026-12-10",
-   "name": "NR CARBONATE",
-   "v": 0.07
+   "name": "GOLDEN",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-10",
@@ -512,9 +512,9 @@
  },
  "UT": {
   "rain": {
-   "date": "2026-12-09",
-   "name": "NR ALTAMONT",
-   "v": 0.1
+   "date": "2026-12-10",
+   "name": "NR BRIAN HEAD",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-06",
@@ -586,7 +586,7 @@
   "rain": {
    "date": "2026-12-10",
    "name": "NR ALTA",
-   "v": 0.18
+   "v": 0.2
   },
   "snow": {
    "date": "2026-12-10",
