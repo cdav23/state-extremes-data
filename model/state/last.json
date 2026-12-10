@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-10",
    "name": "NR SITKA",
-   "v": 0.17
+   "v": 0.18
   },
   "snow": {
    "date": "2026-12-07",
@@ -429,8 +429,8 @@
  "OR": {
   "rain": {
    "date": "2026-12-10",
-   "name": "NR MAPLETON",
-   "v": 0.14
+   "name": "BROOKINGS",
+   "v": 0.21
   },
   "snow": {
    "date": "2026-11-22",
