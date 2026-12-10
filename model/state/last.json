@@ -142,7 +142,7 @@
   "rain": {
    "date": "2026-12-10",
    "name": "NR BONNERS FERRY",
-   "v": 0.25
+   "v": 0.32
   },
   "snow": {
    "date": "2026-12-05",
@@ -249,8 +249,8 @@
  "MI": {
   "rain": {
    "date": "2026-12-10",
-   "name": "EMPIRE",
-   "v": 0.06
+   "name": "NR LUDINGTON",
+   "v": 0.5
   },
   "snow": {
    "date": "2026-12-07",
@@ -513,8 +513,8 @@
  "UT": {
   "rain": {
    "date": "2026-12-10",
-   "name": "NR SAMAK",
-   "v": 0.09
+   "name": "NR MANILA",
+   "v": 0.1
   },
   "snow": {
    "date": "2026-12-06",
