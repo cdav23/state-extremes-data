@@ -189,8 +189,8 @@
  "KY": {
   "rain": {
    "date": "2026-12-09",
-   "name": "JENKINS",
-   "v": 0.06
+   "name": "WHITESBURG",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-11-27",
@@ -526,7 +526,7 @@
   "rain": {
    "date": "2026-12-09",
    "name": "POUND",
-   "v": 0.25
+   "v": 0.26
   },
   "snow": {
    "date": "2026-11-27",
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2026-12-09",
-   "name": "QUILLAYUTE STATE",
-   "v": 3.37
+   "name": "NR AMANDA PARK",
+   "v": 3.5
   },
   "snow": {
    "date": "2026-11-26",
