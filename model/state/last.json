@@ -98,7 +98,7 @@
  "FL": {
   "rain": {
    "date": "2026-12-10",
-   "name": "WESLEY CHAPEL",
+   "name": "WINTER HAVEN",
    "v": 1.31
   },
   "snow": {
@@ -123,7 +123,7 @@
   "rain": {
    "date": "2026-12-10",
    "name": "NR LAUNIUPOKO",
-   "v": 0.82
+   "v": 0.85
   }
  },
  "IA": {
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-10",
    "name": "NR AMANDA PARK",
-   "v": 1.2
+   "v": 1.43
   },
   "snow": {
    "date": "2026-11-26",
