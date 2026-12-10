@@ -123,7 +123,7 @@
   "rain": {
    "date": "2026-12-10",
    "name": "NR LAUNIUPOKO",
-   "v": 0.77
+   "v": 0.82
   }
  },
  "IA": {
@@ -142,7 +142,7 @@
   "rain": {
    "date": "2026-12-10",
    "name": "NR BONNERS FERRY",
-   "v": 0.13
+   "v": 0.17
   },
   "snow": {
    "date": "2026-12-05",
@@ -297,8 +297,8 @@
  "MT": {
   "rain": {
    "date": "2026-12-10",
-   "name": "SNOWSLIP",
-   "v": 0.25
+   "name": "NR AUGUSTA",
+   "v": 0.4
   },
   "snow": {
    "date": "2026-12-06",
@@ -416,9 +416,9 @@
  },
  "OK": {
   "rain": {
-   "date": "2026-12-09",
-   "name": "WATONGA",
-   "v": 0.08
+   "date": "2026-12-10",
+   "name": "NR TURLEY",
+   "v": 0.16
   },
   "snow": {
    "date": "2026-01-26",
