@@ -110,8 +110,8 @@
  "GA": {
   "rain": {
    "date": "2026-12-10",
-   "name": "NR DARIEN",
-   "v": 0.25
+   "name": "NR STERLING",
+   "v": 0.35
   },
   "snow": {
    "date": "2026-11-27",
@@ -142,7 +142,7 @@
   "rain": {
    "date": "2026-12-09",
    "name": "NR PRINCETON",
-   "v": 0.73
+   "v": 0.79
   },
   "snow": {
    "date": "2026-12-05",
@@ -285,8 +285,8 @@
  "MS": {
   "rain": {
    "date": "2026-12-09",
-   "name": "NR ISOLA",
-   "v": 30.82
+   "name": "NR BELZONI",
+   "v": 8.0
   },
   "snow": {
    "date": "2026-01-24",
