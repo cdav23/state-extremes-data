@@ -50,8 +50,8 @@
  "CA": {
   "rain": {
    "date": "2026-12-10",
-   "name": "NR MARKLEEVILLE",
-   "v": 0.13
+   "name": "KIRKWOOD",
+   "v": 0.16
   },
   "snow": {
    "date": "2026-12-04",
@@ -66,9 +66,9 @@
    "v": 0.05
   },
   "snow": {
-   "date": "2026-12-07",
-   "name": "NR ASPEN PARK",
-   "v": 23.8
+   "date": "2026-12-10",
+   "name": "NR STEAMBOAT SPRINGS",
+   "v": 2.7
   }
  },
  "CT": {
