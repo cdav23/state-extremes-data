@@ -50,7 +50,7 @@
  "CA": {
   "rain": {
    "date": "2026-12-10",
-   "name": "NR ORICK",
+   "name": "KIRKWOOD",
    "v": 0.24
   },
   "snow": {
@@ -62,8 +62,8 @@
  "CO": {
   "rain": {
    "date": "2026-12-10",
-   "name": "GRAND LAKE",
-   "v": 0.1
+   "name": "NR CARBONATE",
+   "v": 0.15
   },
   "snow": {
    "date": "2026-12-10",
@@ -123,7 +123,7 @@
   "rain": {
    "date": "2026-12-10",
    "name": "NR LAUNIUPOKO",
-   "v": 1.31
+   "v": 1.45
   }
  },
  "IA": {
@@ -513,8 +513,8 @@
  "UT": {
   "rain": {
    "date": "2026-12-10",
-   "name": "NR MANILA",
-   "v": 0.1
+   "name": "NR SAMAK",
+   "v": 0.13
   },
   "snow": {
    "date": "2026-12-06",
