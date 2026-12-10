@@ -142,7 +142,7 @@
   "rain": {
    "date": "2026-12-10",
    "name": "NR BONNERS FERRY",
-   "v": 0.44
+   "v": 0.48
   },
   "snow": {
    "date": "2026-12-05",
@@ -165,8 +165,8 @@
  "IN": {
   "rain": {
    "date": "2026-12-10",
-   "name": "VINCENNES",
-   "v": 0.06
+   "name": "SULLIVAN",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-03-17",
@@ -188,9 +188,9 @@
  },
  "KY": {
   "rain": {
-   "date": "2026-12-09",
-   "name": "WHITESBURG",
-   "v": 0.07
+   "date": "2026-12-10",
+   "name": "NR ALBANY",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-11-27",
@@ -249,8 +249,8 @@
  "MI": {
   "rain": {
    "date": "2026-12-10",
-   "name": "HART",
-   "v": 0.8
+   "name": "SOUTH HAVEN",
+   "v": 2.0
   },
   "snow": {
    "date": "2026-12-07",
@@ -489,8 +489,8 @@
  "TN": {
   "rain": {
    "date": "2026-12-10",
-   "name": "NR HELENWOOD",
-   "v": 0.05
+   "name": "DELANO",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-11-28",
