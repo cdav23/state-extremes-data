@@ -2,8 +2,8 @@
  "AK": {
   "rain": {
    "date": "2026-12-10",
-   "name": "NR PLEASANT VALLEY",
-   "v": 0.65
+   "name": "NR SITKA",
+   "v": 0.34
   },
   "snow": {
    "date": "2026-12-07",
@@ -27,7 +27,7 @@
   "rain": {
    "date": "2026-12-10",
    "name": "MARIANNA",
-   "v": 0.13
+   "v": 0.15
   },
   "snow": {
    "date": "2026-11-26",
@@ -201,8 +201,8 @@
  "LA": {
   "rain": {
    "date": "2026-12-10",
-   "name": "NR SORRENTO",
-   "v": 0.09
+   "name": "ABITA SPRINGS",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-01-25",
@@ -429,8 +429,8 @@
  "OR": {
   "rain": {
    "date": "2026-12-10",
-   "name": "NR BARNESDALE",
-   "v": 1.17
+   "name": "BELLFOUNTAIN",
+   "v": 1.64
   },
   "snow": {
    "date": "2026-11-22",
@@ -525,8 +525,8 @@
  "VA": {
   "rain": {
    "date": "2026-12-10",
-   "name": "NORTON",
-   "v": 0.08
+   "name": "POUND",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-11-27",
