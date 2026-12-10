@@ -526,7 +526,7 @@
   "rain": {
    "date": "2026-12-09",
    "name": "POUND",
-   "v": 0.24
+   "v": 0.25
   },
   "snow": {
    "date": "2026-11-27",
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2026-12-09",
-   "name": "QUILLAYUTE STATE",
-   "v": 3.22
+   "name": "NR AMANDA PARK",
+   "v": 3.25
   },
   "snow": {
    "date": "2026-11-26",
