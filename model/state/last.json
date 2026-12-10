@@ -51,7 +51,7 @@
   "rain": {
    "date": "2026-12-09",
    "name": "NR LONE PINE",
-   "v": 0.86
+   "v": 0.89
   },
   "snow": {
    "date": "2026-12-04",
@@ -98,8 +98,8 @@
  "FL": {
   "rain": {
    "date": "2026-12-10",
-   "name": "NR SOPCHOPPY",
-   "v": 0.42
+   "name": "NR ST. MARKS",
+   "v": 0.53
   },
   "snow": {
    "date": "2026-01-18",
@@ -110,8 +110,8 @@
  "GA": {
   "rain": {
    "date": "2026-12-10",
-   "name": "NR WAYCROSS",
-   "v": 0.22
+   "name": "NR DARIEN",
+   "v": 0.25
   },
   "snow": {
    "date": "2026-11-27",
@@ -141,8 +141,8 @@
  "ID": {
   "rain": {
    "date": "2026-12-09",
-   "name": "ELK RIVER",
-   "v": 2.5
+   "name": "NR PRINCETON",
+   "v": 0.73
   },
   "snow": {
    "date": "2026-12-05",
@@ -308,9 +308,9 @@
  },
  "NC": {
   "rain": {
-   "date": "2026-12-09",
-   "name": "HAYESVILLE",
-   "v": 0.93
+   "date": "2026-12-10",
+   "name": "NR DURHAM",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-11-27",
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-09",
    "name": "NR HEBO",
-   "v": 1.88
+   "v": 1.89
   },
   "snow": {
    "date": "2026-11-22",
@@ -464,9 +464,9 @@
  },
  "SC": {
   "rain": {
-   "date": "2026-12-09",
-   "name": "BATESBURG-LEESVILLE",
-   "v": 0.23
+   "date": "2026-12-10",
+   "name": "NR ADAMS RUN",
+   "v": 0.11
   },
   "snow": {
    "date": "2026-02-08",
