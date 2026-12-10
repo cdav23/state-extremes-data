@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-10",
    "name": "NR SITKA",
-   "v": 0.11
+   "v": 0.15
   },
   "snow": {
    "date": "2026-12-07",
@@ -273,8 +273,8 @@
  "MO": {
   "rain": {
    "date": "2026-12-10",
-   "name": "NR RUSH HILL",
-   "v": 0.06
+   "name": "VANDALIA",
+   "v": 0.11
   },
   "snow": {
    "date": "2026-11-27",
@@ -573,7 +573,7 @@
  "WV": {
   "rain": {
    "date": "2026-12-10",
-   "name": "PARSONS",
+   "name": "NR MIDDLEBOURNE",
    "v": 0.11
   },
   "snow": {
