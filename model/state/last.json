@@ -26,8 +26,8 @@
  "AR": {
   "rain": {
    "date": "2026-12-09",
-   "name": "MARIANNA",
-   "v": 0.23
+   "name": "EUDORA",
+   "v": 0.15
   },
   "snow": {
    "date": "2026-11-26",
@@ -110,8 +110,8 @@
  "GA": {
   "rain": {
    "date": "2026-12-09",
-   "name": "ATTAPULGUS",
-   "v": 0.91
+   "name": "VALDOSTA",
+   "v": 0.95
   },
   "snow": {
    "date": "2026-11-27",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-09",
    "name": "NR AMANDA PARK",
-   "v": 2.94
+   "v": 3.11
   },
   "snow": {
    "date": "2026-11-26",
