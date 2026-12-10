@@ -2,7 +2,7 @@
  "AK": {
   "rain": {
    "date": "2026-12-10",
-   "name": "NR YAKUTAT",
+   "name": "NR NAUKATI BAY",
    "v": 0.07
   },
   "snow": {
@@ -122,8 +122,8 @@
  "HI": {
   "rain": {
    "date": "2026-12-10",
-   "name": "NR MOUNTAIN VIEW",
-   "v": 0.12
+   "name": "NR HANA",
+   "v": 0.18
   }
  },
  "IA": {
@@ -273,7 +273,7 @@
  "MO": {
   "rain": {
    "date": "2026-12-10",
-   "name": "VANDALIA",
+   "name": "EWING",
    "v": 0.05
   },
   "snow": {
@@ -298,7 +298,7 @@
   "rain": {
    "date": "2026-12-10",
    "name": "SNOWSLIP",
-   "v": 0.22
+   "v": 0.24
   },
   "snow": {
    "date": "2026-12-06",
