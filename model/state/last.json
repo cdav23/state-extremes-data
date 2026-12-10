@@ -2,8 +2,8 @@
  "AK": {
   "rain": {
    "date": "2026-12-10",
-   "name": "NR SITKA",
-   "v": 0.3
+   "name": "NR PLEASANT VALLEY",
+   "v": 0.64
   },
   "snow": {
    "date": "2026-12-07",
@@ -27,7 +27,7 @@
   "rain": {
    "date": "2026-12-10",
    "name": "MARIANNA",
-   "v": 0.12
+   "v": 0.13
   },
   "snow": {
    "date": "2026-11-26",
@@ -50,8 +50,8 @@
  "CA": {
   "rain": {
    "date": "2026-12-10",
-   "name": "KIRKWOOD",
-   "v": 0.18
+   "name": "NR ORICK",
+   "v": 0.24
   },
   "snow": {
    "date": "2026-12-04",
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2026-12-10",
-   "name": "NR AMANDA PARK",
-   "v": 1.52
+   "name": "NR HOODSPORT",
+   "v": 1.64
   },
   "snow": {
    "date": "2026-11-26",
