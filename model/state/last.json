@@ -98,8 +98,8 @@
  "FL": {
   "rain": {
    "date": "2026-12-10",
-   "name": "NR ST. MARKS",
-   "v": 0.54
+   "name": "PERRY",
+   "v": 0.67
   },
   "snow": {
    "date": "2026-01-18",
@@ -110,8 +110,8 @@
  "GA": {
   "rain": {
    "date": "2026-12-10",
-   "name": "NR STERLING",
-   "v": 0.79
+   "name": "NR WAYNESVILLE",
+   "v": 1.0
   },
   "snow": {
    "date": "2026-11-27",
@@ -123,14 +123,14 @@
   "rain": {
    "date": "2026-12-09",
    "name": "NR WAIMEA",
-   "v": 3.98
+   "v": 4.0
   }
  },
  "IA": {
   "rain": {
    "date": "2026-12-10",
    "name": "HAMBURG",
-   "v": 0.05
+   "v": 0.07
   },
   "snow": {
    "date": "2026-11-26",
@@ -176,9 +176,9 @@
  },
  "KS": {
   "rain": {
-   "date": "2026-12-09",
-   "name": "MARYSVILLE",
-   "v": 0.05
+   "date": "2026-12-10",
+   "name": "SABETHA",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-05-06",
@@ -309,8 +309,8 @@
  "NC": {
   "rain": {
    "date": "2026-12-10",
-   "name": "ROBERDEL",
-   "v": 0.13
+   "name": "ROCKINGHAM",
+   "v": 0.16
   },
   "snow": {
    "date": "2026-11-27",
@@ -466,7 +466,7 @@
   "rain": {
    "date": "2026-12-10",
    "name": "NR ADAMS RUN",
-   "v": 0.21
+   "v": 0.28
   },
   "snow": {
    "date": "2026-02-08",
