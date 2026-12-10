@@ -62,8 +62,8 @@
  "CO": {
   "rain": {
    "date": "2026-12-10",
-   "name": "GOLDEN",
-   "v": 0.05
+   "name": "NR CARBONATE",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-10",
@@ -123,7 +123,7 @@
   "rain": {
    "date": "2026-12-10",
    "name": "NR LAUNIUPOKO",
-   "v": 0.85
+   "v": 1.02
   }
  },
  "IA": {
@@ -309,8 +309,8 @@
  "NC": {
   "rain": {
    "date": "2026-12-10",
-   "name": "KURE BEACH",
-   "v": 0.41
+   "name": "SOUTHPORT",
+   "v": 0.42
   },
   "snow": {
    "date": "2026-11-27",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-10",
    "name": "NR AMANDA PARK",
-   "v": 1.43
+   "v": 1.52
   },
   "snow": {
    "date": "2026-11-26",
@@ -586,7 +586,7 @@
   "rain": {
    "date": "2026-12-10",
    "name": "NR ALTA",
-   "v": 0.17
+   "v": 0.18
   },
   "snow": {
    "date": "2026-12-10",
