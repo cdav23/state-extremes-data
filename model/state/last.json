@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-09",
    "name": "NR LORING",
-   "v": 2.84
+   "v": 2.87
   },
   "snow": {
    "date": "2026-12-07",
@@ -15,7 +15,7 @@
   "rain": {
    "date": "2026-12-09",
    "name": "FLORALA",
-   "v": 1.46
+   "v": 1.47
   },
   "snow": {
    "date": "2026-03-16",
@@ -98,8 +98,8 @@
  "FL": {
   "rain": {
    "date": "2026-12-09",
-   "name": "PENSACOLA",
-   "v": 1.67
+   "name": "APALACHICOLA",
+   "v": 2.0
   },
   "snow": {
    "date": "2026-01-18",
@@ -111,7 +111,7 @@
   "rain": {
    "date": "2026-12-09",
    "name": "VALDOSTA",
-   "v": 2.03
+   "v": 2.5
   },
   "snow": {
    "date": "2026-11-27",
@@ -123,7 +123,7 @@
   "rain": {
    "date": "2026-12-09",
    "name": "NR WAIMEA",
-   "v": 3.68
+   "v": 3.79
   }
  },
  "IA": {
@@ -297,8 +297,8 @@
  "MT": {
   "rain": {
    "date": "2026-12-09",
-   "name": "NR VICTOR",
-   "v": 0.18
+   "name": "HAUGAN",
+   "v": 0.21
   },
   "snow": {
    "date": "2026-12-06",
@@ -345,8 +345,8 @@
  "NH": {
   "rain": {
    "date": "2026-12-09",
-   "name": "NR WEST STEWARTSTOWN",
-   "v": 0.07
+   "name": "LACONIA",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-11-15",
@@ -418,7 +418,7 @@
   "rain": {
    "date": "2026-12-09",
    "name": "WATONGA",
-   "v": 0.07
+   "v": 0.08
   },
   "snow": {
    "date": "2026-01-26",
@@ -465,8 +465,8 @@
  "SC": {
   "rain": {
    "date": "2026-12-09",
-   "name": "BATESBURG-LEESVILLE",
-   "v": 0.2
+   "name": "DARLINGTON JETPORT",
+   "v": 0.21
   },
   "snow": {
    "date": "2026-02-08",
@@ -489,8 +489,8 @@
  "TN": {
   "rain": {
    "date": "2026-12-09",
-   "name": "WILDWOOD",
-   "v": 0.09
+   "name": "NR PIGEON FORGE",
+   "v": 0.12
   },
   "snow": {
    "date": "2026-11-28",
@@ -573,8 +573,8 @@
  "WV": {
   "rain": {
    "date": "2026-12-09",
-   "name": "TORNADO",
-   "v": 0.06
+   "name": "BOLT",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-11-28",
