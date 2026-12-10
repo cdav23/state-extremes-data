@@ -1,9 +1,9 @@
 {
  "AK": {
   "rain": {
-   "date": "2026-12-09",
-   "name": "NR LORING",
-   "v": 2.87
+   "date": "2026-12-10",
+   "name": "NR YAKUTAT",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-07",
@@ -285,8 +285,8 @@
  "MS": {
   "rain": {
    "date": "2026-12-10",
-   "name": "NR BELZONI",
-   "v": 1.0
+   "name": "NR REDWOOD",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-01-24",
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2026-12-10",
-   "name": "NR NEILTON",
-   "v": 0.14
+   "name": "NR NORTHPORT",
+   "v": 0.21
   },
   "snow": {
    "date": "2026-11-26",
