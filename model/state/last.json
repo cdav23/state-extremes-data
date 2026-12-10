@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-10",
    "name": "NR PLEASANT VALLEY",
-   "v": 0.64
+   "v": 0.65
   },
   "snow": {
    "date": "2026-12-07",
@@ -62,8 +62,8 @@
  "CO": {
   "rain": {
    "date": "2026-12-10",
-   "name": "GOLDEN",
-   "v": 0.05
+   "name": "GRAND LAKE",
+   "v": 0.1
   },
   "snow": {
    "date": "2026-12-10",
@@ -536,9 +536,9 @@
  },
  "VT": {
   "rain": {
-   "date": "2026-12-09",
-   "name": "WOLCOTT",
-   "v": 0.09
+   "date": "2026-12-10",
+   "name": "NR UNDERHILL CENTER",
+   "v": 0.17
   },
   "snow": {
    "date": "2026-11-13",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-10",
    "name": "NR HOODSPORT",
-   "v": 1.64
+   "v": 1.67
   },
   "snow": {
    "date": "2026-11-26",
