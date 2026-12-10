@@ -15,7 +15,7 @@
   "rain": {
    "date": "2026-12-10",
    "name": "COLUMBIA",
-   "v": 0.05
+   "v": 0.06
   },
   "snow": {
    "date": "2026-03-16",
@@ -99,7 +99,7 @@
   "rain": {
    "date": "2026-12-10",
    "name": "NR GLEN ST. MARY",
-   "v": 1.02
+   "v": 1.03
   },
   "snow": {
    "date": "2026-01-18",
@@ -111,7 +111,7 @@
   "rain": {
    "date": "2026-12-10",
    "name": "NR WAYNESVILLE",
-   "v": 1.45
+   "v": 1.54
   },
   "snow": {
    "date": "2026-11-27",
@@ -121,9 +121,9 @@
  },
  "HI": {
   "rain": {
-   "date": "2026-12-09",
-   "name": "NR WAIMEA",
-   "v": 4.25
+   "date": "2026-12-10",
+   "name": "NR MOUNTAIN VIEW",
+   "v": 0.12
   }
  },
  "IA": {
@@ -154,7 +154,7 @@
   "rain": {
    "date": "2026-12-10",
    "name": "MORRIS",
-   "v": 0.06
+   "v": 0.08
   },
   "snow": {
    "date": "2026-11-26",
@@ -297,8 +297,8 @@
  "MT": {
   "rain": {
    "date": "2026-12-10",
-   "name": "WEST GLACIER",
-   "v": 0.12
+   "name": "SNOWSLIP",
+   "v": 0.22
   },
   "snow": {
    "date": "2026-12-06",
@@ -346,7 +346,7 @@
   "rain": {
    "date": "2026-12-10",
    "name": "NR CENTER OSSIPEE",
-   "v": 0.05
+   "v": 0.06
   },
   "snow": {
    "date": "2026-11-15",
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-10",
    "name": "FLORENCE",
-   "v": 0.05
+   "v": 0.09
   },
   "snow": {
    "date": "2026-11-22",
@@ -466,7 +466,7 @@
   "rain": {
    "date": "2026-12-10",
    "name": "NR ADAMS RUN",
-   "v": 0.44
+   "v": 0.55
   },
   "snow": {
    "date": "2026-02-08",
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2026-12-10",
-   "name": "NR NORTHPORT",
-   "v": 0.21
+   "name": "NR AMANDA PARK",
+   "v": 0.24
   },
   "snow": {
    "date": "2026-11-26",
@@ -573,8 +573,8 @@
  "WV": {
   "rain": {
    "date": "2026-12-10",
-   "name": "CRAIGSVILLE",
-   "v": 0.05
+   "name": "JUNIOR",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-11-28",
@@ -586,7 +586,7 @@
   "rain": {
    "date": "2026-12-10",
    "name": "NR ALTA",
-   "v": 0.1
+   "v": 0.12
   },
   "snow": {
    "date": "2026-12-06",
