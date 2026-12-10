@@ -111,7 +111,7 @@
   "rain": {
    "date": "2026-12-10",
    "name": "NR WAYNESVILLE",
-   "v": 1.61
+   "v": 1.63
   },
   "snow": {
    "date": "2026-11-27",
@@ -123,7 +123,7 @@
   "rain": {
    "date": "2026-12-10",
    "name": "NR LAUNIUPOKO",
-   "v": 0.36
+   "v": 0.55
   }
  },
  "IA": {
@@ -429,8 +429,8 @@
  "OR": {
   "rain": {
    "date": "2026-12-10",
-   "name": "FLORENCE",
-   "v": 0.13
+   "name": "NR MAPLETON",
+   "v": 0.14
   },
   "snow": {
    "date": "2026-11-22",
@@ -465,8 +465,8 @@
  "SC": {
   "rain": {
    "date": "2026-12-10",
-   "name": "NR ADAMS RUN",
-   "v": 0.73
+   "name": "MOUNT PLEASANT",
+   "v": 0.83
   },
   "snow": {
    "date": "2026-02-08",
@@ -501,8 +501,8 @@
  "TX": {
   "rain": {
    "date": "2026-12-10",
-   "name": "MARSHALL",
-   "v": 0.06
+   "name": "SUGAR LAND",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-11-24",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-10",
    "name": "NR AMANDA PARK",
-   "v": 0.44
+   "v": 0.61
   },
   "snow": {
    "date": "2026-11-26",
