@@ -189,8 +189,8 @@
  "KY": {
   "rain": {
    "date": "2026-12-09",
-   "name": "JENKINS",
-   "v": 0.05
+   "name": "WHITESBURG",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-11-27",
@@ -489,8 +489,8 @@
  "TN": {
   "rain": {
    "date": "2026-12-09",
-   "name": "NR SEVIERVILLE",
-   "v": 0.08
+   "name": "WILDWOOD",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-11-28",
