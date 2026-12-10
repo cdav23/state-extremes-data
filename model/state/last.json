@@ -273,8 +273,8 @@
  "MO": {
   "rain": {
    "date": "2026-12-10",
-   "name": "VANDALIA",
-   "v": 0.17
+   "name": "TROY",
+   "v": 0.21
   },
   "snow": {
    "date": "2026-11-27",
@@ -297,8 +297,8 @@
  "MT": {
   "rain": {
    "date": "2026-12-10",
-   "name": "NR YAAK",
-   "v": 0.3
+   "name": "SNOWSLIP",
+   "v": 0.25
   },
   "snow": {
    "date": "2026-12-06",
@@ -440,9 +440,9 @@
  },
  "PA": {
   "rain": {
-   "date": "2026-12-07",
-   "name": "CHADDS FORD",
-   "v": 0.78
+   "date": "2026-12-10",
+   "name": "WIND RIDGE",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-11-13",
