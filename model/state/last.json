@@ -165,8 +165,8 @@
  "IN": {
   "rain": {
    "date": "2026-12-10",
-   "name": "SULLIVAN",
-   "v": 0.07
+   "name": "VINCENNES",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-03-17",
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-10",
    "name": "BELLFOUNTAIN",
-   "v": 3.12
+   "v": 3.13
   },
   "snow": {
    "date": "2026-11-22",
@@ -489,8 +489,8 @@
  "TN": {
   "rain": {
    "date": "2026-12-10",
-   "name": "DELANO",
-   "v": 0.06
+   "name": "HILLSBORO",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-11-28",
@@ -526,7 +526,7 @@
   "rain": {
    "date": "2026-12-10",
    "name": "MARTINSVILLE",
-   "v": 0.25
+   "v": 0.31
   },
   "snow": {
    "date": "2026-11-27",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-10",
    "name": "NR HOODSPORT",
-   "v": 1.67
+   "v": 1.68
   },
   "snow": {
    "date": "2026-11-26",
