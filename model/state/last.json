@@ -129,8 +129,8 @@
  "IA": {
   "rain": {
    "date": "2026-12-10",
-   "name": "PALO",
-   "v": 0.09
+   "name": "HAMBURG",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-11-26",
@@ -309,8 +309,8 @@
  "NC": {
   "rain": {
    "date": "2026-12-10",
-   "name": "SOUTHPORT",
-   "v": 0.42
+   "name": "KURE BEACH",
+   "v": 0.43
   },
   "snow": {
    "date": "2026-11-27",
@@ -380,8 +380,8 @@
  },
  "NV": {
   "rain": {
-   "date": "2026-12-09",
-   "name": "NR CARLIN",
+   "date": "2026-12-10",
+   "name": "NR BAKER",
    "v": 0.05
   },
   "snow": {
@@ -429,8 +429,8 @@
  "OR": {
   "rain": {
    "date": "2026-12-10",
-   "name": "FAIRVIEW",
-   "v": 0.81
+   "name": "NR BARNESDALE",
+   "v": 1.09
   },
   "snow": {
    "date": "2026-11-22",
@@ -477,8 +477,8 @@
  "SD": {
   "rain": {
    "date": "2026-12-10",
-   "name": "NR HILL CITY",
-   "v": 0.07
+   "name": "NR LEAD",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-10",
