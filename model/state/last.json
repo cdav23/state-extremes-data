@@ -140,9 +140,9 @@
  },
  "ID": {
   "rain": {
-   "date": "2026-12-09",
-   "name": "NR PRINCETON",
-   "v": 0.79
+   "date": "2026-12-10",
+   "name": "NR MULLAN",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-05",
@@ -296,9 +296,9 @@
  },
  "MT": {
   "rain": {
-   "date": "2026-12-09",
-   "name": "SNOWSLIP",
-   "v": 0.3
+   "date": "2026-12-10",
+   "name": "NR AUGUSTA",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-06",
@@ -309,7 +309,7 @@
  "NC": {
   "rain": {
    "date": "2026-12-10",
-   "name": "ROCKINGHAM",
+   "name": "NR SPRING LAKE",
    "v": 0.16
   },
   "snow": {
