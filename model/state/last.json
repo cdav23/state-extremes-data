@@ -123,7 +123,7 @@
   "rain": {
    "date": "2026-12-10",
    "name": "NR LAUNIUPOKO",
-   "v": 1.45
+   "v": 1.51
   }
  },
  "IA": {
@@ -309,8 +309,8 @@
  "NC": {
   "rain": {
    "date": "2026-12-10",
-   "name": "KURE BEACH",
-   "v": 0.43
+   "name": "SHELBY",
+   "v": 0.44
   },
   "snow": {
    "date": "2026-11-27",
@@ -345,7 +345,7 @@
  "NH": {
   "rain": {
    "date": "2026-12-10",
-   "name": "NR CENTER OSSIPEE",
+   "name": "LACONIA",
    "v": 0.08
   },
   "snow": {
@@ -514,7 +514,7 @@
   "rain": {
    "date": "2026-12-10",
    "name": "NR SAMAK",
-   "v": 0.13
+   "v": 0.15
   },
   "snow": {
    "date": "2026-12-06",
@@ -525,8 +525,8 @@
  "VA": {
   "rain": {
    "date": "2026-12-10",
-   "name": "POUND",
-   "v": 0.09
+   "name": "CANA",
+   "v": 0.12
   },
   "snow": {
    "date": "2026-11-27",
