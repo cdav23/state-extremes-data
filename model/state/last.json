@@ -141,8 +141,8 @@
  "ID": {
   "rain": {
    "date": "2026-12-11",
-   "name": "NR ELK CITY",
-   "v": 0.07
+   "name": "NR STITES",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-05",
@@ -284,9 +284,9 @@
  },
  "MS": {
   "rain": {
-   "date": "2026-12-10",
-   "name": "NR BELZONI",
-   "v": 5.0
+   "date": "2026-12-11",
+   "name": "NR REDWOOD",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-01-24",
@@ -500,9 +500,9 @@
  },
  "TX": {
   "rain": {
-   "date": "2026-12-10",
-   "name": "ROSE HILL ACRES",
-   "v": 0.11
+   "date": "2026-12-11",
+   "name": "SHAVANO PARK",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-11-24",
