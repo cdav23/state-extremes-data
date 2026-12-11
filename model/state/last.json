@@ -2,8 +2,8 @@
  "AK": {
   "rain": {
    "date": "2026-12-11",
-   "name": "NR PILOT POINT",
-   "v": 0.09
+   "name": "NR HYDER",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-07",
@@ -50,8 +50,8 @@
  "CA": {
   "rain": {
    "date": "2026-12-11",
-   "name": "NR LONE PINE",
-   "v": 0.15
+   "name": "GASQUET",
+   "v": 0.17
   },
   "snow": {
    "date": "2026-12-04",
@@ -212,9 +212,9 @@
  },
  "MA": {
   "rain": {
-   "date": "2026-12-08",
-   "name": "OXFORD",
-   "v": 0.07
+   "date": "2026-12-11",
+   "name": "SECONSETT ISLAND",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-11-13",
@@ -405,8 +405,8 @@
  "OH": {
   "rain": {
    "date": "2026-12-11",
-   "name": "CLEVELAND",
-   "v": 0.07
+   "name": "VERMILION",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-03-28",
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-11",
    "name": "FAIRVIEW",
-   "v": 0.31
+   "v": 0.36
   },
   "snow": {
    "date": "2026-11-22",
