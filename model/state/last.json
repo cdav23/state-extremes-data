@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-11",
    "name": "SITKA",
-   "v": 0.15
+   "v": 0.17
   },
   "snow": {
    "date": "2026-12-07",
@@ -358,7 +358,7 @@
   "rain": {
    "date": "2026-12-11",
    "name": "MILLVILLE",
-   "v": 0.3
+   "v": 0.32
   },
   "snow": {
    "date": "2026-03-12",
@@ -434,8 +434,8 @@
   },
   "snow": {
    "date": "2026-12-11",
-   "name": "NR THREE RIVERS",
-   "v": 3.0
+   "name": "NR SISTERS",
+   "v": 9.0
   }
  },
  "PA": {
