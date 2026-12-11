@@ -189,8 +189,8 @@
  "KY": {
   "rain": {
    "date": "2026-12-11",
-   "name": "NR ONEIDA",
-   "v": 0.11
+   "name": "HYDEN",
+   "v": 0.16
   },
   "snow": {
    "date": "2026-11-27",
@@ -488,9 +488,9 @@
  },
  "TN": {
   "rain": {
-   "date": "2026-12-10",
-   "name": "NR GATLINBURG",
-   "v": 0.4
+   "date": "2026-12-11",
+   "name": "EMBREEVILLE",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-11-28",
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2026-12-10",
-   "name": "NR HOODSPORT",
-   "v": 1.7
+   "name": "NR NEILTON",
+   "v": 1.72
   },
   "snow": {
    "date": "2026-11-26",
