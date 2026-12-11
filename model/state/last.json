@@ -109,9 +109,9 @@
  },
  "GA": {
   "rain": {
-   "date": "2026-12-10",
-   "name": "NR WAYNESVILLE",
-   "v": 1.66
+   "date": "2026-12-11",
+   "name": "DALLAS",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-11-27",
@@ -123,7 +123,7 @@
   "rain": {
    "date": "2026-12-10",
    "name": "NR LAUNIUPOKO",
-   "v": 2.2
+   "v": 2.35
   }
  },
  "IA": {
@@ -525,8 +525,8 @@
  "VA": {
   "rain": {
    "date": "2026-12-11",
-   "name": "WALLOPS ISLAND STN",
-   "v": 0.09
+   "name": "AMELIA COURT HOUSE",
+   "v": 0.12
   },
   "snow": {
    "date": "2026-11-27",
