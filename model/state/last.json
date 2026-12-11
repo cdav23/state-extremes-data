@@ -2,8 +2,8 @@
  "AK": {
   "rain": {
    "date": "2026-12-10",
-   "name": "NR SITKA",
-   "v": 0.61
+   "name": "NR PLEASANT VALLEY",
+   "v": 0.88
   },
   "snow": {
    "date": "2026-12-07",
@@ -441,7 +441,7 @@
  "PA": {
   "rain": {
    "date": "2026-12-10",
-   "name": "BLANCHARD",
+   "name": "NOTTINGHAM",
    "v": 0.16
   },
   "snow": {
