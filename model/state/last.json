@@ -429,8 +429,8 @@
  "OR": {
   "rain": {
    "date": "2026-12-11",
-   "name": "NR WESTPORT",
-   "v": 0.5
+   "name": "FAIRVIEW",
+   "v": 0.52
   },
   "snow": {
    "date": "2026-11-22",
@@ -466,7 +466,7 @@
   "rain": {
    "date": "2026-12-11",
    "name": "EDISTO BEACH",
-   "v": 0.05
+   "v": 0.06
   },
   "snow": {
    "date": "2026-02-08",
@@ -578,8 +578,8 @@
   },
   "snow": {
    "date": "2026-12-11",
-   "name": "NR RIVERTON",
-   "v": 1.3
+   "name": "NR HOLLY RIVER STATE",
+   "v": 3.0
   }
  },
  "WY": {
