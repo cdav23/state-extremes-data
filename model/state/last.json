@@ -1,9 +1,9 @@
 {
  "AK": {
   "rain": {
-   "date": "2026-12-10",
-   "name": "NR PLEASANT VALLEY",
-   "v": 0.88
+   "date": "2026-12-11",
+   "name": "NR PILOT POINT",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-07",
@@ -50,8 +50,8 @@
  "CA": {
   "rain": {
    "date": "2026-12-11",
-   "name": "PACIFICA",
-   "v": 0.09
+   "name": "NR LONE PINE",
+   "v": 0.12
   },
   "snow": {
    "date": "2026-12-04",
@@ -85,9 +85,9 @@
  },
  "DE": {
   "rain": {
-   "date": "2026-12-07",
-   "name": "NR FELTON",
-   "v": 1.21
+   "date": "2026-12-11",
+   "name": "SMYRNA",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-03-12",
@@ -249,8 +249,8 @@
  "MI": {
   "rain": {
    "date": "2026-12-11",
-   "name": "MEARS",
-   "v": 1.5
+   "name": "LAWTON",
+   "v": 1.7
   },
   "snow": {
    "date": "2026-12-07",
@@ -356,9 +356,9 @@
  },
  "NJ": {
   "rain": {
-   "date": "2026-12-10",
-   "name": "MILLSTONE",
-   "v": 0.08
+   "date": "2026-12-11",
+   "name": "MILLVILLE",
+   "v": 0.11
   },
   "snow": {
    "date": "2026-03-12",
@@ -429,8 +429,8 @@
  "OR": {
   "rain": {
    "date": "2026-12-11",
-   "name": "SUBLIMITY",
-   "v": 0.15
+   "name": "FAIRVIEW",
+   "v": 0.3
   },
   "snow": {
    "date": "2026-11-22",
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2026-12-11",
-   "name": "MACHIAS",
-   "v": 0.14
+   "name": "MARBLEMOUNT",
+   "v": 0.19
   },
   "snow": {
    "date": "2026-11-26",
@@ -574,7 +574,7 @@
   "rain": {
    "date": "2026-12-11",
    "name": "ELKINS",
-   "v": 0.05
+   "v": 0.07
   },
   "snow": {
    "date": "2026-11-28",
