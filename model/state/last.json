@@ -73,9 +73,9 @@
  },
  "CT": {
   "rain": {
-   "date": "2026-12-07",
-   "name": "WILLIMANTIC",
-   "v": 2.15
+   "date": "2026-12-11",
+   "name": "NORWICH",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-03-03",
@@ -142,7 +142,7 @@
   "rain": {
    "date": "2026-12-11",
    "name": "NR STITES",
-   "v": 0.25
+   "v": 0.26
   },
   "snow": {
    "date": "2026-12-05",
@@ -394,7 +394,7 @@
   "rain": {
    "date": "2026-12-11",
    "name": "NR SHERMAN",
-   "v": 0.15
+   "v": 0.18
   },
   "snow": {
    "date": "2026-11-14",
@@ -585,7 +585,7 @@
  "WY": {
   "rain": {
    "date": "2026-12-11",
-   "name": "ALTA",
+   "name": "NR MAMMOTH",
    "v": 0.21
   },
   "snow": {
