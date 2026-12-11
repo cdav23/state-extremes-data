@@ -123,7 +123,7 @@
   "rain": {
    "date": "2026-12-10",
    "name": "NR LAUNIUPOKO",
-   "v": 2.35
+   "v": 2.6
   }
  },
  "IA": {
@@ -285,8 +285,8 @@
  "MS": {
   "rain": {
    "date": "2026-12-11",
-   "name": "NR REDWOOD",
-   "v": 0.05
+   "name": "BATESVILLE",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-01-24",
@@ -296,9 +296,9 @@
  },
  "MT": {
   "rain": {
-   "date": "2026-12-10",
-   "name": "NR YAAK",
-   "v": 1.0
+   "date": "2026-12-11",
+   "name": "LINCOLN",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-06",
@@ -428,9 +428,9 @@
  },
  "OR": {
   "rain": {
-   "date": "2026-12-10",
-   "name": "BELLFOUNTAIN",
-   "v": 4.73
+   "date": "2026-12-11",
+   "name": "SUBLIMITY",
+   "v": 0.15
   },
   "snow": {
    "date": "2026-11-22",
@@ -525,8 +525,8 @@
  "VA": {
   "rain": {
    "date": "2026-12-11",
-   "name": "AMELIA COURT HOUSE",
-   "v": 0.15
+   "name": "RICHMOND",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-11-27",
@@ -548,9 +548,9 @@
  },
  "WA": {
   "rain": {
-   "date": "2026-12-10",
-   "name": "NR NEILTON",
-   "v": 1.73
+   "date": "2026-12-11",
+   "name": "MACHIAS",
+   "v": 0.13
   },
   "snow": {
    "date": "2026-11-26",
