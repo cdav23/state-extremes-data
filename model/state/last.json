@@ -123,7 +123,7 @@
   "rain": {
    "date": "2026-12-10",
    "name": "NR LAUNIUPOKO",
-   "v": 2.6
+   "v": 2.68
   }
  },
  "IA": {
@@ -236,9 +236,9 @@
  },
  "ME": {
   "rain": {
-   "date": "2026-12-10",
-   "name": "NR MILLINOCKET",
-   "v": 0.08
+   "date": "2026-12-11",
+   "name": "MILLINOCKET",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-06",
@@ -286,7 +286,7 @@
   "rain": {
    "date": "2026-12-11",
    "name": "BATESVILLE",
-   "v": 0.07
+   "v": 0.08
   },
   "snow": {
    "date": "2026-01-24",
@@ -525,7 +525,7 @@
  "VA": {
   "rain": {
    "date": "2026-12-11",
-   "name": "RICHMOND",
+   "name": "CLINTWOOD",
    "v": 0.08
   },
   "snow": {
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-11",
    "name": "MACHIAS",
-   "v": 0.13
+   "v": 0.14
   },
   "snow": {
    "date": "2026-11-26",
@@ -572,9 +572,9 @@
  },
  "WV": {
   "rain": {
-   "date": "2026-12-10",
-   "name": "PARSONS",
-   "v": 0.17
+   "date": "2026-12-11",
+   "name": "ELKINS",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-11-28",
