@@ -274,7 +274,7 @@
   "rain": {
    "date": "2026-12-11",
    "name": "GALENA",
-   "v": 0.21
+   "v": 0.22
   },
   "snow": {
    "date": "2026-11-27",
@@ -429,8 +429,8 @@
  "OR": {
   "rain": {
    "date": "2026-12-11",
-   "name": "BELLFOUNTAIN",
-   "v": 0.79
+   "name": "NR GATES",
+   "v": 0.89
   },
   "snow": {
    "date": "2026-12-11",
