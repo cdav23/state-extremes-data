@@ -2,8 +2,8 @@
  "AK": {
   "rain": {
    "date": "2026-12-11",
-   "name": "NR HYDER",
-   "v": 0.08
+   "name": "QUINHAGAK",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-07",
@@ -51,7 +51,7 @@
   "rain": {
    "date": "2026-12-11",
    "name": "GASQUET",
-   "v": 0.17
+   "v": 0.23
   },
   "snow": {
    "date": "2026-12-04",
@@ -214,7 +214,7 @@
   "rain": {
    "date": "2026-12-11",
    "name": "SECONSETT ISLAND",
-   "v": 0.08
+   "v": 0.16
   },
   "snow": {
    "date": "2026-11-13",
@@ -297,8 +297,8 @@
  "MT": {
   "rain": {
    "date": "2026-12-11",
-   "name": "NR GILMAN",
-   "v": 0.08
+   "name": "NR ALDER",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-06",
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-11",
    "name": "FAIRVIEW",
-   "v": 0.36
+   "v": 0.43
   },
   "snow": {
    "date": "2026-11-22",
