@@ -110,8 +110,8 @@
  "GA": {
   "rain": {
    "date": "2026-12-11",
-   "name": "TIFTON",
-   "v": 0.09
+   "name": "THOMASVILLE",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-11-27",
@@ -238,7 +238,7 @@
   "rain": {
    "date": "2026-12-11",
    "name": "MILLINOCKET",
-   "v": 0.11
+   "v": 0.12
   },
   "snow": {
    "date": "2026-12-06",
@@ -380,9 +380,9 @@
  },
  "NV": {
   "rain": {
-   "date": "2026-12-10",
-   "name": "NR BAKER",
-   "v": 0.05
+   "date": "2026-12-11",
+   "name": "MOUNTAIN CITY",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-05",
@@ -405,8 +405,8 @@
  "OH": {
   "rain": {
    "date": "2026-12-11",
-   "name": "VERMILION",
-   "v": 0.08
+   "name": "BROOK PARK",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-03-28",
@@ -573,7 +573,7 @@
  "WV": {
   "rain": {
    "date": "2026-12-11",
-   "name": "TIOGA",
+   "name": "ROBINETTE",
    "v": 0.12
   },
   "snow": {
