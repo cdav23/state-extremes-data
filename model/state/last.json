@@ -190,7 +190,7 @@
   "rain": {
    "date": "2026-12-11",
    "name": "CUMBERLAND",
-   "v": 0.31
+   "v": 0.32
   },
   "snow": {
    "date": "2026-11-27",
@@ -392,9 +392,9 @@
  },
  "NY": {
   "rain": {
-   "date": "2026-12-09",
-   "name": "WHITE LAKE",
-   "v": 0.09
+   "date": "2026-12-11",
+   "name": "NR SHERMAN",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-11-14",
@@ -585,8 +585,8 @@
  "WY": {
   "rain": {
    "date": "2026-12-11",
-   "name": "NR ALTA",
-   "v": 0.05
+   "name": "NR LANDER",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-10",
