@@ -123,7 +123,7 @@
   "rain": {
    "date": "2026-12-10",
    "name": "NR LAUNIUPOKO",
-   "v": 1.69
+   "v": 1.76
   }
  },
  "IA": {
@@ -190,7 +190,7 @@
   "rain": {
    "date": "2026-12-10",
    "name": "WILLIAMSBURG",
-   "v": 0.29
+   "v": 0.31
   },
   "snow": {
    "date": "2026-11-27",
@@ -441,8 +441,8 @@
  "PA": {
   "rain": {
    "date": "2026-12-10",
-   "name": "CURWENSVILLE",
-   "v": 0.12
+   "name": "BLANCHARD",
+   "v": 0.14
   },
   "snow": {
    "date": "2026-11-13",
@@ -489,8 +489,8 @@
  "TN": {
   "rain": {
    "date": "2026-12-10",
-   "name": "PETROS",
-   "v": 0.19
+   "name": "NR GATLINBURG",
+   "v": 0.28
   },
   "snow": {
    "date": "2026-11-28",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-10",
    "name": "AUBURN",
-   "v": 2.5
+   "v": 3.1
   },
   "snow": {
    "date": "2026-11-26",
