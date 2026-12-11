@@ -86,8 +86,8 @@
  "DE": {
   "rain": {
    "date": "2026-12-11",
-   "name": "SMYRNA",
-   "v": 0.07
+   "name": "TOWNSEND",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-03-12",
@@ -110,8 +110,8 @@
  "GA": {
   "rain": {
    "date": "2026-12-11",
-   "name": "DALLAS",
-   "v": 0.05
+   "name": "THOMASVILLE",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-11-27",
@@ -121,9 +121,9 @@
  },
  "HI": {
   "rain": {
-   "date": "2026-12-10",
-   "name": "NR LAUNIUPOKO",
-   "v": 2.68
+   "date": "2026-12-11",
+   "name": "NR MOUNTAIN VIEW",
+   "v": 0.06
   }
  },
  "IA": {
@@ -404,9 +404,9 @@
  },
  "OH": {
   "rain": {
-   "date": "2026-12-10",
-   "name": "VINCENT",
-   "v": 0.08
+   "date": "2026-12-11",
+   "name": "LORAIN",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-03-28",
@@ -526,7 +526,7 @@
   "rain": {
    "date": "2026-12-11",
    "name": "CLINTWOOD",
-   "v": 0.08
+   "v": 0.09
   },
   "snow": {
    "date": "2026-11-27",
@@ -573,8 +573,8 @@
  "WV": {
   "rain": {
    "date": "2026-12-11",
-   "name": "ELKINS",
-   "v": 0.07
+   "name": "TIOGA",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-11-28",
