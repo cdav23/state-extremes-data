@@ -50,8 +50,8 @@
  "CA": {
   "rain": {
    "date": "2026-12-11",
-   "name": "NR LONE PINE",
-   "v": 0.12
+   "name": "NR TRINITY CENTER",
+   "v": 0.2
   },
   "snow": {
    "date": "2026-12-04",
@@ -190,7 +190,7 @@
   "rain": {
    "date": "2026-12-11",
    "name": "HYDEN",
-   "v": 0.22
+   "v": 0.26
   },
   "snow": {
    "date": "2026-11-27",
@@ -310,7 +310,7 @@
   "rain": {
    "date": "2026-12-11",
    "name": "NR LAKE SANTEETLAH",
-   "v": 0.32
+   "v": 0.37
   },
   "snow": {
    "date": "2026-11-27",
@@ -490,7 +490,7 @@
   "rain": {
    "date": "2026-12-11",
    "name": "EMBREEVILLE",
-   "v": 0.29
+   "v": 0.34
   },
   "snow": {
    "date": "2026-11-28",
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2026-12-11",
-   "name": "NR CONCRETE",
-   "v": 0.2
+   "name": "NR MARBLEMOUNT",
+   "v": 0.26
   },
   "snow": {
    "date": "2026-11-26",
