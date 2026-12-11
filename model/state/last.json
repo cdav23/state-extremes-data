@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-10",
    "name": "NR SITKA",
-   "v": 0.59
+   "v": 0.6
   },
   "snow": {
    "date": "2026-12-07",
@@ -14,8 +14,8 @@
  "AL": {
   "rain": {
    "date": "2026-12-10",
-   "name": "VALLEY HEAD",
-   "v": 0.11
+   "name": "CROSSVILLE",
+   "v": 0.24
   },
   "snow": {
    "date": "2026-03-16",
@@ -165,8 +165,8 @@
  "IN": {
   "rain": {
    "date": "2026-12-10",
-   "name": "EVANSVILLE",
-   "v": 0.12
+   "name": "VINCENNES",
+   "v": 0.13
   },
   "snow": {
    "date": "2026-03-17",
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-10",
    "name": "BELLFOUNTAIN",
-   "v": 3.18
+   "v": 4.73
   },
   "snow": {
    "date": "2026-11-22",
@@ -490,7 +490,7 @@
   "rain": {
    "date": "2026-12-10",
    "name": "PETROS",
-   "v": 0.18
+   "v": 0.19
   },
   "snow": {
    "date": "2026-11-28",
