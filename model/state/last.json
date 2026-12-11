@@ -225,8 +225,8 @@
  "MD": {
   "rain": {
    "date": "2026-12-10",
-   "name": "CAMP DAVID",
-   "v": 0.1
+   "name": "NR BEL AIR SOUTH",
+   "v": 0.12
   },
   "snow": {
    "date": "2026-11-15",
@@ -286,7 +286,7 @@
   "rain": {
    "date": "2026-12-10",
    "name": "NR BELZONI",
-   "v": 3.0
+   "v": 4.0
   },
   "snow": {
    "date": "2026-01-24",
