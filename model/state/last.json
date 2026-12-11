@@ -51,7 +51,7 @@
   "rain": {
    "date": "2026-12-11",
    "name": "GASQUET",
-   "v": 0.34
+   "v": 0.35
   },
   "snow": {
    "date": "2026-12-04",
@@ -62,8 +62,8 @@
  "CO": {
   "rain": {
    "date": "2026-12-11",
-   "name": "NR TABERNASH",
-   "v": 0.08
+   "name": "FRASER",
+   "v": 0.1
   },
   "snow": {
    "date": "2026-12-10",
@@ -466,7 +466,7 @@
   "rain": {
    "date": "2026-12-11",
    "name": "EDISTO BEACH",
-   "v": 0.08
+   "v": 0.09
   },
   "snow": {
    "date": "2026-02-08",
