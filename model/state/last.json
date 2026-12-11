@@ -26,8 +26,8 @@
  "AR": {
   "rain": {
    "date": "2026-12-11",
-   "name": "MARIANNA",
-   "v": 0.07
+   "name": "MARKED TREE",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-11-26",
@@ -201,7 +201,7 @@
  "LA": {
   "rain": {
    "date": "2026-12-11",
-   "name": "NR SORRENTO",
+   "name": "ABITA SPRINGS",
    "v": 0.05
   },
   "snow": {
@@ -272,9 +272,9 @@
  },
  "MO": {
   "rain": {
-   "date": "2026-12-10",
-   "name": "TROY",
-   "v": 0.28
+   "date": "2026-12-11",
+   "name": "GALENA",
+   "v": 0.1
   },
   "snow": {
    "date": "2026-11-27",
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-11",
    "name": "BELLFOUNTAIN",
-   "v": 0.77
+   "v": 0.78
   },
   "snow": {
    "date": "2026-12-11",
@@ -574,7 +574,7 @@
   "rain": {
    "date": "2026-12-11",
    "name": "BIRCH RIVER",
-   "v": 0.4
+   "v": 0.46
   },
   "snow": {
    "date": "2026-12-11",
