@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-10",
    "name": "NR SITKA",
-   "v": 0.57
+   "v": 0.59
   },
   "snow": {
    "date": "2026-12-07",
@@ -189,8 +189,8 @@
  "KY": {
   "rain": {
    "date": "2026-12-10",
-   "name": "NR ALBANY",
-   "v": 0.1
+   "name": "WILLIAMSBURG",
+   "v": 0.11
   },
   "snow": {
    "date": "2026-11-27",
