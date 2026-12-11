@@ -122,8 +122,8 @@
  "HI": {
   "rain": {
    "date": "2026-12-11",
-   "name": "ANAHOLA",
-   "v": 0.07
+   "name": "NR WAILUA HOMESTEADS",
+   "v": 0.08
   }
  },
  "IA": {
@@ -190,7 +190,7 @@
   "rain": {
    "date": "2026-12-11",
    "name": "HYDEN",
-   "v": 0.26
+   "v": 0.27
   },
   "snow": {
    "date": "2026-11-27",
@@ -310,7 +310,7 @@
   "rain": {
    "date": "2026-12-11",
    "name": "NR LAKE SANTEETLAH",
-   "v": 0.37
+   "v": 0.41
   },
   "snow": {
    "date": "2026-11-27",
@@ -442,7 +442,7 @@
   "rain": {
    "date": "2026-12-11",
    "name": "READING",
-   "v": 0.26
+   "v": 0.28
   },
   "snow": {
    "date": "2026-11-13",
@@ -525,8 +525,8 @@
  "VA": {
   "rain": {
    "date": "2026-12-11",
-   "name": "CLINTWOOD",
-   "v": 0.09
+   "name": "POUND",
+   "v": 0.11
   },
   "snow": {
    "date": "2026-11-27",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-11",
    "name": "NR MARBLEMOUNT",
-   "v": 0.26
+   "v": 0.31
   },
   "snow": {
    "date": "2026-11-26",
