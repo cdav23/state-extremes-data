@@ -51,7 +51,7 @@
   "rain": {
    "date": "2026-12-11",
    "name": "GASQUET",
-   "v": 0.23
+   "v": 0.31
   },
   "snow": {
    "date": "2026-12-04",
@@ -122,8 +122,8 @@
  "HI": {
   "rain": {
    "date": "2026-12-11",
-   "name": "HILO",
-   "v": 0.4
+   "name": "NR LAUNIUPOKO",
+   "v": 0.44
   }
  },
  "IA": {
@@ -214,7 +214,7 @@
   "rain": {
    "date": "2026-12-11",
    "name": "SECONSETT ISLAND",
-   "v": 0.16
+   "v": 0.21
   },
   "snow": {
    "date": "2026-11-13",
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-11",
    "name": "FAIRVIEW",
-   "v": 0.43
+   "v": 0.45
   },
   "snow": {
    "date": "2026-11-22",
@@ -464,9 +464,9 @@
  },
  "SC": {
   "rain": {
-   "date": "2026-12-10",
-   "name": "MOUNT PLEASANT",
-   "v": 0.86
+   "date": "2026-12-11",
+   "name": "EDISTO BEACH",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-02-08",
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2026-12-11",
-   "name": "ARLINGTON",
-   "v": 0.31
+   "name": "STAMPEDE PASS",
+   "v": 0.45
   },
   "snow": {
    "date": "2026-11-26",
