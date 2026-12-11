@@ -61,9 +61,9 @@
  },
  "CO": {
   "rain": {
-   "date": "2026-12-10",
-   "name": "NR STEAMBOAT SPRINGS",
-   "v": 0.2
+   "date": "2026-12-11",
+   "name": "NR LYONS",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-10",
@@ -142,7 +142,7 @@
   "rain": {
    "date": "2026-12-11",
    "name": "NR STITES",
-   "v": 0.21
+   "v": 0.24
   },
   "snow": {
    "date": "2026-12-05",
@@ -442,7 +442,7 @@
   "rain": {
    "date": "2026-12-11",
    "name": "READING",
-   "v": 0.18
+   "v": 0.26
   },
   "snow": {
    "date": "2026-11-13",
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2026-12-11",
-   "name": "MARBLEMOUNT",
-   "v": 0.19
+   "name": "NR CONCRETE",
+   "v": 0.2
   },
   "snow": {
    "date": "2026-11-26",
