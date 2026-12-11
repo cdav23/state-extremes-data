@@ -381,7 +381,7 @@
  "NV": {
   "rain": {
    "date": "2026-12-11",
-   "name": "MOUNTAIN CITY",
+   "name": "NR OWYHEE",
    "v": 0.09
   },
   "snow": {
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-11",
    "name": "BELLFOUNTAIN",
-   "v": 0.78
+   "v": 0.79
   },
   "snow": {
    "date": "2026-12-11",
@@ -579,7 +579,7 @@
   "snow": {
    "date": "2026-12-11",
    "name": "NR HOLLY RIVER STATE",
-   "v": 3.0
+   "v": 4.0
   }
  },
  "WY": {
