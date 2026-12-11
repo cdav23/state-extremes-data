@@ -165,7 +165,7 @@
  "IN": {
   "rain": {
    "date": "2026-12-10",
-   "name": "VINCENNES",
+   "name": "EVANSVILLE",
    "v": 0.12
   },
   "snow": {
@@ -190,7 +190,7 @@
   "rain": {
    "date": "2026-12-10",
    "name": "WILLIAMSBURG",
-   "v": 0.24
+   "v": 0.29
   },
   "snow": {
    "date": "2026-11-27",
@@ -441,8 +441,8 @@
  "PA": {
   "rain": {
    "date": "2026-12-10",
-   "name": "DUBOIS",
-   "v": 0.09
+   "name": "CLEARFIELD",
+   "v": 0.1
   },
   "snow": {
    "date": "2026-11-13",
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2026-12-10",
-   "name": "NR HOODSPORT",
-   "v": 1.7
+   "name": "AUBURN",
+   "v": 2.5
   },
   "snow": {
    "date": "2026-11-26",
@@ -586,7 +586,7 @@
   "rain": {
    "date": "2026-12-10",
    "name": "NR ALTA",
-   "v": 0.21
+   "v": 0.23
   },
   "snow": {
    "date": "2026-12-10",
