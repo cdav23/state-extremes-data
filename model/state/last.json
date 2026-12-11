@@ -51,7 +51,7 @@
   "rain": {
    "date": "2026-12-10",
    "name": "NR LONE PINE",
-   "v": 1.47
+   "v": 1.5
   },
   "snow": {
    "date": "2026-12-04",
@@ -142,7 +142,7 @@
   "rain": {
    "date": "2026-12-10",
    "name": "NR BONNERS FERRY",
-   "v": 0.52
+   "v": 0.56
   },
   "snow": {
    "date": "2026-12-05",
@@ -165,8 +165,8 @@
  "IN": {
   "rain": {
    "date": "2026-12-10",
-   "name": "EVANSVILLE",
-   "v": 0.1
+   "name": "SULLIVAN",
+   "v": 0.11
   },
   "snow": {
    "date": "2026-03-17",
@@ -250,7 +250,7 @@
   "rain": {
    "date": "2026-12-10",
    "name": "MEARS",
-   "v": 3.9
+   "v": 4.2
   },
   "snow": {
    "date": "2026-12-07",
@@ -441,7 +441,7 @@
  "PA": {
   "rain": {
    "date": "2026-12-10",
-   "name": "BLANCHARD",
+   "name": "DUBOIS",
    "v": 0.09
   },
   "snow": {
