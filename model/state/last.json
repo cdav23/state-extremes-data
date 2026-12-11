@@ -165,8 +165,8 @@
  "IN": {
   "rain": {
    "date": "2026-12-10",
-   "name": "SOUTH BEND",
-   "v": 0.09
+   "name": "VINCENNES",
+   "v": 0.1
   },
   "snow": {
    "date": "2026-03-17",
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-10",
    "name": "BELLFOUNTAIN",
-   "v": 3.13
+   "v": 3.15
   },
   "snow": {
    "date": "2026-11-22",
@@ -489,8 +489,8 @@
  "TN": {
   "rain": {
    "date": "2026-12-10",
-   "name": "ONEIDA SCOTT",
-   "v": 0.11
+   "name": "PETROS",
+   "v": 0.17
   },
   "snow": {
    "date": "2026-11-28",
