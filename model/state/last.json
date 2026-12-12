@@ -62,13 +62,13 @@
  "CO": {
   "rain": {
    "date": "2026-12-12",
-   "name": "NR TWIN LAKES",
-   "v": 0.11
+   "name": "NR MEEKER",
+   "v": 0.2
   },
   "snow": {
    "date": "2026-12-12",
-   "name": "NR BRECKENRIDGE",
-   "v": 5.0
+   "name": "NR SKYWAY",
+   "v": 7.0
   }
  },
  "CT": {
