@@ -285,8 +285,8 @@
  "MS": {
   "rain": {
    "date": "2026-12-11",
-   "name": "NR LENA",
-   "v": 0.09
+   "name": "NR BUDE",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-01-24",
@@ -554,8 +554,8 @@
   },
   "snow": {
    "date": "2026-12-11",
-   "name": "NR CRYSTAL MOUNTAIN",
-   "v": 8.0
+   "name": "NR UPPER LEWIS RIVER",
+   "v": 21.0
   }
  },
  "WI": {
