@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-12",
    "name": "PORTAGE GLACIER CENTER",
-   "v": 1.52
+   "v": 1.71
   },
   "snow": {
    "date": "2026-12-07",
@@ -111,7 +111,7 @@
   "rain": {
    "date": "2026-12-12",
    "name": "THOMASVILLE",
-   "v": 0.07
+   "v": 0.08
   },
   "snow": {
    "date": "2026-11-27",
@@ -122,14 +122,14 @@
  "HI": {
   "rain": {
    "date": "2026-12-12",
-   "name": "WAINAKU",
-   "v": 1.61
+   "name": "HILO",
+   "v": 1.81
   }
  },
  "IA": {
   "rain": {
    "date": "2026-12-12",
-   "name": "NR WESTFIELD",
+   "name": "ALTON",
    "v": 0.07
   },
   "snow": {
@@ -142,7 +142,7 @@
   "rain": {
    "date": "2026-12-12",
    "name": "NR FAIRFIELD",
-   "v": 0.09
+   "v": 0.1
   },
   "snow": {
    "date": "2026-12-05",
@@ -201,8 +201,8 @@
  "LA": {
   "rain": {
    "date": "2026-12-12",
-   "name": "NR SORRENTO",
-   "v": 0.35
+   "name": "NR HACKBERRY",
+   "v": 1.03
   },
   "snow": {
    "date": "2026-01-25",
@@ -309,8 +309,8 @@
  "NC": {
   "rain": {
    "date": "2026-12-12",
-   "name": "NR BOONE",
-   "v": 0.15
+   "name": "NR CHEROKEE",
+   "v": 0.2
   },
   "snow": {
    "date": "2026-12-11",
@@ -502,7 +502,7 @@
   "rain": {
    "date": "2026-12-12",
    "name": "NR TAYLOR LANDING",
-   "v": 3.02
+   "v": 3.14
   },
   "snow": {
    "date": "2026-11-24",
@@ -514,7 +514,7 @@
   "rain": {
    "date": "2026-12-12",
    "name": "PARK CITY",
-   "v": 0.09
+   "v": 0.1
   },
   "snow": {
    "date": "2026-12-06",
@@ -573,8 +573,8 @@
  "WV": {
   "rain": {
    "date": "2026-12-12",
-   "name": "NR VALLEY HEAD",
-   "v": 0.28
+   "name": "NR COWEN",
+   "v": 0.32
   },
   "snow": {
    "date": "2026-12-12",
@@ -586,7 +586,7 @@
   "rain": {
    "date": "2026-12-12",
    "name": "NR KELLY",
-   "v": 0.08
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-10",
