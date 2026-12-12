@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-12",
    "name": "PORTAGE GLACIER CENTER",
-   "v": 0.56
+   "v": 0.71
   },
   "snow": {
    "date": "2026-12-07",
@@ -26,8 +26,8 @@
  "AR": {
   "rain": {
    "date": "2026-12-12",
-   "name": "PANGBURN",
-   "v": 0.07
+   "name": "NR DIERKS",
+   "v": 0.12
   },
   "snow": {
    "date": "2026-11-26",
@@ -62,8 +62,8 @@
  "CO": {
   "rain": {
    "date": "2026-12-12",
-   "name": "BLUE RIVER",
-   "v": 0.1
+   "name": "NR TWIN LAKES",
+   "v": 0.11
   },
   "snow": {
    "date": "2026-12-10",
@@ -298,7 +298,7 @@
   "rain": {
    "date": "2026-12-12",
    "name": "ESSEX",
-   "v": 0.37
+   "v": 0.39
   },
   "snow": {
    "date": "2026-12-11",
@@ -512,9 +512,9 @@
  },
  "UT": {
   "rain": {
-   "date": "2026-12-11",
-   "name": "SALT LAKE CITY",
-   "v": 0.15
+   "date": "2026-12-12",
+   "name": "PARK CITY",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-06",
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2026-12-12",
-   "name": "NR RIVERPOINT",
-   "v": 0.09
+   "name": "AUBURN",
+   "v": 0.19
   },
   "snow": {
    "date": "2026-12-11",
