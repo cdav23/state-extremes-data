@@ -285,8 +285,8 @@
  "MS": {
   "rain": {
    "date": "2026-12-11",
-   "name": "NR BUDE",
-   "v": 0.08
+   "name": "NR LENA",
+   "v": 0.1
   },
   "snow": {
    "date": "2026-01-24",
@@ -381,8 +381,8 @@
  "NV": {
   "rain": {
    "date": "2026-12-11",
-   "name": "NR OWYHEE",
-   "v": 0.09
+   "name": "MOUNTAIN CITY",
+   "v": 0.1
   },
   "snow": {
    "date": "2026-12-05",
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-11",
    "name": "NR GATES",
-   "v": 0.98
+   "v": 1.02
   },
   "snow": {
    "date": "2026-12-11",
@@ -526,7 +526,7 @@
   "rain": {
    "date": "2026-12-11",
    "name": "NR RURAL RETREAT",
-   "v": 0.24
+   "v": 0.25
   },
   "snow": {
    "date": "2026-12-11",
