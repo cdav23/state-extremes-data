@@ -50,8 +50,8 @@
  "CA": {
   "rain": {
    "date": "2026-12-12",
-   "name": "NR MARKLEEVILLE",
-   "v": 0.05
+   "name": "NR LEWISTON",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-04",
@@ -141,8 +141,8 @@
  "ID": {
   "rain": {
    "date": "2026-12-12",
-   "name": "ELK CITY",
-   "v": 0.17
+   "name": "NR WHITE BIRD",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-05",
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-12",
    "name": "NR GATES",
-   "v": 0.05
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-11",
