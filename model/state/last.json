@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-11",
    "name": "SELDOVIA",
-   "v": 0.86
+   "v": 0.95
   },
   "snow": {
    "date": "2026-12-07",
@@ -62,8 +62,8 @@
  "CO": {
   "rain": {
    "date": "2026-12-11",
-   "name": "MEEKER",
-   "v": 0.21
+   "name": "NR BAYFIELD",
+   "v": 0.1
   },
   "snow": {
    "date": "2026-12-10",
@@ -123,7 +123,7 @@
   "rain": {
    "date": "2026-12-11",
    "name": "NR LAUNIUPOKO",
-   "v": 2.54
+   "v": 3.07
   }
  },
  "IA": {
@@ -141,8 +141,8 @@
  "ID": {
   "rain": {
    "date": "2026-12-11",
-   "name": "ELK CITY",
-   "v": 0.41
+   "name": "NR LOWMAN",
+   "v": 0.45
   },
   "snow": {
    "date": "2026-12-05",
@@ -394,7 +394,7 @@
   "rain": {
    "date": "2026-12-11",
    "name": "OSWEGO",
-   "v": 0.26
+   "v": 0.27
   },
   "snow": {
    "date": "2026-11-14",
@@ -501,7 +501,7 @@
  "TX": {
   "rain": {
    "date": "2026-12-11",
-   "name": "KENEDY",
+   "name": "CONROE",
    "v": 0.08
   },
   "snow": {
