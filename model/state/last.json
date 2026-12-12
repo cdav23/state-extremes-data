@@ -98,8 +98,8 @@
  "FL": {
   "rain": {
    "date": "2026-12-12",
-   "name": "LAKEWOOD RANCH",
-   "v": 0.09
+   "name": "ROEVILLE",
+   "v": 0.1
   },
   "snow": {
    "date": "2026-01-18",
@@ -201,8 +201,8 @@
  "LA": {
   "rain": {
    "date": "2026-12-12",
-   "name": "RUSTON",
-   "v": 0.06
+   "name": "BLANCHARD",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-01-25",
@@ -265,9 +265,9 @@
    "v": 0.07
   },
   "snow": {
-   "date": "2026-12-06",
-   "name": "NR LANCASTER",
-   "v": 1.8
+   "date": "2026-12-12",
+   "name": "NR BRAINERD",
+   "v": 0.5
   }
  },
  "MO": {
@@ -440,9 +440,9 @@
  },
  "PA": {
   "rain": {
-   "date": "2026-12-11",
-   "name": "READING",
-   "v": 0.38
+   "date": "2026-12-12",
+   "name": "NR EDIE",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-12",
@@ -501,8 +501,8 @@
  "TX": {
   "rain": {
    "date": "2026-12-12",
-   "name": "FRIENDSWOOD",
-   "v": 1.12
+   "name": "ALVIN",
+   "v": 1.16
   },
   "snow": {
    "date": "2026-11-24",
@@ -538,7 +538,7 @@
   "rain": {
    "date": "2026-12-12",
    "name": "NR UNDERHILL CENTER",
-   "v": 0.08
+   "v": 0.09
   },
   "snow": {
    "date": "2026-11-13",
