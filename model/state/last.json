@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-12",
    "name": "PORTAGE GLACIER CENTER",
-   "v": 0.38
+   "v": 0.56
   },
   "snow": {
    "date": "2026-12-07",
@@ -141,7 +141,7 @@
  "ID": {
   "rain": {
    "date": "2026-12-12",
-   "name": "NR WHITE BIRD",
+   "name": "NR FAIRFIELD",
    "v": 0.07
   },
   "snow": {
@@ -298,7 +298,7 @@
   "rain": {
    "date": "2026-12-12",
    "name": "ESSEX",
-   "v": 0.31
+   "v": 0.37
   },
   "snow": {
    "date": "2026-12-11",
@@ -429,8 +429,8 @@
  "OR": {
   "rain": {
    "date": "2026-12-12",
-   "name": "NR GATES",
-   "v": 0.12
+   "name": "MEACHAM",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-11",
@@ -501,8 +501,8 @@
  "TX": {
   "rain": {
    "date": "2026-12-12",
-   "name": "HARLINGEN",
-   "v": 0.18
+   "name": "JACKSONVILLE",
+   "v": 0.21
   },
   "snow": {
    "date": "2026-11-24",
