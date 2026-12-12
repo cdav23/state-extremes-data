@@ -111,7 +111,7 @@
   "rain": {
    "date": "2026-12-12",
    "name": "TIFTON",
-   "v": 0.08
+   "v": 0.09
   },
   "snow": {
    "date": "2026-11-27",
@@ -260,9 +260,9 @@
  },
  "MN": {
   "rain": {
-   "date": "2026-12-11",
-   "name": "NR HALLOCK",
-   "v": 0.07
+   "date": "2026-12-12",
+   "name": "LITTLE FALLS",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-12",
@@ -501,8 +501,8 @@
  "TX": {
   "rain": {
    "date": "2026-12-12",
-   "name": "ALVIN",
-   "v": 1.16
+   "name": "HOUSTON",
+   "v": 1.19
   },
   "snow": {
    "date": "2026-11-24",
@@ -573,8 +573,8 @@
  "WV": {
   "rain": {
    "date": "2026-12-12",
-   "name": "THOMAS",
-   "v": 0.08
+   "name": "DAVIS",
+   "v": 0.13
   },
   "snow": {
    "date": "2026-12-12",
@@ -585,7 +585,7 @@
  "WY": {
   "rain": {
    "date": "2026-12-12",
-   "name": "NR MAMMOTH",
+   "name": "MAMMOTH",
    "v": 0.07
   },
   "snow": {
