@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-11",
    "name": "NR PRIMROSE",
-   "v": 1.37
+   "v": 1.56
   },
   "snow": {
    "date": "2026-12-07",
@@ -140,9 +140,9 @@
  },
  "ID": {
   "rain": {
-   "date": "2026-12-11",
-   "name": "ELK CITY",
-   "v": 0.54
+   "date": "2026-12-12",
+   "name": "NR WHITE BIRD",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-05",
@@ -548,9 +548,9 @@
  },
  "WA": {
   "rain": {
-   "date": "2026-12-11",
-   "name": "STAMPEDE PASS",
-   "v": 1.04
+   "date": "2026-12-12",
+   "name": "SILVER FIRS",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-11",
