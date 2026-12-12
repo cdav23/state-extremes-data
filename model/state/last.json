@@ -2,8 +2,8 @@
  "AK": {
   "rain": {
    "date": "2026-12-11",
-   "name": "BETHEL",
-   "v": 0.35
+   "name": "SELDOVIA",
+   "v": 0.39
   },
   "snow": {
    "date": "2026-12-07",
@@ -123,7 +123,7 @@
   "rain": {
    "date": "2026-12-11",
    "name": "NR LAUNIUPOKO",
-   "v": 1.61
+   "v": 1.86
   }
  },
  "IA": {
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2026-12-11",
-   "name": "LAKE ROESIGER",
-   "v": 0.92
+   "name": "STAMPEDE PASS",
+   "v": 0.97
   },
   "snow": {
    "date": "2026-12-11",
