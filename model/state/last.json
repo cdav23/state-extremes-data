@@ -27,7 +27,7 @@
   "rain": {
    "date": "2026-12-12",
    "name": "NR NEWHOPE",
-   "v": 0.18
+   "v": 0.2
   },
   "snow": {
    "date": "2026-11-26",
@@ -200,9 +200,9 @@
  },
  "LA": {
   "rain": {
-   "date": "2026-12-11",
-   "name": "ABITA SPRINGS",
-   "v": 0.1
+   "date": "2026-12-12",
+   "name": "BLANCHARD",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-01-25",
@@ -301,9 +301,9 @@
    "v": 0.39
   },
   "snow": {
-   "date": "2026-12-11",
+   "date": "2026-12-12",
    "name": "NR BOZEMAN",
-   "v": 6.0
+   "v": 15.0
   }
  },
  "NC": {
@@ -538,7 +538,7 @@
   "rain": {
    "date": "2026-12-12",
    "name": "NR UNDERHILL CENTER",
-   "v": 0.06
+   "v": 0.08
   },
   "snow": {
    "date": "2026-11-13",
@@ -577,9 +577,9 @@
    "v": 0.47
   },
   "snow": {
-   "date": "2026-12-11",
-   "name": "NR HOLLY RIVER STATE",
-   "v": 4.0
+   "date": "2026-12-12",
+   "name": "NR SNOWSHOE",
+   "v": 2.5
   }
  },
  "WY": {
