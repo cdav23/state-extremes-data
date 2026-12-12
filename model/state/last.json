@@ -2,8 +2,8 @@
  "AK": {
   "rain": {
    "date": "2026-12-12",
-   "name": "NR PRIMROSE",
-   "v": 0.15
+   "name": "PORTAGE GLACIER CENTER",
+   "v": 0.19
   },
   "snow": {
    "date": "2026-12-07",
@@ -121,9 +121,9 @@
  },
  "HI": {
   "rain": {
-   "date": "2026-12-11",
-   "name": "NR LAUNIUPOKO",
-   "v": 4.33
+   "date": "2026-12-12",
+   "name": "HILO",
+   "v": 0.29
   }
  },
  "IA": {
@@ -297,8 +297,8 @@
  "MT": {
   "rain": {
    "date": "2026-12-12",
-   "name": "WEST GLACIER",
-   "v": 0.15
+   "name": "ESSEX",
+   "v": 0.23
   },
   "snow": {
    "date": "2026-12-11",
@@ -501,7 +501,7 @@
  "TX": {
   "rain": {
    "date": "2026-12-12",
-   "name": "WESLACO",
+   "name": "HARLINGEN",
    "v": 0.18
   },
   "snow": {
@@ -586,7 +586,7 @@
   "rain": {
    "date": "2026-12-12",
    "name": "NR LA BARGE",
-   "v": 0.05
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-10",
