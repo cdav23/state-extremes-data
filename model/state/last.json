@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-12",
    "name": "PORTAGE GLACIER CENTER",
-   "v": 0.71
+   "v": 0.85
   },
   "snow": {
    "date": "2026-12-07",
@@ -111,7 +111,7 @@
   "rain": {
    "date": "2026-12-12",
    "name": "TIFTON",
-   "v": 0.07
+   "v": 0.08
   },
   "snow": {
    "date": "2026-11-27",
@@ -123,7 +123,7 @@
   "rain": {
    "date": "2026-12-12",
    "name": "HILO",
-   "v": 1.01
+   "v": 1.03
   }
  },
  "IA": {
@@ -501,8 +501,8 @@
  "TX": {
   "rain": {
    "date": "2026-12-12",
-   "name": "JACKSONVILLE",
-   "v": 0.21
+   "name": "PALACIOS",
+   "v": 0.31
   },
   "snow": {
    "date": "2026-11-24",
