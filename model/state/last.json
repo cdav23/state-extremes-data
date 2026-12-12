@@ -97,9 +97,9 @@
  },
  "FL": {
   "rain": {
-   "date": "2026-12-11",
-   "name": "ZEPHYRVILLE",
-   "v": 0.08
+   "date": "2026-12-12",
+   "name": "LAKEWOOD RANCH",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-01-18",
@@ -296,9 +296,9 @@
  },
  "MT": {
   "rain": {
-   "date": "2026-12-11",
-   "name": "NR SNOWSLIP",
-   "v": 0.36
+   "date": "2026-12-12",
+   "name": "NR BABB",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-11",
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-11",
    "name": "NR GATES",
-   "v": 1.26
+   "v": 1.31
   },
   "snow": {
    "date": "2026-12-11",
