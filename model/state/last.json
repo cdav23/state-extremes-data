@@ -50,8 +50,8 @@
  "CA": {
   "rain": {
    "date": "2026-12-12",
-   "name": "NR TRINITY CENTER",
-   "v": 0.2
+   "name": "PONDEROSA",
+   "v": 0.21
   },
   "snow": {
    "date": "2026-12-04",
@@ -129,7 +129,7 @@
  "IA": {
   "rain": {
    "date": "2026-12-12",
-   "name": "SIOUX CITY",
+   "name": "NR WESTFIELD",
    "v": 0.07
   },
   "snow": {
@@ -201,8 +201,8 @@
  "LA": {
   "rain": {
    "date": "2026-12-12",
-   "name": "IOWA",
-   "v": 0.24
+   "name": "NR SORRENTO",
+   "v": 0.35
   },
   "snow": {
    "date": "2026-01-25",
@@ -429,8 +429,8 @@
  "OR": {
   "rain": {
    "date": "2026-12-12",
-   "name": "MEACHAM",
-   "v": 0.05
+   "name": "NR CHERRY GROVE",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-11",
@@ -442,7 +442,7 @@
   "rain": {
    "date": "2026-12-12",
    "name": "GUYS MILLS",
-   "v": 0.13
+   "v": 0.21
   },
   "snow": {
    "date": "2026-12-12",
