@@ -62,8 +62,8 @@
  "CO": {
   "rain": {
    "date": "2026-12-12",
-   "name": "NR FULFORD",
-   "v": 0.06
+   "name": "NR LYONS",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-10",
@@ -141,8 +141,8 @@
  "ID": {
   "rain": {
    "date": "2026-12-12",
-   "name": "NR WHITE BIRD",
-   "v": 0.07
+   "name": "ELK CITY",
+   "v": 0.17
   },
   "snow": {
    "date": "2026-12-05",
@@ -356,9 +356,9 @@
  },
  "NJ": {
   "rain": {
-   "date": "2026-12-11",
-   "name": "MILLVILLE",
-   "v": 0.32
+   "date": "2026-12-12",
+   "name": "MILLSTONE",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-03-12",
