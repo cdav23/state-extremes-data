@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-12",
    "name": "PORTAGE GLACIER CENTER",
-   "v": 2.14
+   "v": 2.38
   },
   "snow": {
    "date": "2026-12-07",
@@ -123,7 +123,7 @@
   "rain": {
    "date": "2026-12-12",
    "name": "MOUNTAIN VIEW",
-   "v": 2.26
+   "v": 2.34
   }
  },
  "IA": {
@@ -141,8 +141,8 @@
  "ID": {
   "rain": {
    "date": "2026-12-12",
-   "name": "NR FAIRFIELD",
-   "v": 0.1
+   "name": "ELK CITY",
+   "v": 0.37
   },
   "snow": {
    "date": "2026-12-05",
@@ -202,7 +202,7 @@
   "rain": {
    "date": "2026-12-12",
    "name": "NR HACKBERRY",
-   "v": 2.25
+   "v": 2.56
   },
   "snow": {
    "date": "2026-01-25",
@@ -262,7 +262,7 @@
   "rain": {
    "date": "2026-12-12",
    "name": "MINNEAPOLIS",
-   "v": 0.17
+   "v": 0.23
   },
   "snow": {
    "date": "2026-12-12",
@@ -286,7 +286,7 @@
   "rain": {
    "date": "2026-12-12",
    "name": "PICAYUNE",
-   "v": 0.15
+   "v": 0.18
   },
   "snow": {
    "date": "2026-01-24",
@@ -489,8 +489,8 @@
  "TN": {
   "rain": {
    "date": "2026-12-12",
-   "name": "NR MEMPHIS",
-   "v": 0.06
+   "name": "MEMPHIS",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-11",
@@ -514,7 +514,7 @@
   "rain": {
    "date": "2026-12-12",
    "name": "PARK CITY",
-   "v": 0.13
+   "v": 0.14
   },
   "snow": {
    "date": "2026-12-06",
@@ -586,7 +586,7 @@
   "rain": {
    "date": "2026-12-12",
    "name": "NR KELLY",
-   "v": 0.11
+   "v": 0.12
   },
   "snow": {
    "date": "2026-12-10",
