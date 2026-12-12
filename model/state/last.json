@@ -141,8 +141,8 @@
  "ID": {
   "rain": {
    "date": "2026-12-11",
-   "name": "NR ELK CITY",
-   "v": 0.31
+   "name": "ELK CITY",
+   "v": 0.32
   },
   "snow": {
    "date": "2026-12-05",
@@ -344,9 +344,9 @@
  },
  "NH": {
   "rain": {
-   "date": "2026-12-10",
-   "name": "LACONIA",
-   "v": 0.08
+   "date": "2026-12-11",
+   "name": "NR WEST STEWARTSTOWN",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-11-15",
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-11",
    "name": "NR GATES",
-   "v": 1.06
+   "v": 1.09
   },
   "snow": {
    "date": "2026-12-11",
