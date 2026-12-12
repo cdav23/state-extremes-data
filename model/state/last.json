@@ -27,7 +27,7 @@
   "rain": {
    "date": "2026-12-12",
    "name": "NR SHERIDAN",
-   "v": 0.43
+   "v": 0.44
   },
   "snow": {
    "date": "2026-11-26",
@@ -50,8 +50,8 @@
  "CA": {
   "rain": {
    "date": "2026-12-12",
-   "name": "NR LONE PINE",
-   "v": 0.21
+   "name": "KIRKWOOD",
+   "v": 0.35
   },
   "snow": {
    "date": "2026-12-04",
@@ -285,8 +285,8 @@
  "MS": {
   "rain": {
    "date": "2026-12-12",
-   "name": "BATESVILLE",
-   "v": 0.09
+   "name": "NR BUDE",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-01-24",
@@ -429,8 +429,8 @@
  "OR": {
   "rain": {
    "date": "2026-12-12",
-   "name": "CANYONVILLE",
-   "v": 0.1
+   "name": "NR GATES",
+   "v": 0.18
   },
   "snow": {
    "date": "2026-12-11",
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2026-12-12",
-   "name": "HOQUIAM",
-   "v": 0.12
+   "name": "SNOQUALMIE",
+   "v": 0.2
   },
   "snow": {
    "date": "2026-12-11",
