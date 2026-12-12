@@ -50,8 +50,8 @@
  "CA": {
   "rain": {
    "date": "2026-12-11",
-   "name": "GASQUET",
-   "v": 0.35
+   "name": "NR LONE PINE",
+   "v": 0.39
   },
   "snow": {
    "date": "2026-12-04",
@@ -142,7 +142,7 @@
   "rain": {
    "date": "2026-12-11",
    "name": "NR ELK CITY",
-   "v": 0.3
+   "v": 0.31
   },
   "snow": {
    "date": "2026-12-05",
@@ -393,8 +393,8 @@
  "NY": {
   "rain": {
    "date": "2026-12-11",
-   "name": "NR SHERMAN",
-   "v": 0.23
+   "name": "CAMDEN",
+   "v": 0.25
   },
   "snow": {
    "date": "2026-11-14",
