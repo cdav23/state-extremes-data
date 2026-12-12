@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-12",
    "name": "PORTAGE GLACIER CENTER",
-   "v": 0.19
+   "v": 0.38
   },
   "snow": {
    "date": "2026-12-07",
@@ -111,7 +111,7 @@
   "rain": {
    "date": "2026-12-12",
    "name": "TIFTON",
-   "v": 0.05
+   "v": 0.06
   },
   "snow": {
    "date": "2026-11-27",
@@ -123,7 +123,7 @@
   "rain": {
    "date": "2026-12-12",
    "name": "HILO",
-   "v": 0.29
+   "v": 0.45
   }
  },
  "IA": {
@@ -298,7 +298,7 @@
   "rain": {
    "date": "2026-12-12",
    "name": "ESSEX",
-   "v": 0.23
+   "v": 0.31
   },
   "snow": {
    "date": "2026-12-11",
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2026-12-12",
-   "name": "NR RIVERPOINT",
-   "v": 0.06
+   "name": "STAMPEDE PASS",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-11",
