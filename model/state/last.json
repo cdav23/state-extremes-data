@@ -62,8 +62,8 @@
  "CO": {
   "rain": {
    "date": "2026-12-12",
-   "name": "NR MEEKER",
-   "v": 0.2
+   "name": "NR TWIN LAKES",
+   "v": 0.11
   },
   "snow": {
    "date": "2026-12-12",
@@ -236,9 +236,9 @@
  },
  "ME": {
   "rain": {
-   "date": "2026-12-11",
-   "name": "MILLINOCKET",
-   "v": 0.12
+   "date": "2026-12-12",
+   "name": "NR ROCKLAND",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-06",
@@ -320,9 +320,9 @@
  },
  "ND": {
   "rain": {
-   "date": "2026-12-09",
-   "name": "DICKINSON",
-   "v": 0.11
+   "date": "2026-12-12",
+   "name": "WILLISTON BASIN",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-06",
@@ -489,8 +489,8 @@
  "TN": {
   "rain": {
    "date": "2026-12-12",
-   "name": "GALLAWAY",
-   "v": 0.08
+   "name": "NR BARTLETT",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-11",
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2026-12-12",
-   "name": "SNOQUALMIE",
-   "v": 0.2
+   "name": "NR DARRINGTON",
+   "v": 0.21
   },
   "snow": {
    "date": "2026-12-11",
