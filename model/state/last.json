@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-11",
    "name": "SELDOVIA",
-   "v": 0.39
+   "v": 0.43
   },
   "snow": {
    "date": "2026-12-07",
@@ -62,7 +62,7 @@
  "CO": {
   "rain": {
    "date": "2026-12-11",
-   "name": "FRASER",
+   "name": "NR BAYFIELD",
    "v": 0.1
   },
   "snow": {
@@ -123,7 +123,7 @@
   "rain": {
    "date": "2026-12-11",
    "name": "NR LAUNIUPOKO",
-   "v": 1.86
+   "v": 2.09
   }
  },
  "IA": {
@@ -298,7 +298,7 @@
   "rain": {
    "date": "2026-12-11",
    "name": "ESSEX",
-   "v": 0.22
+   "v": 0.24
   },
   "snow": {
    "date": "2026-12-11",
@@ -501,8 +501,8 @@
  "TX": {
   "rain": {
    "date": "2026-12-11",
-   "name": "CANUTILLO",
-   "v": 0.07
+   "name": "KENEDY",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-11-24",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-11",
    "name": "STAMPEDE PASS",
-   "v": 0.97
+   "v": 1.02
   },
   "snow": {
    "date": "2026-12-11",
