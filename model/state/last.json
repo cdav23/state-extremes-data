@@ -285,8 +285,8 @@
  "MS": {
   "rain": {
    "date": "2026-12-12",
-   "name": "PICAYUNE",
-   "v": 0.18
+   "name": "FOXWORTH",
+   "v": 0.2
   },
   "snow": {
    "date": "2026-01-24",
@@ -489,8 +489,8 @@
  "TN": {
   "rain": {
    "date": "2026-12-12",
-   "name": "MEMPHIS",
-   "v": 0.07
+   "name": "NR MEMPHIS",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-11",
@@ -562,7 +562,7 @@
   "rain": {
    "date": "2026-12-12",
    "name": "NR GRANTSBURG",
-   "v": 0.09
+   "v": 0.13
   },
   "snow": {
    "date": "2026-11-23",
