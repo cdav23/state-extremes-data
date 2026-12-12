@@ -26,8 +26,8 @@
  "AR": {
   "rain": {
    "date": "2026-12-12",
-   "name": "NR NEWHOPE",
-   "v": 0.21
+   "name": "NR HOT SPRINGS VILLAGE",
+   "v": 0.23
   },
   "snow": {
    "date": "2026-11-26",
@@ -67,7 +67,7 @@
   },
   "snow": {
    "date": "2026-12-12",
-   "name": "NR KEYSTONE",
+   "name": "NR BRECKENRIDGE",
    "v": 5.0
   }
  },
@@ -418,7 +418,7 @@
   "rain": {
    "date": "2026-12-12",
    "name": "SEWARD",
-   "v": 0.05
+   "v": 0.07
   },
   "snow": {
    "date": "2026-01-26",
