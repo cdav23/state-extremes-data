@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-11",
    "name": "SELDOVIA",
-   "v": 1.06
+   "v": 1.19
   },
   "snow": {
    "date": "2026-12-07",
@@ -62,7 +62,7 @@
  "CO": {
   "rain": {
    "date": "2026-12-11",
-   "name": "NR BAYFIELD",
+   "name": "NR FULFORD",
    "v": 0.1
   },
   "snow": {
@@ -123,7 +123,7 @@
   "rain": {
    "date": "2026-12-11",
    "name": "NR LAUNIUPOKO",
-   "v": 3.32
+   "v": 3.72
   }
  },
  "IA": {
@@ -394,7 +394,7 @@
   "rain": {
    "date": "2026-12-12",
    "name": "SYRACUSE",
-   "v": 0.1
+   "v": 0.23
   },
   "snow": {
    "date": "2026-11-14",
