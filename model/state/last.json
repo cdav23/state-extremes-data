@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-12",
    "name": "PORTAGE GLACIER CENTER",
-   "v": 1.19
+   "v": 1.33
   },
   "snow": {
    "date": "2026-12-07",
@@ -26,8 +26,8 @@
  "AR": {
   "rain": {
    "date": "2026-12-12",
-   "name": "NR MOUNTAIN PINE",
-   "v": 0.29
+   "name": "LITTLE ROCK",
+   "v": 0.41
   },
   "snow": {
    "date": "2026-11-26",
@@ -110,8 +110,8 @@
  "GA": {
   "rain": {
    "date": "2026-12-12",
-   "name": "TIFTON",
-   "v": 0.09
+   "name": "THOMASVILLE",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-11-27",
@@ -123,14 +123,14 @@
   "rain": {
    "date": "2026-12-12",
    "name": "WAINAKU",
-   "v": 1.43
+   "v": 1.45
   }
  },
  "IA": {
   "rain": {
-   "date": "2026-12-10",
-   "name": "HAMBURG",
-   "v": 0.07
+   "date": "2026-12-12",
+   "name": "SIOUX CITY",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-11-26",
@@ -201,8 +201,8 @@
  "LA": {
   "rain": {
    "date": "2026-12-12",
-   "name": "BLANCHARD",
-   "v": 0.07
+   "name": "NR LAKE CHARLES",
+   "v": 0.12
   },
   "snow": {
    "date": "2026-01-25",
@@ -224,9 +224,9 @@
  },
  "MD": {
   "rain": {
-   "date": "2026-12-11",
-   "name": "NR OAKLAND",
-   "v": 0.21
+   "date": "2026-12-12",
+   "name": "OAKLAND",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-12",
@@ -262,12 +262,12 @@
   "rain": {
    "date": "2026-12-12",
    "name": "LITTLE FALLS",
-   "v": 0.05
+   "v": 0.11
   },
   "snow": {
    "date": "2026-12-12",
-   "name": "NR BRAINERD",
-   "v": 0.5
+   "name": "PILLAGER",
+   "v": 1.8
   }
  },
  "MO": {
@@ -501,8 +501,8 @@
  "TX": {
   "rain": {
    "date": "2026-12-12",
-   "name": "HOUSTON",
-   "v": 1.19
+   "name": "NR TAYLOR LANDING",
+   "v": 2.44
   },
   "snow": {
    "date": "2026-11-24",
@@ -514,7 +514,7 @@
   "rain": {
    "date": "2026-12-12",
    "name": "PARK CITY",
-   "v": 0.06
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-06",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-12",
    "name": "AUBURN",
-   "v": 0.19
+   "v": 0.2
   },
   "snow": {
    "date": "2026-12-11",
@@ -573,8 +573,8 @@
  "WV": {
   "rain": {
    "date": "2026-12-12",
-   "name": "DAVIS",
-   "v": 0.13
+   "name": "NR BAYARD",
+   "v": 0.24
   },
   "snow": {
    "date": "2026-12-12",
