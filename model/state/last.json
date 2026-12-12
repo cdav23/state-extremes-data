@@ -2,8 +2,8 @@
  "AK": {
   "rain": {
    "date": "2026-12-12",
-   "name": "NR CORDOVA",
-   "v": 0.06
+   "name": "NR PRIMROSE",
+   "v": 0.15
   },
   "snow": {
    "date": "2026-12-07",
@@ -49,9 +49,9 @@
  },
  "CA": {
   "rain": {
-   "date": "2026-12-11",
-   "name": "NR LONE PINE",
-   "v": 0.66
+   "date": "2026-12-12",
+   "name": "NR MARKLEEVILLE",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-04",
@@ -142,7 +142,7 @@
   "rain": {
    "date": "2026-12-12",
    "name": "NR WHITE BIRD",
-   "v": 0.06
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-05",
@@ -297,8 +297,8 @@
  "MT": {
   "rain": {
    "date": "2026-12-12",
-   "name": "ESSEX",
-   "v": 0.1
+   "name": "WEST GLACIER",
+   "v": 0.15
   },
   "snow": {
    "date": "2026-12-11",
