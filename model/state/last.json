@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-11",
    "name": "SELDOVIA",
-   "v": 0.43
+   "v": 0.51
   },
   "snow": {
    "date": "2026-12-07",
@@ -62,7 +62,7 @@
  "CO": {
   "rain": {
    "date": "2026-12-11",
-   "name": "NR BAYFIELD",
+   "name": "MEEKER",
    "v": 0.1
   },
   "snow": {
@@ -98,8 +98,8 @@
  "FL": {
   "rain": {
    "date": "2026-12-11",
-   "name": "TAMPA",
-   "v": 0.06
+   "name": "ZEPHYRVILLE",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-01-18",
