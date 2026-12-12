@@ -141,8 +141,8 @@
  "ID": {
   "rain": {
    "date": "2026-12-11",
-   "name": "NR LOWMAN",
-   "v": 0.4
+   "name": "ELK CITY",
+   "v": 0.41
   },
   "snow": {
    "date": "2026-12-05",
@@ -346,7 +346,7 @@
   "rain": {
    "date": "2026-12-11",
    "name": "NR WEST STEWARTSTOWN",
-   "v": 0.05
+   "v": 0.06
   },
   "snow": {
    "date": "2026-11-15",
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-11",
    "name": "NR GATES",
-   "v": 1.09
+   "v": 1.16
   },
   "snow": {
    "date": "2026-12-11",
