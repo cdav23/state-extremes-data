@@ -42,7 +42,7 @@ def miles(a, b):
 ABBR = [(r"\bMOUNT\b", "MT"), (r"\bFORT\b", "FT"), (r"\bSAINT\b", "ST"), (r"\bSAINTE\b", "STE"),
         (r"\bPOINT\b", "PT"), (r"\bPORT\b", "PT"), (r"\bBEACH\b", "BCH"), (r"\bSPRINGS\b", "SPGS"),
         (r"\bSPRING\b", "SPG"), (r"\bHEIGHTS\b", "HTS"), (r"\bCENTER\b", "CTR"), (r"\bJUNCTION\b", "JCT"),
-        (r"\bLAKE\b", "LK"), (r"\bNORTH\b", "N"), (r"\bSOUTH\b", "S"), (r"\bEAST\b", "E"), (r"\bWEST\b", "W"),
+        (r"\bLAKE\b", "LK"), (r"\bMOUNTAINS?\b", "MTN"), (r"\bNORTH\b", "N"), (r"\bSOUTH\b", "S"), (r"\bEAST\b", "E"), (r"\bWEST\b", "W"),
         (r"\bISLAND\b", "IS"), (r"\bVILLAGE\b", "VLG"), (r"\bCREEK\b", "CRK"), (r"\bRIVER\b", "RIV"),
         (r"\bGLACIER\b", "GLCR"), (r"\bHARBOR\b", "HBR"), (r"\bVALLEY\b", "VLY")]
 
@@ -66,5 +66,10 @@ def short_name(nm, n=12):
             if len((cut + w).rstrip(" -")) > n:
                 break
             cut += w
-        s = cut.strip(" -") or s[:n]
+        cut = cut.strip(" -")
+        if len(cut) <= 3:
+            # the cut left only a stub like "LK" or "FT": keep the name's longest word instead
+            word = max(re.split(r"[ \-]+", s), key=len).strip(".")
+            cut = word[:n] if len(word) > len(cut) else cut
+        s = cut or s[:n]
     return s
