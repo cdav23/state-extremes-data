@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-12",
    "name": "PORTAGE GLACIER CENTER",
-   "v": 1.33
+   "v": 1.52
   },
   "snow": {
    "date": "2026-12-07",
@@ -27,7 +27,7 @@
   "rain": {
    "date": "2026-12-12",
    "name": "LITTLE ROCK",
-   "v": 0.41
+   "v": 0.42
   },
   "snow": {
    "date": "2026-11-26",
@@ -111,7 +111,7 @@
   "rain": {
    "date": "2026-12-12",
    "name": "THOMASVILLE",
-   "v": 0.06
+   "v": 0.07
   },
   "snow": {
    "date": "2026-11-27",
@@ -123,14 +123,14 @@
   "rain": {
    "date": "2026-12-12",
    "name": "WAINAKU",
-   "v": 1.45
+   "v": 1.61
   }
  },
  "IA": {
   "rain": {
    "date": "2026-12-12",
    "name": "SIOUX CITY",
-   "v": 0.05
+   "v": 0.07
   },
   "snow": {
    "date": "2026-11-26",
@@ -201,8 +201,8 @@
  "LA": {
   "rain": {
    "date": "2026-12-12",
-   "name": "NR LAKE CHARLES",
-   "v": 0.12
+   "name": "IOWA",
+   "v": 0.24
   },
   "snow": {
    "date": "2026-01-25",
@@ -262,7 +262,7 @@
   "rain": {
    "date": "2026-12-12",
    "name": "LITTLE FALLS",
-   "v": 0.11
+   "v": 0.13
   },
   "snow": {
    "date": "2026-12-12",
@@ -309,8 +309,8 @@
  "NC": {
   "rain": {
    "date": "2026-12-12",
-   "name": "NR LAKE SANTEETLAH",
-   "v": 0.08
+   "name": "NR BOONE",
+   "v": 0.15
   },
   "snow": {
    "date": "2026-12-11",
@@ -344,9 +344,9 @@
  },
  "NH": {
   "rain": {
-   "date": "2026-12-11",
-   "name": "NR WEST STEWARTSTOWN",
-   "v": 0.06
+   "date": "2026-12-12",
+   "name": "WHITEFIELD",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-11-15",
@@ -488,9 +488,9 @@
  },
  "TN": {
   "rain": {
-   "date": "2026-12-11",
-   "name": "UNICOI",
-   "v": 0.54
+   "date": "2026-12-12",
+   "name": "GATLINBURG",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-11",
@@ -502,7 +502,7 @@
   "rain": {
    "date": "2026-12-12",
    "name": "NR TAYLOR LANDING",
-   "v": 2.44
+   "v": 3.02
   },
   "snow": {
    "date": "2026-11-24",
@@ -514,7 +514,7 @@
   "rain": {
    "date": "2026-12-12",
    "name": "PARK CITY",
-   "v": 0.08
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-06",
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2026-12-12",
-   "name": "AUBURN",
-   "v": 0.2
+   "name": "STAMPEDE PASS",
+   "v": 0.1
   },
   "snow": {
    "date": "2026-12-11",
@@ -573,8 +573,8 @@
  "WV": {
   "rain": {
    "date": "2026-12-12",
-   "name": "NR BAYARD",
-   "v": 0.24
+   "name": "NR VALLEY HEAD",
+   "v": 0.28
   },
   "snow": {
    "date": "2026-12-12",
@@ -585,8 +585,8 @@
  "WY": {
   "rain": {
    "date": "2026-12-12",
-   "name": "MAMMOTH",
-   "v": 0.07
+   "name": "NR KELLY",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-10",
