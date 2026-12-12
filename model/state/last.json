@@ -141,8 +141,8 @@
  "ID": {
   "rain": {
    "date": "2026-12-12",
-   "name": "ELK CITY",
-   "v": 0.1
+   "name": "NR WHITE BIRD",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-05",
@@ -297,8 +297,8 @@
  "MT": {
   "rain": {
    "date": "2026-12-12",
-   "name": "NR BABB",
-   "v": 0.08
+   "name": "NR SNOWSLIP",
+   "v": 0.1
   },
   "snow": {
    "date": "2026-12-11",
@@ -428,9 +428,9 @@
  },
  "OR": {
   "rain": {
-   "date": "2026-12-11",
+   "date": "2026-12-12",
    "name": "NR GATES",
-   "v": 1.31
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-11",
