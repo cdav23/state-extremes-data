@@ -26,8 +26,8 @@
  "AR": {
   "rain": {
    "date": "2026-12-12",
-   "name": "LITTLE ROCK",
-   "v": 0.42
+   "name": "NR SHERIDAN",
+   "v": 0.43
   },
   "snow": {
    "date": "2026-11-26",
@@ -226,7 +226,7 @@
   "rain": {
    "date": "2026-12-12",
    "name": "OAKLAND",
-   "v": 0.06
+   "v": 0.11
   },
   "snow": {
    "date": "2026-12-12",
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2026-12-12",
-   "name": "STAMPEDE PASS",
-   "v": 0.1
+   "name": "HOQUIAM",
+   "v": 0.12
   },
   "snow": {
    "date": "2026-12-11",
