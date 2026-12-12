@@ -27,7 +27,7 @@
   "rain": {
    "date": "2026-12-12",
    "name": "NR NEWHOPE",
-   "v": 0.2
+   "v": 0.21
   },
   "snow": {
    "date": "2026-11-26",
@@ -50,8 +50,8 @@
  "CA": {
   "rain": {
    "date": "2026-12-12",
-   "name": "NR TRINITY CENTER",
-   "v": 0.2
+   "name": "NR MARKLEEVILLE",
+   "v": 0.22
   },
   "snow": {
    "date": "2026-12-04",
@@ -122,8 +122,8 @@
  "HI": {
   "rain": {
    "date": "2026-12-12",
-   "name": "WAINAKU",
-   "v": 1.07
+   "name": "HILO",
+   "v": 1.17
   }
  },
  "IA": {
@@ -284,9 +284,9 @@
  },
  "MS": {
   "rain": {
-   "date": "2026-12-11",
-   "name": "NR LENA",
-   "v": 0.11
+   "date": "2026-12-12",
+   "name": "ARKABUTLA",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-01-24",
@@ -572,9 +572,9 @@
  },
  "WV": {
   "rain": {
-   "date": "2026-12-11",
-   "name": "BIRCH RIVER",
-   "v": 0.47
+   "date": "2026-12-12",
+   "name": "PARSONS",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-12",
