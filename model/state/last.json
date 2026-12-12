@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-12",
    "name": "PORTAGE GLACIER CENTER",
-   "v": 1.92
+   "v": 2.14
   },
   "snow": {
    "date": "2026-12-07",
@@ -122,8 +122,8 @@
  "HI": {
   "rain": {
    "date": "2026-12-12",
-   "name": "NR HANA",
-   "v": 2.11
+   "name": "MOUNTAIN VIEW",
+   "v": 2.26
   }
  },
  "IA": {
@@ -202,7 +202,7 @@
   "rain": {
    "date": "2026-12-12",
    "name": "NR HACKBERRY",
-   "v": 1.7
+   "v": 2.25
   },
   "snow": {
    "date": "2026-01-25",
@@ -261,8 +261,8 @@
  "MN": {
   "rain": {
    "date": "2026-12-12",
-   "name": "ST CLOUD",
-   "v": 0.16
+   "name": "MINNEAPOLIS",
+   "v": 0.17
   },
   "snow": {
    "date": "2026-12-12",
@@ -309,8 +309,8 @@
  "NC": {
   "rain": {
    "date": "2026-12-12",
-   "name": "NR BOONE",
-   "v": 0.15
+   "name": "NR CHEROKEE",
+   "v": 0.16
   },
   "snow": {
    "date": "2026-12-11",
@@ -514,7 +514,7 @@
   "rain": {
    "date": "2026-12-12",
    "name": "PARK CITY",
-   "v": 0.11
+   "v": 0.13
   },
   "snow": {
    "date": "2026-12-06",
@@ -561,8 +561,8 @@
  "WI": {
   "rain": {
    "date": "2026-12-12",
-   "name": "JUNEAU",
-   "v": 0.09
+   "name": "SIREN",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-11-23",
