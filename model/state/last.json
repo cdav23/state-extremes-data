@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-12",
    "name": "PORTAGE GLACIER CENTER",
-   "v": 1.71
+   "v": 1.92
   },
   "snow": {
    "date": "2026-12-07",
@@ -123,7 +123,7 @@
   "rain": {
    "date": "2026-12-12",
    "name": "HILO",
-   "v": 1.81
+   "v": 2.06
   }
  },
  "IA": {
@@ -202,7 +202,7 @@
   "rain": {
    "date": "2026-12-12",
    "name": "NR HACKBERRY",
-   "v": 1.03
+   "v": 1.7
   },
   "snow": {
    "date": "2026-01-25",
@@ -261,8 +261,8 @@
  "MN": {
   "rain": {
    "date": "2026-12-12",
-   "name": "LITTLE FALLS",
-   "v": 0.13
+   "name": "ST CLOUD",
+   "v": 0.16
   },
   "snow": {
    "date": "2026-12-12",
@@ -309,8 +309,8 @@
  "NC": {
   "rain": {
    "date": "2026-12-12",
-   "name": "NR CHEROKEE",
-   "v": 0.2
+   "name": "NR BOONE",
+   "v": 0.15
   },
   "snow": {
    "date": "2026-12-11",
@@ -502,7 +502,7 @@
   "rain": {
    "date": "2026-12-12",
    "name": "NR TAYLOR LANDING",
-   "v": 3.14
+   "v": 3.26
   },
   "snow": {
    "date": "2026-11-24",
@@ -514,7 +514,7 @@
   "rain": {
    "date": "2026-12-12",
    "name": "PARK CITY",
-   "v": 0.1
+   "v": 0.11
   },
   "snow": {
    "date": "2026-12-06",
@@ -586,7 +586,7 @@
   "rain": {
    "date": "2026-12-12",
    "name": "NR KELLY",
-   "v": 0.09
+   "v": 0.11
   },
   "snow": {
    "date": "2026-12-10",
