@@ -25,9 +25,9 @@
  },
  "AR": {
   "rain": {
-   "date": "2026-12-11",
-   "name": "MARIANNA",
-   "v": 0.08
+   "date": "2026-12-12",
+   "name": "NATURAL STEPS",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-11-26",
@@ -50,8 +50,8 @@
  "CA": {
   "rain": {
    "date": "2026-12-12",
-   "name": "NR CARTAGO",
-   "v": 0.08
+   "name": "NR MARKLEEVILLE",
+   "v": 0.12
   },
   "snow": {
    "date": "2026-12-04",
@@ -62,8 +62,8 @@
  "CO": {
   "rain": {
    "date": "2026-12-12",
-   "name": "NR FULFORD",
-   "v": 0.09
+   "name": "BLUE RIVER",
+   "v": 0.1
   },
   "snow": {
    "date": "2026-12-10",
