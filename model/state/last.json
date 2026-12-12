@@ -285,8 +285,8 @@
  "MS": {
   "rain": {
    "date": "2026-12-12",
-   "name": "NR BUDE",
-   "v": 0.08
+   "name": "PICAYUNE",
+   "v": 0.15
   },
   "snow": {
    "date": "2026-01-24",
@@ -429,8 +429,8 @@
  "OR": {
   "rain": {
    "date": "2026-12-12",
-   "name": "NR GATES",
-   "v": 0.18
+   "name": "NR COBURG",
+   "v": 0.2
   },
   "snow": {
    "date": "2026-12-11",
