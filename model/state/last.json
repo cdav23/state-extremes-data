@@ -27,7 +27,7 @@
   "rain": {
    "date": "2026-12-13",
    "name": "NR MITCHELLVILLE",
-   "v": 2.02
+   "v": 2.03
   },
   "snow": {
    "date": "2026-11-26",
@@ -142,7 +142,7 @@
   "rain": {
    "date": "2026-12-13",
    "name": "NR STITES",
-   "v": 0.2
+   "v": 0.28
   },
   "snow": {
    "date": "2026-12-13",
@@ -418,7 +418,7 @@
   "rain": {
    "date": "2026-12-13",
    "name": "NR SULPHUR",
-   "v": 0.56
+   "v": 0.59
   },
   "snow": {
    "date": "2026-12-13",
@@ -429,8 +429,8 @@
  "OR": {
   "rain": {
    "date": "2026-12-13",
-   "name": "NR HEBO",
-   "v": 1.1
+   "name": "NR BARNESDALE",
+   "v": 1.18
   },
   "snow": {
    "date": "2026-12-11",
@@ -440,9 +440,9 @@
  },
  "PA": {
   "rain": {
-   "date": "2026-12-12",
-   "name": "GUYS MILLS",
-   "v": 0.21
+   "date": "2026-12-13",
+   "name": "SANDY LAKE",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-12",
@@ -465,8 +465,8 @@
  "SC": {
   "rain": {
    "date": "2026-12-13",
-   "name": "GREENVILLE",
-   "v": 0.2
+   "name": "ANDERSON",
+   "v": 0.21
   },
   "snow": {
    "date": "2026-02-08",
@@ -524,9 +524,9 @@
  },
  "VA": {
   "rain": {
-   "date": "2026-12-12",
-   "name": "POUND",
-   "v": 0.08
+   "date": "2026-12-13",
+   "name": "CANA",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-11",
