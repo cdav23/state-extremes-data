@@ -26,8 +26,8 @@
  "AR": {
   "rain": {
    "date": "2026-12-13",
-   "name": "MONTICELLO",
-   "v": 1.01
+   "name": "NR HUGHES",
+   "v": 1.43
   },
   "snow": {
    "date": "2026-11-26",
@@ -50,8 +50,8 @@
  "CA": {
   "rain": {
    "date": "2026-12-13",
-   "name": "NR MARKLEEVILLE",
-   "v": 0.11
+   "name": "NR LONE PINE",
+   "v": 0.36
   },
   "snow": {
    "date": "2026-12-04",
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-13",
    "name": "NR HEBO",
-   "v": 0.21
+   "v": 0.25
   },
   "snow": {
    "date": "2026-12-11",
@@ -489,8 +489,8 @@
  "TN": {
   "rain": {
    "date": "2026-12-13",
-   "name": "MILLINGTON",
-   "v": 0.39
+   "name": "NR MEMPHIS",
+   "v": 0.47
   },
   "snow": {
    "date": "2026-12-11",
