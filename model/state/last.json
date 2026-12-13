@@ -62,7 +62,7 @@
  "CO": {
   "rain": {
    "date": "2026-12-12",
-   "name": "NR TWIN LAKES",
+   "name": "NR FULFORD",
    "v": 0.11
   },
   "snow": {
@@ -122,8 +122,8 @@
  "HI": {
   "rain": {
    "date": "2026-12-12",
-   "name": "MOUNTAIN VIEW",
-   "v": 2.73
+   "name": "NR HANA",
+   "v": 2.8
   }
  },
  "IA": {
