@@ -429,8 +429,8 @@
  "OR": {
   "rain": {
    "date": "2026-12-13",
-   "name": "FAIRVIEW",
-   "v": 0.13
+   "name": "NR HEBO",
+   "v": 0.16
   },
   "snow": {
    "date": "2026-12-11",
@@ -489,8 +489,8 @@
  "TN": {
   "rain": {
    "date": "2026-12-13",
-   "name": "GOODLETTSVILLE",
-   "v": 0.18
+   "name": "FOWLKES",
+   "v": 0.21
   },
   "snow": {
    "date": "2026-12-11",
@@ -502,7 +502,7 @@
   "rain": {
    "date": "2026-12-13",
    "name": "BRIDGE CITY",
-   "v": 0.79
+   "v": 0.8
   },
   "snow": {
    "date": "2026-11-24",
