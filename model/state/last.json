@@ -189,7 +189,7 @@
  "KY": {
   "rain": {
    "date": "2026-12-13",
-   "name": "NR LOUISVILLE",
+   "name": "NR PARK CITY",
    "v": 0.07
   },
   "snow": {
@@ -248,9 +248,9 @@
  },
  "MI": {
   "rain": {
-   "date": "2026-12-12",
-   "name": "NR LUDINGTON",
-   "v": 2.3
+   "date": "2026-12-13",
+   "name": "HART",
+   "v": 0.8
   },
   "snow": {
    "date": "2026-12-07",
