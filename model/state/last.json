@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-12",
    "name": "PORTAGE GLACIER CENTER",
-   "v": 2.53
+   "v": 2.62
   },
   "snow": {
    "date": "2026-12-07",
@@ -123,14 +123,14 @@
   "rain": {
    "date": "2026-12-12",
    "name": "MOUNTAIN VIEW",
-   "v": 2.47
+   "v": 2.69
   }
  },
  "IA": {
   "rain": {
    "date": "2026-12-12",
-   "name": "NR WESTFIELD",
-   "v": 0.08
+   "name": "QUAD CITIES",
+   "v": 0.1
   },
   "snow": {
    "date": "2026-11-26",
@@ -153,8 +153,8 @@
  "IL": {
   "rain": {
    "date": "2026-12-12",
-   "name": "MACOMB",
-   "v": 0.08
+   "name": "STERLING ROCKFAL",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-11-26",
@@ -188,9 +188,9 @@
  },
  "KY": {
   "rain": {
-   "date": "2026-12-11",
-   "name": "CUMBERLAND",
-   "v": 0.34
+   "date": "2026-12-12",
+   "name": "PADUCAH",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-11-27",
@@ -202,7 +202,7 @@
   "rain": {
    "date": "2026-12-12",
    "name": "NR HACKBERRY",
-   "v": 2.59
+   "v": 2.6
   },
   "snow": {
    "date": "2026-01-25",
@@ -273,8 +273,8 @@
  "MO": {
   "rain": {
    "date": "2026-12-12",
-   "name": "QULIN",
-   "v": 0.12
+   "name": "POPULAR BLUFF",
+   "v": 0.15
   },
   "snow": {
    "date": "2026-11-27",
@@ -286,7 +286,7 @@
   "rain": {
    "date": "2026-12-12",
    "name": "PICAYUNE",
-   "v": 0.4
+   "v": 0.54
   },
   "snow": {
    "date": "2026-01-24",
@@ -429,7 +429,7 @@
  "OR": {
   "rain": {
    "date": "2026-12-12",
-   "name": "NR CHEMULT",
+   "name": "NR COBURG",
    "v": 0.57
   },
   "snow": {
@@ -585,8 +585,8 @@
  "WY": {
   "rain": {
    "date": "2026-12-12",
-   "name": "NR KELLY",
-   "v": 0.12
+   "name": "NR ALTA",
+   "v": 0.13
   },
   "snow": {
    "date": "2026-12-10",
