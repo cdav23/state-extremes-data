@@ -98,7 +98,7 @@
  "FL": {
   "rain": {
    "date": "2026-12-13",
-   "name": "PENSACOLA",
+   "name": "NR EAST MILTON",
    "v": 0.32
   },
   "snow": {
@@ -140,9 +140,9 @@
  },
  "ID": {
   "rain": {
-   "date": "2026-12-12",
-   "name": "ELK CITY",
-   "v": 0.38
+   "date": "2026-12-13",
+   "name": "IDAHO CITY",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-05",
@@ -285,8 +285,8 @@
  "MS": {
   "rain": {
    "date": "2026-12-13",
-   "name": "NR BILOXI",
-   "v": 0.7
+   "name": "LONG BEACH",
+   "v": 0.81
   },
   "snow": {
    "date": "2026-01-24",
