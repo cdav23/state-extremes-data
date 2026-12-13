@@ -298,7 +298,7 @@
   "rain": {
    "date": "2026-12-13",
    "name": "SWAN LAKE",
-   "v": 0.22
+   "v": 0.24
   },
   "snow": {
    "date": "2026-12-13",
@@ -554,8 +554,8 @@
   },
   "snow": {
    "date": "2026-12-13",
-   "name": "NR STEVENS PASS",
-   "v": 4.0
+   "name": "NR ADAMS FORK CAMPGROU",
+   "v": 9.0
   }
  },
  "WI": {
