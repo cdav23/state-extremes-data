@@ -15,7 +15,7 @@
   "rain": {
    "date": "2026-12-13",
    "name": "MOBILE",
-   "v": 1.35
+   "v": 1.36
   },
   "snow": {
    "date": "2026-03-16",
@@ -99,7 +99,7 @@
   "rain": {
    "date": "2026-12-13",
    "name": "PENSACOLA",
-   "v": 0.82
+   "v": 0.95
   },
   "snow": {
    "date": "2026-01-18",
@@ -110,8 +110,8 @@
  "GA": {
   "rain": {
    "date": "2026-12-13",
-   "name": "NR BUCKHEAD",
-   "v": 0.08
+   "name": "BAXLEY",
+   "v": 0.13
   },
   "snow": {
    "date": "2026-11-27",
@@ -122,8 +122,8 @@
  "HI": {
   "rain": {
    "date": "2026-12-13",
-   "name": "HILO",
-   "v": 0.78
+   "name": "WAINAKU",
+   "v": 0.84
   }
  },
  "IA": {
@@ -166,7 +166,7 @@
   "rain": {
    "date": "2026-12-13",
    "name": "EVANSVILLE",
-   "v": 0.18
+   "v": 0.24
   },
   "snow": {
    "date": "2026-03-17",
@@ -190,7 +190,7 @@
   "rain": {
    "date": "2026-12-13",
    "name": "MADISONVILLE",
-   "v": 0.84
+   "v": 0.87
   },
   "snow": {
    "date": "2026-11-27",
@@ -285,8 +285,8 @@
  "MS": {
   "rain": {
    "date": "2026-12-13",
-   "name": "NR MOSS POINT",
-   "v": 1.39
+   "name": "LONG BEACH",
+   "v": 1.46
   },
   "snow": {
    "date": "2026-01-24",
@@ -297,8 +297,8 @@
  "MT": {
   "rain": {
    "date": "2026-12-13",
-   "name": "NR SNOWSLIP",
-   "v": 0.1
+   "name": "KALISPELL",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-12",
@@ -370,7 +370,7 @@
   "rain": {
    "date": "2026-12-13",
    "name": "CLINES CORNERS",
-   "v": 0.09
+   "v": 0.12
   },
   "snow": {
    "date": "2026-12-13",
@@ -490,7 +490,7 @@
   "rain": {
    "date": "2026-12-13",
    "name": "MILLINGTON",
-   "v": 0.76
+   "v": 0.91
   },
   "snow": {
    "date": "2026-12-11",
@@ -566,7 +566,7 @@
   },
   "snow": {
    "date": "2026-12-13",
-   "name": "GILE",
+   "name": "NR SEELEY",
    "v": 1.3
   }
  },
