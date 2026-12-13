@@ -27,7 +27,7 @@
   "rain": {
    "date": "2026-12-13",
    "name": "NR HUGHES",
-   "v": 1.62
+   "v": 1.63
   },
   "snow": {
    "date": "2026-11-26",
@@ -122,8 +122,8 @@
  "HI": {
   "rain": {
    "date": "2026-12-13",
-   "name": "WAINAKU",
-   "v": 0.84
+   "name": "HILO",
+   "v": 0.88
   }
  },
  "IA": {
@@ -238,7 +238,7 @@
   "rain": {
    "date": "2026-12-13",
    "name": "CLAYTON LAKE",
-   "v": 0.05
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-06",
@@ -266,8 +266,8 @@
   },
   "snow": {
    "date": "2026-12-13",
-   "name": "NWS DULUTH",
-   "v": 3.5
+   "name": "NR DUQUETTE",
+   "v": 4.0
   }
  },
  "MO": {
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-13",
    "name": "NR HEBO",
-   "v": 0.27
+   "v": 0.32
   },
   "snow": {
    "date": "2026-12-11",
@@ -489,8 +489,8 @@
  "TN": {
   "rain": {
    "date": "2026-12-13",
-   "name": "MILLINGTON",
-   "v": 0.91
+   "name": "NR MEMPHIS",
+   "v": 0.93
   },
   "snow": {
    "date": "2026-12-11",
@@ -566,8 +566,8 @@
   },
   "snow": {
    "date": "2026-12-13",
-   "name": "NR SEELEY",
-   "v": 1.3
+   "name": "NR MAPLE",
+   "v": 4.1
   }
  },
  "WV": {
