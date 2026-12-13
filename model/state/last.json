@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-13",
    "name": "NR SKAGWAY",
-   "v": 0.32
+   "v": 0.48
   },
   "snow": {
    "date": "2026-12-07",
@@ -274,7 +274,7 @@
   "rain": {
    "date": "2026-12-13",
    "name": "NR KENNETT",
-   "v": 0.79
+   "v": 0.87
   },
   "snow": {
    "date": "2026-11-27",
@@ -356,9 +356,9 @@
  },
  "NJ": {
   "rain": {
-   "date": "2026-12-12",
+   "date": "2026-12-13",
    "name": "MILLSTONE",
-   "v": 0.09
+   "v": 0.05
   },
   "snow": {
    "date": "2026-03-12",
@@ -501,8 +501,8 @@
  "TX": {
   "rain": {
    "date": "2026-12-13",
-   "name": "BRIDGE CITY",
-   "v": 0.87
+   "name": "ORANGE",
+   "v": 0.92
   },
   "snow": {
    "date": "2026-11-24",
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2026-12-13",
-   "name": "QUILLAYUTE STATE",
-   "v": 0.7
+   "name": "NR AMANDA PARK",
+   "v": 0.96
   },
   "snow": {
    "date": "2026-12-11",
