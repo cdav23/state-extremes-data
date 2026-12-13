@@ -14,8 +14,8 @@
  "AL": {
   "rain": {
    "date": "2026-12-13",
-   "name": "MAGNOLIA SPRINGS",
-   "v": 0.14
+   "name": "FAIRHOPE",
+   "v": 0.26
   },
   "snow": {
    "date": "2026-03-16",
@@ -26,8 +26,8 @@
  "AR": {
   "rain": {
    "date": "2026-12-13",
-   "name": "BATESVILLE",
-   "v": 0.26
+   "name": "NEWPORT",
+   "v": 0.4
   },
   "snow": {
    "date": "2026-11-26",
@@ -61,9 +61,9 @@
  },
  "CO": {
   "rain": {
-   "date": "2026-12-12",
-   "name": "LEADVILLE",
-   "v": 0.12
+   "date": "2026-12-13",
+   "name": "NR PENROSE",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-12",
@@ -123,7 +123,7 @@
   "rain": {
    "date": "2026-12-12",
    "name": "NR LAUNIUPOKO",
-   "v": 3.9
+   "v": 4.14
   }
  },
  "IA": {
@@ -152,9 +152,9 @@
  },
  "IL": {
   "rain": {
-   "date": "2026-12-12",
-   "name": "LONDON MILLS",
-   "v": 0.23
+   "date": "2026-12-13",
+   "name": "CAIRO",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-11-26",
@@ -189,8 +189,8 @@
  "KY": {
   "rain": {
    "date": "2026-12-13",
-   "name": "GLASGOW",
-   "v": 0.13
+   "name": "NR SCOTTSVILLE",
+   "v": 0.29
   },
   "snow": {
    "date": "2026-11-27",
@@ -201,8 +201,8 @@
  "LA": {
   "rain": {
    "date": "2026-12-13",
-   "name": "CARLYSS",
-   "v": 1.1
+   "name": "LAKE CHARLES",
+   "v": 2.12
   },
   "snow": {
    "date": "2026-01-25",
@@ -272,9 +272,9 @@
  },
  "MO": {
   "rain": {
-   "date": "2026-12-12",
-   "name": "POPULAR BLUFF",
-   "v": 0.33
+   "date": "2026-12-13",
+   "name": "COMMERCE",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-11-27",
@@ -285,8 +285,8 @@
  "MS": {
   "rain": {
    "date": "2026-12-13",
-   "name": "KILN",
-   "v": 0.2
+   "name": "NR BILOXI",
+   "v": 0.42
   },
   "snow": {
    "date": "2026-01-24",
@@ -382,7 +382,7 @@
   "rain": {
    "date": "2026-12-12",
    "name": "NR CALIENTE",
-   "v": 0.05
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-05",
@@ -404,9 +404,9 @@
  },
  "OH": {
   "rain": {
-   "date": "2026-12-11",
-   "name": "MASURY",
-   "v": 0.16
+   "date": "2026-12-13",
+   "name": "CENTERVILLE",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-03-28",
@@ -489,8 +489,8 @@
  "TN": {
   "rain": {
    "date": "2026-12-13",
-   "name": "NR NASHVILLE-DAVIDSON",
-   "v": 0.1
+   "name": "GOODLETTSVILLE",
+   "v": 0.16
   },
   "snow": {
    "date": "2026-12-11",
@@ -572,9 +572,9 @@
  },
  "WV": {
   "rain": {
-   "date": "2026-12-12",
-   "name": "NR COWEN",
-   "v": 0.32
+   "date": "2026-12-13",
+   "name": "VALLEY HEAD",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-12",
