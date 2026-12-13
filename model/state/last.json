@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-13",
    "name": "NR SAXMAN",
-   "v": 0.66
+   "v": 0.72
   },
   "snow": {
    "date": "2026-12-07",
@@ -51,7 +51,7 @@
   "rain": {
    "date": "2026-12-13",
    "name": "NR LONE PINE",
-   "v": 0.39
+   "v": 0.46
   },
   "snow": {
    "date": "2026-12-04",
@@ -405,8 +405,8 @@
  "OH": {
   "rain": {
    "date": "2026-12-13",
-   "name": "LITHOPOLIS",
-   "v": 0.18
+   "name": "DARBYVILLE",
+   "v": 0.2
   },
   "snow": {
    "date": "2026-03-28",
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-13",
    "name": "NR HEBO",
-   "v": 0.7
+   "v": 0.82
   },
   "snow": {
    "date": "2026-12-11",
@@ -489,8 +489,8 @@
  "TN": {
   "rain": {
    "date": "2026-12-13",
-   "name": "MILLINGTON",
-   "v": 1.09
+   "name": "NR MEMPHIS",
+   "v": 1.15
   },
   "snow": {
    "date": "2026-12-11",
@@ -574,7 +574,7 @@
   "rain": {
    "date": "2026-12-13",
    "name": "NR BERGOO",
-   "v": 0.2
+   "v": 0.22
   },
   "snow": {
    "date": "2026-12-12",
