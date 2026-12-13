@@ -15,7 +15,7 @@
   "rain": {
    "date": "2026-12-13",
    "name": "MAGNOLIA SPRINGS",
-   "v": 0.44
+   "v": 0.58
   },
   "snow": {
    "date": "2026-03-16",
@@ -50,8 +50,8 @@
  "CA": {
   "rain": {
    "date": "2026-12-13",
-   "name": "KIRKWOOD",
-   "v": 0.05
+   "name": "NR BIG BEND",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-04",
@@ -62,8 +62,8 @@
  "CO": {
   "rain": {
    "date": "2026-12-13",
-   "name": "NR COTOPAXI",
-   "v": 0.07
+   "name": "NR HOEHNE",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-13",
@@ -98,8 +98,8 @@
  "FL": {
   "rain": {
    "date": "2026-12-13",
-   "name": "NR EAST MILTON",
-   "v": 0.32
+   "name": "PENSACOLA",
+   "v": 0.47
   },
   "snow": {
    "date": "2026-01-18",
@@ -111,7 +111,7 @@
   "rain": {
    "date": "2026-12-13",
    "name": "THOMASVILLE",
-   "v": 0.05
+   "v": 0.06
   },
   "snow": {
    "date": "2026-11-27",
@@ -123,7 +123,7 @@
   "rain": {
    "date": "2026-12-12",
    "name": "NR LAUNIUPOKO",
-   "v": 4.25
+   "v": 4.43
   }
  },
  "IA": {
@@ -154,7 +154,7 @@
   "rain": {
    "date": "2026-12-13",
    "name": "CAIRO",
-   "v": 0.17
+   "v": 0.19
   },
   "snow": {
    "date": "2026-11-26",
@@ -165,8 +165,8 @@
  "IN": {
   "rain": {
    "date": "2026-12-13",
-   "name": "BUTLERVILLE",
-   "v": 0.08
+   "name": "EVANSVILLE",
+   "v": 0.1
   },
   "snow": {
    "date": "2026-03-17",
@@ -189,8 +189,8 @@
  "KY": {
   "rain": {
    "date": "2026-12-13",
-   "name": "GREENSBURG",
-   "v": 0.32
+   "name": "NR PADUCAH",
+   "v": 0.35
   },
   "snow": {
    "date": "2026-11-27",
@@ -285,8 +285,8 @@
  "MS": {
   "rain": {
    "date": "2026-12-13",
-   "name": "LONG BEACH",
-   "v": 0.81
+   "name": "NR BILOXI",
+   "v": 0.92
   },
   "snow": {
    "date": "2026-01-24",
@@ -370,7 +370,7 @@
   "rain": {
    "date": "2026-12-13",
    "name": "RATON",
-   "v": 0.05
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-07",
@@ -428,9 +428,9 @@
  },
  "OR": {
   "rain": {
-   "date": "2026-12-12",
-   "name": "NR COBURG",
-   "v": 0.58
+   "date": "2026-12-13",
+   "name": "FAIRVIEW",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-11",
