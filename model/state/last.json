@@ -26,8 +26,8 @@
  "AR": {
   "rain": {
    "date": "2026-12-13",
-   "name": "NR HUGHES",
-   "v": 1.74
+   "name": "NR MITCHELLVILLE",
+   "v": 1.78
   },
   "snow": {
    "date": "2026-11-26",
@@ -302,8 +302,8 @@
   },
   "snow": {
    "date": "2026-12-13",
-   "name": "NR KILA",
-   "v": 2.0
+   "name": "NR MARYSVILLE",
+   "v": 8.0
   }
  },
  "NC": {
@@ -358,7 +358,7 @@
   "rain": {
    "date": "2026-12-13",
    "name": "MILLSTONE",
-   "v": 0.08
+   "v": 0.09
   },
   "snow": {
    "date": "2026-03-12",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-13",
    "name": "NR GREENWATER",
-   "v": 1.49
+   "v": 1.6
   },
   "snow": {
    "date": "2026-12-11",
