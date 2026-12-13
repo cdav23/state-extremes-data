@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-13",
    "name": "NR SAXMAN",
-   "v": 0.47
+   "v": 0.61
   },
   "snow": {
    "date": "2026-12-07",
@@ -26,8 +26,8 @@
  "AR": {
   "rain": {
    "date": "2026-12-13",
-   "name": "NR MITCHELLVILLE",
-   "v": 1.78
+   "name": "NR HUGHES",
+   "v": 1.83
   },
   "snow": {
    "date": "2026-11-26",
@@ -165,8 +165,8 @@
  "IN": {
   "rain": {
    "date": "2026-12-13",
-   "name": "EVANSVILLE",
-   "v": 0.32
+   "name": "NEWBURGH",
+   "v": 0.33
   },
   "snow": {
    "date": "2026-03-17",
@@ -421,16 +421,16 @@
    "v": 0.08
   },
   "snow": {
-   "date": "2026-01-26",
-   "name": "MARSHALL",
-   "v": 11.7
+   "date": "2026-12-13",
+   "name": "NR WHEELESS",
+   "v": 1.5
   }
  },
  "OR": {
   "rain": {
    "date": "2026-12-13",
-   "name": "FAIRVIEW",
-   "v": 0.56
+   "name": "NR HEBO",
+   "v": 0.6
   },
   "snow": {
    "date": "2026-12-11",
@@ -490,7 +490,7 @@
   "rain": {
    "date": "2026-12-13",
    "name": "NR MEMPHIS",
-   "v": 1.04
+   "v": 1.05
   },
   "snow": {
    "date": "2026-12-11",
@@ -505,8 +505,8 @@
    "v": 2.08
   },
   "snow": {
-   "date": "2026-11-24",
-   "name": "VIGO PARK",
+   "date": "2026-12-13",
+   "name": "TEXLINE",
    "v": 2.0
   }
  },
