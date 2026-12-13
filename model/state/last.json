@@ -1,9 +1,9 @@
 {
  "AK": {
   "rain": {
-   "date": "2026-12-12",
-   "name": "PORTAGE GLACIER CENTER",
-   "v": 2.79
+   "date": "2026-12-13",
+   "name": "NR SKAGWAY",
+   "v": 0.19
   },
   "snow": {
    "date": "2026-12-07",
@@ -26,8 +26,8 @@
  "AR": {
   "rain": {
    "date": "2026-12-13",
-   "name": "PANGBURN",
-   "v": 0.48
+   "name": "JONESBORO",
+   "v": 0.51
   },
   "snow": {
    "date": "2026-11-26",
@@ -62,8 +62,8 @@
  "CO": {
   "rain": {
    "date": "2026-12-13",
-   "name": "NR HOEHNE",
-   "v": 0.08
+   "name": "NR COTOPAXI",
+   "v": 0.1
   },
   "snow": {
    "date": "2026-12-13",
@@ -274,7 +274,7 @@
   "rain": {
    "date": "2026-12-13",
    "name": "NR KENNETT",
-   "v": 0.57
+   "v": 0.69
   },
   "snow": {
    "date": "2026-11-27",
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2026-12-13",
-   "name": "NR OCEAN CITY",
-   "v": 0.18
+   "name": "NR AMANDA PARK",
+   "v": 0.33
   },
   "snow": {
    "date": "2026-12-11",
