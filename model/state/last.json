@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-12",
    "name": "PORTAGE GLACIER CENTER",
-   "v": 2.78
+   "v": 2.79
   },
   "snow": {
    "date": "2026-12-07",
@@ -123,7 +123,7 @@
   "rain": {
    "date": "2026-12-12",
    "name": "NR LAUNIUPOKO",
-   "v": 3.64
+   "v": 3.9
   }
  },
  "IA": {
@@ -189,8 +189,8 @@
  "KY": {
   "rain": {
    "date": "2026-12-13",
-   "name": "NR PARK CITY",
-   "v": 0.07
+   "name": "NR PADUCAH",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-11-27",
@@ -200,9 +200,9 @@
  },
  "LA": {
   "rain": {
-   "date": "2026-12-12",
-   "name": "NR HACKBERRY",
-   "v": 4.15
+   "date": "2026-12-13",
+   "name": "CARLYSS",
+   "v": 1.1
   },
   "snow": {
    "date": "2026-01-25",
@@ -368,8 +368,8 @@
  },
  "NM": {
   "rain": {
-   "date": "2026-12-11",
-   "name": "NR DULCE",
+   "date": "2026-12-12",
+   "name": "RATON",
    "v": 0.05
   },
   "snow": {
@@ -488,9 +488,9 @@
  },
  "TN": {
   "rain": {
-   "date": "2026-12-12",
-   "name": "FOWLKES",
-   "v": 0.3
+   "date": "2026-12-13",
+   "name": "NR NASHVILLE-DAVIDSON",
+   "v": 0.1
   },
   "snow": {
    "date": "2026-12-11",
@@ -500,9 +500,9 @@
  },
  "TX": {
   "rain": {
-   "date": "2026-12-12",
-   "name": "NR TAYLOR LANDING",
-   "v": 3.47
+   "date": "2026-12-13",
+   "name": "FANNETT",
+   "v": 0.39
   },
   "snow": {
    "date": "2026-11-24",
