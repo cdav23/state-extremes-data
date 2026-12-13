@@ -249,7 +249,7 @@
  "MI": {
   "rain": {
    "date": "2026-12-12",
-   "name": "PAW PAW",
+   "name": "LAWTON",
    "v": 0.8
   },
   "snow": {
@@ -322,7 +322,7 @@
   "rain": {
    "date": "2026-12-12",
    "name": "WILLISTON BASIN",
-   "v": 0.05
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-06",
@@ -490,7 +490,7 @@
   "rain": {
    "date": "2026-12-12",
    "name": "FOWLKES",
-   "v": 0.21
+   "v": 0.25
   },
   "snow": {
    "date": "2026-12-11",
@@ -562,7 +562,7 @@
   "rain": {
    "date": "2026-12-12",
    "name": "NR GRANTSBURG",
-   "v": 0.18
+   "v": 0.19
   },
   "snow": {
    "date": "2026-11-23",
