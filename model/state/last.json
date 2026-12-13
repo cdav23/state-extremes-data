@@ -15,7 +15,7 @@
   "rain": {
    "date": "2026-12-12",
    "name": "MOBILE",
-   "v": 0.35
+   "v": 0.4
   },
   "snow": {
    "date": "2026-03-16",
@@ -98,8 +98,8 @@
  "FL": {
   "rain": {
    "date": "2026-12-12",
-   "name": "ROEVILLE",
-   "v": 0.1
+   "name": "MILTON",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-01-18",
@@ -189,8 +189,8 @@
  "KY": {
   "rain": {
    "date": "2026-12-12",
-   "name": "MARION",
-   "v": 0.16
+   "name": "GLASGOW",
+   "v": 0.25
   },
   "snow": {
    "date": "2026-11-27",
@@ -202,7 +202,7 @@
   "rain": {
    "date": "2026-12-12",
    "name": "NR HACKBERRY",
-   "v": 3.33
+   "v": 3.55
   },
   "snow": {
    "date": "2026-01-25",
@@ -286,7 +286,7 @@
   "rain": {
    "date": "2026-12-12",
    "name": "PICAYUNE",
-   "v": 1.1
+   "v": 1.15
   },
   "snow": {
    "date": "2026-01-24",
@@ -380,9 +380,9 @@
  },
  "NV": {
   "rain": {
-   "date": "2026-12-11",
-   "name": "MOUNTAIN CITY",
-   "v": 0.11
+   "date": "2026-12-12",
+   "name": "NR CALIENTE",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-05",
@@ -502,7 +502,7 @@
   "rain": {
    "date": "2026-12-12",
    "name": "NR TAYLOR LANDING",
-   "v": 3.27
+   "v": 3.34
   },
   "snow": {
    "date": "2026-11-24",
