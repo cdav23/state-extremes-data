@@ -501,8 +501,8 @@
  "TX": {
   "rain": {
    "date": "2026-12-13",
-   "name": "ORANGE",
-   "v": 0.56
+   "name": "BRIDGE CITY",
+   "v": 0.75
   },
   "snow": {
    "date": "2026-11-24",
@@ -548,9 +548,9 @@
  },
  "WA": {
   "rain": {
-   "date": "2026-12-12",
-   "name": "AUBURN",
-   "v": 0.45
+   "date": "2026-12-13",
+   "name": "NR MOSSYROCK",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-11",
