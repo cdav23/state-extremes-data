@@ -25,9 +25,9 @@
  },
  "AR": {
   "rain": {
-   "date": "2026-12-12",
-   "name": "BATESVILLE",
-   "v": 0.65
+   "date": "2026-12-13",
+   "name": "GUY",
+   "v": 0.13
   },
   "snow": {
    "date": "2026-11-26",
@@ -189,8 +189,8 @@
  "KY": {
   "rain": {
    "date": "2026-12-13",
-   "name": "NR PADUCAH",
-   "v": 0.08
+   "name": "NR BROWNSVILLE",
+   "v": 0.11
   },
   "snow": {
    "date": "2026-11-27",
@@ -249,8 +249,8 @@
  "MI": {
   "rain": {
    "date": "2026-12-13",
-   "name": "HART",
-   "v": 0.8
+   "name": "FREMONT",
+   "v": 1.1
   },
   "snow": {
    "date": "2026-12-07",
@@ -284,9 +284,9 @@
  },
  "MS": {
   "rain": {
-   "date": "2026-12-12",
-   "name": "PICAYUNE",
-   "v": 1.22
+   "date": "2026-12-13",
+   "name": "KILN",
+   "v": 0.2
   },
   "snow": {
    "date": "2026-01-24",
