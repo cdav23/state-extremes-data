@@ -27,7 +27,7 @@
   "rain": {
    "date": "2026-12-13",
    "name": "NR MITCHELLVILLE",
-   "v": 2.04
+   "v": 2.05
   },
   "snow": {
    "date": "2026-11-26",
@@ -142,7 +142,7 @@
   "rain": {
    "date": "2026-12-13",
    "name": "NR STITES",
-   "v": 0.36
+   "v": 0.41
   },
   "snow": {
    "date": "2026-12-13",
@@ -320,9 +320,9 @@
  },
  "ND": {
   "rain": {
-   "date": "2026-12-12",
-   "name": "WILLISTON BASIN",
-   "v": 0.06
+   "date": "2026-12-13",
+   "name": "NR BEACH",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-06",
@@ -418,7 +418,7 @@
   "rain": {
    "date": "2026-12-13",
    "name": "NR SULPHUR",
-   "v": 0.61
+   "v": 0.63
   },
   "snow": {
    "date": "2026-12-13",
@@ -429,20 +429,20 @@
  "OR": {
   "rain": {
    "date": "2026-12-13",
-   "name": "NR HEBO",
-   "v": 1.32
+   "name": "NR BARNESDALE",
+   "v": 1.35
   },
   "snow": {
-   "date": "2026-12-11",
-   "name": "NR WALDO LAKE",
-   "v": 22.0
+   "date": "2026-12-13",
+   "name": "NR DAYTON",
+   "v": 10.0
   }
  },
  "PA": {
   "rain": {
    "date": "2026-12-13",
    "name": "SANDY LAKE",
-   "v": 0.07
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-12",
@@ -550,12 +550,12 @@
   "rain": {
    "date": "2026-12-13",
    "name": "NR GREENWATER",
-   "v": 2.51
+   "v": 2.6
   },
   "snow": {
-   "date": "2026-12-11",
-   "name": "NR UPPER LEWIS RIVER",
-   "v": 21.0
+   "date": "2026-12-13",
+   "name": "NR STEVENS PASS",
+   "v": 4.0
   }
  },
  "WI": {
