@@ -97,9 +97,9 @@
  },
  "FL": {
   "rain": {
-   "date": "2026-12-12",
-   "name": "ROEVILLE",
-   "v": 0.64
+   "date": "2026-12-13",
+   "name": "NR EAST MILTON",
+   "v": 0.15
   },
   "snow": {
    "date": "2026-01-18",
@@ -164,9 +164,9 @@
  },
  "IN": {
   "rain": {
-   "date": "2026-12-12",
-   "name": "LEOPOLD",
-   "v": 0.11
+   "date": "2026-12-13",
+   "name": "MARENGO",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-03-17",
@@ -297,8 +297,8 @@
  "MT": {
   "rain": {
    "date": "2026-12-12",
-   "name": "ESSEX",
-   "v": 0.4
+   "name": "NR SNOWSLIP",
+   "v": 0.41
   },
   "snow": {
    "date": "2026-12-12",
