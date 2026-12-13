@@ -13,9 +13,9 @@
  },
  "AL": {
   "rain": {
-   "date": "2026-12-12",
-   "name": "MOBILE",
-   "v": 0.46
+   "date": "2026-12-13",
+   "name": "MAGNOLIA SPRINGS",
+   "v": 0.14
   },
   "snow": {
    "date": "2026-03-16",
@@ -26,8 +26,8 @@
  "AR": {
   "rain": {
    "date": "2026-12-13",
-   "name": "GUY",
-   "v": 0.13
+   "name": "NEWPORT",
+   "v": 0.16
   },
   "snow": {
    "date": "2026-11-26",
@@ -165,8 +165,8 @@
  "IN": {
   "rain": {
    "date": "2026-12-13",
-   "name": "MARENGO",
-   "v": 0.05
+   "name": "BUTLERVILLE",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-03-17",
@@ -189,7 +189,7 @@
  "KY": {
   "rain": {
    "date": "2026-12-13",
-   "name": "NR BROWNSVILLE",
+   "name": "LEBANON",
    "v": 0.11
   },
   "snow": {
@@ -501,8 +501,8 @@
  "TX": {
   "rain": {
    "date": "2026-12-13",
-   "name": "FANNETT",
-   "v": 0.39
+   "name": "ORANGE",
+   "v": 0.5
   },
   "snow": {
    "date": "2026-11-24",
