@@ -27,7 +27,7 @@
   "rain": {
    "date": "2026-12-13",
    "name": "NR MITCHELLVILLE",
-   "v": 2.01
+   "v": 2.02
   },
   "snow": {
    "date": "2026-11-26",
@@ -141,8 +141,8 @@
  "ID": {
   "rain": {
    "date": "2026-12-13",
-   "name": "MC CALL",
-   "v": 0.14
+   "name": "NR STITES",
+   "v": 0.2
   },
   "snow": {
    "date": "2026-12-13",
@@ -201,8 +201,8 @@
  "LA": {
   "rain": {
    "date": "2026-12-13",
-   "name": "MOSS BLUFF",
-   "v": 2.97
+   "name": "COLFAX",
+   "v": 3.2
   },
   "snow": {
    "date": "2026-01-25",
@@ -406,7 +406,7 @@
   "rain": {
    "date": "2026-12-13",
    "name": "PANCOASTBURG",
-   "v": 0.25
+   "v": 0.27
   },
   "snow": {
    "date": "2026-03-28",
@@ -417,8 +417,8 @@
  "OK": {
   "rain": {
    "date": "2026-12-13",
-   "name": "NR HOCHATOWN",
-   "v": 0.39
+   "name": "CALVIN",
+   "v": 0.41
   },
   "snow": {
    "date": "2026-12-13",
@@ -429,8 +429,8 @@
  "OR": {
   "rain": {
    "date": "2026-12-13",
-   "name": "NR HEBO",
-   "v": 0.95
+   "name": "NR BARNESDALE",
+   "v": 1.02
   },
   "snow": {
    "date": "2026-12-11",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-13",
    "name": "NR GREENWATER",
-   "v": 2.3
+   "v": 2.38
   },
   "snow": {
    "date": "2026-12-11",
