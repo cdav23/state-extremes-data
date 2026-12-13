@@ -111,7 +111,7 @@
   "rain": {
    "date": "2026-12-13",
    "name": "PEMBROKE",
-   "v": 1.08
+   "v": 1.13
   },
   "snow": {
    "date": "2026-11-27",
@@ -122,8 +122,8 @@
  "HI": {
   "rain": {
    "date": "2026-12-13",
-   "name": "NR LAUNIUPOKO",
-   "v": 1.76
+   "name": "WAINAKU",
+   "v": 2.15
   }
  },
  "IA": {
@@ -298,7 +298,7 @@
   "rain": {
    "date": "2026-12-13",
    "name": "KALISPELL",
-   "v": 0.18
+   "v": 0.2
   },
   "snow": {
    "date": "2026-12-13",
@@ -369,8 +369,8 @@
  "NM": {
   "rain": {
    "date": "2026-12-13",
-   "name": "NR DULCE",
-   "v": 0.09
+   "name": "CEDRO",
+   "v": 0.19
   },
   "snow": {
    "date": "2026-12-13",
@@ -405,8 +405,8 @@
  "OH": {
   "rain": {
    "date": "2026-12-13",
-   "name": "PANCOASTBURG",
-   "v": 0.27
+   "name": "CANDLEWOOD LAKE",
+   "v": 0.32
   },
   "snow": {
    "date": "2026-03-28",
@@ -417,8 +417,8 @@
  "OK": {
   "rain": {
    "date": "2026-12-13",
-   "name": "CALVIN",
-   "v": 0.41
+   "name": "NR SULPHUR",
+   "v": 0.56
   },
   "snow": {
    "date": "2026-12-13",
@@ -429,8 +429,8 @@
  "OR": {
   "rain": {
    "date": "2026-12-13",
-   "name": "NR BARNESDALE",
-   "v": 1.02
+   "name": "FAIRVIEW",
+   "v": 1.05
   },
   "snow": {
    "date": "2026-12-11",
