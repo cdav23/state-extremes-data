@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-12",
    "name": "PORTAGE GLACIER CENTER",
-   "v": 2.75
+   "v": 2.78
   },
   "snow": {
    "date": "2026-12-07",
@@ -15,7 +15,7 @@
   "rain": {
    "date": "2026-12-12",
    "name": "MOBILE",
-   "v": 0.4
+   "v": 0.46
   },
   "snow": {
    "date": "2026-03-16",
@@ -26,7 +26,7 @@
  "AR": {
   "rain": {
    "date": "2026-12-12",
-   "name": "ST. FRANCIS",
+   "name": "WALNUT RIDGE",
    "v": 0.53
   },
   "snow": {
@@ -51,7 +51,7 @@
   "rain": {
    "date": "2026-12-12",
    "name": "KIRKWOOD",
-   "v": 1.58
+   "v": 2.05
   },
   "snow": {
    "date": "2026-12-04",
@@ -122,8 +122,8 @@
  "HI": {
   "rain": {
    "date": "2026-12-12",
-   "name": "NR HANA",
-   "v": 3.41
+   "name": "NR LAUNIUPOKO",
+   "v": 3.64
   }
  },
  "IA": {
@@ -188,9 +188,9 @@
  },
  "KY": {
   "rain": {
-   "date": "2026-12-12",
-   "name": "GLASGOW",
-   "v": 0.25
+   "date": "2026-12-13",
+   "name": "NR LOUISVILLE",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-11-27",
@@ -202,7 +202,7 @@
   "rain": {
    "date": "2026-12-12",
    "name": "NR HACKBERRY",
-   "v": 3.55
+   "v": 4.15
   },
   "snow": {
    "date": "2026-01-25",
@@ -286,7 +286,7 @@
   "rain": {
    "date": "2026-12-12",
    "name": "PICAYUNE",
-   "v": 1.15
+   "v": 1.22
   },
   "snow": {
    "date": "2026-01-24",
@@ -502,7 +502,7 @@
   "rain": {
    "date": "2026-12-12",
    "name": "NR TAYLOR LANDING",
-   "v": 3.34
+   "v": 3.47
   },
   "snow": {
    "date": "2026-11-24",
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2026-12-12",
-   "name": "NR PE ELL",
-   "v": 0.24
+   "name": "AUBURN",
+   "v": 0.45
   },
   "snow": {
    "date": "2026-12-11",
@@ -586,7 +586,7 @@
   "rain": {
    "date": "2026-12-12",
    "name": "NR KELLY",
-   "v": 0.13
+   "v": 0.14
   },
   "snow": {
    "date": "2026-12-12",
