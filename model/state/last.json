@@ -26,8 +26,8 @@
  "AR": {
   "rain": {
    "date": "2026-12-12",
-   "name": "NR SHERIDAN",
-   "v": 0.44
+   "name": "ST. FRANCIS",
+   "v": 0.53
   },
   "snow": {
    "date": "2026-11-26",
@@ -166,7 +166,7 @@
   "rain": {
    "date": "2026-12-12",
    "name": "LEOPOLD",
-   "v": 0.09
+   "v": 0.11
   },
   "snow": {
    "date": "2026-03-17",
