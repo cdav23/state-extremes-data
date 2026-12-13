@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-13",
    "name": "NR SKAGWAY",
-   "v": 0.19
+   "v": 0.32
   },
   "snow": {
    "date": "2026-12-07",
@@ -50,7 +50,7 @@
  "CA": {
   "rain": {
    "date": "2026-12-13",
-   "name": "NR LEWISTON",
+   "name": "KIRKWOOD",
    "v": 0.08
   },
   "snow": {
@@ -166,7 +166,7 @@
   "rain": {
    "date": "2026-12-13",
    "name": "EVANSVILLE",
-   "v": 0.1
+   "v": 0.11
   },
   "snow": {
    "date": "2026-03-17",
@@ -274,7 +274,7 @@
   "rain": {
    "date": "2026-12-13",
    "name": "NR KENNETT",
-   "v": 0.69
+   "v": 0.79
   },
   "snow": {
    "date": "2026-11-27",
@@ -489,8 +489,8 @@
  "TN": {
   "rain": {
    "date": "2026-12-13",
-   "name": "FOWLKES",
-   "v": 0.21
+   "name": "SPRINGFIELD",
+   "v": 0.26
   },
   "snow": {
    "date": "2026-12-11",
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2026-12-13",
-   "name": "QUILLAYUTE STATE",
-   "v": 0.59
+   "name": "NR AMANDA PARK",
+   "v": 0.68
   },
   "snow": {
    "date": "2026-12-11",
