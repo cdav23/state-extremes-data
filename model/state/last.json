@@ -15,7 +15,7 @@
   "rain": {
    "date": "2026-12-13",
    "name": "MOBILE",
-   "v": 1.39
+   "v": 1.45
   },
   "snow": {
    "date": "2026-03-16",
@@ -99,7 +99,7 @@
   "rain": {
    "date": "2026-12-13",
    "name": "PENSACOLA",
-   "v": 1.04
+   "v": 1.13
   },
   "snow": {
    "date": "2026-01-18",
@@ -110,8 +110,8 @@
  "GA": {
   "rain": {
    "date": "2026-12-13",
-   "name": "FORT STEWART",
-   "v": 0.24
+   "name": "REIDSVILLE",
+   "v": 0.34
   },
   "snow": {
    "date": "2026-11-27",
@@ -142,7 +142,7 @@
   "rain": {
    "date": "2026-12-13",
    "name": "NR ISLAND PARK",
-   "v": 0.07
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-13",
@@ -166,7 +166,7 @@
   "rain": {
    "date": "2026-12-13",
    "name": "EVANSVILLE",
-   "v": 0.27
+   "v": 0.31
   },
   "snow": {
    "date": "2026-03-17",
@@ -298,7 +298,7 @@
   "rain": {
    "date": "2026-12-13",
    "name": "KALISPELL",
-   "v": 0.09
+   "v": 0.1
   },
   "snow": {
    "date": "2026-12-13",
@@ -429,8 +429,8 @@
  "OR": {
   "rain": {
    "date": "2026-12-13",
-   "name": "NR HEBO",
-   "v": 0.39
+   "name": "NR WESTPORT",
+   "v": 0.4
   },
   "snow": {
    "date": "2026-12-11",
@@ -489,7 +489,7 @@
  "TN": {
   "rain": {
    "date": "2026-12-13",
-   "name": "NR MEMPHIS",
+   "name": "MILLINGTON",
    "v": 1.02
   },
   "snow": {
@@ -573,7 +573,7 @@
  "WV": {
   "rain": {
    "date": "2026-12-13",
-   "name": "VALLEY HEAD",
+   "name": "APPLE GROVE",
    "v": 0.16
   },
   "snow": {
