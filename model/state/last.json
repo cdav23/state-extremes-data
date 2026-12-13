@@ -26,8 +26,8 @@
  "AR": {
   "rain": {
    "date": "2026-12-12",
-   "name": "WALNUT RIDGE",
-   "v": 0.53
+   "name": "BATESVILLE",
+   "v": 0.65
   },
   "snow": {
    "date": "2026-11-26",
@@ -590,7 +590,7 @@
   },
   "snow": {
    "date": "2026-12-12",
-   "name": "NR ELK MOUNTAIN",
+   "name": "NR STORY",
    "v": 2.0
   }
  }
