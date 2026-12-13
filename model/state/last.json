@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-12",
    "name": "PORTAGE GLACIER CENTER",
-   "v": 2.67
+   "v": 2.72
   },
   "snow": {
    "date": "2026-12-07",
@@ -13,9 +13,9 @@
  },
  "AL": {
   "rain": {
-   "date": "2026-12-10",
-   "name": "CROSSVILLE",
-   "v": 0.24
+   "date": "2026-12-12",
+   "name": "MOBILE",
+   "v": 0.19
   },
   "snow": {
    "date": "2026-03-16",
@@ -122,8 +122,8 @@
  "HI": {
   "rain": {
    "date": "2026-12-12",
-   "name": "NR HANA",
-   "v": 2.8
+   "name": "NR LAUNIUPOKO",
+   "v": 2.89
   }
  },
  "IA": {
@@ -153,8 +153,8 @@
  "IL": {
   "rain": {
    "date": "2026-12-12",
-   "name": "MACOMB",
-   "v": 0.18
+   "name": "LONDON MILLS",
+   "v": 0.23
   },
   "snow": {
    "date": "2026-11-26",
@@ -190,7 +190,7 @@
   "rain": {
    "date": "2026-12-12",
    "name": "PADUCAH",
-   "v": 0.1
+   "v": 0.14
   },
   "snow": {
    "date": "2026-11-27",
@@ -202,7 +202,7 @@
   "rain": {
    "date": "2026-12-12",
    "name": "NR HACKBERRY",
-   "v": 2.87
+   "v": 3.28
   },
   "snow": {
    "date": "2026-01-25",
@@ -274,7 +274,7 @@
   "rain": {
    "date": "2026-12-12",
    "name": "POPULAR BLUFF",
-   "v": 0.19
+   "v": 0.2
   },
   "snow": {
    "date": "2026-11-27",
@@ -286,7 +286,7 @@
   "rain": {
    "date": "2026-12-12",
    "name": "PICAYUNE",
-   "v": 0.79
+   "v": 0.95
   },
   "snow": {
    "date": "2026-01-24",
@@ -514,7 +514,7 @@
   "rain": {
    "date": "2026-12-12",
    "name": "PARK CITY",
-   "v": 0.16
+   "v": 0.17
   },
   "snow": {
    "date": "2026-12-06",
@@ -585,7 +585,7 @@
  "WY": {
   "rain": {
    "date": "2026-12-12",
-   "name": "NR ALTA",
+   "name": "NR KELLY",
    "v": 0.13
   },
   "snow": {
