@@ -15,7 +15,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "NR SMITHS STATION",
-   "v": 0.22
+   "v": 0.72
   },
   "snow": {
    "date": "2026-03-16",
@@ -98,8 +98,8 @@
  "FL": {
   "rain": {
    "date": "2026-12-14",
-   "name": "NR JENNINGS",
-   "v": 1.29
+   "name": "FERNANDINA BEACH",
+   "v": 1.8
   },
   "snow": {
    "date": "2026-01-18",
@@ -110,8 +110,8 @@
  "GA": {
   "rain": {
    "date": "2026-12-14",
-   "name": "DOUGLAS",
-   "v": 1.57
+   "name": "NR ECHOLS COUNTY",
+   "v": 1.68
   },
   "snow": {
    "date": "2026-11-27",
@@ -123,7 +123,7 @@
   "rain": {
    "date": "2026-12-13",
    "name": "WAINAKU",
-   "v": 2.97
+   "v": 2.99
   }
  },
  "IA": {
@@ -154,7 +154,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "METROPOLIS",
-   "v": 0.17
+   "v": 0.27
   },
   "snow": {
    "date": "2026-11-26",
@@ -165,8 +165,8 @@
  "IN": {
   "rain": {
    "date": "2026-12-14",
-   "name": "BUTLERVILLE",
-   "v": 0.64
+   "name": "BROOKVILLE",
+   "v": 0.7
   },
   "snow": {
    "date": "2026-03-17",
@@ -176,9 +176,9 @@
  },
  "KS": {
   "rain": {
-   "date": "2026-12-13",
-   "name": "BAXTER SPRINGS",
-   "v": 0.15
+   "date": "2026-12-14",
+   "name": "OSWEGO",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-05-06",
@@ -189,8 +189,8 @@
  "KY": {
   "rain": {
    "date": "2026-12-14",
-   "name": "NR DEXTER",
-   "v": 0.42
+   "name": "COVINGTON",
+   "v": 0.56
   },
   "snow": {
    "date": "2026-11-27",
@@ -202,7 +202,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "ALEXANDRIA",
-   "v": 0.65
+   "v": 0.77
   },
   "snow": {
    "date": "2026-01-25",
@@ -225,7 +225,7 @@
  "MD": {
   "rain": {
    "date": "2026-12-14",
-   "name": "NR ACCIDENT",
+   "name": "CUMBERLAND",
    "v": 0.17
   },
   "snow": {
@@ -273,8 +273,8 @@
  "MO": {
   "rain": {
    "date": "2026-12-14",
-   "name": "NR KENNETT",
-   "v": 0.3
+   "name": "DONIPHAN",
+   "v": 0.32
   },
   "snow": {
    "date": "2026-11-27",
@@ -285,8 +285,8 @@
  "MS": {
   "rain": {
    "date": "2026-12-14",
-   "name": "NR REDWOOD",
-   "v": 0.06
+   "name": "OLIVE BRANCH",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-01-24",
@@ -309,8 +309,8 @@
  "NC": {
   "rain": {
    "date": "2026-12-14",
-   "name": "NR ETOWAH",
-   "v": 1.0
+   "name": "SPARTA",
+   "v": 1.3
   },
   "snow": {
    "date": "2026-12-11",
@@ -405,8 +405,8 @@
  "OH": {
   "rain": {
    "date": "2026-12-14",
-   "name": "CAMDEN",
-   "v": 0.52
+   "name": "CANDLEWOOD LAKE",
+   "v": 0.71
   },
   "snow": {
    "date": "2026-03-28",
@@ -428,9 +428,9 @@
  },
  "OR": {
   "rain": {
-   "date": "2026-12-13",
-   "name": "NR HEBO",
-   "v": 2.12
+   "date": "2026-12-14",
+   "name": "NR DAYVILLE",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-13",
@@ -441,8 +441,8 @@
  "PA": {
   "rain": {
    "date": "2026-12-14",
-   "name": "WIND RIDGE",
-   "v": 0.16
+   "name": "CURWENSVILLE",
+   "v": 0.23
   },
   "snow": {
    "date": "2026-12-12",
@@ -548,9 +548,9 @@
  },
  "WA": {
   "rain": {
-   "date": "2026-12-13",
-   "name": "NR GREENWATER",
-   "v": 2.86
+   "date": "2026-12-14",
+   "name": "NR LEAVENWORTH",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-13",
@@ -573,8 +573,8 @@
  "WV": {
   "rain": {
    "date": "2026-12-14",
-   "name": "SALEM",
-   "v": 0.23
+   "name": "NR CAMERON",
+   "v": 0.28
   },
   "snow": {
    "date": "2026-12-12",
