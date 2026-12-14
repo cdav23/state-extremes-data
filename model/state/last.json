@@ -31,8 +31,8 @@
   },
   "snow": {
    "date": "2026-12-14",
-   "name": "ROGERS",
-   "v": 6.0
+   "name": "GRAVETTE",
+   "v": 6.3
   }
  },
  "AZ": {
@@ -62,8 +62,8 @@
  "CO": {
   "rain": {
    "date": "2026-12-14",
-   "name": "HAYDEN",
-   "v": 0.08
+   "name": "NR MEEKER",
+   "v": 0.14
   },
   "snow": {
    "date": "2026-12-13",
@@ -99,7 +99,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "NR FORT WHITE",
-   "v": 5.35
+   "v": 5.42
   },
   "snow": {
    "date": "2026-01-18",
@@ -110,8 +110,8 @@
  "GA": {
   "rain": {
    "date": "2026-12-14",
-   "name": "BRUNSWICK",
-   "v": 2.55
+   "name": "MOUNTAIN CITY",
+   "v": 2.61
   },
   "snow": {
    "date": "2026-11-27",
@@ -146,8 +146,8 @@
   },
   "snow": {
    "date": "2026-12-14",
-   "name": "GRANGEVILLE",
-   "v": 2.6
+   "name": "NR ALTA",
+   "v": 4.0
   }
  },
  "IL": {
@@ -157,9 +157,9 @@
    "v": 0.89
   },
   "snow": {
-   "date": "2026-11-26",
-   "name": "NR RENAULT",
-   "v": 10.3
+   "date": "2026-12-14",
+   "name": "NR SAINT ELMO",
+   "v": 1.5
   }
  },
  "IN": {
@@ -212,9 +212,9 @@
  },
  "MA": {
   "rain": {
-   "date": "2026-12-11",
-   "name": "HYANNIS",
-   "v": 0.26
+   "date": "2026-12-14",
+   "name": "NORWOOD",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-11-13",
@@ -225,8 +225,8 @@
  "MD": {
   "rain": {
    "date": "2026-12-14",
-   "name": "OAKLAND",
-   "v": 0.29
+   "name": "SWANTON",
+   "v": 0.34
   },
   "snow": {
    "date": "2026-12-12",
@@ -309,8 +309,8 @@
  "NC": {
   "rain": {
    "date": "2026-12-14",
-   "name": "SPARTA",
-   "v": 4.91
+   "name": "NR LOWGAP",
+   "v": 5.16
   },
   "snow": {
    "date": "2026-12-11",
@@ -373,8 +373,8 @@
    "v": 0.09
   },
   "snow": {
-   "date": "2026-12-13",
-   "name": "NR PECOS NATIONAL HIS",
+   "date": "2026-12-14",
+   "name": "SANTA FE SKI AREA",
    "v": 11.0
   }
  },
@@ -525,8 +525,8 @@
  "VA": {
   "rain": {
    "date": "2026-12-14",
-   "name": "NR SHAWSVILLE",
-   "v": 1.92
+   "name": "NR MEADOWS OF DAN",
+   "v": 2.2
   },
   "snow": {
    "date": "2026-12-11",
