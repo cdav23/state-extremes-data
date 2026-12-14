@@ -99,7 +99,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "NR FORT WHITE",
-   "v": 5.14
+   "v": 5.33
   },
   "snow": {
    "date": "2026-01-18",
@@ -278,8 +278,8 @@
   },
   "snow": {
    "date": "2026-12-14",
-   "name": "NR NORTHVIEW",
-   "v": 6.0
+   "name": "JENKINS",
+   "v": 7.0
   }
  },
  "MS": {
@@ -309,8 +309,8 @@
  "NC": {
   "rain": {
    "date": "2026-12-14",
-   "name": "SPARTA",
-   "v": 4.12
+   "name": "NR LOWGAP",
+   "v": 4.23
   },
   "snow": {
    "date": "2026-12-11",
@@ -358,7 +358,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "MILLSTONE",
-   "v": 0.08
+   "v": 0.09
   },
   "snow": {
    "date": "2026-03-12",
@@ -418,7 +418,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "ANTLERS",
-   "v": 0.47
+   "v": 0.5
   },
   "snow": {
    "date": "2026-12-14",
@@ -452,9 +452,9 @@
  },
  "RI": {
   "rain": {
-   "date": "2026-12-07",
-   "name": "PROVIDENCE",
-   "v": 1.55
+   "date": "2026-12-14",
+   "name": "WESTERLY",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-03-03",
@@ -489,7 +489,7 @@
  "TN": {
   "rain": {
    "date": "2026-12-14",
-   "name": "PALMERSVILLE",
+   "name": "CLARKSVILLE",
    "v": 1.01
   },
   "snow": {
@@ -537,8 +537,8 @@
  "VT": {
   "rain": {
    "date": "2026-12-14",
-   "name": "MIDDLEBURY",
-   "v": 0.09
+   "name": "NR UNDERHILL CENTER",
+   "v": 0.17
   },
   "snow": {
    "date": "2026-11-13",
