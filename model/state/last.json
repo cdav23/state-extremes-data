@@ -15,7 +15,7 @@
   "rain": {
    "date": "2026-12-13",
    "name": "MOBILE",
-   "v": 1.56
+   "v": 1.58
   },
   "snow": {
    "date": "2026-03-16",
@@ -99,7 +99,7 @@
   "rain": {
    "date": "2026-12-13",
    "name": "TYNDALL",
-   "v": 1.5
+   "v": 1.55
   },
   "snow": {
    "date": "2026-01-18",
@@ -111,7 +111,7 @@
   "rain": {
    "date": "2026-12-13",
    "name": "PEMBROKE",
-   "v": 2.29
+   "v": 2.33
   },
   "snow": {
    "date": "2026-11-27",
@@ -123,7 +123,7 @@
   "rain": {
    "date": "2026-12-13",
    "name": "WAINAKU",
-   "v": 2.62
+   "v": 2.67
   }
  },
  "IA": {
@@ -153,8 +153,8 @@
  "IL": {
   "rain": {
    "date": "2026-12-13",
-   "name": "NR SIMPSON",
-   "v": 0.52
+   "name": "METROPOLIS",
+   "v": 0.58
   },
   "snow": {
    "date": "2026-11-26",
@@ -165,8 +165,8 @@
  "IN": {
   "rain": {
    "date": "2026-12-13",
-   "name": "MARENGO",
-   "v": 0.5
+   "name": "CANNELTON",
+   "v": 0.59
   },
   "snow": {
    "date": "2026-03-17",
@@ -189,7 +189,7 @@
  "KY": {
   "rain": {
    "date": "2026-12-13",
-   "name": "NR CAVE CITY",
+   "name": "MADISONVILLE",
    "v": 1.08
   },
   "snow": {
@@ -310,7 +310,7 @@
   "rain": {
    "date": "2026-12-13",
    "name": "NR BREVARD",
-   "v": 0.75
+   "v": 0.95
   },
   "snow": {
    "date": "2026-12-11",
@@ -393,7 +393,7 @@
  "NY": {
   "rain": {
    "date": "2026-12-13",
-   "name": "OSWEGO",
+   "name": "DUNKIRK",
    "v": 0.05
   },
   "snow": {
@@ -417,8 +417,8 @@
  "OK": {
   "rain": {
    "date": "2026-12-13",
-   "name": "SHORT",
-   "v": 0.71
+   "name": "BRENT",
+   "v": 0.83
   },
   "snow": {
    "date": "2026-12-13",
@@ -434,8 +434,8 @@
   },
   "snow": {
    "date": "2026-12-13",
-   "name": "NR DAYTON",
-   "v": 10.0
+   "name": "NR ELGIN",
+   "v": 13.5
   }
  },
  "PA": {
@@ -466,7 +466,7 @@
   "rain": {
    "date": "2026-12-13",
    "name": "RIDGELAND",
-   "v": 0.4
+   "v": 0.41
   },
   "snow": {
    "date": "2026-02-08",
@@ -490,7 +490,7 @@
   "rain": {
    "date": "2026-12-13",
    "name": "MILLINGTON",
-   "v": 1.46
+   "v": 1.48
   },
   "snow": {
    "date": "2026-12-11",
@@ -501,8 +501,8 @@
  "TX": {
   "rain": {
    "date": "2026-12-13",
-   "name": "CHIRENO",
-   "v": 2.26
+   "name": "MARSHALL",
+   "v": 3.03
   },
   "snow": {
    "date": "2026-12-13",
@@ -526,7 +526,7 @@
   "rain": {
    "date": "2026-12-13",
    "name": "NR SHAWSVILLE",
-   "v": 0.22
+   "v": 0.23
   },
   "snow": {
    "date": "2026-12-11",
@@ -573,8 +573,8 @@
  "WV": {
   "rain": {
    "date": "2026-12-13",
-   "name": "NR BERGOO",
-   "v": 0.23
+   "name": "NR HILLSBORO",
+   "v": 0.28
   },
   "snow": {
    "date": "2026-12-12",
@@ -586,7 +586,7 @@
   "rain": {
    "date": "2026-12-13",
    "name": "YELLOWSTONE",
-   "v": 0.12
+   "v": 0.13
   },
   "snow": {
    "date": "2026-12-12",
