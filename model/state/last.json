@@ -201,8 +201,8 @@
  "LA": {
   "rain": {
    "date": "2026-12-14",
-   "name": "ALEXANDRIA",
-   "v": 0.77
+   "name": "COLFAX",
+   "v": 1.92
   },
   "snow": {
    "date": "2026-01-25",
@@ -273,8 +273,8 @@
  "MO": {
   "rain": {
    "date": "2026-12-14",
-   "name": "DONIPHAN",
-   "v": 0.32
+   "name": "NR KENNETT",
+   "v": 0.47
   },
   "snow": {
    "date": "2026-11-27",
@@ -309,8 +309,8 @@
  "NC": {
   "rain": {
    "date": "2026-12-14",
-   "name": "NR ETOWAH",
-   "v": 1.32
+   "name": "NR LOWGAP",
+   "v": 1.41
   },
   "snow": {
    "date": "2026-12-11",
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2026-12-14",
-   "name": "SOUTH CLE ELUM",
-   "v": 0.06
+   "name": "NR CONCRETE",
+   "v": 0.1
   },
   "snow": {
    "date": "2026-12-13",
