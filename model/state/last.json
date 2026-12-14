@@ -50,8 +50,8 @@
  "CA": {
   "rain": {
    "date": "2026-12-14",
-   "name": "NR LEWISTON",
-   "v": 0.2
+   "name": "KIRKWOOD",
+   "v": 0.25
   },
   "snow": {
    "date": "2026-12-04",
@@ -98,8 +98,8 @@
  "FL": {
   "rain": {
    "date": "2026-12-14",
-   "name": "STEINHATCHEE",
-   "v": 4.76
+   "name": "NR FORT WHITE",
+   "v": 5.14
   },
   "snow": {
    "date": "2026-01-18",
@@ -273,8 +273,8 @@
  "MO": {
   "rain": {
    "date": "2026-12-14",
-   "name": "NR KENNETT",
-   "v": 0.68
+   "name": "SIKESTON",
+   "v": 0.7
   },
   "snow": {
    "date": "2026-12-14",
@@ -309,8 +309,8 @@
  "NC": {
   "rain": {
    "date": "2026-12-14",
-   "name": "SPARTA",
-   "v": 3.62
+   "name": "NR LOWGAP",
+   "v": 3.75
   },
   "snow": {
    "date": "2026-12-11",
@@ -358,7 +358,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "MILLSTONE",
-   "v": 0.07
+   "v": 0.08
   },
   "snow": {
    "date": "2026-03-12",
@@ -418,7 +418,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "ANTLERS",
-   "v": 0.38
+   "v": 0.47
   },
   "snow": {
    "date": "2026-12-13",
@@ -429,8 +429,8 @@
  "OR": {
   "rain": {
    "date": "2026-12-14",
-   "name": "NR MEACHAM",
-   "v": 0.52
+   "name": "NR UNITY",
+   "v": 0.34
   },
   "snow": {
    "date": "2026-12-13",
@@ -465,8 +465,8 @@
  "SC": {
   "rain": {
    "date": "2026-12-14",
-   "name": "BEAUFORT",
-   "v": 5.02
+   "name": "NR HILTON HEAD ISLAND",
+   "v": 5.2
   },
   "snow": {
    "date": "2026-02-08",
@@ -537,8 +537,8 @@
  "VT": {
   "rain": {
    "date": "2026-12-14",
-   "name": "MIDDLEBURY",
-   "v": 0.07
+   "name": "NR UNDERHILL CENTER",
+   "v": 0.11
   },
   "snow": {
    "date": "2026-11-13",
