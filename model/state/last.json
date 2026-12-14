@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-13",
    "name": "NR SAXMAN",
-   "v": 1.49
+   "v": 1.57
   },
   "snow": {
    "date": "2026-12-07",
@@ -27,7 +27,7 @@
   "rain": {
    "date": "2026-12-13",
    "name": "NR HUGHES",
-   "v": 2.22
+   "v": 2.35
   },
   "snow": {
    "date": "2026-11-26",
@@ -98,8 +98,8 @@
  "FL": {
   "rain": {
    "date": "2026-12-14",
-   "name": "NR PORT ST. JOE",
-   "v": 0.13
+   "name": "RALEIGH",
+   "v": 0.77
   },
   "snow": {
    "date": "2026-01-18",
@@ -110,8 +110,8 @@
  "GA": {
   "rain": {
    "date": "2026-12-14",
-   "name": "DEWY ROSE",
-   "v": 0.2
+   "name": "NR QUITMAN",
+   "v": 0.5
   },
   "snow": {
    "date": "2026-11-27",
@@ -153,8 +153,8 @@
  "IL": {
   "rain": {
    "date": "2026-12-13",
-   "name": "METROPOLIS",
-   "v": 0.69
+   "name": "NR SIMPSON",
+   "v": 0.7
   },
   "snow": {
    "date": "2026-11-26",
@@ -165,8 +165,8 @@
  "IN": {
   "rain": {
    "date": "2026-12-14",
-   "name": "COLUMBUS",
-   "v": 0.09
+   "name": "FOXCLIFF ESTATES",
+   "v": 0.17
   },
   "snow": {
    "date": "2026-03-17",
@@ -189,8 +189,8 @@
  "KY": {
   "rain": {
    "date": "2026-12-14",
-   "name": "VERSAILLES",
-   "v": 0.08
+   "name": "NR CADIZ",
+   "v": 0.11
   },
   "snow": {
    "date": "2026-11-27",
@@ -392,9 +392,9 @@
  },
  "NY": {
   "rain": {
-   "date": "2026-12-13",
-   "name": "SINCLAIRVILLE",
-   "v": 0.12
+   "date": "2026-12-14",
+   "name": "OLCOTT",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-12",
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-13",
    "name": "NR HEBO",
-   "v": 2.03
+   "v": 2.07
   },
   "snow": {
    "date": "2026-12-13",
@@ -465,8 +465,8 @@
  "SC": {
   "rain": {
    "date": "2026-12-14",
-   "name": "CALHOUN FALLS",
-   "v": 0.16
+   "name": "GREENWOOD",
+   "v": 0.17
   },
   "snow": {
    "date": "2026-02-08",
@@ -573,8 +573,8 @@
  "WV": {
   "rain": {
    "date": "2026-12-14",
-   "name": "NR MARLINTON",
-   "v": 0.08
+   "name": "SALEM",
+   "v": 0.11
   },
   "snow": {
    "date": "2026-12-12",
