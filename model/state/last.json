@@ -26,8 +26,8 @@
  "AR": {
   "rain": {
    "date": "2026-12-14",
-   "name": "NR STAVES",
-   "v": 0.48
+   "name": "HARRISBURG",
+   "v": 0.63
   },
   "snow": {
    "date": "2026-11-26",
@@ -189,8 +189,8 @@
  "KY": {
   "rain": {
    "date": "2026-12-14",
-   "name": "MADISONVILLE",
-   "v": 0.32
+   "name": "NR DEXTER",
+   "v": 0.42
   },
   "snow": {
    "date": "2026-11-27",
@@ -201,8 +201,8 @@
  "LA": {
   "rain": {
    "date": "2026-12-14",
-   "name": "MOSS BLUFF",
-   "v": 0.55
+   "name": "ALEXANDRIA",
+   "v": 0.65
   },
   "snow": {
    "date": "2026-01-25",
@@ -274,7 +274,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "NR WASOLA",
-   "v": 0.12
+   "v": 0.27
   },
   "snow": {
    "date": "2026-11-27",
@@ -309,8 +309,8 @@
  "NC": {
   "rain": {
    "date": "2026-12-14",
-   "name": "SPARTA",
-   "v": 0.93
+   "name": "NR ETOWAH",
+   "v": 1.0
   },
   "snow": {
    "date": "2026-12-11",
@@ -394,7 +394,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "OLCOTT",
-   "v": 0.08
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-12",
@@ -417,7 +417,7 @@
  "OK": {
   "rain": {
    "date": "2026-12-14",
-   "name": "REDBIRD SMITH",
+   "name": "TENKILLER",
    "v": 0.11
   },
   "snow": {
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-13",
    "name": "NR HEBO",
-   "v": 2.1
+   "v": 2.12
   },
   "snow": {
    "date": "2026-12-13",
@@ -441,8 +441,8 @@
  "PA": {
   "rain": {
    "date": "2026-12-14",
-   "name": "CURWENSVILLE",
-   "v": 0.14
+   "name": "WIND RIDGE",
+   "v": 0.16
   },
   "snow": {
    "date": "2026-12-12",
@@ -489,8 +489,8 @@
  "TN": {
   "rain": {
    "date": "2026-12-14",
-   "name": "FOWLKES",
-   "v": 0.32
+   "name": "OBION",
+   "v": 0.33
   },
   "snow": {
    "date": "2026-12-11",
@@ -573,8 +573,8 @@
  "WV": {
   "rain": {
    "date": "2026-12-14",
-   "name": "NR FAIRVIEW",
-   "v": 0.2
+   "name": "SALEM",
+   "v": 0.23
   },
   "snow": {
    "date": "2026-12-12",
