@@ -6,9 +6,9 @@
    "v": 1.03
   },
   "snow": {
-   "date": "2026-12-07",
-   "name": "HAINES CUSTOMS",
-   "v": 6.0
+   "date": "2026-12-14",
+   "name": "NR PAXSON",
+   "v": 12.0
   }
  },
  "AL": {
@@ -75,7 +75,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "GROTON",
-   "v": 0.32
+   "v": 0.33
   },
   "snow": {
    "date": "2026-03-03",
@@ -87,7 +87,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "WILMINGTON",
-   "v": 0.1
+   "v": 0.12
   },
   "snow": {
    "date": "2026-03-12",
@@ -122,8 +122,8 @@
  "HI": {
   "rain": {
    "date": "2026-12-14",
-   "name": "NR LAUNIUPOKO",
-   "v": 0.31
+   "name": "WAINAKU",
+   "v": 0.49
   }
  },
  "IA": {
@@ -142,7 +142,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "NR WINCHESTER",
-   "v": 0.32
+   "v": 0.36
   },
   "snow": {
    "date": "2026-12-14",
@@ -165,8 +165,8 @@
  "IN": {
   "rain": {
    "date": "2026-12-14",
-   "name": "MARENGO",
-   "v": 1.35
+   "name": "BROOKVILLE",
+   "v": 1.37
   },
   "snow": {
    "date": "2026-03-17",
@@ -213,8 +213,8 @@
  "MA": {
   "rain": {
    "date": "2026-12-14",
-   "name": "NORWOOD",
-   "v": 0.17
+   "name": "FITCHBURG",
+   "v": 0.22
   },
   "snow": {
    "date": "2026-11-13",
@@ -250,7 +250,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "LAMBERTVILLE",
-   "v": 0.4
+   "v": 0.43
   },
   "snow": {
    "date": "2026-12-07",
@@ -261,7 +261,7 @@
  "MN": {
   "rain": {
    "date": "2026-12-14",
-   "name": "LITTLE FALLS",
+   "name": "NR COKATO",
    "v": 0.07
   },
   "snow": {
@@ -345,8 +345,8 @@
  "NH": {
   "rain": {
    "date": "2026-12-14",
-   "name": "NR DERRY",
-   "v": 0.07
+   "name": "ROCHESTER",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-11-15",
@@ -357,8 +357,8 @@
  "NJ": {
   "rain": {
    "date": "2026-12-14",
-   "name": "NR VISTA CENTER",
-   "v": 0.22
+   "name": "CALDWELL",
+   "v": 0.3
   },
   "snow": {
    "date": "2026-03-12",
@@ -394,7 +394,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "NIAGARA FALLS",
-   "v": 0.7
+   "v": 0.71
   },
   "snow": {
    "date": "2026-12-12",
@@ -406,7 +406,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "HILLIARD",
-   "v": 2.61
+   "v": 2.77
   },
   "snow": {
    "date": "2026-03-28",
@@ -422,15 +422,15 @@
   },
   "snow": {
    "date": "2026-12-14",
-   "name": "COOKSON",
-   "v": 1.0
+   "name": "WISTER",
+   "v": 2.5
   }
  },
  "OR": {
   "rain": {
    "date": "2026-12-14",
    "name": "NR UNITY",
-   "v": 0.47
+   "v": 0.51
   },
   "snow": {
    "date": "2026-12-13",
@@ -442,7 +442,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "ERIE",
-   "v": 0.98
+   "v": 1.01
   },
   "snow": {
    "date": "2026-12-12",
@@ -525,8 +525,8 @@
  "VA": {
   "rain": {
    "date": "2026-12-14",
-   "name": "NR MEADOWS OF DAN",
-   "v": 2.43
+   "name": "NR CLARKSVILLE",
+   "v": 3.12
   },
   "snow": {
    "date": "2026-12-11",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "NR NORTH BONNEVILLE",
-   "v": 1.2
+   "v": 1.22
   },
   "snow": {
    "date": "2026-12-13",
@@ -574,7 +574,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "NR MARLINTON",
-   "v": 1.12
+   "v": 1.24
   },
   "snow": {
    "date": "2026-12-12",
@@ -586,7 +586,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "NR ALTA",
-   "v": 0.1
+   "v": 0.11
   },
   "snow": {
    "date": "2026-12-14",
