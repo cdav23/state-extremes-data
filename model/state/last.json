@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "NR SAXMAN",
-   "v": 0.75
+   "v": 0.86
   },
   "snow": {
    "date": "2026-12-07",
@@ -27,7 +27,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "GEORGETOWN",
-   "v": 1.11
+   "v": 1.12
   },
   "snow": {
    "date": "2026-12-14",
@@ -73,9 +73,9 @@
  },
  "CT": {
   "rain": {
-   "date": "2026-12-11",
-   "name": "NORWICH",
-   "v": 0.09
+   "date": "2026-12-14",
+   "name": "GROTON",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-03-03",
@@ -265,9 +265,9 @@
    "v": 0.24
   },
   "snow": {
-   "date": "2026-12-13",
-   "name": "NR DUQUETTE",
-   "v": 4.0
+   "date": "2026-12-14",
+   "name": "NR PILLAGER",
+   "v": 3.0
   }
  },
  "MO": {
@@ -393,8 +393,8 @@
  "NY": {
   "rain": {
    "date": "2026-12-14",
-   "name": "NIAGARA FALLS",
-   "v": 0.57
+   "name": "NR LACONA",
+   "v": 0.58
   },
   "snow": {
    "date": "2026-12-12",
