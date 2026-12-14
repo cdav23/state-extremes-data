@@ -14,8 +14,8 @@
  "AL": {
   "rain": {
    "date": "2026-12-14",
-   "name": "MOBILE",
-   "v": 1.83
+   "name": "BREWTON",
+   "v": 4.8
   },
   "snow": {
    "date": "2026-03-16",
@@ -51,7 +51,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "KIRKWOOD",
-   "v": 0.7
+   "v": 0.79
   },
   "snow": {
    "date": "2026-12-04",
@@ -87,7 +87,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "WILMINGTON",
-   "v": 0.5
+   "v": 0.6
   },
   "snow": {
    "date": "2026-03-12",
@@ -142,7 +142,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "ELK CITY",
-   "v": 0.49
+   "v": 0.5
   },
   "snow": {
    "date": "2026-12-14",
@@ -262,7 +262,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "DELANO",
-   "v": 0.09
+   "v": 0.13
   },
   "snow": {
    "date": "2026-12-14",
@@ -381,8 +381,8 @@
  "NV": {
   "rain": {
    "date": "2026-12-14",
-   "name": "MOUNTAIN CITY",
-   "v": 0.11
+   "name": "NR WELLS",
+   "v": 0.18
   },
   "snow": {
    "date": "2026-12-05",
@@ -441,8 +441,8 @@
  "PA": {
   "rain": {
    "date": "2026-12-14",
-   "name": "NR PLYMPTONVILLE",
-   "v": 1.15
+   "name": "MOUNT JEWETT",
+   "v": 1.18
   },
   "snow": {
    "date": "2026-12-12",
