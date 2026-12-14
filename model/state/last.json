@@ -110,8 +110,8 @@
  "GA": {
   "rain": {
    "date": "2026-12-14",
-   "name": "NR QUITMAN",
-   "v": 0.5
+   "name": "BEMISS",
+   "v": 0.59
   },
   "snow": {
    "date": "2026-11-27",
@@ -165,8 +165,8 @@
  "IN": {
   "rain": {
    "date": "2026-12-14",
-   "name": "BUTLERVILLE",
-   "v": 0.2
+   "name": "MARENGO",
+   "v": 0.21
   },
   "snow": {
    "date": "2026-03-17",
@@ -178,7 +178,7 @@
   "rain": {
    "date": "2026-12-13",
    "name": "BAXTER SPRINGS",
-   "v": 0.1
+   "v": 0.15
   },
   "snow": {
    "date": "2026-05-06",
@@ -189,8 +189,8 @@
  "KY": {
   "rain": {
    "date": "2026-12-14",
-   "name": "BENTON",
-   "v": 0.11
+   "name": "CYNTHIANA",
+   "v": 0.12
   },
   "snow": {
    "date": "2026-11-27",
@@ -418,7 +418,7 @@
   "rain": {
    "date": "2026-12-13",
    "name": "SHORT",
-   "v": 1.23
+   "v": 1.28
   },
   "snow": {
    "date": "2026-12-13",
@@ -465,8 +465,8 @@
  "SC": {
   "rain": {
    "date": "2026-12-14",
-   "name": "GREENWOOD",
-   "v": 0.17
+   "name": "NR CAESARS HEAD",
+   "v": 0.22
   },
   "snow": {
    "date": "2026-02-08",
@@ -502,7 +502,7 @@
   "rain": {
    "date": "2026-12-13",
    "name": "CHIRENO",
-   "v": 3.86
+   "v": 4.08
   },
   "snow": {
    "date": "2026-12-13",
@@ -525,8 +525,8 @@
  "VA": {
   "rain": {
    "date": "2026-12-14",
-   "name": "NR MILLBORO",
-   "v": 0.06
+   "name": "BAYWOOD",
+   "v": 0.16
   },
   "snow": {
    "date": "2026-12-11",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-13",
    "name": "NR GREENWATER",
-   "v": 2.8
+   "v": 2.81
   },
   "snow": {
    "date": "2026-12-13",
