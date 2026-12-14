@@ -2,7 +2,7 @@
  "AK": {
   "rain": {
    "date": "2026-12-14",
-   "name": "NR SAXMAN",
+   "name": "PETERSBURG",
    "v": 1.24
   },
   "snow": {
@@ -75,7 +75,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "DANBURY",
-   "v": 0.39
+   "v": 0.4
   },
   "snow": {
    "date": "2026-03-03",
@@ -87,7 +87,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "WILMINGTON",
-   "v": 0.35
+   "v": 0.41
   },
   "snow": {
    "date": "2026-03-12",
@@ -111,7 +111,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "BRUNSWICK",
-   "v": 2.62
+   "v": 2.69
   },
   "snow": {
    "date": "2026-11-27",
@@ -166,7 +166,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "BROOKVILLE",
-   "v": 1.42
+   "v": 1.47
   },
   "snow": {
    "date": "2026-03-17",
@@ -226,7 +226,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "BALTIMORE",
-   "v": 0.86
+   "v": 1.33
   },
   "snow": {
    "date": "2026-12-12",
@@ -250,7 +250,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "DETROIT",
-   "v": 0.5
+   "v": 0.55
   },
   "snow": {
    "date": "2026-12-14",
@@ -358,7 +358,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "CALDWELL",
-   "v": 0.33
+   "v": 0.36
   },
   "snow": {
    "date": "2026-03-12",
@@ -370,7 +370,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "CEDRO",
-   "v": 0.11
+   "v": 0.12
   },
   "snow": {
    "date": "2026-12-14",
@@ -393,8 +393,8 @@
  "NY": {
   "rain": {
    "date": "2026-12-14",
-   "name": "POINT LOOKOUT",
-   "v": 1.15
+   "name": "NIAGARA FALLS",
+   "v": 0.81
   },
   "snow": {
    "date": "2026-12-12",
@@ -406,7 +406,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "CANDLEWOOD LAKE",
-   "v": 2.85
+   "v": 3.09
   },
   "snow": {
    "date": "2026-03-28",
@@ -525,8 +525,8 @@
  "VA": {
   "rain": {
    "date": "2026-12-14",
-   "name": "NR ELKTON",
-   "v": 2.81
+   "name": "NR CLARKSVILLE",
+   "v": 3.84
   },
   "snow": {
    "date": "2026-12-11",
@@ -561,7 +561,7 @@
  "WI": {
   "rain": {
    "date": "2026-12-14",
-   "name": "SIREN",
+   "name": "HAYWARD",
    "v": 0.06
   },
   "snow": {
@@ -574,7 +574,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "NR MARLINTON",
-   "v": 1.44
+   "v": 1.48
   },
   "snow": {
    "date": "2026-12-12",
@@ -586,7 +586,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "NR ALTA",
-   "v": 0.14
+   "v": 0.16
   },
   "snow": {
    "date": "2026-12-14",
