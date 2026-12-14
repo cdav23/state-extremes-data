@@ -86,8 +86,8 @@
  "DE": {
   "rain": {
    "date": "2026-12-14",
-   "name": "WILMINGTON",
-   "v": 0.12
+   "name": "GEORGETOWN",
+   "v": 0.15
   },
   "snow": {
    "date": "2026-03-12",
@@ -146,8 +146,8 @@
   },
   "snow": {
    "date": "2026-12-14",
-   "name": "ASHTON",
-   "v": 6.0
+   "name": "NR OROGRANDE",
+   "v": 13.8
   }
  },
  "IL": {
@@ -237,8 +237,8 @@
  "ME": {
   "rain": {
    "date": "2026-12-14",
-   "name": "NR LIMESTONE",
-   "v": 0.09
+   "name": "CORNISH",
+   "v": 0.1
   },
   "snow": {
    "date": "2026-12-06",
@@ -253,9 +253,9 @@
    "v": 0.43
   },
   "snow": {
-   "date": "2026-12-07",
-   "name": "HERMAN",
-   "v": 3.0
+   "date": "2026-12-14",
+   "name": "NR ROYAL OAK",
+   "v": 1.7
   }
  },
  "MN": {
@@ -278,8 +278,8 @@
   },
   "snow": {
    "date": "2026-12-14",
-   "name": "JENKINS",
-   "v": 7.0
+   "name": "NR FAIR GROVE",
+   "v": 7.5
   }
  },
  "MS": {
@@ -296,9 +296,9 @@
  },
  "MT": {
   "rain": {
-   "date": "2026-12-13",
-   "name": "ESSEX",
-   "v": 0.24
+   "date": "2026-12-14",
+   "name": "BROWNING",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-14",
@@ -310,7 +310,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "NR LOWGAP",
-   "v": 5.3
+   "v": 5.45
   },
   "snow": {
    "date": "2026-12-11",
@@ -433,9 +433,9 @@
    "v": 0.51
   },
   "snow": {
-   "date": "2026-12-13",
-   "name": "NR ELGIN",
-   "v": 13.5
+   "date": "2026-12-14",
+   "name": "NR LA GRANDE",
+   "v": 10.0
   }
  },
  "PA": {
