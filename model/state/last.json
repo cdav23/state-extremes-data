@@ -50,8 +50,8 @@
  "CA": {
   "rain": {
    "date": "2026-12-14",
-   "name": "NR MARKLEEVILLE",
-   "v": 0.15
+   "name": "NR LEWISTON",
+   "v": 0.16
   },
   "snow": {
    "date": "2026-12-04",
@@ -165,8 +165,8 @@
  "IN": {
   "rain": {
    "date": "2026-12-14",
-   "name": "CANNELTON",
-   "v": 0.95
+   "name": "MARENGO",
+   "v": 0.97
   },
   "snow": {
    "date": "2026-03-17",
@@ -189,7 +189,7 @@
  "KY": {
   "rain": {
    "date": "2026-12-14",
-   "name": "COVINGTON",
+   "name": "LOUISVILLE",
    "v": 0.95
   },
   "snow": {
@@ -368,9 +368,9 @@
  },
  "NM": {
   "rain": {
-   "date": "2026-12-13",
-   "name": "CEDRO",
-   "v": 0.19
+   "date": "2026-12-14",
+   "name": "NR DULCE",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-13",
@@ -380,9 +380,9 @@
  },
  "NV": {
   "rain": {
-   "date": "2026-12-13",
-   "name": "MOUNTAIN CITY",
-   "v": 0.05
+   "date": "2026-12-14",
+   "name": "NR OWYHEE",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-05",
@@ -526,7 +526,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "BAYWOOD",
-   "v": 0.67
+   "v": 0.78
   },
   "snow": {
    "date": "2026-12-11",
