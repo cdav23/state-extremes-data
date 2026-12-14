@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "NR SAXMAN",
-   "v": 0.86
+   "v": 0.99
   },
   "snow": {
    "date": "2026-12-07",
@@ -27,12 +27,12 @@
   "rain": {
    "date": "2026-12-14",
    "name": "GEORGETOWN",
-   "v": 1.12
+   "v": 1.14
   },
   "snow": {
    "date": "2026-12-14",
-   "name": "NR BEAVER",
-   "v": 5.5
+   "name": "ROGERS",
+   "v": 6.0
   }
  },
  "AZ": {
@@ -357,8 +357,8 @@
  "NJ": {
   "rain": {
    "date": "2026-12-14",
-   "name": "MILLSTONE",
-   "v": 0.09
+   "name": "NR OCEAN ACRES",
+   "v": 0.1
   },
   "snow": {
    "date": "2026-03-12",
@@ -526,7 +526,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "NR SHAWSVILLE",
-   "v": 1.91
+   "v": 1.92
   },
   "snow": {
    "date": "2026-12-11",
