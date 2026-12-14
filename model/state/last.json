@@ -51,7 +51,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "KIRKWOOD",
-   "v": 0.25
+   "v": 0.27
   },
   "snow": {
    "date": "2026-12-04",
@@ -225,8 +225,8 @@
  "MD": {
   "rain": {
    "date": "2026-12-14",
-   "name": "CUMBERLAND",
-   "v": 0.21
+   "name": "NR ACCIDENT",
+   "v": 0.24
   },
   "snow": {
    "date": "2026-12-12",
@@ -266,8 +266,8 @@
   },
   "snow": {
    "date": "2026-12-14",
-   "name": "NR PILLAGER",
-   "v": 3.0
+   "name": "NR BRUNO",
+   "v": 3.8
   }
  },
  "MO": {
@@ -309,8 +309,8 @@
  "NC": {
   "rain": {
    "date": "2026-12-14",
-   "name": "SPARTA",
-   "v": 4.55
+   "name": "NR LOWGAP",
+   "v": 4.76
   },
   "snow": {
    "date": "2026-12-11",
@@ -393,7 +393,7 @@
  "NY": {
   "rain": {
    "date": "2026-12-14",
-   "name": "NR LACONA",
+   "name": "NIAGARA FALLS",
    "v": 0.58
   },
   "snow": {
@@ -565,9 +565,9 @@
    "v": 0.06
   },
   "snow": {
-   "date": "2026-12-13",
-   "name": "NR MAPLE",
-   "v": 4.1
+   "date": "2026-12-14",
+   "name": "NR HAWTHORNE",
+   "v": 3.1
   }
  },
  "WV": {
