@@ -15,7 +15,7 @@
   "rain": {
    "date": "2026-12-13",
    "name": "FOLEY",
-   "v": 1.8
+   "v": 2.3
   },
   "snow": {
    "date": "2026-03-16",
@@ -98,8 +98,8 @@
  "FL": {
   "rain": {
    "date": "2026-12-13",
-   "name": "TYNDALL",
-   "v": 1.55
+   "name": "PANAMA CITY BEACH",
+   "v": 1.58
   },
   "snow": {
    "date": "2026-01-18",
@@ -123,7 +123,7 @@
   "rain": {
    "date": "2026-12-13",
    "name": "WAINAKU",
-   "v": 2.67
+   "v": 2.78
   }
  },
  "IA": {
@@ -153,8 +153,8 @@
  "IL": {
   "rain": {
    "date": "2026-12-13",
-   "name": "NR SIMPSON",
-   "v": 0.59
+   "name": "METROPOLIS",
+   "v": 0.65
   },
   "snow": {
    "date": "2026-11-26",
@@ -165,8 +165,8 @@
  "IN": {
   "rain": {
    "date": "2026-12-13",
-   "name": "NEWBURGH",
-   "v": 0.64
+   "name": "EVANSVILLE",
+   "v": 0.76
   },
   "snow": {
    "date": "2026-03-17",
@@ -190,7 +190,7 @@
   "rain": {
    "date": "2026-12-13",
    "name": "MADISONVILLE",
-   "v": 1.12
+   "v": 1.28
   },
   "snow": {
    "date": "2026-11-27",
@@ -310,7 +310,7 @@
   "rain": {
    "date": "2026-12-13",
    "name": "NR BREVARD",
-   "v": 0.95
+   "v": 1.22
   },
   "snow": {
    "date": "2026-12-11",
@@ -418,7 +418,7 @@
   "rain": {
    "date": "2026-12-13",
    "name": "BRENT",
-   "v": 0.83
+   "v": 0.95
   },
   "snow": {
    "date": "2026-12-13",
@@ -490,7 +490,7 @@
   "rain": {
    "date": "2026-12-13",
    "name": "MILLINGTON",
-   "v": 1.54
+   "v": 1.64
   },
   "snow": {
    "date": "2026-12-11",
@@ -501,8 +501,8 @@
  "TX": {
   "rain": {
    "date": "2026-12-13",
-   "name": "CHIRENO",
-   "v": 3.39
+   "name": "MARSHALL",
+   "v": 3.43
   },
   "snow": {
    "date": "2026-12-13",
@@ -574,7 +574,7 @@
   "rain": {
    "date": "2026-12-13",
    "name": "NR HILLSBORO",
-   "v": 0.28
+   "v": 0.4
   },
   "snow": {
    "date": "2026-12-12",
@@ -585,8 +585,8 @@
  "WY": {
   "rain": {
    "date": "2026-12-13",
-   "name": "YELLOWSTONE",
-   "v": 0.13
+   "name": "NR ALTA",
+   "v": 0.17
   },
   "snow": {
    "date": "2026-12-12",
