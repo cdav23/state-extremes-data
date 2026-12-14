@@ -85,9 +85,9 @@
  },
  "DE": {
   "rain": {
-   "date": "2026-12-11",
-   "name": "WILMINGTON MANOR",
-   "v": 0.24
+   "date": "2026-12-14",
+   "name": "WILMINGTON",
+   "v": 0.1
   },
   "snow": {
    "date": "2026-03-12",
@@ -123,7 +123,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "NR LAUNIUPOKO",
-   "v": 0.27
+   "v": 0.31
   }
  },
  "IA": {
@@ -142,7 +142,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "NR WINCHESTER",
-   "v": 0.27
+   "v": 0.32
   },
   "snow": {
    "date": "2026-12-14",
@@ -190,7 +190,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "BOWLING GREEN",
-   "v": 2.03
+   "v": 2.04
   },
   "snow": {
    "date": "2026-11-27",
@@ -214,7 +214,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "NORWOOD",
-   "v": 0.07
+   "v": 0.17
   },
   "snow": {
    "date": "2026-11-13",
@@ -225,8 +225,8 @@
  "MD": {
   "rain": {
    "date": "2026-12-14",
-   "name": "SWANTON",
-   "v": 0.34
+   "name": "CUMBERLAND",
+   "v": 0.37
   },
   "snow": {
    "date": "2026-12-12",
@@ -250,7 +250,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "LAMBERTVILLE",
-   "v": 0.33
+   "v": 0.4
   },
   "snow": {
    "date": "2026-12-07",
@@ -260,9 +260,9 @@
  },
  "MN": {
   "rain": {
-   "date": "2026-12-12",
-   "name": "MINNEAPOLIS",
-   "v": 0.24
+   "date": "2026-12-14",
+   "name": "NR MCGREGOR",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-14",
@@ -357,8 +357,8 @@
  "NJ": {
   "rain": {
    "date": "2026-12-14",
-   "name": "NR OCEAN ACRES",
-   "v": 0.1
+   "name": "NR VISTA CENTER",
+   "v": 0.22
   },
   "snow": {
    "date": "2026-03-12",
@@ -394,7 +394,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "NIAGARA FALLS",
-   "v": 0.66
+   "v": 0.7
   },
   "snow": {
    "date": "2026-12-12",
@@ -405,8 +405,8 @@
  "OH": {
   "rain": {
    "date": "2026-12-14",
-   "name": "CANDLEWOOD LAKE",
-   "v": 2.22
+   "name": "HILLIARD",
+   "v": 2.61
   },
   "snow": {
    "date": "2026-03-28",
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "NR UNITY",
-   "v": 0.44
+   "v": 0.47
   },
   "snow": {
    "date": "2026-12-13",
@@ -442,7 +442,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "ERIE",
-   "v": 0.88
+   "v": 0.9
   },
   "snow": {
    "date": "2026-12-12",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "NR NORTH BONNEVILLE",
-   "v": 1.16
+   "v": 1.2
   },
   "snow": {
    "date": "2026-12-13",
@@ -574,7 +574,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "NR MARLINTON",
-   "v": 0.88
+   "v": 1.12
   },
   "snow": {
    "date": "2026-12-12",
@@ -586,7 +586,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "NR ALTA",
-   "v": 0.09
+   "v": 0.1
   },
   "snow": {
    "date": "2026-12-13",
