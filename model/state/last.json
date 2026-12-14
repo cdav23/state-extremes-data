@@ -7,8 +7,8 @@
   },
   "snow": {
    "date": "2026-12-14",
-   "name": "NR PAXSON",
-   "v": 12.0
+   "name": "HAINES CUSTOMS",
+   "v": 14.0
   }
  },
  "AL": {
@@ -87,7 +87,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "WILMINGTON",
-   "v": 0.91
+   "v": 0.95
   },
   "snow": {
    "date": "2026-03-12",
@@ -297,8 +297,8 @@
  "MT": {
   "rain": {
    "date": "2026-12-14",
-   "name": "NR DARBY",
-   "v": 0.12
+   "name": "NR EVARO",
+   "v": 0.14
   },
   "snow": {
    "date": "2026-12-14",
@@ -381,8 +381,8 @@
  "NV": {
   "rain": {
    "date": "2026-12-14",
-   "name": "NR WELLS",
-   "v": 0.18
+   "name": "NR MOUNTAIN CITY",
+   "v": 0.24
   },
   "snow": {
    "date": "2026-12-05",
@@ -418,7 +418,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "WEST SILOAM SPRINGS",
-   "v": 0.52
+   "v": 0.57
   },
   "snow": {
    "date": "2026-12-14",
@@ -526,7 +526,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "NR ELKTON",
-   "v": 2.87
+   "v": 2.88
   },
   "snow": {
    "date": "2026-12-11",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "NR SWEDE HEAVEN",
-   "v": 1.55
+   "v": 1.58
   },
   "snow": {
    "date": "2026-12-13",
