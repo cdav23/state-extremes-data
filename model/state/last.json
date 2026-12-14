@@ -14,8 +14,8 @@
  "AL": {
   "rain": {
    "date": "2026-12-14",
-   "name": "NR SMITHS STATION",
-   "v": 0.82
+   "name": "MOBILE",
+   "v": 1.15
   },
   "snow": {
    "date": "2026-03-16",
@@ -87,7 +87,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "GEORGETOWN",
-   "v": 0.15
+   "v": 0.19
   },
   "snow": {
    "date": "2026-03-12",
@@ -123,7 +123,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "WAINAKU",
-   "v": 0.49
+   "v": 0.53
   }
  },
  "IA": {
@@ -165,8 +165,8 @@
  "IN": {
   "rain": {
    "date": "2026-12-14",
-   "name": "MARENGO",
-   "v": 1.37
+   "name": "BROOKVILLE",
+   "v": 1.38
   },
   "snow": {
    "date": "2026-03-17",
@@ -190,7 +190,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "BOWLING GREEN",
-   "v": 2.04
+   "v": 2.07
   },
   "snow": {
    "date": "2026-11-27",
@@ -225,7 +225,7 @@
  "MD": {
   "rain": {
    "date": "2026-12-14",
-   "name": "FALLSTON",
+   "name": "CUMBERLAND",
    "v": 0.55
   },
   "snow": {
@@ -237,7 +237,7 @@
  "ME": {
   "rain": {
    "date": "2026-12-14",
-   "name": "CORNISH",
+   "name": "SANFORD",
    "v": 0.1
   },
   "snow": {
@@ -249,8 +249,8 @@
  "MI": {
   "rain": {
    "date": "2026-12-14",
-   "name": "LAMBERTVILLE",
-   "v": 0.43
+   "name": "DETROIT",
+   "v": 0.49
   },
   "snow": {
    "date": "2026-12-14",
@@ -358,7 +358,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "CALDWELL",
-   "v": 0.3
+   "v": 0.32
   },
   "snow": {
    "date": "2026-03-12",
@@ -369,7 +369,7 @@
  "NM": {
   "rain": {
    "date": "2026-12-14",
-   "name": "NR DULCE",
+   "name": "CEDRO",
    "v": 0.09
   },
   "snow": {
@@ -393,8 +393,8 @@
  "NY": {
   "rain": {
    "date": "2026-12-14",
-   "name": "NR LACONA",
-   "v": 0.72
+   "name": "POINT LOOKOUT",
+   "v": 1.15
   },
   "snow": {
    "date": "2026-12-12",
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "NR UNITY",
-   "v": 0.51
+   "v": 0.55
   },
   "snow": {
    "date": "2026-12-14",
@@ -441,7 +441,7 @@
  "PA": {
   "rain": {
    "date": "2026-12-14",
-   "name": "MOUNT JEWETT",
+   "name": "ERIE",
    "v": 1.02
   },
   "snow": {
@@ -525,8 +525,8 @@
  "VA": {
   "rain": {
    "date": "2026-12-14",
-   "name": "NR MEADOWS OF DAN",
-   "v": 2.49
+   "name": "NR CLARKSVILLE",
+   "v": 3.36
   },
   "snow": {
    "date": "2026-12-11",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "NR NORTH BONNEVILLE",
-   "v": 1.22
+   "v": 1.24
   },
   "snow": {
    "date": "2026-12-13",
@@ -574,7 +574,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "NR MARLINTON",
-   "v": 1.24
+   "v": 1.36
   },
   "snow": {
    "date": "2026-12-12",
@@ -586,7 +586,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "NR ALTA",
-   "v": 0.11
+   "v": 0.14
   },
   "snow": {
    "date": "2026-12-14",
