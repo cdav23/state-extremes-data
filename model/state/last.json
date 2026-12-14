@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "NR SAXMAN",
-   "v": 1.16
+   "v": 1.2
   },
   "snow": {
    "date": "2026-12-14",
@@ -31,8 +31,8 @@
   },
   "snow": {
    "date": "2026-12-14",
-   "name": "GRAVETTE",
-   "v": 6.3
+   "name": "HOLIDAY ISLAND",
+   "v": 7.0
   }
  },
  "AZ": {
@@ -86,8 +86,8 @@
  "DE": {
   "rain": {
    "date": "2026-12-14",
-   "name": "GEORGETOWN",
-   "v": 0.19
+   "name": "WILMINGTON",
+   "v": 0.26
   },
   "snow": {
    "date": "2026-03-12",
@@ -99,7 +99,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "SPRING HILL",
-   "v": 5.86
+   "v": 6.87
   },
   "snow": {
    "date": "2026-01-18",
