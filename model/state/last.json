@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "NR SAXMAN",
-   "v": 0.62
+   "v": 0.7
   },
   "snow": {
    "date": "2026-12-07",
@@ -50,8 +50,8 @@
  "CA": {
   "rain": {
    "date": "2026-12-14",
-   "name": "NR MARKLEEVILLE",
-   "v": 0.15
+   "name": "NR LEWISTON",
+   "v": 0.2
   },
   "snow": {
    "date": "2026-12-04",
@@ -141,8 +141,8 @@
  "ID": {
   "rain": {
    "date": "2026-12-14",
-   "name": "NR WINCHESTER",
-   "v": 0.08
+   "name": "NR WHITE BIRD",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-13",
@@ -309,8 +309,8 @@
  "NC": {
   "rain": {
    "date": "2026-12-14",
-   "name": "NR LOWGAP",
-   "v": 3.13
+   "name": "SPARTA",
+   "v": 3.62
   },
   "snow": {
    "date": "2026-12-11",
@@ -393,8 +393,8 @@
  "NY": {
   "rain": {
    "date": "2026-12-14",
-   "name": "NIAGARA FALLS",
-   "v": 0.46
+   "name": "NR LACONA",
+   "v": 0.54
   },
   "snow": {
    "date": "2026-12-12",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "NR NORTH BONNEVILLE",
-   "v": 0.95
+   "v": 1.05
   },
   "snow": {
    "date": "2026-12-13",
