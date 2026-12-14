@@ -154,7 +154,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "METROPOLIS",
-   "v": 0.45
+   "v": 0.47
   },
   "snow": {
    "date": "2026-11-26",
@@ -274,7 +274,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "NR KENNETT",
-   "v": 0.56
+   "v": 0.64
   },
   "snow": {
    "date": "2026-12-14",
@@ -310,7 +310,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "NR LOWGAP",
-   "v": 1.88
+   "v": 2.12
   },
   "snow": {
    "date": "2026-12-11",
@@ -358,7 +358,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "MILLSTONE",
-   "v": 0.05
+   "v": 0.06
   },
   "snow": {
    "date": "2026-03-12",
@@ -429,7 +429,7 @@
  "OR": {
   "rain": {
    "date": "2026-12-14",
-   "name": "NR RHODODENDRON",
+   "name": "NR MEACHAM",
    "v": 0.18
   },
   "snow": {
