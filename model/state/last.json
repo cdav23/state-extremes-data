@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-13",
    "name": "NR SAXMAN",
-   "v": 1.32
+   "v": 1.36
   },
   "snow": {
    "date": "2026-12-07",
@@ -51,7 +51,7 @@
   "rain": {
    "date": "2026-12-13",
    "name": "NR LONE PINE",
-   "v": 0.63
+   "v": 0.73
   },
   "snow": {
    "date": "2026-12-04",
@@ -153,8 +153,8 @@
  "IL": {
   "rain": {
    "date": "2026-12-13",
-   "name": "METROPOLIS",
-   "v": 0.58
+   "name": "NR SIMPSON",
+   "v": 0.59
   },
   "snow": {
    "date": "2026-11-26",
@@ -165,8 +165,8 @@
  "IN": {
   "rain": {
    "date": "2026-12-13",
-   "name": "CANNELTON",
-   "v": 0.59
+   "name": "NEWBURGH",
+   "v": 0.64
   },
   "snow": {
    "date": "2026-03-17",
@@ -393,8 +393,8 @@
  "NY": {
   "rain": {
    "date": "2026-12-13",
-   "name": "DUNKIRK",
-   "v": 0.05
+   "name": "NR PANAMA",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-12",
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-13",
    "name": "NR HEBO",
-   "v": 1.67
+   "v": 1.86
   },
   "snow": {
    "date": "2026-12-13",
@@ -489,8 +489,8 @@
  "TN": {
   "rain": {
    "date": "2026-12-13",
-   "name": "MILLINGTON",
-   "v": 1.48
+   "name": "NR MEMPHIS",
+   "v": 1.52
   },
   "snow": {
    "date": "2026-12-11",
