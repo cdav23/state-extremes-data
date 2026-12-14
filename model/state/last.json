@@ -66,16 +66,16 @@
    "v": 0.16
   },
   "snow": {
-   "date": "2026-12-13",
-   "name": "NR PENROSE",
-   "v": 5.6
+   "date": "2026-12-14",
+   "name": "OAK CREEK",
+   "v": 3.0
   }
  },
  "CT": {
   "rain": {
    "date": "2026-12-14",
-   "name": "GROTON",
-   "v": 0.33
+   "name": "DANBURY",
+   "v": 0.36
   },
   "snow": {
    "date": "2026-03-03",
@@ -87,7 +87,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "WILMINGTON",
-   "v": 0.26
+   "v": 0.28
   },
   "snow": {
    "date": "2026-03-12",
@@ -165,7 +165,7 @@
  "IN": {
   "rain": {
    "date": "2026-12-14",
-   "name": "BROOKVILLE",
+   "name": "MARENGO",
    "v": 1.38
   },
   "snow": {
@@ -214,7 +214,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "FITCHBURG",
-   "v": 0.22
+   "v": 0.23
   },
   "snow": {
    "date": "2026-11-13",
@@ -226,7 +226,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "CUMBERLAND",
-   "v": 0.55
+   "v": 0.6
   },
   "snow": {
    "date": "2026-12-12",
@@ -254,8 +254,8 @@
   },
   "snow": {
    "date": "2026-12-14",
-   "name": "NR ROYAL OAK",
-   "v": 1.7
+   "name": "ANN ARBOR",
+   "v": 2.1
   }
  },
  "MN": {
@@ -298,7 +298,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "BROWNING",
-   "v": 0.09
+   "v": 0.1
   },
   "snow": {
    "date": "2026-12-14",
@@ -310,7 +310,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "NR LOWGAP",
-   "v": 5.45
+   "v": 5.5
   },
   "snow": {
    "date": "2026-12-11",
@@ -346,7 +346,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "NR DURHAM",
-   "v": 0.14
+   "v": 0.17
   },
   "snow": {
    "date": "2026-11-15",
@@ -525,8 +525,8 @@
  "VA": {
   "rain": {
    "date": "2026-12-14",
-   "name": "NR CLARKSVILLE",
-   "v": 3.36
+   "name": "NR ELKTON",
+   "v": 2.7
   },
   "snow": {
    "date": "2026-12-11",
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2026-12-14",
-   "name": "NR NORTH BONNEVILLE",
-   "v": 1.24
+   "name": "NR SWEDE HEAVEN",
+   "v": 1.29
   },
   "snow": {
    "date": "2026-12-13",
