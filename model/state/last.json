@@ -122,8 +122,8 @@
  "HI": {
   "rain": {
    "date": "2026-12-14",
-   "name": "MOUNTAIN VIEW",
-   "v": 0.13
+   "name": "HILO",
+   "v": 0.17
   }
  },
  "IA": {
@@ -141,7 +141,7 @@
  "ID": {
   "rain": {
    "date": "2026-12-14",
-   "name": "NR WINCHESTER",
+   "name": "OROFINO",
    "v": 0.14
   },
   "snow": {
@@ -165,8 +165,8 @@
  "IN": {
   "rain": {
    "date": "2026-12-14",
-   "name": "CANNELTON",
-   "v": 1.21
+   "name": "MARENGO",
+   "v": 1.25
   },
   "snow": {
    "date": "2026-03-17",
@@ -370,7 +370,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "NR DULCE",
-   "v": 0.05
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-13",
@@ -381,8 +381,8 @@
  "NV": {
   "rain": {
    "date": "2026-12-14",
-   "name": "MOUNTAIN CITY",
-   "v": 0.08
+   "name": "NR OWYHEE",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-05",
@@ -454,7 +454,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "WESTERLY",
-   "v": 0.05
+   "v": 0.07
   },
   "snow": {
    "date": "2026-03-03",
@@ -525,8 +525,8 @@
  "VA": {
   "rain": {
    "date": "2026-12-14",
-   "name": "NR CLARKSVILLE",
-   "v": 2.16
+   "name": "NR MEADOWS OF DAN",
+   "v": 1.42
   },
   "snow": {
    "date": "2026-12-11",
