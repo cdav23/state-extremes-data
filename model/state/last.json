@@ -75,7 +75,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "DANBURY",
-   "v": 0.53
+   "v": 0.63
   },
   "snow": {
    "date": "2026-03-03",
@@ -99,7 +99,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "SUGARMILL WOODS",
-   "v": 10.61
+   "v": 11.38
   },
   "snow": {
    "date": "2026-01-18",
@@ -158,8 +158,8 @@
   },
   "snow": {
    "date": "2026-12-14",
-   "name": "NR HILLSBORO",
-   "v": 3.0
+   "name": "NR MAHOMET",
+   "v": 4.0
   }
  },
  "IN": {
@@ -214,7 +214,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "FITCHBURG",
-   "v": 0.26
+   "v": 0.27
   },
   "snow": {
    "date": "2026-11-13",
@@ -297,8 +297,8 @@
  "MT": {
   "rain": {
    "date": "2026-12-14",
-   "name": "NR EVARO",
-   "v": 0.14
+   "name": "NR DARBY",
+   "v": 0.15
   },
   "snow": {
    "date": "2026-12-14",
@@ -526,7 +526,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "NR ELKTON",
-   "v": 2.88
+   "v": 2.89
   },
   "snow": {
    "date": "2026-12-11",
