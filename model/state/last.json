@@ -15,7 +15,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "NR SMITHS STATION",
-   "v": 0.79
+   "v": 0.81
   },
   "snow": {
    "date": "2026-03-16",
@@ -111,7 +111,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "NR ECHOLS COUNTY",
-   "v": 2.0
+   "v": 2.11
   },
   "snow": {
    "date": "2026-11-27",
@@ -121,9 +121,9 @@
  },
  "HI": {
   "rain": {
-   "date": "2026-12-13",
-   "name": "WAINAKU",
-   "v": 3.03
+   "date": "2026-12-14",
+   "name": "NR WAIMEA",
+   "v": 0.11
   }
  },
  "IA": {
@@ -154,7 +154,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "METROPOLIS",
-   "v": 0.47
+   "v": 0.54
   },
   "snow": {
    "date": "2026-11-26",
@@ -165,8 +165,8 @@
  "IN": {
   "rain": {
    "date": "2026-12-14",
-   "name": "BROOKVILLE",
-   "v": 0.8
+   "name": "CANNELTON",
+   "v": 0.95
   },
   "snow": {
    "date": "2026-03-17",
@@ -190,7 +190,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "COVINGTON",
-   "v": 0.82
+   "v": 0.95
   },
   "snow": {
    "date": "2026-11-27",
@@ -238,7 +238,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "CARIBOU",
-   "v": 0.05
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-06",
@@ -250,7 +250,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "LAMBERTVILLE",
-   "v": 0.09
+   "v": 0.11
   },
   "snow": {
    "date": "2026-12-07",
@@ -309,8 +309,8 @@
  "NC": {
   "rain": {
    "date": "2026-12-14",
-   "name": "NR LOWGAP",
-   "v": 2.12
+   "name": "SPARTA",
+   "v": 2.29
   },
   "snow": {
    "date": "2026-12-11",
@@ -394,7 +394,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "NIAGARA FALLS",
-   "v": 0.25
+   "v": 0.31
   },
   "snow": {
    "date": "2026-12-12",
@@ -406,7 +406,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "CANDLEWOOD LAKE",
-   "v": 1.5
+   "v": 1.66
   },
   "snow": {
    "date": "2026-03-28",
@@ -417,8 +417,8 @@
  "OK": {
   "rain": {
    "date": "2026-12-14",
-   "name": "SHORT",
-   "v": 0.2
+   "name": "NR SAND SPRINGS",
+   "v": 0.24
   },
   "snow": {
    "date": "2026-12-13",
@@ -441,8 +441,8 @@
  "PA": {
   "rain": {
    "date": "2026-12-14",
-   "name": "NR PLYMPTONVILLE",
-   "v": 0.4
+   "name": "ERIE",
+   "v": 0.43
   },
   "snow": {
    "date": "2026-12-12",
@@ -466,7 +466,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "BEAUFORT",
-   "v": 2.79
+   "v": 4.16
   },
   "snow": {
    "date": "2026-02-08",
@@ -490,7 +490,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "CLARKSVILLE",
-   "v": 0.75
+   "v": 0.92
   },
   "snow": {
    "date": "2026-12-11",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "NR NORTH BONNEVILLE",
-   "v": 0.64
+   "v": 0.79
   },
   "snow": {
    "date": "2026-12-13",
@@ -560,9 +560,9 @@
  },
  "WI": {
   "rain": {
-   "date": "2026-12-12",
-   "name": "NR GRANTSBURG",
-   "v": 0.2
+   "date": "2026-12-14",
+   "name": "JUNEAU",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-13",
@@ -574,7 +574,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "NEW CUMBERLAND",
-   "v": 0.37
+   "v": 0.43
   },
   "snow": {
    "date": "2026-12-12",
@@ -586,7 +586,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "NR ALTA",
-   "v": 0.07
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-13",
