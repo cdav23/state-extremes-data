@@ -122,8 +122,8 @@
  "HI": {
   "rain": {
    "date": "2026-12-14",
-   "name": "MOUNTAIN VIEW",
-   "v": 0.09
+   "name": "HILO",
+   "v": 0.12
   }
  },
  "IA": {
@@ -141,8 +141,8 @@
  "ID": {
   "rain": {
    "date": "2026-12-14",
-   "name": "NR WHITE BIRD",
-   "v": 0.09
+   "name": "OROFINO",
+   "v": 0.11
   },
   "snow": {
    "date": "2026-12-13",
@@ -178,7 +178,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "BAXTER SPRINGS",
-   "v": 0.13
+   "v": 0.14
   },
   "snow": {
    "date": "2026-05-06",
@@ -190,7 +190,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "BOWLING GREEN",
-   "v": 1.82
+   "v": 1.93
   },
   "snow": {
    "date": "2026-11-27",
@@ -525,8 +525,8 @@
  "VA": {
   "rain": {
    "date": "2026-12-14",
-   "name": "NR CLARKSVILLE",
-   "v": 1.92
+   "name": "NR MEADOWS OF DAN",
+   "v": 1.17
   },
   "snow": {
    "date": "2026-12-11",
