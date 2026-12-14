@@ -99,7 +99,7 @@
   "rain": {
    "date": "2026-12-13",
    "name": "PENSACOLA",
-   "v": 2.4
+   "v": 2.75
   },
   "snow": {
    "date": "2026-01-18",
@@ -165,8 +165,8 @@
  "IN": {
   "rain": {
    "date": "2026-12-13",
-   "name": "NEWBURGH",
-   "v": 0.87
+   "name": "LEOPOLD",
+   "v": 0.96
   },
   "snow": {
    "date": "2026-03-17",
@@ -274,7 +274,7 @@
   "rain": {
    "date": "2026-12-13",
    "name": "NR KENNETT",
-   "v": 0.96
+   "v": 0.99
   },
   "snow": {
    "date": "2026-11-27",
@@ -466,7 +466,7 @@
   "rain": {
    "date": "2026-12-13",
    "name": "FURMAN",
-   "v": 0.62
+   "v": 0.64
   },
   "snow": {
    "date": "2026-02-08",
@@ -525,7 +525,7 @@
  "VA": {
   "rain": {
    "date": "2026-12-13",
-   "name": "NR SHAWSVILLE",
+   "name": "NR MEADOWS OF DAN",
    "v": 0.27
   },
   "snow": {
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-13",
    "name": "NR GREENWATER",
-   "v": 2.78
+   "v": 2.8
   },
   "snow": {
    "date": "2026-12-13",
