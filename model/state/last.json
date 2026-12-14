@@ -2,8 +2,8 @@
  "AK": {
   "rain": {
    "date": "2026-12-14",
-   "name": "PETERSBURG",
-   "v": 1.24
+   "name": "NR SAXMAN",
+   "v": 1.29
   },
   "snow": {
    "date": "2026-12-14",
@@ -99,7 +99,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "SUGARMILL WOODS",
-   "v": 8.83
+   "v": 9.86
   },
   "snow": {
    "date": "2026-01-18",
@@ -154,7 +154,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "METROPOLIS",
-   "v": 0.89
+   "v": 0.9
   },
   "snow": {
    "date": "2026-12-14",
@@ -214,7 +214,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "FITCHBURG",
-   "v": 0.24
+   "v": 0.25
   },
   "snow": {
    "date": "2026-11-13",
@@ -382,7 +382,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "MOUNTAIN CITY",
-   "v": 0.09
+   "v": 0.11
   },
   "snow": {
    "date": "2026-12-05",
@@ -393,8 +393,8 @@
  "NY": {
   "rain": {
    "date": "2026-12-14",
-   "name": "NIAGARA FALLS",
-   "v": 0.81
+   "name": "NR LACONA",
+   "v": 0.82
   },
   "snow": {
    "date": "2026-12-12",
@@ -441,8 +441,8 @@
  "PA": {
   "rain": {
    "date": "2026-12-14",
-   "name": "MOUNT JEWETT",
-   "v": 1.12
+   "name": "NR PLYMPTONVILLE",
+   "v": 1.15
   },
   "snow": {
    "date": "2026-12-12",
@@ -489,8 +489,8 @@
  "TN": {
   "rain": {
    "date": "2026-12-14",
-   "name": "CLARKSVILLE",
-   "v": 1.05
+   "name": "PALMERSVILLE",
+   "v": 1.17
   },
   "snow": {
    "date": "2026-12-11",
