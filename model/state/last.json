@@ -99,7 +99,7 @@
   "rain": {
    "date": "2026-12-13",
    "name": "PENSACOLA",
-   "v": 2.75
+   "v": 3.44
   },
   "snow": {
    "date": "2026-01-18",
@@ -176,8 +176,8 @@
  },
  "KS": {
   "rain": {
-   "date": "2026-12-10",
-   "name": "TOPEKA",
+   "date": "2026-12-13",
+   "name": "BAXTER SPRINGS",
    "v": 0.1
   },
   "snow": {
@@ -418,7 +418,7 @@
   "rain": {
    "date": "2026-12-13",
    "name": "SHORT",
-   "v": 1.16
+   "v": 1.23
   },
   "snow": {
    "date": "2026-12-13",
@@ -465,8 +465,8 @@
  "SC": {
   "rain": {
    "date": "2026-12-13",
-   "name": "FURMAN",
-   "v": 0.64
+   "name": "NR CAESARS HEAD",
+   "v": 0.76
   },
   "snow": {
    "date": "2026-02-08",
@@ -501,8 +501,8 @@
  "TX": {
   "rain": {
    "date": "2026-12-13",
-   "name": "MARSHALL",
-   "v": 3.57
+   "name": "CHIRENO",
+   "v": 3.86
   },
   "snow": {
    "date": "2026-12-13",
