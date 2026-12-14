@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "NR SAXMAN",
-   "v": 0.7
+   "v": 0.75
   },
   "snow": {
    "date": "2026-12-07",
@@ -27,7 +27,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "GEORGETOWN",
-   "v": 1.1
+   "v": 1.11
   },
   "snow": {
    "date": "2026-12-14",
@@ -273,13 +273,13 @@
  "MO": {
   "rain": {
    "date": "2026-12-14",
-   "name": "SIKESTON",
-   "v": 0.7
+   "name": "BRANSON",
+   "v": 0.88
   },
   "snow": {
    "date": "2026-12-14",
-   "name": "MONETT",
-   "v": 4.0
+   "name": "NR NORTHVIEW",
+   "v": 6.0
   }
  },
  "MS": {
@@ -309,8 +309,8 @@
  "NC": {
   "rain": {
    "date": "2026-12-14",
-   "name": "NR LOWGAP",
-   "v": 3.75
+   "name": "SPARTA",
+   "v": 4.12
   },
   "snow": {
    "date": "2026-12-11",
@@ -393,8 +393,8 @@
  "NY": {
   "rain": {
    "date": "2026-12-14",
-   "name": "NIAGARA FALLS",
-   "v": 0.54
+   "name": "NR LACONA",
+   "v": 0.57
   },
   "snow": {
    "date": "2026-12-12",
@@ -421,16 +421,16 @@
    "v": 0.47
   },
   "snow": {
-   "date": "2026-12-13",
-   "name": "NR WHEELESS",
-   "v": 1.5
+   "date": "2026-12-14",
+   "name": "COOKSON",
+   "v": 1.0
   }
  },
  "OR": {
   "rain": {
    "date": "2026-12-14",
    "name": "NR UNITY",
-   "v": 0.34
+   "v": 0.38
   },
   "snow": {
    "date": "2026-12-13",
@@ -489,8 +489,8 @@
  "TN": {
   "rain": {
    "date": "2026-12-14",
-   "name": "CLARKSVILLE",
-   "v": 0.99
+   "name": "PALMERSVILLE",
+   "v": 1.01
   },
   "snow": {
    "date": "2026-12-11",
@@ -537,8 +537,8 @@
  "VT": {
   "rain": {
    "date": "2026-12-14",
-   "name": "NR UNDERHILL CENTER",
-   "v": 0.11
+   "name": "MIDDLEBURY",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-11-13",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "NR NORTH BONNEVILLE",
-   "v": 1.05
+   "v": 1.11
   },
   "snow": {
    "date": "2026-12-13",
