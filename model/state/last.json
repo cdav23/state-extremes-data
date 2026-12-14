@@ -2,8 +2,8 @@
  "AK": {
   "rain": {
    "date": "2026-12-14",
-   "name": "YAKUTAT",
-   "v": 0.22
+   "name": "NR SAXMAN",
+   "v": 0.53
   },
   "snow": {
    "date": "2026-12-07",
@@ -30,9 +30,9 @@
    "v": 1.1
   },
   "snow": {
-   "date": "2026-11-26",
-   "name": "NR POLLARD",
-   "v": 4.0
+   "date": "2026-12-14",
+   "name": "TONTITOWN",
+   "v": 2.0
   }
  },
  "AZ": {
@@ -110,8 +110,8 @@
  "GA": {
   "rain": {
    "date": "2026-12-14",
-   "name": "NR ECHOLS COUNTY",
-   "v": 2.11
+   "name": "BRUNSWICK",
+   "v": 2.37
   },
   "snow": {
    "date": "2026-11-27",
@@ -122,8 +122,8 @@
  "HI": {
   "rain": {
    "date": "2026-12-14",
-   "name": "NR WAIMEA",
-   "v": 0.11
+   "name": "MOUNTAIN VIEW",
+   "v": 0.07
   }
  },
  "IA": {
@@ -154,7 +154,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "METROPOLIS",
-   "v": 0.61
+   "v": 0.79
   },
   "snow": {
    "date": "2026-11-26",
@@ -165,8 +165,8 @@
  "IN": {
   "rain": {
    "date": "2026-12-14",
-   "name": "MARENGO",
-   "v": 0.97
+   "name": "CANNELTON",
+   "v": 1.11
   },
   "snow": {
    "date": "2026-03-17",
@@ -189,8 +189,8 @@
  "KY": {
   "rain": {
    "date": "2026-12-14",
-   "name": "LOUISVILLE",
-   "v": 0.95
+   "name": "BOWLING GREEN",
+   "v": 1.33
   },
   "snow": {
    "date": "2026-11-27",
@@ -226,7 +226,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "CUMBERLAND",
-   "v": 0.19
+   "v": 0.2
   },
   "snow": {
    "date": "2026-12-12",
@@ -250,7 +250,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "LAMBERTVILLE",
-   "v": 0.11
+   "v": 0.13
   },
   "snow": {
    "date": "2026-12-07",
@@ -309,8 +309,8 @@
  "NC": {
   "rain": {
    "date": "2026-12-14",
-   "name": "NR LOWGAP",
-   "v": 2.68
+   "name": "SPARTA",
+   "v": 2.86
   },
   "snow": {
    "date": "2026-12-11",
@@ -381,7 +381,7 @@
  "NV": {
   "rain": {
    "date": "2026-12-14",
-   "name": "NR OWYHEE",
+   "name": "MOUNTAIN CITY",
    "v": 0.06
   },
   "snow": {
@@ -394,7 +394,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "NIAGARA FALLS",
-   "v": 0.31
+   "v": 0.38
   },
   "snow": {
    "date": "2026-12-12",
@@ -441,8 +441,8 @@
  "PA": {
   "rain": {
    "date": "2026-12-14",
-   "name": "NR SOUTH RENOVO",
-   "v": 0.48
+   "name": "HERMITAGE",
+   "v": 0.55
   },
   "snow": {
    "date": "2026-12-12",
@@ -466,7 +466,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "BEAUFORT",
-   "v": 4.16
+   "v": 4.7
   },
   "snow": {
    "date": "2026-02-08",
@@ -490,7 +490,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "CLARKSVILLE",
-   "v": 0.92
+   "v": 0.97
   },
   "snow": {
    "date": "2026-12-11",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "NR NORTH BONNEVILLE",
-   "v": 0.79
+   "v": 0.95
   },
   "snow": {
    "date": "2026-12-13",
@@ -574,7 +574,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "NEW CUMBERLAND",
-   "v": 0.43
+   "v": 0.45
   },
   "snow": {
    "date": "2026-12-12",
