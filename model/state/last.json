@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-13",
    "name": "NR SAXMAN",
-   "v": 1.57
+   "v": 1.72
   },
   "snow": {
    "date": "2026-12-07",
@@ -26,8 +26,8 @@
  "AR": {
   "rain": {
    "date": "2026-12-14",
-   "name": "NR REDFIELD",
-   "v": 0.78
+   "name": "GEORGETOWN",
+   "v": 1.02
   },
   "snow": {
    "date": "2026-11-26",
@@ -309,8 +309,8 @@
  "NC": {
   "rain": {
    "date": "2026-12-14",
-   "name": "SPARTA",
-   "v": 1.3
+   "name": "NR ETOWAH",
+   "v": 1.32
   },
   "snow": {
    "date": "2026-12-11",
@@ -394,7 +394,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "OLCOTT",
-   "v": 0.09
+   "v": 0.1
   },
   "snow": {
    "date": "2026-12-12",
@@ -441,8 +441,8 @@
  "PA": {
   "rain": {
    "date": "2026-12-14",
-   "name": "CURWENSVILLE",
-   "v": 0.23
+   "name": "NR PLYMPTONVILLE",
+   "v": 0.25
   },
   "snow": {
    "date": "2026-12-12",
@@ -489,8 +489,8 @@
  "TN": {
   "rain": {
    "date": "2026-12-14",
-   "name": "OBION",
-   "v": 0.33
+   "name": "PALMERSVILLE",
+   "v": 0.46
   },
   "snow": {
    "date": "2026-12-11",
@@ -549,7 +549,7 @@
  "WA": {
   "rain": {
    "date": "2026-12-14",
-   "name": "NR LEAVENWORTH",
+   "name": "SOUTH CLE ELUM",
    "v": 0.06
   },
   "snow": {
