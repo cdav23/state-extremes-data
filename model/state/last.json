@@ -2,8 +2,8 @@
  "AK": {
   "rain": {
    "date": "2026-12-14",
-   "name": "NR YAKUTAT",
-   "v": 0.13
+   "name": "NR SAXMAN",
+   "v": 0.21
   },
   "snow": {
    "date": "2026-12-07",
@@ -15,7 +15,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "NR SMITHS STATION",
-   "v": 0.78
+   "v": 0.79
   },
   "snow": {
    "date": "2026-03-16",
@@ -50,8 +50,8 @@
  "CA": {
   "rain": {
    "date": "2026-12-14",
-   "name": "NR LEWISTON",
-   "v": 0.08
+   "name": "NR BEAR VALLEY",
+   "v": 0.11
   },
   "snow": {
    "date": "2026-12-04",
@@ -62,8 +62,8 @@
  "CO": {
   "rain": {
    "date": "2026-12-14",
-   "name": "MEEKER",
-   "v": 0.09
+   "name": "HAYDEN",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-13",
@@ -99,7 +99,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "NR SOPCHOPPY",
-   "v": 2.64
+   "v": 2.66
   },
   "snow": {
    "date": "2026-01-18",
@@ -110,8 +110,8 @@
  "GA": {
   "rain": {
    "date": "2026-12-14",
-   "name": "BISHOP",
-   "v": 1.8
+   "name": "NR ECHOLS COUNTY",
+   "v": 2.0
   },
   "snow": {
    "date": "2026-11-27",
@@ -154,7 +154,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "METROPOLIS",
-   "v": 0.41
+   "v": 0.44
   },
   "snow": {
    "date": "2026-11-26",
@@ -166,7 +166,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "BROOKVILLE",
-   "v": 0.78
+   "v": 0.8
   },
   "snow": {
    "date": "2026-03-17",
@@ -189,8 +189,8 @@
  "KY": {
   "rain": {
    "date": "2026-12-14",
-   "name": "BENTON",
-   "v": 0.69
+   "name": "COVINGTON",
+   "v": 0.82
   },
   "snow": {
    "date": "2026-11-27",
@@ -236,9 +236,9 @@
  },
  "ME": {
   "rain": {
-   "date": "2026-12-13",
-   "name": "CLAYTON LAKE",
-   "v": 0.09
+   "date": "2026-12-14",
+   "name": "CARIBOU",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-06",
@@ -250,7 +250,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "LAMBERTVILLE",
-   "v": 0.06
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-07",
@@ -393,8 +393,8 @@
  "NY": {
   "rain": {
    "date": "2026-12-14",
-   "name": "BUFFALO",
-   "v": 0.13
+   "name": "NIAGARA FALLS",
+   "v": 0.25
   },
   "snow": {
    "date": "2026-12-12",
@@ -406,7 +406,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "CANDLEWOOD LAKE",
-   "v": 1.18
+   "v": 1.5
   },
   "snow": {
    "date": "2026-03-28",
@@ -441,8 +441,8 @@
  "PA": {
   "rain": {
    "date": "2026-12-14",
-   "name": "NR PLYMPTONVILLE",
-   "v": 0.32
+   "name": "CURWENSVILLE",
+   "v": 0.38
   },
   "snow": {
    "date": "2026-12-12",
@@ -465,8 +465,8 @@
  "SC": {
   "rain": {
    "date": "2026-12-14",
-   "name": "NR CAESARS HEAD",
-   "v": 1.5
+   "name": "BEAUFORT",
+   "v": 2.79
   },
   "snow": {
    "date": "2026-02-08",
@@ -489,8 +489,8 @@
  "TN": {
   "rain": {
    "date": "2026-12-14",
-   "name": "PALMERSVILLE",
-   "v": 0.59
+   "name": "CLARKSVILLE",
+   "v": 0.75
   },
   "snow": {
    "date": "2026-12-11",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "NR NORTH BONNEVILLE",
-   "v": 0.47
+   "v": 0.64
   },
   "snow": {
    "date": "2026-12-13",
@@ -574,7 +574,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "NEW CUMBERLAND",
-   "v": 0.28
+   "v": 0.37
   },
   "snow": {
    "date": "2026-12-12",
@@ -584,9 +584,9 @@
  },
  "WY": {
   "rain": {
-   "date": "2026-12-13",
+   "date": "2026-12-14",
    "name": "NR ALTA",
-   "v": 0.24
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-13",
