@@ -165,8 +165,8 @@
  "IN": {
   "rain": {
    "date": "2026-12-14",
-   "name": "FOXCLIFF ESTATES",
-   "v": 0.17
+   "name": "BUTLERVILLE",
+   "v": 0.2
   },
   "snow": {
    "date": "2026-03-17",
@@ -274,7 +274,7 @@
   "rain": {
    "date": "2026-12-13",
    "name": "NR KENNETT",
-   "v": 0.99
+   "v": 1.05
   },
   "snow": {
    "date": "2026-11-27",
@@ -490,7 +490,7 @@
   "rain": {
    "date": "2026-12-13",
    "name": "MILLINGTON",
-   "v": 1.71
+   "v": 1.73
   },
   "snow": {
    "date": "2026-12-11",
