@@ -111,7 +111,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "BRUNSWICK",
-   "v": 2.37
+   "v": 2.51
   },
   "snow": {
    "date": "2026-11-27",
@@ -122,7 +122,7 @@
  "HI": {
   "rain": {
    "date": "2026-12-14",
-   "name": "NR WAILUA HOMESTEADS",
+   "name": "MOUNTAIN VIEW",
    "v": 0.09
   }
  },
@@ -141,7 +141,7 @@
  "ID": {
   "rain": {
    "date": "2026-12-14",
-   "name": "NR WHITE BIRD",
+   "name": "NR WINCHESTER",
    "v": 0.08
   },
   "snow": {
@@ -154,7 +154,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "METROPOLIS",
-   "v": 0.79
+   "v": 0.83
   },
   "snow": {
    "date": "2026-11-26",
@@ -165,8 +165,8 @@
  "IN": {
   "rain": {
    "date": "2026-12-14",
-   "name": "MARENGO",
-   "v": 1.15
+   "name": "CANNELTON",
+   "v": 1.2
   },
   "snow": {
    "date": "2026-03-17",
@@ -250,7 +250,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "LAMBERTVILLE",
-   "v": 0.13
+   "v": 0.19
   },
   "snow": {
    "date": "2026-12-07",
@@ -393,8 +393,8 @@
  "NY": {
   "rain": {
    "date": "2026-12-14",
-   "name": "NR SHERMAN",
-   "v": 0.44
+   "name": "NIAGARA FALLS",
+   "v": 0.46
   },
   "snow": {
    "date": "2026-12-12",
@@ -406,7 +406,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "CANDLEWOOD LAKE",
-   "v": 1.66
+   "v": 1.74
   },
   "snow": {
    "date": "2026-03-28",
@@ -442,7 +442,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "HERMITAGE",
-   "v": 0.55
+   "v": 0.69
   },
   "snow": {
    "date": "2026-12-12",
@@ -465,8 +465,8 @@
  "SC": {
   "rain": {
    "date": "2026-12-14",
-   "name": "NR HILTON HEAD ISLAND",
-   "v": 4.92
+   "name": "BEAUFORT",
+   "v": 5.02
   },
   "snow": {
    "date": "2026-02-08",
@@ -490,7 +490,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "CLARKSVILLE",
-   "v": 0.97
+   "v": 0.98
   },
   "snow": {
    "date": "2026-12-11",
@@ -525,8 +525,8 @@
  "VA": {
   "rain": {
    "date": "2026-12-14",
-   "name": "BAYWOOD",
-   "v": 0.88
+   "name": "NR CLARKSVILLE",
+   "v": 1.92
   },
   "snow": {
    "date": "2026-12-11",
@@ -537,7 +537,7 @@
  "VT": {
   "rain": {
    "date": "2026-12-14",
-   "name": "NR UNDERHILL CENTER",
+   "name": "MIDDLEBURY",
    "v": 0.07
   },
   "snow": {
@@ -574,7 +574,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "NEW CUMBERLAND",
-   "v": 0.45
+   "v": 0.48
   },
   "snow": {
    "date": "2026-12-12",
