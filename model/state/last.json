@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "NR SAXMAN",
-   "v": 0.21
+   "v": 0.36
   },
   "snow": {
    "date": "2026-12-07",
@@ -27,7 +27,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "GEORGETOWN",
-   "v": 1.09
+   "v": 1.1
   },
   "snow": {
    "date": "2026-11-26",
@@ -140,9 +140,9 @@
  },
  "ID": {
   "rain": {
-   "date": "2026-12-13",
-   "name": "NR STITES",
-   "v": 0.67
+   "date": "2026-12-14",
+   "name": "NR WHITE BIRD",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-13",
@@ -154,7 +154,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "METROPOLIS",
-   "v": 0.44
+   "v": 0.45
   },
   "snow": {
    "date": "2026-11-26",
@@ -277,16 +277,16 @@
    "v": 0.56
   },
   "snow": {
-   "date": "2026-11-27",
-   "name": "ROLLA",
-   "v": 6.0
+   "date": "2026-12-14",
+   "name": "NEW BLOOMFIELD",
+   "v": 1.0
   }
  },
  "MS": {
   "rain": {
    "date": "2026-12-14",
    "name": "CRYSTAL SPRINGS",
-   "v": 0.33
+   "v": 0.59
   },
   "snow": {
    "date": "2026-01-24",
@@ -429,7 +429,7 @@
  "OR": {
   "rain": {
    "date": "2026-12-14",
-   "name": "NR CASCADE LOCKS",
+   "name": "NR RHODODENDRON",
    "v": 0.18
   },
   "snow": {
@@ -441,8 +441,8 @@
  "PA": {
   "rain": {
    "date": "2026-12-14",
-   "name": "CURWENSVILLE",
-   "v": 0.38
+   "name": "NR PLYMPTONVILLE",
+   "v": 0.4
   },
   "snow": {
    "date": "2026-12-12",
