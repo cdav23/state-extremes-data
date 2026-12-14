@@ -2,8 +2,8 @@
  "AK": {
   "rain": {
    "date": "2026-12-14",
-   "name": "NR SAXMAN",
-   "v": 1.29
+   "name": "PETERSBURG",
+   "v": 1.35
   },
   "snow": {
    "date": "2026-12-14",
@@ -75,7 +75,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "DANBURY",
-   "v": 0.4
+   "v": 0.42
   },
   "snow": {
    "date": "2026-03-03",
@@ -87,7 +87,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "WILMINGTON",
-   "v": 0.6
+   "v": 0.71
   },
   "snow": {
    "date": "2026-03-12",
@@ -111,7 +111,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "BRUNSWICK",
-   "v": 2.69
+   "v": 2.72
   },
   "snow": {
    "date": "2026-11-27",
@@ -141,8 +141,8 @@
  "ID": {
   "rain": {
    "date": "2026-12-14",
-   "name": "ELK CITY",
-   "v": 0.5
+   "name": "NR WINCHESTER",
+   "v": 0.56
   },
   "snow": {
    "date": "2026-12-14",
@@ -154,7 +154,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "METROPOLIS",
-   "v": 0.92
+   "v": 0.95
   },
   "snow": {
    "date": "2026-12-14",
@@ -166,7 +166,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "BROOKVILLE",
-   "v": 1.47
+   "v": 1.48
   },
   "snow": {
    "date": "2026-12-14",
@@ -214,7 +214,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "FITCHBURG",
-   "v": 0.25
+   "v": 0.26
   },
   "snow": {
    "date": "2026-11-13",
@@ -226,7 +226,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "BALTIMORE",
-   "v": 1.33
+   "v": 1.69
   },
   "snow": {
    "date": "2026-12-12",
@@ -250,7 +250,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "DETROIT",
-   "v": 0.55
+   "v": 0.58
   },
   "snow": {
    "date": "2026-12-14",
@@ -358,7 +358,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "CALDWELL",
-   "v": 0.36
+   "v": 0.39
   },
   "snow": {
    "date": "2026-03-12",
@@ -393,8 +393,8 @@
  "NY": {
   "rain": {
    "date": "2026-12-14",
-   "name": "NR LACONA",
-   "v": 0.82
+   "name": "NIAGARA FALLS",
+   "v": 0.88
   },
   "snow": {
    "date": "2026-12-12",
@@ -406,7 +406,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "CANDLEWOOD LAKE",
-   "v": 3.09
+   "v": 3.33
   },
   "snow": {
    "date": "2026-03-28",
@@ -429,8 +429,8 @@
  "OR": {
   "rain": {
    "date": "2026-12-14",
-   "name": "NR UNITY",
-   "v": 0.6
+   "name": "NR MITCHELL",
+   "v": 0.61
   },
   "snow": {
    "date": "2026-12-14",
@@ -441,8 +441,8 @@
  "PA": {
   "rain": {
    "date": "2026-12-14",
-   "name": "MOUNT JEWETT",
-   "v": 1.18
+   "name": "COATESVILLE",
+   "v": 1.29
   },
   "snow": {
    "date": "2026-12-12",
@@ -574,7 +574,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "NR MARLINTON",
-   "v": 1.48
+   "v": 1.52
   },
   "snow": {
    "date": "2026-12-12",
