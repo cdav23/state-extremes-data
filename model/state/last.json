@@ -62,8 +62,8 @@
  "CO": {
   "rain": {
    "date": "2026-12-14",
-   "name": "ASPEN",
-   "v": 0.2
+   "name": "NR MEEKER",
+   "v": 0.16
   },
   "snow": {
    "date": "2026-12-14",
@@ -87,7 +87,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "WILMINGTON",
-   "v": 0.41
+   "v": 0.5
   },
   "snow": {
    "date": "2026-03-12",
@@ -154,7 +154,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "METROPOLIS",
-   "v": 0.9
+   "v": 0.92
   },
   "snow": {
    "date": "2026-12-14",
@@ -169,9 +169,9 @@
    "v": 1.47
   },
   "snow": {
-   "date": "2026-03-17",
-   "name": "NR GRANGER",
-   "v": 6.0
+   "date": "2026-12-14",
+   "name": "CLARKS HILL",
+   "v": 2.6
   }
  },
  "KS": {
@@ -254,8 +254,8 @@
   },
   "snow": {
    "date": "2026-12-14",
-   "name": "ANN ARBOR",
-   "v": 2.1
+   "name": "LAKE ORION",
+   "v": 2.8
   }
  },
  "MN": {
@@ -310,7 +310,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "NR LOWGAP",
-   "v": 5.51
+   "v": 5.52
   },
   "snow": {
    "date": "2026-12-11",
@@ -417,8 +417,8 @@
  "OK": {
   "rain": {
    "date": "2026-12-14",
-   "name": "ANTLERS",
-   "v": 0.5
+   "name": "WEST SILOAM SPRINGS",
+   "v": 0.52
   },
   "snow": {
    "date": "2026-12-14",
@@ -525,8 +525,8 @@
  "VA": {
   "rain": {
    "date": "2026-12-14",
-   "name": "NR CLARKSVILLE",
-   "v": 3.84
+   "name": "NR ELKTON",
+   "v": 2.86
   },
   "snow": {
    "date": "2026-12-11",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "NR SWEDE HEAVEN",
-   "v": 1.43
+   "v": 1.55
   },
   "snow": {
    "date": "2026-12-13",
