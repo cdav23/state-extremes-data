@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "NR SAXMAN",
-   "v": 0.99
+   "v": 1.03
   },
   "snow": {
    "date": "2026-12-07",
@@ -27,7 +27,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "GEORGETOWN",
-   "v": 1.14
+   "v": 1.18
   },
   "snow": {
    "date": "2026-12-14",
@@ -261,8 +261,8 @@
  "MN": {
   "rain": {
    "date": "2026-12-14",
-   "name": "NR MCGREGOR",
-   "v": 0.05
+   "name": "LITTLE FALLS",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-14",
@@ -442,7 +442,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "ERIE",
-   "v": 0.9
+   "v": 0.93
   },
   "snow": {
    "date": "2026-12-12",
@@ -538,7 +538,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "NR UNDERHILL CENTER",
-   "v": 0.17
+   "v": 0.25
   },
   "snow": {
    "date": "2026-11-13",
