@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "NR SAXMAN",
-   "v": 1.2
+   "v": 1.24
   },
   "snow": {
    "date": "2026-12-14",
@@ -87,7 +87,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "WILMINGTON",
-   "v": 0.33
+   "v": 0.34
   },
   "snow": {
    "date": "2026-03-12",
@@ -98,8 +98,8 @@
  "FL": {
   "rain": {
    "date": "2026-12-14",
-   "name": "SPRING HILL",
-   "v": 6.87
+   "name": "SUGARMILL WOODS",
+   "v": 8.83
   },
   "snow": {
    "date": "2026-01-18",
@@ -261,8 +261,8 @@
  "MN": {
   "rain": {
    "date": "2026-12-14",
-   "name": "NR COKATO",
-   "v": 0.07
+   "name": "STURGEON LAKE",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-14",
@@ -538,7 +538,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "NR UNDERHILL CENTER",
-   "v": 0.25
+   "v": 0.32
   },
   "snow": {
    "date": "2026-11-13",
