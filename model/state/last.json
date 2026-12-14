@@ -111,7 +111,7 @@
   "rain": {
    "date": "2026-12-13",
    "name": "PEMBROKE",
-   "v": 2.2
+   "v": 2.22
   },
   "snow": {
    "date": "2026-11-27",
@@ -154,7 +154,7 @@
   "rain": {
    "date": "2026-12-13",
    "name": "METROPOLIS",
-   "v": 0.39
+   "v": 0.41
   },
   "snow": {
    "date": "2026-11-26",
@@ -165,8 +165,8 @@
  "IN": {
   "rain": {
    "date": "2026-12-13",
-   "name": "NEWBURGH",
-   "v": 0.36
+   "name": "CANNELTON",
+   "v": 0.39
   },
   "snow": {
    "date": "2026-03-17",
@@ -309,8 +309,8 @@
  "NC": {
   "rain": {
    "date": "2026-12-13",
-   "name": "NR CROSSNORE",
-   "v": 0.34
+   "name": "NR BREVARD",
+   "v": 0.52
   },
   "snow": {
    "date": "2026-12-11",
@@ -406,7 +406,7 @@
   "rain": {
    "date": "2026-12-13",
    "name": "CANDLEWOOD LAKE",
-   "v": 0.48
+   "v": 0.64
   },
   "snow": {
    "date": "2026-03-28",
@@ -466,7 +466,7 @@
   "rain": {
    "date": "2026-12-13",
    "name": "ANDERSON",
-   "v": 0.36
+   "v": 0.37
   },
   "snow": {
    "date": "2026-02-08",
@@ -489,8 +489,8 @@
  "TN": {
   "rain": {
    "date": "2026-12-13",
-   "name": "NR MEMPHIS",
-   "v": 1.39
+   "name": "MILLINGTON",
+   "v": 1.42
   },
   "snow": {
    "date": "2026-12-11",
@@ -586,7 +586,7 @@
   "rain": {
    "date": "2026-12-13",
    "name": "YELLOWSTONE",
-   "v": 0.07
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-12",
