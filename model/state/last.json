@@ -99,7 +99,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "SUGARMILL WOODS",
-   "v": 9.86
+   "v": 10.61
   },
   "snow": {
    "date": "2026-01-18",
@@ -297,8 +297,8 @@
  "MT": {
   "rain": {
    "date": "2026-12-14",
-   "name": "BROWNING",
-   "v": 0.1
+   "name": "NR DARBY",
+   "v": 0.12
   },
   "snow": {
    "date": "2026-12-14",
@@ -490,7 +490,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "PALMERSVILLE",
-   "v": 1.17
+   "v": 1.18
   },
   "snow": {
    "date": "2026-12-11",
@@ -526,7 +526,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "NR ELKTON",
-   "v": 2.86
+   "v": 2.87
   },
   "snow": {
    "date": "2026-12-11",
@@ -538,7 +538,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "NR UNDERHILL CENTER",
-   "v": 0.32
+   "v": 0.37
   },
   "snow": {
    "date": "2026-11-13",
