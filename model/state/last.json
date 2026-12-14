@@ -15,7 +15,7 @@
   "rain": {
    "date": "2026-12-13",
    "name": "FOLEY",
-   "v": 1.61
+   "v": 1.8
   },
   "snow": {
    "date": "2026-03-16",
@@ -489,8 +489,8 @@
  "TN": {
   "rain": {
    "date": "2026-12-13",
-   "name": "NR MEMPHIS",
-   "v": 1.52
+   "name": "MILLINGTON",
+   "v": 1.54
   },
   "snow": {
    "date": "2026-12-11",
@@ -501,8 +501,8 @@
  "TX": {
   "rain": {
    "date": "2026-12-13",
-   "name": "MARSHALL",
-   "v": 3.03
+   "name": "CHIRENO",
+   "v": 3.39
   },
   "snow": {
    "date": "2026-12-13",
