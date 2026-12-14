@@ -110,8 +110,8 @@
  "GA": {
   "rain": {
    "date": "2026-12-14",
-   "name": "CLYATTVILLE",
-   "v": 0.69
+   "name": "VALDOSTA",
+   "v": 1.22
   },
   "snow": {
    "date": "2026-11-27",
@@ -405,8 +405,8 @@
  "OH": {
   "rain": {
    "date": "2026-12-14",
-   "name": "SIDNEY",
-   "v": 0.55
+   "name": "CAMDEN",
+   "v": 0.34
   },
   "snow": {
    "date": "2026-03-28",
@@ -417,8 +417,8 @@
  "OK": {
   "rain": {
    "date": "2026-12-14",
-   "name": "NR SAPULPA",
-   "v": 0.08
+   "name": "REDBIRD SMITH",
+   "v": 0.11
   },
   "snow": {
    "date": "2026-12-13",
@@ -465,8 +465,8 @@
  "SC": {
   "rain": {
    "date": "2026-12-14",
-   "name": "CLEMSON",
-   "v": 0.46
+   "name": "NR CAESARS HEAD",
+   "v": 0.52
   },
   "snow": {
    "date": "2026-02-08",
@@ -525,8 +525,8 @@
  "VA": {
   "rain": {
    "date": "2026-12-14",
-   "name": "HILLSVILLE",
-   "v": 0.17
+   "name": "BAYWOOD",
+   "v": 0.24
   },
   "snow": {
    "date": "2026-12-11",
