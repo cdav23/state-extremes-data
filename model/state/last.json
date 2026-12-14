@@ -254,8 +254,8 @@
   },
   "snow": {
    "date": "2026-12-14",
-   "name": "ANN ARBOR",
-   "v": 2.9
+   "name": "NR BATH",
+   "v": 4.0
   }
  },
  "MN": {
@@ -357,8 +357,8 @@
  "NJ": {
   "rain": {
    "date": "2026-12-14",
-   "name": "GREAT NOTCH",
-   "v": 0.78
+   "name": "LINDEN",
+   "v": 0.81
   },
   "snow": {
    "date": "2026-03-12",
@@ -382,7 +382,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "NR MOUNTAIN CITY",
-   "v": 0.24
+   "v": 0.25
   },
   "snow": {
    "date": "2026-12-05",
@@ -418,7 +418,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "WEST SILOAM SPRINGS",
-   "v": 0.57
+   "v": 0.59
   },
   "snow": {
    "date": "2026-12-14",
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "NR UKIAH",
-   "v": 0.64
+   "v": 0.7
   },
   "snow": {
    "date": "2026-12-14",
