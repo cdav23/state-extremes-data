@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "NR SAXMAN",
-   "v": 1.03
+   "v": 1.16
   },
   "snow": {
    "date": "2026-12-14",
@@ -27,7 +27,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "GEORGETOWN",
-   "v": 1.18
+   "v": 1.22
   },
   "snow": {
    "date": "2026-12-14",
@@ -98,8 +98,8 @@
  "FL": {
   "rain": {
    "date": "2026-12-14",
-   "name": "NR FORT WHITE",
-   "v": 5.45
+   "name": "SPRING HILL",
+   "v": 5.86
   },
   "snow": {
    "date": "2026-01-18",
@@ -393,8 +393,8 @@
  "NY": {
   "rain": {
    "date": "2026-12-14",
-   "name": "NIAGARA FALLS",
-   "v": 0.71
+   "name": "NR LACONA",
+   "v": 0.72
   },
   "snow": {
    "date": "2026-12-12",
