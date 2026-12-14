@@ -99,7 +99,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "STEINHATCHEE",
-   "v": 4.34
+   "v": 4.76
   },
   "snow": {
    "date": "2026-01-18",
@@ -165,8 +165,8 @@
  "IN": {
   "rain": {
    "date": "2026-12-14",
-   "name": "CANNELTON",
-   "v": 1.11
+   "name": "MARENGO",
+   "v": 1.15
   },
   "snow": {
    "date": "2026-03-17",
@@ -202,7 +202,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "COLFAX",
-   "v": 2.56
+   "v": 3.2
   },
   "snow": {
    "date": "2026-01-25",
@@ -274,7 +274,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "NR KENNETT",
-   "v": 0.67
+   "v": 0.68
   },
   "snow": {
    "date": "2026-12-14",
@@ -301,16 +301,16 @@
    "v": 0.24
   },
   "snow": {
-   "date": "2026-12-13",
-   "name": "NR MARYSVILLE",
-   "v": 8.0
+   "date": "2026-12-14",
+   "name": "DARKHORSE LAKE SNOTEL",
+   "v": 15.0
   }
  },
  "NC": {
   "rain": {
    "date": "2026-12-14",
-   "name": "SPARTA",
-   "v": 2.86
+   "name": "NR LOWGAP",
+   "v": 3.13
   },
   "snow": {
    "date": "2026-12-11",
@@ -393,8 +393,8 @@
  "NY": {
   "rain": {
    "date": "2026-12-14",
-   "name": "NR PANAMA",
-   "v": 0.42
+   "name": "NR SHERMAN",
+   "v": 0.44
   },
   "snow": {
    "date": "2026-12-12",
@@ -417,8 +417,8 @@
  "OK": {
   "rain": {
    "date": "2026-12-14",
-   "name": "NR SAND SPRINGS",
-   "v": 0.24
+   "name": "ANTLERS",
+   "v": 0.38
   },
   "snow": {
    "date": "2026-12-13",
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "NR MEACHAM",
-   "v": 0.37
+   "v": 0.52
   },
   "snow": {
    "date": "2026-12-13",
@@ -465,8 +465,8 @@
  "SC": {
   "rain": {
    "date": "2026-12-14",
-   "name": "BEAUFORT",
-   "v": 4.7
+   "name": "NR HILTON HEAD ISLAND",
+   "v": 4.92
   },
   "snow": {
    "date": "2026-02-08",
@@ -525,8 +525,8 @@
  "VA": {
   "rain": {
    "date": "2026-12-14",
-   "name": "BAYWOOD",
-   "v": 0.78
+   "name": "NR MEADOWS OF DAN",
+   "v": 0.79
   },
   "snow": {
    "date": "2026-12-11",
