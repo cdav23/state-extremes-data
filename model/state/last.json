@@ -14,8 +14,8 @@
  "AL": {
   "rain": {
    "date": "2026-12-14",
-   "name": "AUBURN",
-   "v": 0.08
+   "name": "TUSKEGEE",
+   "v": 0.16
   },
   "snow": {
    "date": "2026-03-16",
@@ -26,8 +26,8 @@
  "AR": {
   "rain": {
    "date": "2026-12-14",
-   "name": "NATURAL STEPS",
-   "v": 0.4
+   "name": "NR STAVES",
+   "v": 0.48
   },
   "snow": {
    "date": "2026-11-26",
@@ -98,8 +98,8 @@
  "FL": {
   "rain": {
    "date": "2026-12-14",
-   "name": "RALEIGH",
-   "v": 1.01
+   "name": "NR JENNINGS",
+   "v": 1.14
   },
   "snow": {
    "date": "2026-01-18",
@@ -110,8 +110,8 @@
  "GA": {
   "rain": {
    "date": "2026-12-14",
-   "name": "NR QUITMAN",
-   "v": 0.68
+   "name": "CLYATTVILLE",
+   "v": 0.69
   },
   "snow": {
    "date": "2026-11-27",
@@ -153,8 +153,8 @@
  "IL": {
   "rain": {
    "date": "2026-12-14",
-   "name": "MOUNT VERNON",
-   "v": 0.06
+   "name": "METROPOLIS",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-11-26",
@@ -165,8 +165,8 @@
  "IN": {
   "rain": {
    "date": "2026-12-14",
-   "name": "FOXCLIFF ESTATES",
-   "v": 0.36
+   "name": "BUTLERVILLE",
+   "v": 0.54
   },
   "snow": {
    "date": "2026-03-17",
@@ -225,8 +225,8 @@
  "MD": {
   "rain": {
    "date": "2026-12-14",
-   "name": "BLOOMINGTON",
-   "v": 0.05
+   "name": "CUMBERLAND",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-12",
@@ -273,8 +273,8 @@
  "MO": {
   "rain": {
    "date": "2026-12-14",
-   "name": "MOUNT VERNON",
-   "v": 0.09
+   "name": "NR WASOLA",
+   "v": 0.12
   },
   "snow": {
    "date": "2026-11-27",
@@ -284,9 +284,9 @@
  },
  "MS": {
   "rain": {
-   "date": "2026-12-13",
-   "name": "NR BELZONI",
-   "v": 3.0
+   "date": "2026-12-14",
+   "name": "NR REDWOOD",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-01-24",
@@ -501,8 +501,8 @@
  "TX": {
   "rain": {
    "date": "2026-12-14",
-   "name": "LITTLE CYPRESS",
-   "v": 0.26
+   "name": "ORANGE",
+   "v": 0.31
   },
   "snow": {
    "date": "2026-12-13",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-13",
    "name": "NR GREENWATER",
-   "v": 2.81
+   "v": 2.84
   },
   "snow": {
    "date": "2026-12-13",
