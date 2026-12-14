@@ -25,9 +25,9 @@
  },
  "AR": {
   "rain": {
-   "date": "2026-12-13",
-   "name": "NR HUGHES",
-   "v": 2.35
+   "date": "2026-12-14",
+   "name": "NR PERRYVILLE",
+   "v": 0.27
   },
   "snow": {
    "date": "2026-11-26",
@@ -98,8 +98,8 @@
  "FL": {
   "rain": {
    "date": "2026-12-14",
-   "name": "RALEIGH",
-   "v": 0.77
+   "name": "ST AUGUSTINE AIRPT",
+   "v": 0.82
   },
   "snow": {
    "date": "2026-01-18",
@@ -110,8 +110,8 @@
  "GA": {
   "rain": {
    "date": "2026-12-14",
-   "name": "BEMISS",
-   "v": 0.59
+   "name": "NR ECHOLS COUNTY",
+   "v": 0.64
   },
   "snow": {
    "date": "2026-11-27",
@@ -123,7 +123,7 @@
   "rain": {
    "date": "2026-12-13",
    "name": "WAINAKU",
-   "v": 2.91
+   "v": 2.97
   }
  },
  "IA": {
@@ -165,8 +165,8 @@
  "IN": {
   "rain": {
    "date": "2026-12-14",
-   "name": "MARENGO",
-   "v": 0.21
+   "name": "INDIANAPOLIS",
+   "v": 0.25
   },
   "snow": {
    "date": "2026-03-17",
@@ -189,8 +189,8 @@
  "KY": {
   "rain": {
    "date": "2026-12-14",
-   "name": "CYNTHIANA",
-   "v": 0.12
+   "name": "MADISONVILLE",
+   "v": 0.19
   },
   "snow": {
    "date": "2026-11-27",
@@ -200,9 +200,9 @@
  },
  "LA": {
   "rain": {
-   "date": "2026-12-13",
-   "name": "COLFAX",
-   "v": 3.84
+   "date": "2026-12-14",
+   "name": "VINTON",
+   "v": 0.43
   },
   "snow": {
    "date": "2026-01-25",
@@ -224,9 +224,9 @@
  },
  "MD": {
   "rain": {
-   "date": "2026-12-13",
+   "date": "2026-12-14",
    "name": "BLOOMINGTON",
-   "v": 0.07
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-12",
@@ -272,9 +272,9 @@
  },
  "MO": {
   "rain": {
-   "date": "2026-12-13",
-   "name": "NR KENNETT",
-   "v": 1.05
+   "date": "2026-12-14",
+   "name": "MOUNT VERNON",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-11-27",
@@ -297,7 +297,7 @@
  "MT": {
   "rain": {
    "date": "2026-12-13",
-   "name": "SWAN LAKE",
+   "name": "ESSEX",
    "v": 0.24
   },
   "snow": {
@@ -310,7 +310,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "NR BREVARD",
-   "v": 0.28
+   "v": 0.59
   },
   "snow": {
    "date": "2026-12-11",
@@ -405,8 +405,8 @@
  "OH": {
   "rain": {
    "date": "2026-12-14",
-   "name": "GEORGETOWN",
-   "v": 0.16
+   "name": "SIDNEY",
+   "v": 0.55
   },
   "snow": {
    "date": "2026-03-28",
@@ -416,9 +416,9 @@
  },
  "OK": {
   "rain": {
-   "date": "2026-12-13",
-   "name": "SHORT",
-   "v": 1.28
+   "date": "2026-12-14",
+   "name": "NR SAPULPA",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-13",
@@ -440,9 +440,9 @@
  },
  "PA": {
   "rain": {
-   "date": "2026-12-13",
-   "name": "SANDY LAKE",
-   "v": 0.1
+   "date": "2026-12-14",
+   "name": "NORTH CHARLEROI",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-12",
@@ -465,8 +465,8 @@
  "SC": {
   "rain": {
    "date": "2026-12-14",
-   "name": "NR CAESARS HEAD",
-   "v": 0.22
+   "name": "CLEMSON",
+   "v": 0.46
   },
   "snow": {
    "date": "2026-02-08",
@@ -488,9 +488,9 @@
  },
  "TN": {
   "rain": {
-   "date": "2026-12-13",
-   "name": "MILLINGTON",
-   "v": 1.73
+   "date": "2026-12-14",
+   "name": "NR GATLINBURG",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-11",
@@ -500,9 +500,9 @@
  },
  "TX": {
   "rain": {
-   "date": "2026-12-13",
-   "name": "CHIRENO",
-   "v": 4.08
+   "date": "2026-12-14",
+   "name": "NR VIDOR",
+   "v": 0.23
   },
   "snow": {
    "date": "2026-12-13",
@@ -525,8 +525,8 @@
  "VA": {
   "rain": {
    "date": "2026-12-14",
-   "name": "BAYWOOD",
-   "v": 0.16
+   "name": "HILLSVILLE",
+   "v": 0.17
   },
   "snow": {
    "date": "2026-12-11",
@@ -574,7 +574,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "SALEM",
-   "v": 0.11
+   "v": 0.16
   },
   "snow": {
    "date": "2026-12-12",
@@ -586,7 +586,7 @@
   "rain": {
    "date": "2026-12-13",
    "name": "NR ALTA",
-   "v": 0.2
+   "v": 0.24
   },
   "snow": {
    "date": "2026-12-13",
