@@ -50,8 +50,8 @@
  "CA": {
   "rain": {
    "date": "2026-12-14",
-   "name": "NR BEAR VALLEY",
-   "v": 0.11
+   "name": "NR LEWISTON",
+   "v": 0.12
   },
   "snow": {
    "date": "2026-12-04",
@@ -178,7 +178,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "BAXTER SPRINGS",
-   "v": 0.1
+   "v": 0.11
   },
   "snow": {
    "date": "2026-05-06",
@@ -278,8 +278,8 @@
   },
   "snow": {
    "date": "2026-12-14",
-   "name": "NEW BLOOMFIELD",
-   "v": 1.0
+   "name": "LINN",
+   "v": 2.0
   }
  },
  "MS": {
@@ -526,7 +526,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "BAYWOOD",
-   "v": 0.62
+   "v": 0.67
   },
   "snow": {
    "date": "2026-12-11",
