@@ -51,7 +51,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "KIRKWOOD",
-   "v": 0.27
+   "v": 0.35
   },
   "snow": {
    "date": "2026-12-04",
@@ -146,8 +146,8 @@
   },
   "snow": {
    "date": "2026-12-14",
-   "name": "NR ALTA",
-   "v": 4.0
+   "name": "ASHTON",
+   "v": 6.0
   }
  },
  "IL": {
@@ -266,7 +266,7 @@
   },
   "snow": {
    "date": "2026-12-14",
-   "name": "NR BRUNO",
+   "name": "NR MAKINEN",
    "v": 3.8
   }
  },
@@ -374,8 +374,8 @@
   },
   "snow": {
    "date": "2026-12-14",
-   "name": "SANTA FE SKI AREA",
-   "v": 11.0
+   "name": "NR PECOS NATIONAL HIS",
+   "v": 12.0
   }
  },
  "NV": {
