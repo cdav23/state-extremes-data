@@ -111,7 +111,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "BRUNSWICK",
-   "v": 2.51
+   "v": 2.55
   },
   "snow": {
    "date": "2026-11-27",
@@ -122,8 +122,8 @@
  "HI": {
   "rain": {
    "date": "2026-12-14",
-   "name": "HILO",
-   "v": 0.12
+   "name": "MOUNTAIN VIEW",
+   "v": 0.13
   }
  },
  "IA": {
@@ -141,8 +141,8 @@
  "ID": {
   "rain": {
    "date": "2026-12-14",
-   "name": "OROFINO",
-   "v": 0.11
+   "name": "NR WINCHESTER",
+   "v": 0.14
   },
   "snow": {
    "date": "2026-12-13",
@@ -154,7 +154,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "METROPOLIS",
-   "v": 0.83
+   "v": 0.88
   },
   "snow": {
    "date": "2026-11-26",
@@ -166,7 +166,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "CANNELTON",
-   "v": 1.2
+   "v": 1.21
   },
   "snow": {
    "date": "2026-03-17",
@@ -393,7 +393,7 @@
  "NY": {
   "rain": {
    "date": "2026-12-14",
-   "name": "NR LACONA",
+   "name": "NIAGARA FALLS",
    "v": 0.54
   },
   "snow": {
@@ -405,8 +405,8 @@
  "OH": {
   "rain": {
    "date": "2026-12-14",
-   "name": "CANDLEWOOD LAKE",
-   "v": 1.74
+   "name": "LITHOPOLIS",
+   "v": 1.82
   },
   "snow": {
    "date": "2026-03-28",
@@ -442,7 +442,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "HERMITAGE",
-   "v": 0.69
+   "v": 0.7
   },
   "snow": {
    "date": "2026-12-12",
@@ -490,7 +490,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "CLARKSVILLE",
-   "v": 0.98
+   "v": 0.99
   },
   "snow": {
    "date": "2026-12-11",
@@ -512,9 +512,9 @@
  },
  "UT": {
   "rain": {
-   "date": "2026-12-13",
-   "name": "MORGAN",
-   "v": 0.11
+   "date": "2026-12-14",
+   "name": "NR HYRUM",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-06",
@@ -525,8 +525,8 @@
  "VA": {
   "rain": {
    "date": "2026-12-14",
-   "name": "NR MEADOWS OF DAN",
-   "v": 1.17
+   "name": "NR CLARKSVILLE",
+   "v": 2.16
   },
   "snow": {
    "date": "2026-12-11",
@@ -573,8 +573,8 @@
  "WV": {
   "rain": {
    "date": "2026-12-14",
-   "name": "NEW CUMBERLAND",
-   "v": 0.48
+   "name": "NR MARLINTON",
+   "v": 0.56
   },
   "snow": {
    "date": "2026-12-12",
