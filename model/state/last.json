@@ -31,8 +31,8 @@
   },
   "snow": {
    "date": "2026-12-14",
-   "name": "ROGERS",
-   "v": 2.8
+   "name": "EUREKA SPRINGS",
+   "v": 4.0
   }
  },
  "AZ": {
@@ -50,8 +50,8 @@
  "CA": {
   "rain": {
    "date": "2026-12-14",
-   "name": "NR LEWISTON",
-   "v": 0.16
+   "name": "NR MARKLEEVILLE",
+   "v": 0.15
   },
   "snow": {
    "date": "2026-12-04",
@@ -122,8 +122,8 @@
  "HI": {
   "rain": {
    "date": "2026-12-14",
-   "name": "MOUNTAIN VIEW",
-   "v": 0.07
+   "name": "NR WAILUA HOMESTEADS",
+   "v": 0.09
   }
  },
  "IA": {
@@ -178,7 +178,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "BAXTER SPRINGS",
-   "v": 0.11
+   "v": 0.13
   },
   "snow": {
    "date": "2026-05-06",
@@ -190,7 +190,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "BOWLING GREEN",
-   "v": 1.33
+   "v": 1.82
   },
   "snow": {
    "date": "2026-11-27",
@@ -278,7 +278,7 @@
   },
   "snow": {
    "date": "2026-12-14",
-   "name": "NR WILLARD",
+   "name": "MONETT",
    "v": 4.0
   }
  },
@@ -382,7 +382,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "MOUNTAIN CITY",
-   "v": 0.06
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-05",
@@ -525,8 +525,8 @@
  "VA": {
   "rain": {
    "date": "2026-12-14",
-   "name": "NR MEADOWS OF DAN",
-   "v": 0.79
+   "name": "BAYWOOD",
+   "v": 0.88
   },
   "snow": {
    "date": "2026-12-11",
