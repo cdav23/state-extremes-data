@@ -74,8 +74,8 @@
  "CT": {
   "rain": {
    "date": "2026-12-15",
-   "name": "WINDSOR LOCKS",
-   "v": 0.18
+   "name": "WALLINGFORD CENTER",
+   "v": 0.36
   },
   "snow": {
    "date": "2026-03-03",
@@ -110,8 +110,8 @@
  "GA": {
   "rain": {
    "date": "2026-12-15",
-   "name": "CARROLLTON",
-   "v": 0.15
+   "name": "CARTERSVILLE",
+   "v": 0.32
   },
   "snow": {
    "date": "2026-11-27",
@@ -189,8 +189,8 @@
  "KY": {
   "rain": {
    "date": "2026-12-15",
-   "name": "NR HYDEN",
-   "v": 0.06
+   "name": "NR MIDDLESBOROUGH",
+   "v": 0.16
   },
   "snow": {
    "date": "2026-11-27",
@@ -237,8 +237,8 @@
  "ME": {
   "rain": {
    "date": "2026-12-15",
-   "name": "GUILFORD",
-   "v": 0.06
+   "name": "NR NORTH BERWICK",
+   "v": 0.22
   },
   "snow": {
    "date": "2026-12-06",
@@ -440,9 +440,9 @@
  },
  "PA": {
   "rain": {
-   "date": "2026-12-14",
-   "name": "TOUGHKENAMON",
-   "v": 2.22
+   "date": "2026-12-15",
+   "name": "NR WILCOX",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-12",
@@ -537,8 +537,8 @@
  "VT": {
   "rain": {
    "date": "2026-12-15",
-   "name": "NR WATERBURY",
-   "v": 0.07
+   "name": "NR CHIMNEY HILL",
+   "v": 0.15
   },
   "snow": {
    "date": "2026-11-13",
