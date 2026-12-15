@@ -154,7 +154,7 @@
   "rain": {
    "date": "2026-12-15",
    "name": "NR MARION",
-   "v": 0.2
+   "v": 0.24
   },
   "snow": {
    "date": "2026-12-15",
@@ -165,8 +165,8 @@
  "IN": {
   "rain": {
    "date": "2026-12-15",
-   "name": "TERRE HAUTE",
-   "v": 0.2
+   "name": "SOUTH BEND",
+   "v": 0.25
   },
   "snow": {
    "date": "2026-12-15",
@@ -202,7 +202,7 @@
   "rain": {
    "date": "2026-12-15",
    "name": "PATTERSON",
-   "v": 0.15
+   "v": 0.17
   },
   "snow": {
    "date": "2026-01-25",
@@ -225,8 +225,8 @@
  "MD": {
   "rain": {
    "date": "2026-12-15",
-   "name": "CEDARVILLE",
-   "v": 0.36
+   "name": "MOUNT RAINIER",
+   "v": 0.43
   },
   "snow": {
    "date": "2026-12-12",
@@ -273,8 +273,8 @@
  "MO": {
   "rain": {
    "date": "2026-12-15",
-   "name": "HERCULANEUM",
-   "v": 0.14
+   "name": "MEHLVILLE",
+   "v": 0.17
   },
   "snow": {
    "date": "2026-12-15",
@@ -369,8 +369,8 @@
  "NM": {
   "rain": {
    "date": "2026-12-15",
-   "name": "NR EAST PECOS",
-   "v": 0.13
+   "name": "NR LAS VEGAS",
+   "v": 0.27
   },
   "snow": {
    "date": "2026-12-14",
@@ -394,7 +394,7 @@
   "rain": {
    "date": "2026-12-15",
    "name": "WESTHAMPTON BEACH",
-   "v": 0.35
+   "v": 0.78
   },
   "snow": {
    "date": "2026-12-12",
