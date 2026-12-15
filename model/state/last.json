@@ -166,7 +166,7 @@
   "rain": {
    "date": "2026-12-15",
    "name": "SOUTH BEND",
-   "v": 0.07
+   "v": 0.15
   },
   "snow": {
    "date": "2026-12-15",
@@ -297,7 +297,7 @@
  "MT": {
   "rain": {
    "date": "2026-12-15",
-   "name": "TROY",
+   "name": "HAUGAN",
    "v": 0.24
   },
   "snow": {
