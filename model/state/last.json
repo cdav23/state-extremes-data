@@ -248,9 +248,9 @@
  },
  "MI": {
   "rain": {
-   "date": "2026-12-14",
-   "name": "DETROIT",
-   "v": 0.65
+   "date": "2026-12-15",
+   "name": "ANN ARBOR",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-14",
@@ -309,8 +309,8 @@
  "NC": {
   "rain": {
    "date": "2026-12-15",
-   "name": "NR FONTANA DAM",
-   "v": 0.22
+   "name": "NR LAKE SANTEETLAH",
+   "v": 0.33
   },
   "snow": {
    "date": "2026-12-11",
