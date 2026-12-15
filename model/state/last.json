@@ -99,7 +99,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "SUGARMILL WOODS",
-   "v": 11.38
+   "v": 11.72
   },
   "snow": {
    "date": "2026-01-18",
@@ -254,8 +254,8 @@
   },
   "snow": {
    "date": "2026-12-14",
-   "name": "FLINT BISHOP INTERNATIO",
-   "v": 4.8
+   "name": "SEBEWAING",
+   "v": 5.6
   }
  },
  "MN": {
@@ -538,7 +538,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "NR UNDERHILL CENTER",
-   "v": 0.37
+   "v": 0.38
   },
   "snow": {
    "date": "2026-11-13",
