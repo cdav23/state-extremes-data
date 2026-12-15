@@ -165,8 +165,8 @@
  "IN": {
   "rain": {
    "date": "2026-12-15",
-   "name": "SULLIVAN",
-   "v": 0.19
+   "name": "TERRE HAUTE",
+   "v": 0.2
   },
   "snow": {
    "date": "2026-12-15",
@@ -273,8 +273,8 @@
  "MO": {
   "rain": {
    "date": "2026-12-15",
-   "name": "FISK",
-   "v": 0.09
+   "name": "HERCULANEUM",
+   "v": 0.14
   },
   "snow": {
    "date": "2026-12-15",
@@ -382,7 +382,7 @@
   "rain": {
    "date": "2026-12-15",
    "name": "GLENBROOK",
-   "v": 0.05
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-05",
@@ -393,8 +393,8 @@
  "NY": {
   "rain": {
    "date": "2026-12-15",
-   "name": "BROOKHAVEN",
-   "v": 0.33
+   "name": "WESTHAMPTON BEACH",
+   "v": 0.35
   },
   "snow": {
    "date": "2026-12-12",
