@@ -111,7 +111,7 @@
   "rain": {
    "date": "2026-12-15",
    "name": "PEACHTREE CITY",
-   "v": 0.61
+   "v": 0.63
   },
   "snow": {
    "date": "2026-11-27",
@@ -123,7 +123,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "WAINAKU",
-   "v": 0.55
+   "v": 0.56
   }
  },
  "IA": {
@@ -141,8 +141,8 @@
  "ID": {
   "rain": {
    "date": "2026-12-15",
-   "name": "SILVERTON",
-   "v": 0.06
+   "name": "NR KOOSKIA",
+   "v": 0.12
   },
   "snow": {
    "date": "2026-12-14",
@@ -169,9 +169,9 @@
    "v": 0.07
   },
   "snow": {
-   "date": "2026-12-14",
-   "name": "KOUTS",
-   "v": 4.5
+   "date": "2026-12-15",
+   "name": "PERU",
+   "v": 5.0
   }
  },
  "KS": {
@@ -200,9 +200,9 @@
  },
  "LA": {
   "rain": {
-   "date": "2026-12-14",
-   "name": "COLFAX",
-   "v": 3.2
+   "date": "2026-12-15",
+   "name": "PATTERSON",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-01-25",
@@ -214,7 +214,7 @@
   "rain": {
    "date": "2026-12-15",
    "name": "PLYMOUTH",
-   "v": 0.6
+   "v": 0.76
   },
   "snow": {
    "date": "2026-11-13",
@@ -226,7 +226,7 @@
   "rain": {
    "date": "2026-12-15",
    "name": "FREDERICK",
-   "v": 0.08
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-12",
@@ -237,8 +237,8 @@
  "ME": {
   "rain": {
    "date": "2026-12-15",
-   "name": "WISCASSET",
-   "v": 0.72
+   "name": "NR TURNER",
+   "v": 0.89
   },
   "snow": {
    "date": "2026-12-06",
@@ -296,9 +296,9 @@
  },
  "MT": {
   "rain": {
-   "date": "2026-12-14",
-   "name": "NR EVARO",
-   "v": 0.2
+   "date": "2026-12-15",
+   "name": "NR SUPERIOR",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-14",
@@ -310,7 +310,7 @@
   "rain": {
    "date": "2026-12-15",
    "name": "HAYESVILLE",
-   "v": 0.56
+   "v": 0.63
   },
   "snow": {
    "date": "2026-12-11",
@@ -441,8 +441,8 @@
  "PA": {
   "rain": {
    "date": "2026-12-15",
-   "name": "NR WILCOX",
-   "v": 0.06
+   "name": "MAPLETOWN",
+   "v": 0.25
   },
   "snow": {
    "date": "2026-12-12",
@@ -454,7 +454,7 @@
   "rain": {
    "date": "2026-12-15",
    "name": "PROVIDENCE",
-   "v": 0.39
+   "v": 0.41
   },
   "snow": {
    "date": "2026-03-03",
@@ -465,8 +465,8 @@
  "SC": {
   "rain": {
    "date": "2026-12-15",
-   "name": "AWENDAW",
-   "v": 0.1
+   "name": "CHARLESTON",
+   "v": 0.12
   },
   "snow": {
    "date": "2026-02-08",
@@ -501,8 +501,8 @@
  "TX": {
   "rain": {
    "date": "2026-12-15",
-   "name": "SHAVANO PARK",
-   "v": 0.07
+   "name": "CROCKET",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-13",
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2026-12-15",
-   "name": "NR MARBLEMOUNT",
-   "v": 0.23
+   "name": "MONROE",
+   "v": 0.26
   },
   "snow": {
    "date": "2026-12-13",
@@ -573,8 +573,8 @@
  "WV": {
   "rain": {
    "date": "2026-12-15",
-   "name": "WEST HAMLIN",
-   "v": 0.44
+   "name": "NR WEST UNION",
+   "v": 0.47
   },
   "snow": {
    "date": "2026-12-12",
