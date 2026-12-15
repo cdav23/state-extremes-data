@@ -50,8 +50,8 @@
  "CA": {
   "rain": {
    "date": "2026-12-15",
-   "name": "FORT DICK",
-   "v": 0.22
+   "name": "NR GASQUET",
+   "v": 0.26
   },
   "snow": {
    "date": "2026-12-04",
@@ -213,8 +213,8 @@
  "MA": {
   "rain": {
    "date": "2026-12-15",
-   "name": "PLYMOUTH",
-   "v": 0.81
+   "name": "SECONSETT ISLAND",
+   "v": 1.67
   },
   "snow": {
    "date": "2026-11-13",
@@ -225,8 +225,8 @@
  "MD": {
   "rain": {
    "date": "2026-12-15",
-   "name": "OCEAN CITY",
-   "v": 0.05
+   "name": "OAKLAND",
+   "v": 0.12
   },
   "snow": {
    "date": "2026-12-12",
