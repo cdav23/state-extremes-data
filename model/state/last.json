@@ -358,7 +358,7 @@
   "rain": {
    "date": "2026-12-15",
    "name": "OLD BRIDGE",
-   "v": 0.83
+   "v": 0.87
   },
   "snow": {
    "date": "2026-03-12",
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-15",
    "name": "NR GATES",
-   "v": 0.56
+   "v": 0.57
   },
   "snow": {
    "date": "2026-12-14",
@@ -441,7 +441,7 @@
  "PA": {
   "rain": {
    "date": "2026-12-15",
-   "name": "CLEARFIELD",
+   "name": "SHAMOKIN",
    "v": 0.44
   },
   "snow": {
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-15",
    "name": "NR SKYKOMISH",
-   "v": 1.11
+   "v": 1.12
   },
   "snow": {
    "date": "2026-12-13",
