@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-15",
    "name": "NR DELTANA",
-   "v": 0.15
+   "v": 0.18
   },
   "snow": {
    "date": "2026-12-14",
@@ -98,8 +98,8 @@
  "FL": {
   "rain": {
    "date": "2026-12-15",
-   "name": "NR HARBOUR HEIGHTS",
-   "v": 3.29
+   "name": "ONA",
+   "v": 3.39
   },
   "snow": {
    "date": "2026-01-18",
@@ -141,8 +141,8 @@
  "ID": {
   "rain": {
    "date": "2026-12-15",
-   "name": "NR KOOSKIA",
-   "v": 0.37
+   "name": "NR PIERCE",
+   "v": 0.39
   },
   "snow": {
    "date": "2026-12-14",
@@ -153,8 +153,8 @@
  "IL": {
   "rain": {
    "date": "2026-12-15",
-   "name": "OLNEY",
-   "v": 0.18
+   "name": "NR MARION",
+   "v": 0.2
   },
   "snow": {
    "date": "2026-12-15",
@@ -165,8 +165,8 @@
  "IN": {
   "rain": {
    "date": "2026-12-15",
-   "name": "VINCENNES",
-   "v": 0.14
+   "name": "SULLIVAN",
+   "v": 0.19
   },
   "snow": {
    "date": "2026-12-15",
@@ -297,8 +297,8 @@
  "MT": {
   "rain": {
    "date": "2026-12-15",
-   "name": "SNOWSLIP",
-   "v": 0.37
+   "name": "TROY",
+   "v": 0.38
   },
   "snow": {
    "date": "2026-12-14",
@@ -393,8 +393,8 @@
  "NY": {
   "rain": {
    "date": "2026-12-15",
-   "name": "NEW YORK",
-   "v": 0.24
+   "name": "WANTAGH",
+   "v": 0.28
   },
   "snow": {
    "date": "2026-12-12",
