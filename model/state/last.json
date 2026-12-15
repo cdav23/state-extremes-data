@@ -170,8 +170,8 @@
   },
   "snow": {
    "date": "2026-12-15",
-   "name": "NR SYRACUSE",
-   "v": 5.0
+   "name": "NR NORTH WEBSTER",
+   "v": 6.6
   }
  },
  "KS": {
@@ -297,7 +297,7 @@
  "MT": {
   "rain": {
    "date": "2026-12-15",
-   "name": "SNOWSLIP",
+   "name": "TROY",
    "v": 0.2
   },
   "snow": {
@@ -380,9 +380,9 @@
  },
  "NV": {
   "rain": {
-   "date": "2026-12-14",
-   "name": "NR MOUNTAIN CITY",
-   "v": 0.25
+   "date": "2026-12-15",
+   "name": "GLENBROOK",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-05",
@@ -418,7 +418,7 @@
   "rain": {
    "date": "2026-12-15",
    "name": "SEWARD",
-   "v": 0.08
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-14",
