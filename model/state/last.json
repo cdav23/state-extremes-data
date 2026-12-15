@@ -73,9 +73,9 @@
  },
  "CT": {
   "rain": {
-   "date": "2026-12-14",
-   "name": "WILLIMANTIC",
-   "v": 3.68
+   "date": "2026-12-15",
+   "name": "MERIDEN MARKHAM",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-03-03",
@@ -97,9 +97,9 @@
  },
  "FL": {
   "rain": {
-   "date": "2026-12-14",
-   "name": "SUGARMILL WOODS",
-   "v": 12.34
+   "date": "2026-12-15",
+   "name": "LEESBURG",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-01-18",
@@ -109,9 +109,9 @@
  },
  "GA": {
   "rain": {
-   "date": "2026-12-14",
-   "name": "BRUNSWICK",
-   "v": 2.87
+   "date": "2026-12-15",
+   "name": "KINGSTON",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-11-27",
@@ -236,9 +236,9 @@
  },
  "ME": {
   "rain": {
-   "date": "2026-12-14",
-   "name": "BETHEL",
-   "v": 0.54
+   "date": "2026-12-15",
+   "name": "GUILFORD",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-06",
@@ -308,9 +308,9 @@
  },
  "NC": {
   "rain": {
-   "date": "2026-12-14",
-   "name": "NR LOWGAP",
-   "v": 5.54
+   "date": "2026-12-15",
+   "name": "NR LAKE SANTEETLAH",
+   "v": 0.16
   },
   "snow": {
    "date": "2026-12-11",
@@ -344,9 +344,9 @@
  },
  "NH": {
   "rain": {
-   "date": "2026-12-14",
-   "name": "CONWAY",
-   "v": 0.57
+   "date": "2026-12-15",
+   "name": "MILTON",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-11-15",
@@ -370,7 +370,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "CEDRO",
-   "v": 0.12
+   "v": 0.13
   },
   "snow": {
    "date": "2026-12-14",
@@ -404,9 +404,9 @@
  },
  "OH": {
   "rain": {
-   "date": "2026-12-14",
-   "name": "CANDLEWOOD LAKE",
-   "v": 3.49
+   "date": "2026-12-15",
+   "name": "DEXTER CITY",
+   "v": 0.16
   },
   "snow": {
    "date": "2026-03-28",
@@ -514,7 +514,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "NR HYRUM",
-   "v": 0.1
+   "v": 0.11
   },
   "snow": {
    "date": "2026-12-06",
@@ -524,9 +524,9 @@
  },
  "VA": {
   "rain": {
-   "date": "2026-12-14",
-   "name": "NR ELKTON",
-   "v": 2.89
+   "date": "2026-12-15",
+   "name": "NORTON",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-11",
@@ -536,9 +536,9 @@
  },
  "VT": {
   "rain": {
-   "date": "2026-12-14",
-   "name": "NR CHIMNEY HILL",
-   "v": 0.63
+   "date": "2026-12-15",
+   "name": "NR WATERBURY",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-11-13",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "QUILLAYUTE STATE",
-   "v": 2.35
+   "v": 2.49
   },
   "snow": {
    "date": "2026-12-13",
@@ -572,9 +572,9 @@
  },
  "WV": {
   "rain": {
-   "date": "2026-12-14",
-   "name": "NR MARLINTON",
-   "v": 1.56
+   "date": "2026-12-15",
+   "name": "WAYNE",
+   "v": 0.24
   },
   "snow": {
    "date": "2026-12-12",
