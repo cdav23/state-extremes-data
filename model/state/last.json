@@ -297,8 +297,8 @@
  "MT": {
   "rain": {
    "date": "2026-12-15",
-   "name": "TROY",
-   "v": 0.13
+   "name": "SNOWSLIP",
+   "v": 0.2
   },
   "snow": {
    "date": "2026-12-14",
@@ -418,7 +418,7 @@
   "rain": {
    "date": "2026-12-15",
    "name": "SEWARD",
-   "v": 0.07
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-14",
@@ -465,7 +465,7 @@
  "SC": {
   "rain": {
    "date": "2026-12-15",
-   "name": "SPARTANBURG",
+   "name": "NR CAESARS HEAD",
    "v": 0.15
   },
   "snow": {
