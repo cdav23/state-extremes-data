@@ -13,9 +13,9 @@
  },
  "AL": {
   "rain": {
-   "date": "2026-12-14",
-   "name": "BREWTON",
-   "v": 5.0
+   "date": "2026-12-15",
+   "name": "TUSKEGEE",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-03-16",
@@ -51,7 +51,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "KIRKWOOD",
-   "v": 0.81
+   "v": 0.82
   },
   "snow": {
    "date": "2026-12-04",
@@ -74,8 +74,8 @@
  "CT": {
   "rain": {
    "date": "2026-12-15",
-   "name": "WILLIMANTIC",
-   "v": 0.67
+   "name": "WALLINGFORD CENTER",
+   "v": 0.73
   },
   "snow": {
    "date": "2026-03-03",
@@ -189,8 +189,8 @@
  "KY": {
   "rain": {
    "date": "2026-12-15",
-   "name": "NR MIDDLESBOROUGH",
-   "v": 0.16
+   "name": "PIKEVILLE",
+   "v": 0.31
   },
   "snow": {
    "date": "2026-11-27",
@@ -237,7 +237,7 @@
  "ME": {
   "rain": {
    "date": "2026-12-15",
-   "name": "RUMFORD",
+   "name": "NR NORTH BERWICK",
    "v": 0.32
   },
   "snow": {
@@ -429,8 +429,8 @@
  "OR": {
   "rain": {
    "date": "2026-12-14",
-   "name": "NR HEBO",
-   "v": 1.04
+   "name": "NR BARNESDALE",
+   "v": 1.07
   },
   "snow": {
    "date": "2026-12-14",
@@ -453,7 +453,7 @@
  "RI": {
   "rain": {
    "date": "2026-12-15",
-   "name": "PAWTUCKET",
+   "name": "PROVIDENCE",
    "v": 0.27
   },
   "snow": {
@@ -538,7 +538,7 @@
   "rain": {
    "date": "2026-12-15",
    "name": "NR CHIMNEY HILL",
-   "v": 0.15
+   "v": 0.19
   },
   "snow": {
    "date": "2026-11-13",
