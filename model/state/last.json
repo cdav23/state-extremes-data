@@ -51,7 +51,7 @@
   "rain": {
    "date": "2026-12-15",
    "name": "FORT DICK",
-   "v": 0.18
+   "v": 0.21
   },
   "snow": {
    "date": "2026-12-04",
@@ -368,9 +368,9 @@
  },
  "NM": {
   "rain": {
-   "date": "2026-12-14",
-   "name": "CEDRO",
-   "v": 0.13
+   "date": "2026-12-15",
+   "name": "NR DULCE",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-14",
@@ -416,9 +416,9 @@
  },
  "OK": {
   "rain": {
-   "date": "2026-12-14",
-   "name": "WEST SILOAM SPRINGS",
-   "v": 0.59
+   "date": "2026-12-15",
+   "name": "SEWARD",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-14",
@@ -549,7 +549,7 @@
  "WA": {
   "rain": {
    "date": "2026-12-15",
-   "name": "NR CARNATION",
+   "name": "MARBLEMOUNT",
    "v": 0.44
   },
   "snow": {
