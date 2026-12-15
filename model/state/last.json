@@ -99,7 +99,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "SUGARMILL WOODS",
-   "v": 12.32
+   "v": 12.34
   },
   "snow": {
    "date": "2026-01-18",
@@ -345,8 +345,8 @@
  "NH": {
   "rain": {
    "date": "2026-12-14",
-   "name": "NASHUA",
-   "v": 0.42
+   "name": "CONWAY",
+   "v": 0.57
   },
   "snow": {
    "date": "2026-11-15",
@@ -537,8 +537,8 @@
  "VT": {
   "rain": {
    "date": "2026-12-14",
-   "name": "NR CHIMNEY HILL",
-   "v": 0.5
+   "name": "NR UNDERHILL CENTER",
+   "v": 0.51
   },
   "snow": {
    "date": "2026-11-13",
