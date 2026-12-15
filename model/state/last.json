@@ -74,8 +74,8 @@
  "CT": {
   "rain": {
    "date": "2026-12-14",
-   "name": "DANBURY",
-   "v": 1.74
+   "name": "WILLIMANTIC",
+   "v": 2.19
   },
   "snow": {
    "date": "2026-03-03",
@@ -170,8 +170,8 @@
   },
   "snow": {
    "date": "2026-12-14",
-   "name": "CLARKS HILL",
-   "v": 2.6
+   "name": "KOUTS",
+   "v": 4.5
   }
  },
  "KS": {
@@ -266,7 +266,7 @@
   },
   "snow": {
    "date": "2026-12-14",
-   "name": "NR BRUNO",
+   "name": "NR MAKINEN",
    "v": 3.8
   }
  },
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "NR UKIAH",
-   "v": 0.75
+   "v": 0.77
   },
   "snow": {
    "date": "2026-12-14",
@@ -453,8 +453,8 @@
  "RI": {
   "rain": {
    "date": "2026-12-14",
-   "name": "WESTERLY",
-   "v": 0.57
+   "name": "PROVIDENCE",
+   "v": 0.68
   },
   "snow": {
    "date": "2026-03-03",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "NR SWEDE HEAVEN",
-   "v": 1.59
+   "v": 1.6
   },
   "snow": {
    "date": "2026-12-13",
