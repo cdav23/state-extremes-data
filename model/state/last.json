@@ -51,7 +51,7 @@
   "rain": {
    "date": "2026-12-15",
    "name": "NR GASQUET",
-   "v": 0.26
+   "v": 0.28
   },
   "snow": {
    "date": "2026-12-04",
@@ -122,8 +122,8 @@
  "HI": {
   "rain": {
    "date": "2026-12-15",
-   "name": "NR HANA",
-   "v": 0.17
+   "name": "NR MOUNTAIN VIEW",
+   "v": 0.19
   }
  },
  "IA": {
@@ -142,7 +142,7 @@
   "rain": {
    "date": "2026-12-15",
    "name": "NR KOOSKIA",
-   "v": 0.2
+   "v": 0.22
   },
   "snow": {
    "date": "2026-12-14",
@@ -202,7 +202,7 @@
   "rain": {
    "date": "2026-12-15",
    "name": "PATTERSON",
-   "v": 0.07
+   "v": 0.09
   },
   "snow": {
    "date": "2026-01-25",
@@ -214,7 +214,7 @@
   "rain": {
    "date": "2026-12-15",
    "name": "SECONSETT ISLAND",
-   "v": 1.67
+   "v": 1.78
   },
   "snow": {
    "date": "2026-11-13",
@@ -225,8 +225,8 @@
  "MD": {
   "rain": {
    "date": "2026-12-15",
-   "name": "CEDARVILLE",
-   "v": 0.2
+   "name": "CUMBERLAND",
+   "v": 0.23
   },
   "snow": {
    "date": "2026-12-12",
@@ -238,7 +238,7 @@
   "rain": {
    "date": "2026-12-15",
    "name": "NR TURNER",
-   "v": 1.04
+   "v": 1.06
   },
   "snow": {
    "date": "2026-12-06",
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-15",
    "name": "MEACHAM",
-   "v": 0.38
+   "v": 0.43
   },
   "snow": {
    "date": "2026-12-14",
@@ -442,7 +442,7 @@
   "rain": {
    "date": "2026-12-15",
    "name": "CLEARFIELD",
-   "v": 0.35
+   "v": 0.42
   },
   "snow": {
    "date": "2026-12-12",
@@ -465,8 +465,8 @@
  "SC": {
   "rain": {
    "date": "2026-12-15",
-   "name": "MOUNT PLEASANT",
-   "v": 0.14
+   "name": "SPARTANBURG",
+   "v": 0.15
   },
   "snow": {
    "date": "2026-02-08",
@@ -502,7 +502,7 @@
   "rain": {
    "date": "2026-12-15",
    "name": "CROCKET",
-   "v": 0.07
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-13",
@@ -525,8 +525,8 @@
  "VA": {
   "rain": {
    "date": "2026-12-15",
-   "name": "NR JEWELL RIDGE",
-   "v": 0.51
+   "name": "NR POUNDING MILL",
+   "v": 0.58
   },
   "snow": {
    "date": "2026-12-11",
