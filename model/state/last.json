@@ -27,7 +27,7 @@
   "rain": {
    "date": "2026-12-15",
    "name": "PONCA",
-   "v": 0.19
+   "v": 0.21
   },
   "snow": {
    "date": "2026-12-15",
@@ -176,9 +176,9 @@
  },
  "KS": {
   "rain": {
-   "date": "2026-12-14",
-   "name": "BAXTER SPRINGS",
-   "v": 0.14
+   "date": "2026-12-15",
+   "name": "TORONTO",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-05-06",
@@ -226,7 +226,7 @@
   "rain": {
    "date": "2026-12-15",
    "name": "ANNAPOLIS",
-   "v": 0.79
+   "v": 0.8
   },
   "snow": {
    "date": "2026-12-12",
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-15",
    "name": "NR GATES",
-   "v": 0.48
+   "v": 0.55
   },
   "snow": {
    "date": "2026-12-14",
@@ -490,7 +490,7 @@
   "rain": {
    "date": "2026-12-15",
    "name": "BRISTOL",
-   "v": 1.09
+   "v": 1.13
   },
   "snow": {
    "date": "2026-12-11",
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2026-12-15",
-   "name": "NR CARNATION",
-   "v": 1.05
+   "name": "NR SKYKOMISH",
+   "v": 1.08
   },
   "snow": {
    "date": "2026-12-13",
@@ -585,8 +585,8 @@
  "WY": {
   "rain": {
    "date": "2026-12-15",
-   "name": "NR HOBACK",
-   "v": 0.12
+   "name": "NR MAMMOTH",
+   "v": 0.2
   },
   "snow": {
    "date": "2026-12-14",
