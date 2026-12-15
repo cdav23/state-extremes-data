@@ -75,7 +75,7 @@
   "rain": {
    "date": "2026-12-15",
    "name": "WILLIMANTIC",
-   "v": 1.07
+   "v": 1.23
   },
   "snow": {
    "date": "2026-03-03",
@@ -309,8 +309,8 @@
  "NC": {
   "rain": {
    "date": "2026-12-15",
-   "name": "HAYESVILLE",
-   "v": 0.48
+   "name": "NR LAKE SANTEETLAH",
+   "v": 0.49
   },
   "snow": {
    "date": "2026-12-11",
@@ -525,8 +525,8 @@
  "VA": {
   "rain": {
    "date": "2026-12-15",
-   "name": "NR JEWELL RIDGE",
-   "v": 0.14
+   "name": "LEBANON",
+   "v": 0.27
   },
   "snow": {
    "date": "2026-12-11",
@@ -537,8 +537,8 @@
  "VT": {
   "rain": {
    "date": "2026-12-15",
-   "name": "NR CHIMNEY HILL",
-   "v": 0.2
+   "name": "NORTH SPRINGFIELD",
+   "v": 0.23
   },
   "snow": {
    "date": "2026-11-13",
