@@ -14,7 +14,7 @@
  "AL": {
   "rain": {
    "date": "2026-12-15",
-   "name": "TUSKEGEE",
+   "name": "MERIDIANVILLE",
    "v": 0.08
   },
   "snow": {
@@ -62,8 +62,8 @@
  "CO": {
   "rain": {
    "date": "2026-12-15",
-   "name": "NR LYONS",
-   "v": 0.09
+   "name": "NR BRANDON",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-15",
@@ -123,7 +123,7 @@
   "rain": {
    "date": "2026-12-15",
    "name": "NR HALAULA",
-   "v": 0.46
+   "v": 0.48
   }
  },
  "IA": {
@@ -226,7 +226,7 @@
   "rain": {
    "date": "2026-12-15",
    "name": "CEDARVILLE",
-   "v": 0.35
+   "v": 0.36
   },
   "snow": {
    "date": "2026-12-12",
@@ -274,7 +274,7 @@
   "rain": {
    "date": "2026-12-15",
    "name": "FISK",
-   "v": 0.08
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-15",
@@ -393,8 +393,8 @@
  "NY": {
   "rain": {
    "date": "2026-12-15",
-   "name": "WANTAGH",
-   "v": 0.28
+   "name": "BROOKHAVEN",
+   "v": 0.33
   },
   "snow": {
    "date": "2026-12-12",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-15",
    "name": "NR CARNATION",
-   "v": 1.03
+   "v": 1.05
   },
   "snow": {
    "date": "2026-12-13",
