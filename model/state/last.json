@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-15",
    "name": "NR DELTANA",
-   "v": 0.09
+   "v": 0.12
   },
   "snow": {
    "date": "2026-12-14",
@@ -99,7 +99,7 @@
   "rain": {
    "date": "2026-12-15",
    "name": "NR HARBOUR HEIGHTS",
-   "v": 3.2
+   "v": 3.26
   },
   "snow": {
    "date": "2026-01-18",
@@ -357,8 +357,8 @@
  "NJ": {
   "rain": {
    "date": "2026-12-15",
-   "name": "MCGUIRE",
-   "v": 0.45
+   "name": "CHESILHURST",
+   "v": 0.51
   },
   "snow": {
    "date": "2026-03-12",
