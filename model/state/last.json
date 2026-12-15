@@ -99,7 +99,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "SUGARMILL WOODS",
-   "v": 12.06
+   "v": 12.32
   },
   "snow": {
    "date": "2026-01-18",
@@ -111,7 +111,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "BRUNSWICK",
-   "v": 2.78
+   "v": 2.79
   },
   "snow": {
    "date": "2026-11-27",
@@ -345,8 +345,8 @@
  "NH": {
   "rain": {
    "date": "2026-12-14",
-   "name": "NR NORTH WOODSTOCK",
-   "v": 0.32
+   "name": "CONWAY",
+   "v": 0.39
   },
   "snow": {
    "date": "2026-11-15",
@@ -537,8 +537,8 @@
  "VT": {
   "rain": {
    "date": "2026-12-14",
-   "name": "NR UNDERHILL CENTER",
-   "v": 0.4
+   "name": "SPRINGFIELD",
+   "v": 0.36
   },
   "snow": {
    "date": "2026-11-13",
