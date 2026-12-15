@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-15",
    "name": "NR DELTANA",
-   "v": 0.12
+   "v": 0.15
   },
   "snow": {
    "date": "2026-12-14",
@@ -99,7 +99,7 @@
   "rain": {
    "date": "2026-12-15",
    "name": "NR HARBOUR HEIGHTS",
-   "v": 3.26
+   "v": 3.29
   },
   "snow": {
    "date": "2026-01-18",
@@ -297,8 +297,8 @@
  "MT": {
   "rain": {
    "date": "2026-12-15",
-   "name": "HAUGAN",
-   "v": 0.24
+   "name": "TROY",
+   "v": 0.31
   },
   "snow": {
    "date": "2026-12-14",
@@ -309,8 +309,8 @@
  "NC": {
   "rain": {
    "date": "2026-12-15",
-   "name": "HAYESVILLE",
-   "v": 0.71
+   "name": "NR ROBBINSVILLE",
+   "v": 0.86
   },
   "snow": {
    "date": "2026-12-11",
@@ -393,8 +393,8 @@
  "NY": {
   "rain": {
    "date": "2026-12-15",
-   "name": "MANHATTAN",
-   "v": 0.17
+   "name": "DEPOSIT",
+   "v": 0.24
   },
   "snow": {
    "date": "2026-12-12",
@@ -526,7 +526,7 @@
   "rain": {
    "date": "2026-12-15",
    "name": "NR POUNDING MILL",
-   "v": 0.58
+   "v": 0.59
   },
   "snow": {
    "date": "2026-12-11",
@@ -560,9 +560,9 @@
  },
  "WI": {
   "rain": {
-   "date": "2026-12-14",
-   "name": "HAYWARD",
-   "v": 0.06
+   "date": "2026-12-15",
+   "name": "JUNEAU",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-14",
