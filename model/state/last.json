@@ -75,7 +75,7 @@
   "rain": {
    "date": "2026-12-15",
    "name": "WILLIMANTIC",
-   "v": 1.38
+   "v": 1.39
   },
   "snow": {
    "date": "2026-03-03",
@@ -122,8 +122,8 @@
  "HI": {
   "rain": {
    "date": "2026-12-15",
-   "name": "NR WAIMEA",
-   "v": 0.1
+   "name": "NR HANA",
+   "v": 0.17
   }
  },
  "IA": {
@@ -429,8 +429,8 @@
  "OR": {
   "rain": {
    "date": "2026-12-15",
-   "name": "ODELL",
-   "v": 0.3
+   "name": "MEACHAM",
+   "v": 0.38
   },
   "snow": {
    "date": "2026-12-14",
