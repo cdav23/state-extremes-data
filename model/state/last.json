@@ -74,8 +74,8 @@
  "CT": {
   "rain": {
    "date": "2026-12-14",
-   "name": "DANBURY",
-   "v": 1.42
+   "name": "WILLIMANTIC",
+   "v": 1.52
   },
   "snow": {
    "date": "2026-03-03",
@@ -158,8 +158,8 @@
   },
   "snow": {
    "date": "2026-12-14",
-   "name": "NR MAHOMET",
-   "v": 4.0
+   "name": "MAHOMET",
+   "v": 5.6
   }
  },
  "IN": {
@@ -190,7 +190,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "BOWLING GREEN",
-   "v": 2.11
+   "v": 2.13
   },
   "snow": {
    "date": "2026-11-27",
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "NR UKIAH",
-   "v": 0.72
+   "v": 0.75
   },
   "snow": {
    "date": "2026-12-14",
@@ -454,7 +454,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "WESTERLY",
-   "v": 0.33
+   "v": 0.38
   },
   "snow": {
    "date": "2026-03-03",
