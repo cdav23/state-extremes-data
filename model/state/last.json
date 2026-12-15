@@ -99,7 +99,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "SUGARMILL WOODS",
-   "v": 11.72
+   "v": 11.92
   },
   "snow": {
    "date": "2026-01-18",
@@ -254,8 +254,8 @@
   },
   "snow": {
    "date": "2026-12-14",
-   "name": "NR OKEMOS",
-   "v": 5.6
+   "name": "FAIRGROVE",
+   "v": 7.6
   }
  },
  "MN": {
@@ -490,7 +490,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "PALMERSVILLE",
-   "v": 1.18
+   "v": 1.19
   },
   "snow": {
    "date": "2026-12-11",
@@ -538,7 +538,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "NR UNDERHILL CENTER",
-   "v": 0.38
+   "v": 0.4
   },
   "snow": {
    "date": "2026-11-13",
