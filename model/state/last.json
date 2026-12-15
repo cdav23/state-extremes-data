@@ -75,7 +75,7 @@
   "rain": {
    "date": "2026-12-15",
    "name": "WILLIMANTIC",
-   "v": 1.23
+   "v": 1.27
   },
   "snow": {
    "date": "2026-03-03",
@@ -465,8 +465,8 @@
  "SC": {
   "rain": {
    "date": "2026-12-15",
-   "name": "SPARTANBURG",
-   "v": 0.09
+   "name": "AWENDAW",
+   "v": 0.1
   },
   "snow": {
    "date": "2026-02-08",
@@ -526,7 +526,7 @@
   "rain": {
    "date": "2026-12-15",
    "name": "NR JEWELL RIDGE",
-   "v": 0.41
+   "v": 0.42
   },
   "snow": {
    "date": "2026-12-11",
@@ -538,7 +538,7 @@
   "rain": {
    "date": "2026-12-15",
    "name": "NORTH SPRINGFIELD",
-   "v": 0.23
+   "v": 0.24
   },
   "snow": {
    "date": "2026-11-13",
@@ -549,7 +549,7 @@
  "WA": {
   "rain": {
    "date": "2026-12-15",
-   "name": "NR ASHFORD",
+   "name": "NR MARBLEMOUNT",
    "v": 0.23
   },
   "snow": {
