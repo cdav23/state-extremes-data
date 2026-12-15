@@ -87,7 +87,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "HOCKESSIN",
-   "v": 2.13
+   "v": 2.14
   },
   "snow": {
    "date": "2026-03-12",
@@ -111,7 +111,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "BRUNSWICK",
-   "v": 2.81
+   "v": 2.87
   },
   "snow": {
    "date": "2026-11-27",
@@ -238,7 +238,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "BETHEL",
-   "v": 0.42
+   "v": 0.54
   },
   "snow": {
    "date": "2026-12-06",
@@ -345,8 +345,8 @@
  "NH": {
   "rain": {
    "date": "2026-12-14",
-   "name": "CONWAY",
-   "v": 0.39
+   "name": "NASHUA",
+   "v": 0.42
   },
   "snow": {
    "date": "2026-11-15",
@@ -358,7 +358,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "GREAT NOTCH",
-   "v": 2.13
+   "v": 2.14
   },
   "snow": {
    "date": "2026-03-12",
@@ -393,8 +393,8 @@
  "NY": {
   "rain": {
    "date": "2026-12-14",
-   "name": "POINT LOOKOUT",
-   "v": 5.75
+   "name": "WHITE PLAINS",
+   "v": 2.33
   },
   "snow": {
    "date": "2026-12-12",
@@ -441,8 +441,8 @@
  "PA": {
   "rain": {
    "date": "2026-12-14",
-   "name": "COATESVILLE",
-   "v": 2.15
+   "name": "TOUGHKENAMON",
+   "v": 2.22
   },
   "snow": {
    "date": "2026-12-12",
@@ -454,7 +454,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "PAWTUCKET",
-   "v": 0.85
+   "v": 1.18
   },
   "snow": {
    "date": "2026-03-03",
@@ -514,7 +514,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "NR HYRUM",
-   "v": 0.08
+   "v": 0.1
   },
   "snow": {
    "date": "2026-12-06",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "QUILLAYUTE STATE",
-   "v": 1.94
+   "v": 2.35
   },
   "snow": {
    "date": "2026-12-13",
