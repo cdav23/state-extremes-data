@@ -75,7 +75,7 @@
   "rain": {
    "date": "2026-12-15",
    "name": "WILLIMANTIC",
-   "v": 1.51
+   "v": 1.53
   },
   "snow": {
    "date": "2026-03-03",
@@ -273,8 +273,8 @@
  "MO": {
   "rain": {
    "date": "2026-12-15",
-   "name": "MEHLVILLE",
-   "v": 0.17
+   "name": "BUTTERFIELD",
+   "v": 0.21
   },
   "snow": {
    "date": "2026-12-15",
@@ -585,8 +585,8 @@
  "WY": {
   "rain": {
    "date": "2026-12-15",
-   "name": "NR LANDER",
-   "v": 0.08
+   "name": "NR ALCOVA",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-14",
