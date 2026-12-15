@@ -75,7 +75,7 @@
   "rain": {
    "date": "2026-12-15",
    "name": "WILLIMANTIC",
-   "v": 1.58
+   "v": 1.59
   },
   "snow": {
    "date": "2026-03-03",
@@ -274,7 +274,7 @@
   "rain": {
    "date": "2026-12-15",
    "name": "NR PLATO",
-   "v": 0.41
+   "v": 0.46
   },
   "snow": {
    "date": "2026-12-15",
@@ -513,8 +513,8 @@
  "UT": {
   "rain": {
    "date": "2026-12-15",
-   "name": "NR OAKLEY",
-   "v": 0.13
+   "name": "MOUNTAIN GREEN",
+   "v": 0.15
   },
   "snow": {
    "date": "2026-12-06",
