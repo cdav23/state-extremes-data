@@ -87,7 +87,7 @@
   "rain": {
    "date": "2026-12-15",
    "name": "NR KENTON",
-   "v": 0.76
+   "v": 0.77
   },
   "snow": {
    "date": "2026-03-12",
@@ -142,7 +142,7 @@
   "rain": {
    "date": "2026-12-15",
    "name": "NR KOOSKIA",
-   "v": 0.35
+   "v": 0.37
   },
   "snow": {
    "date": "2026-12-14",
@@ -152,21 +152,21 @@
  },
  "IL": {
   "rain": {
-   "date": "2026-12-14",
-   "name": "METROPOLIS",
-   "v": 0.97
+   "date": "2026-12-15",
+   "name": "NR MARION",
+   "v": 0.1
   },
   "snow": {
    "date": "2026-12-15",
-   "name": "NR JAMAICA",
-   "v": 5.2
+   "name": "NR LAKE OF THE WOODS",
+   "v": 5.4
   }
  },
  "IN": {
   "rain": {
    "date": "2026-12-15",
-   "name": "SOUTH BEND",
-   "v": 0.15
+   "name": "HUNTINGTON",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-15",
@@ -202,7 +202,7 @@
   "rain": {
    "date": "2026-12-15",
    "name": "PATTERSON",
-   "v": 0.13
+   "v": 0.14
   },
   "snow": {
    "date": "2026-01-25",
@@ -357,8 +357,8 @@
  "NJ": {
   "rain": {
    "date": "2026-12-15",
-   "name": "CHESILHURST",
-   "v": 0.51
+   "name": "MCGUIRE",
+   "v": 0.54
   },
   "snow": {
    "date": "2026-03-12",
@@ -393,7 +393,7 @@
  "NY": {
   "rain": {
    "date": "2026-12-15",
-   "name": "NR WITHERBEE",
+   "name": "MANHATTAN",
    "v": 0.17
   },
   "snow": {
@@ -465,8 +465,8 @@
  "SC": {
   "rain": {
    "date": "2026-12-15",
-   "name": "NR MONARCH MILL",
-   "v": 0.24
+   "name": "ROCK HILL",
+   "v": 0.3
   },
   "snow": {
    "date": "2026-02-08",
@@ -573,8 +573,8 @@
  "WV": {
   "rain": {
    "date": "2026-12-15",
-   "name": "NR WEST UNION",
-   "v": 0.51
+   "name": "NR HELVETIA",
+   "v": 0.52
   },
   "snow": {
    "date": "2026-12-12",
