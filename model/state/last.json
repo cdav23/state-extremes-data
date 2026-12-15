@@ -225,8 +225,8 @@
  "MD": {
   "rain": {
    "date": "2026-12-15",
-   "name": "OAKLAND",
-   "v": 0.12
+   "name": "CEDARVILLE",
+   "v": 0.2
   },
   "snow": {
    "date": "2026-12-12",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-15",
    "name": "NR CARNATION",
-   "v": 0.65
+   "v": 0.74
   },
   "snow": {
    "date": "2026-12-13",
@@ -584,9 +584,9 @@
  },
  "WY": {
   "rain": {
-   "date": "2026-12-14",
-   "name": "NR ALTA",
-   "v": 0.17
+   "date": "2026-12-15",
+   "name": "NR LANDER",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-14",
