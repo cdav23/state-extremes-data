@@ -50,8 +50,8 @@
  "CA": {
   "rain": {
    "date": "2026-12-15",
-   "name": "NR LONE PINE",
-   "v": 0.19
+   "name": "FORT DICK",
+   "v": 0.18
   },
   "snow": {
    "date": "2026-12-04",
@@ -99,7 +99,7 @@
   "rain": {
    "date": "2026-12-15",
    "name": "ONA",
-   "v": 2.13
+   "v": 2.46
   },
   "snow": {
    "date": "2026-01-18",
@@ -297,8 +297,8 @@
  "MT": {
   "rain": {
    "date": "2026-12-15",
-   "name": "NR SUPERIOR",
-   "v": 0.05
+   "name": "TROY",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-14",
@@ -346,7 +346,7 @@
   "rain": {
    "date": "2026-12-15",
    "name": "CONWAY",
-   "v": 0.76
+   "v": 0.84
   },
   "snow": {
    "date": "2026-11-15",
@@ -429,8 +429,8 @@
  "OR": {
   "rain": {
    "date": "2026-12-15",
-   "name": "BROOKINGS",
-   "v": 0.21
+   "name": "NR CASCADE LOCKS",
+   "v": 0.23
   },
   "snow": {
    "date": "2026-12-14",
@@ -526,7 +526,7 @@
   "rain": {
    "date": "2026-12-15",
    "name": "NR JEWELL RIDGE",
-   "v": 0.42
+   "v": 0.45
   },
   "snow": {
    "date": "2026-12-11",
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2026-12-15",
-   "name": "MONROE",
-   "v": 0.26
+   "name": "MARBLEMOUNT",
+   "v": 0.41
   },
   "snow": {
    "date": "2026-12-13",
