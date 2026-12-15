@@ -285,8 +285,8 @@
  "MS": {
   "rain": {
    "date": "2026-12-15",
-   "name": "NR REDWOOD",
-   "v": 0.09
+   "name": "CLEVELAND",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-01-24",
@@ -301,9 +301,9 @@
    "v": 0.38
   },
   "snow": {
-   "date": "2026-12-14",
-   "name": "DARKHORSE LAKE SNOTEL",
-   "v": 15.0
+   "date": "2026-12-15",
+   "name": "NR CONDON",
+   "v": 3.0
   }
  },
  "NC": {
@@ -538,7 +538,7 @@
   "rain": {
    "date": "2026-12-15",
    "name": "NR CHIMNEY HILL",
-   "v": 0.33
+   "v": 0.36
   },
   "snow": {
    "date": "2026-11-13",
