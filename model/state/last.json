@@ -15,7 +15,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "BREWTON",
-   "v": 4.8
+   "v": 5.0
   },
   "snow": {
    "date": "2026-03-16",
@@ -75,7 +75,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "DANBURY",
-   "v": 1.71
+   "v": 1.74
   },
   "snow": {
    "date": "2026-03-03",
@@ -254,8 +254,8 @@
   },
   "snow": {
    "date": "2026-12-14",
-   "name": "FAIRGROVE",
-   "v": 7.6
+   "name": "PORT AUSTIN",
+   "v": 8.0
   }
  },
  "MN": {
@@ -345,8 +345,8 @@
  "NH": {
   "rain": {
    "date": "2026-12-14",
-   "name": "CONWAY",
-   "v": 0.28
+   "name": "NR NORTH WOODSTOCK",
+   "v": 0.32
   },
   "snow": {
    "date": "2026-11-15",
