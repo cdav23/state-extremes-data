@@ -190,7 +190,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "BOWLING GREEN",
-   "v": 2.07
+   "v": 2.11
   },
   "snow": {
    "date": "2026-11-27",
@@ -298,7 +298,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "NR EVARO",
-   "v": 0.17
+   "v": 0.18
   },
   "snow": {
    "date": "2026-12-14",
@@ -345,8 +345,8 @@
  "NH": {
   "rain": {
    "date": "2026-12-14",
-   "name": "NR DURHAM",
-   "v": 0.18
+   "name": "NORTH WOODSTOCK",
+   "v": 0.23
   },
   "snow": {
    "date": "2026-11-15",
@@ -357,8 +357,8 @@
  "NJ": {
   "rain": {
    "date": "2026-12-14",
-   "name": "TRENTON",
-   "v": 1.26
+   "name": "LINDEN",
+   "v": 1.28
   },
   "snow": {
    "date": "2026-03-12",
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "NR UKIAH",
-   "v": 0.7
+   "v": 0.72
   },
   "snow": {
    "date": "2026-12-14",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "NR SWEDE HEAVEN",
-   "v": 1.58
+   "v": 1.59
   },
   "snow": {
    "date": "2026-12-13",
