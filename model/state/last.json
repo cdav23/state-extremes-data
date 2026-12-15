@@ -2,8 +2,8 @@
  "AK": {
   "rain": {
    "date": "2026-12-14",
-   "name": "NR HOLLIS",
-   "v": 1.53
+   "name": "NR SITKA",
+   "v": 1.73
   },
   "snow": {
    "date": "2026-12-14",
@@ -87,7 +87,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "HOCKESSIN",
-   "v": 2.05
+   "v": 2.13
   },
   "snow": {
    "date": "2026-03-12",
@@ -111,7 +111,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "BRUNSWICK",
-   "v": 2.77
+   "v": 2.78
   },
   "snow": {
    "date": "2026-11-27",
@@ -166,7 +166,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "BROOKVILLE",
-   "v": 1.49
+   "v": 1.54
   },
   "snow": {
    "date": "2026-12-14",
@@ -238,7 +238,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "BETHEL",
-   "v": 0.31
+   "v": 0.4
   },
   "snow": {
    "date": "2026-12-06",
@@ -358,7 +358,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "GREAT NOTCH",
-   "v": 2.05
+   "v": 2.13
   },
   "snow": {
    "date": "2026-03-12",
@@ -442,7 +442,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "COATESVILLE",
-   "v": 2.13
+   "v": 2.15
   },
   "snow": {
    "date": "2026-12-12",
@@ -453,8 +453,8 @@
  "RI": {
   "rain": {
    "date": "2026-12-14",
-   "name": "PROVIDENCE",
-   "v": 0.68
+   "name": "PAWTUCKET",
+   "v": 0.85
   },
   "snow": {
    "date": "2026-03-03",
@@ -514,7 +514,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "NR HYRUM",
-   "v": 0.07
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-06",
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2026-12-14",
-   "name": "NR SWEDE HEAVEN",
-   "v": 1.6
+   "name": "QUILLAYUTE STATE",
+   "v": 1.94
   },
   "snow": {
    "date": "2026-12-13",
