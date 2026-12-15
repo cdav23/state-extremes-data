@@ -86,8 +86,8 @@
  "DE": {
   "rain": {
    "date": "2026-12-15",
-   "name": "NR KENTON",
-   "v": 0.07
+   "name": "NR TOWNSEND",
+   "v": 0.2
   },
   "snow": {
    "date": "2026-03-12",
@@ -99,7 +99,7 @@
   "rain": {
    "date": "2026-12-15",
    "name": "NR HARBOUR HEIGHTS",
-   "v": 2.85
+   "v": 3.03
   },
   "snow": {
    "date": "2026-01-18",
@@ -346,7 +346,7 @@
   "rain": {
    "date": "2026-12-15",
    "name": "CONWAY",
-   "v": 0.9
+   "v": 0.91
   },
   "snow": {
    "date": "2026-11-15",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-15",
    "name": "NR CARNATION",
-   "v": 0.82
+   "v": 0.89
   },
   "snow": {
    "date": "2026-12-13",
