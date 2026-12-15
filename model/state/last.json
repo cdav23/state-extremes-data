@@ -51,7 +51,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "KIRKWOOD",
-   "v": 0.79
+   "v": 0.81
   },
   "snow": {
    "date": "2026-12-04",
@@ -238,7 +238,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "BETHEL",
-   "v": 0.2
+   "v": 0.22
   },
   "snow": {
    "date": "2026-12-06",
@@ -286,7 +286,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "NR BELZONI",
-   "v": 2.0
+   "v": 3.0
   },
   "snow": {
    "date": "2026-01-24",
@@ -345,8 +345,8 @@
  "NH": {
   "rain": {
    "date": "2026-12-14",
-   "name": "NORTH WOODSTOCK",
-   "v": 0.23
+   "name": "NR NORTH WOODSTOCK",
+   "v": 0.28
   },
   "snow": {
    "date": "2026-11-15",
@@ -454,7 +454,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "WESTERLY",
-   "v": 0.32
+   "v": 0.33
   },
   "snow": {
    "date": "2026-03-03",
@@ -466,7 +466,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "NR HILTON HEAD ISLAND",
-   "v": 5.2
+   "v": 5.21
   },
   "snow": {
    "date": "2026-02-08",
