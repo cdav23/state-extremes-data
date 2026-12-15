@@ -2,8 +2,8 @@
  "AK": {
   "rain": {
    "date": "2026-12-15",
-   "name": "YAKUTAT",
-   "v": 0.07
+   "name": "NR CORDOVA",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-14",
@@ -51,7 +51,7 @@
   "rain": {
    "date": "2026-12-15",
    "name": "FORT DICK",
-   "v": 0.21
+   "v": 0.22
   },
   "snow": {
    "date": "2026-12-04",
@@ -75,7 +75,7 @@
   "rain": {
    "date": "2026-12-15",
    "name": "WILLIMANTIC",
-   "v": 1.27
+   "v": 1.38
   },
   "snow": {
    "date": "2026-03-03",
@@ -122,8 +122,8 @@
  "HI": {
   "rain": {
    "date": "2026-12-15",
-   "name": "TIKI GARDENS",
-   "v": 0.05
+   "name": "NR WAIMEA",
+   "v": 0.1
   }
  },
  "IA": {
@@ -142,7 +142,7 @@
   "rain": {
    "date": "2026-12-15",
    "name": "NR KOOSKIA",
-   "v": 0.17
+   "v": 0.2
   },
   "snow": {
    "date": "2026-12-14",
@@ -202,7 +202,7 @@
   "rain": {
    "date": "2026-12-15",
    "name": "PATTERSON",
-   "v": 0.06
+   "v": 0.07
   },
   "snow": {
    "date": "2026-01-25",
@@ -214,7 +214,7 @@
   "rain": {
    "date": "2026-12-15",
    "name": "PLYMOUTH",
-   "v": 0.8
+   "v": 0.81
   },
   "snow": {
    "date": "2026-11-13",
@@ -238,7 +238,7 @@
   "rain": {
    "date": "2026-12-15",
    "name": "NR TURNER",
-   "v": 1.0
+   "v": 1.04
   },
   "snow": {
    "date": "2026-12-06",
@@ -254,8 +254,8 @@
   },
   "snow": {
    "date": "2026-12-15",
-   "name": "EATON RAPIDS",
-   "v": 6.6
+   "name": "NR BIRCH RUN",
+   "v": 7.3
   }
  },
  "MN": {
@@ -370,7 +370,7 @@
   "rain": {
    "date": "2026-12-15",
    "name": "NR DULCE",
-   "v": 0.05
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-14",
@@ -429,8 +429,8 @@
  "OR": {
   "rain": {
    "date": "2026-12-15",
-   "name": "NR GATES",
-   "v": 0.26
+   "name": "ODELL",
+   "v": 0.3
   },
   "snow": {
    "date": "2026-12-14",
@@ -441,8 +441,8 @@
  "PA": {
   "rain": {
    "date": "2026-12-15",
-   "name": "MAPLETOWN",
-   "v": 0.27
+   "name": "CLEARFIELD",
+   "v": 0.35
   },
   "snow": {
    "date": "2026-12-12",
@@ -465,8 +465,8 @@
  "SC": {
   "rain": {
    "date": "2026-12-15",
-   "name": "CHARLESTON",
-   "v": 0.13
+   "name": "MOUNT PLEASANT",
+   "v": 0.14
   },
   "snow": {
    "date": "2026-02-08",
@@ -490,7 +490,7 @@
   "rain": {
    "date": "2026-12-15",
    "name": "BRISTOL",
-   "v": 0.88
+   "v": 1.07
   },
   "snow": {
    "date": "2026-12-11",
@@ -502,7 +502,7 @@
   "rain": {
    "date": "2026-12-15",
    "name": "CROCKET",
-   "v": 0.06
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-13",
@@ -526,7 +526,7 @@
   "rain": {
    "date": "2026-12-15",
    "name": "NR JEWELL RIDGE",
-   "v": 0.46
+   "v": 0.48
   },
   "snow": {
    "date": "2026-12-11",
