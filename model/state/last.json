@@ -226,7 +226,7 @@
   "rain": {
    "date": "2026-12-15",
    "name": "ANNAPOLIS",
-   "v": 0.76
+   "v": 0.78
   },
   "snow": {
    "date": "2026-12-12",
@@ -273,8 +273,8 @@
  "MO": {
   "rain": {
    "date": "2026-12-15",
-   "name": "NR MOUNTAIN VIEW",
-   "v": 0.22
+   "name": "NR PLATO",
+   "v": 0.4
   },
   "snow": {
    "date": "2026-12-15",
@@ -538,7 +538,7 @@
   "rain": {
    "date": "2026-12-15",
    "name": "NR CHIMNEY HILL",
-   "v": 0.31
+   "v": 0.32
   },
   "snow": {
    "date": "2026-11-13",
