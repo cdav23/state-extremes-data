@@ -111,7 +111,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "BRUNSWICK",
-   "v": 2.79
+   "v": 2.81
   },
   "snow": {
    "date": "2026-11-27",
@@ -238,7 +238,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "BETHEL",
-   "v": 0.4
+   "v": 0.42
   },
   "snow": {
    "date": "2026-12-06",
@@ -537,8 +537,8 @@
  "VT": {
   "rain": {
    "date": "2026-12-14",
-   "name": "SPRINGFIELD",
-   "v": 0.36
+   "name": "NR CHIMNEY HILL",
+   "v": 0.5
   },
   "snow": {
    "date": "2026-11-13",
