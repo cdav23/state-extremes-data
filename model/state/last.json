@@ -2,13 +2,13 @@
  "AK": {
   "rain": {
    "date": "2026-12-15",
-   "name": "NR DELTANA",
-   "v": 0.23
+   "name": "NR CORDOVA",
+   "v": 0.13
   },
   "snow": {
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "name": "HAINES CUSTOMS",
-   "v": 14.0
+   "v": 10.0
   }
  },
  "AL": {
@@ -26,7 +26,7 @@
  "AR": {
   "rain": {
    "date": "2026-12-15",
-   "name": "PONCA",
+   "name": "NR EUREKA SPRINGS",
    "v": 0.14
   },
   "snow": {
@@ -99,7 +99,7 @@
   "rain": {
    "date": "2026-12-15",
    "name": "ONA",
-   "v": 3.6
+   "v": 3.62
   },
   "snow": {
    "date": "2026-01-18",
@@ -142,7 +142,7 @@
   "rain": {
    "date": "2026-12-15",
    "name": "NR PIERCE",
-   "v": 0.42
+   "v": 0.46
   },
   "snow": {
    "date": "2026-12-14",
@@ -226,7 +226,7 @@
   "rain": {
    "date": "2026-12-15",
    "name": "ADELPHI",
-   "v": 0.55
+   "v": 0.59
   },
   "snow": {
    "date": "2026-12-12",
@@ -249,8 +249,8 @@
  "MI": {
   "rain": {
    "date": "2026-12-15",
-   "name": "COMSTOCK PARK",
-   "v": 0.8
+   "name": "HOLT",
+   "v": 4.3
   },
   "snow": {
    "date": "2026-12-15",
@@ -370,7 +370,7 @@
   "rain": {
    "date": "2026-12-15",
    "name": "NR LAS VEGAS",
-   "v": 0.42
+   "v": 0.44
   },
   "snow": {
    "date": "2026-12-14",
@@ -453,8 +453,8 @@
  "RI": {
   "rain": {
    "date": "2026-12-15",
-   "name": "WESTERLY",
-   "v": 0.58
+   "name": "KINGSTON",
+   "v": 0.59
   },
   "snow": {
    "date": "2026-03-03",
