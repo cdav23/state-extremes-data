@@ -110,8 +110,8 @@
  "GA": {
   "rain": {
    "date": "2026-12-15",
-   "name": "CHEROKEE",
-   "v": 0.44
+   "name": "PEACHTREE CITY",
+   "v": 0.55
   },
   "snow": {
    "date": "2026-11-27",
@@ -166,7 +166,7 @@
   "rain": {
    "date": "2026-12-15",
    "name": "SOUTH BEND",
-   "v": 0.06
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-14",
@@ -190,7 +190,7 @@
   "rain": {
    "date": "2026-12-15",
    "name": "PIKEVILLE",
-   "v": 0.31
+   "v": 0.37
   },
   "snow": {
    "date": "2026-11-27",
@@ -213,8 +213,8 @@
  "MA": {
   "rain": {
    "date": "2026-12-15",
-   "name": "NR BARRE",
-   "v": 0.32
+   "name": "PLYMOUTH",
+   "v": 0.43
   },
   "snow": {
    "date": "2026-11-13",
@@ -226,7 +226,7 @@
   "rain": {
    "date": "2026-12-15",
    "name": "FREDERICK",
-   "v": 0.05
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-12",
@@ -237,8 +237,8 @@
  "ME": {
   "rain": {
    "date": "2026-12-15",
-   "name": "PORTLAND JET",
-   "v": 0.38
+   "name": "WISCASSET",
+   "v": 0.61
   },
   "snow": {
    "date": "2026-12-06",
@@ -250,7 +250,7 @@
   "rain": {
    "date": "2026-12-15",
    "name": "ANN ARBOR",
-   "v": 0.13
+   "v": 0.15
   },
   "snow": {
    "date": "2026-12-14",
@@ -310,7 +310,7 @@
   "rain": {
    "date": "2026-12-15",
    "name": "HAYESVILLE",
-   "v": 0.44
+   "v": 0.48
   },
   "snow": {
    "date": "2026-12-11",
@@ -345,8 +345,8 @@
  "NH": {
   "rain": {
    "date": "2026-12-15",
-   "name": "CONWAY",
-   "v": 0.54
+   "name": "NR CENTER SANDWICH",
+   "v": 0.58
   },
   "snow": {
    "date": "2026-11-15",
@@ -453,8 +453,8 @@
  "RI": {
   "rain": {
    "date": "2026-12-15",
-   "name": "PROVIDENCE",
-   "v": 0.27
+   "name": "PAWTUCKET",
+   "v": 0.35
   },
   "snow": {
    "date": "2026-03-03",
@@ -465,8 +465,8 @@
  "SC": {
   "rain": {
    "date": "2026-12-15",
-   "name": "NR CAESARS HEAD",
-   "v": 0.05
+   "name": "SPARTANBURG",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-02-08",
@@ -490,7 +490,7 @@
   "rain": {
    "date": "2026-12-15",
    "name": "NR GATLINBURG",
-   "v": 0.35
+   "v": 0.39
   },
   "snow": {
    "date": "2026-12-11",
@@ -525,8 +525,8 @@
  "VA": {
   "rain": {
    "date": "2026-12-15",
-   "name": "NORTON",
-   "v": 0.08
+   "name": "CLINTWOOD",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-11",
@@ -574,7 +574,7 @@
   "rain": {
    "date": "2026-12-15",
    "name": "WEST HAMLIN",
-   "v": 0.4
+   "v": 0.44
   },
   "snow": {
    "date": "2026-12-12",
