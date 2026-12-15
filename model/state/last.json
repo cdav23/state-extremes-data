@@ -98,8 +98,8 @@
  "FL": {
   "rain": {
    "date": "2026-12-15",
-   "name": "GROVE CITY",
-   "v": 1.22
+   "name": "ONA",
+   "v": 1.45
   },
   "snow": {
    "date": "2026-01-18",
@@ -213,8 +213,8 @@
  "MA": {
   "rain": {
    "date": "2026-12-15",
-   "name": "PLYMOUTH",
-   "v": 0.28
+   "name": "MILTON",
+   "v": 0.31
   },
   "snow": {
    "date": "2026-11-13",
@@ -345,8 +345,8 @@
  "NH": {
   "rain": {
    "date": "2026-12-15",
-   "name": "NR CENTER SANDWICH",
-   "v": 0.32
+   "name": "CONWAY",
+   "v": 0.54
   },
   "snow": {
    "date": "2026-11-15",
@@ -357,8 +357,8 @@
  "NJ": {
   "rain": {
    "date": "2026-12-15",
-   "name": "NR CRANDON LAKES",
-   "v": 0.05
+   "name": "FRANKLIN LAKES",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-03-12",
@@ -393,8 +393,8 @@
  "NY": {
   "rain": {
    "date": "2026-12-15",
-   "name": "BUFFALO",
-   "v": 0.11
+   "name": "NR WITHERBEE",
+   "v": 0.16
   },
   "snow": {
    "date": "2026-12-12",
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "NR HEBO",
-   "v": 0.85
+   "v": 1.04
   },
   "snow": {
    "date": "2026-12-14",
