@@ -2,8 +2,8 @@
  "AK": {
   "rain": {
    "date": "2026-12-15",
-   "name": "NR HYDER",
-   "v": 0.08
+   "name": "NR METLAKATLA",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-14",
@@ -141,8 +141,8 @@
  "ID": {
   "rain": {
    "date": "2026-12-15",
-   "name": "NR KOOSKIA",
-   "v": 0.22
+   "name": "NR PRINCETON",
+   "v": 0.23
   },
   "snow": {
    "date": "2026-12-14",
@@ -225,8 +225,8 @@
  "MD": {
   "rain": {
    "date": "2026-12-15",
-   "name": "CUMBERLAND",
-   "v": 0.23
+   "name": "CEDARVILLE",
+   "v": 0.35
   },
   "snow": {
    "date": "2026-12-12",
@@ -272,9 +272,9 @@
  },
  "MO": {
   "rain": {
-   "date": "2026-12-14",
-   "name": "SIKESTON",
-   "v": 0.92
+   "date": "2026-12-15",
+   "name": "FISK",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-14",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-15",
    "name": "NR CARNATION",
-   "v": 0.74
+   "v": 0.82
   },
   "snow": {
    "date": "2026-12-13",
