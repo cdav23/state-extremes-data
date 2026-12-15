@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-15",
    "name": "NR DELTANA",
-   "v": 0.21
+   "v": 0.23
   },
   "snow": {
    "date": "2026-12-14",
@@ -26,7 +26,7 @@
  "AR": {
   "rain": {
    "date": "2026-12-15",
-   "name": "PONCA",
+   "name": "NR EUREKA SPRINGS",
    "v": 0.1
   },
   "snow": {
@@ -99,7 +99,7 @@
   "rain": {
    "date": "2026-12-15",
    "name": "ONA",
-   "v": 3.53
+   "v": 3.6
   },
   "snow": {
    "date": "2026-01-18",
@@ -142,7 +142,7 @@
   "rain": {
    "date": "2026-12-15",
    "name": "NR PIERCE",
-   "v": 0.41
+   "v": 0.42
   },
   "snow": {
    "date": "2026-12-14",
@@ -153,8 +153,8 @@
  "IL": {
   "rain": {
    "date": "2026-12-15",
-   "name": "NR MARION",
-   "v": 0.24
+   "name": "EVERGREEN PARK",
+   "v": 0.25
   },
   "snow": {
    "date": "2026-12-15",
@@ -190,7 +190,7 @@
   "rain": {
    "date": "2026-12-15",
    "name": "PIKEVILLE",
-   "v": 0.37
+   "v": 0.38
   },
   "snow": {
    "date": "2026-11-27",
