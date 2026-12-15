@@ -74,8 +74,8 @@
  "CT": {
   "rain": {
    "date": "2026-12-15",
-   "name": "WALLINGFORD CENTER",
-   "v": 0.36
+   "name": "WILLIMANTIC",
+   "v": 0.67
   },
   "snow": {
    "date": "2026-03-03",
@@ -110,8 +110,8 @@
  "GA": {
   "rain": {
    "date": "2026-12-15",
-   "name": "CARTERSVILLE",
-   "v": 0.32
+   "name": "CHEROKEE",
+   "v": 0.44
   },
   "snow": {
    "date": "2026-11-27",
@@ -164,9 +164,9 @@
  },
  "IN": {
   "rain": {
-   "date": "2026-12-14",
-   "name": "BROOKVILLE",
-   "v": 1.54
+   "date": "2026-12-15",
+   "name": "SOUTH BEND",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-14",
@@ -213,8 +213,8 @@
  "MA": {
   "rain": {
    "date": "2026-12-15",
-   "name": "MILTON",
-   "v": 0.22
+   "name": "PLYMOUTH",
+   "v": 0.28
   },
   "snow": {
    "date": "2026-11-13",
@@ -224,9 +224,9 @@
  },
  "MD": {
   "rain": {
-   "date": "2026-12-14",
-   "name": "PYLESVILLE",
-   "v": 2.84
+   "date": "2026-12-15",
+   "name": "FREDERICK",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-12",
@@ -237,8 +237,8 @@
  "ME": {
   "rain": {
    "date": "2026-12-15",
-   "name": "NR NORTH BERWICK",
-   "v": 0.22
+   "name": "RUMFORD",
+   "v": 0.32
   },
   "snow": {
    "date": "2026-12-06",
@@ -250,7 +250,7 @@
   "rain": {
    "date": "2026-12-15",
    "name": "ANN ARBOR",
-   "v": 0.06
+   "v": 0.13
   },
   "snow": {
    "date": "2026-12-14",
@@ -309,8 +309,8 @@
  "NC": {
   "rain": {
    "date": "2026-12-15",
-   "name": "NR LAKE SANTEETLAH",
-   "v": 0.33
+   "name": "HAYESVILLE",
+   "v": 0.44
   },
   "snow": {
    "date": "2026-12-11",
@@ -345,8 +345,8 @@
  "NH": {
   "rain": {
    "date": "2026-12-15",
-   "name": "CONWAY",
-   "v": 0.21
+   "name": "NR CENTER SANDWICH",
+   "v": 0.32
   },
   "snow": {
    "date": "2026-11-15",
@@ -393,7 +393,7 @@
  "NY": {
   "rain": {
    "date": "2026-12-15",
-   "name": "NR WITHERBEE",
+   "name": "BUFFALO",
    "v": 0.11
   },
   "snow": {
@@ -453,8 +453,8 @@
  "RI": {
   "rain": {
    "date": "2026-12-15",
-   "name": "KINGSTON",
-   "v": 0.2
+   "name": "PAWTUCKET",
+   "v": 0.27
   },
   "snow": {
    "date": "2026-03-03",
@@ -464,9 +464,9 @@
  },
  "SC": {
   "rain": {
-   "date": "2026-12-14",
-   "name": "NR HILTON HEAD ISLAND",
-   "v": 5.21
+   "date": "2026-12-15",
+   "name": "SPARTANBURG",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-02-08",
@@ -488,9 +488,9 @@
  },
  "TN": {
   "rain": {
-   "date": "2026-12-14",
-   "name": "PALMERSVILLE",
-   "v": 1.19
+   "date": "2026-12-15",
+   "name": "NR GATLINBURG",
+   "v": 0.35
   },
   "snow": {
    "date": "2026-12-11",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "QUILLAYUTE STATE",
-   "v": 2.49
+   "v": 2.55
   },
   "snow": {
    "date": "2026-12-13",
@@ -573,8 +573,8 @@
  "WV": {
   "rain": {
    "date": "2026-12-15",
-   "name": "WAYNE",
-   "v": 0.24
+   "name": "WEST HAMLIN",
+   "v": 0.4
   },
   "snow": {
    "date": "2026-12-12",
