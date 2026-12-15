@@ -15,7 +15,7 @@
   "rain": {
    "date": "2026-12-15",
    "name": "MERIDIANVILLE",
-   "v": 0.08
+   "v": 0.09
   },
   "snow": {
    "date": "2026-03-16",
@@ -26,8 +26,8 @@
  "AR": {
   "rain": {
    "date": "2026-12-15",
-   "name": "NR EUREKA SPRINGS",
-   "v": 0.05
+   "name": "PONCA",
+   "v": 0.1
   },
   "snow": {
    "date": "2026-12-15",
@@ -165,8 +165,8 @@
  "IN": {
   "rain": {
    "date": "2026-12-15",
-   "name": "SOUTH BEND",
-   "v": 0.25
+   "name": "POLAND",
+   "v": 0.31
   },
   "snow": {
    "date": "2026-12-15",
@@ -454,7 +454,7 @@
   "rain": {
    "date": "2026-12-15",
    "name": "PROVIDENCE",
-   "v": 0.42
+   "v": 0.44
   },
   "snow": {
    "date": "2026-03-03",
@@ -585,8 +585,8 @@
  "WY": {
   "rain": {
    "date": "2026-12-15",
-   "name": "NR MAMMOTH",
-   "v": 0.09
+   "name": "NR LANDER",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-14",
