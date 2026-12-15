@@ -75,7 +75,7 @@
   "rain": {
    "date": "2026-12-15",
    "name": "WILLIMANTIC",
-   "v": 1.53
+   "v": 1.58
   },
   "snow": {
    "date": "2026-03-03",
@@ -273,8 +273,8 @@
  "MO": {
   "rain": {
    "date": "2026-12-15",
-   "name": "MEHLVILLE",
-   "v": 0.17
+   "name": "NORWOOD",
+   "v": 0.21
   },
   "snow": {
    "date": "2026-12-15",
@@ -537,8 +537,8 @@
  "VT": {
   "rain": {
    "date": "2026-12-15",
-   "name": "NR UNDERHILL CENTER",
-   "v": 0.27
+   "name": "NR CHIMNEY HILL",
+   "v": 0.31
   },
   "snow": {
    "date": "2026-11-13",
