@@ -74,8 +74,8 @@
  "CT": {
   "rain": {
    "date": "2026-12-15",
-   "name": "MERIDEN MARKHAM",
-   "v": 0.07
+   "name": "WINDSOR LOCKS",
+   "v": 0.18
   },
   "snow": {
    "date": "2026-03-03",
@@ -98,8 +98,8 @@
  "FL": {
   "rain": {
    "date": "2026-12-15",
-   "name": "LEESBURG",
-   "v": 0.06
+   "name": "GROVE CITY",
+   "v": 1.22
   },
   "snow": {
    "date": "2026-01-18",
@@ -110,8 +110,8 @@
  "GA": {
   "rain": {
    "date": "2026-12-15",
-   "name": "KINGSTON",
-   "v": 0.05
+   "name": "CARROLLTON",
+   "v": 0.15
   },
   "snow": {
    "date": "2026-11-27",
@@ -188,9 +188,9 @@
  },
  "KY": {
   "rain": {
-   "date": "2026-12-14",
-   "name": "BOWLING GREEN",
-   "v": 2.13
+   "date": "2026-12-15",
+   "name": "NR HYDEN",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-11-27",
@@ -212,9 +212,9 @@
  },
  "MA": {
   "rain": {
-   "date": "2026-12-14",
-   "name": "DEDHAM",
-   "v": 1.64
+   "date": "2026-12-15",
+   "name": "MILTON",
+   "v": 0.22
   },
   "snow": {
    "date": "2026-11-13",
@@ -309,8 +309,8 @@
  "NC": {
   "rain": {
    "date": "2026-12-15",
-   "name": "NR LAKE SANTEETLAH",
-   "v": 0.16
+   "name": "NR FONTANA DAM",
+   "v": 0.22
   },
   "snow": {
    "date": "2026-12-11",
@@ -345,8 +345,8 @@
  "NH": {
   "rain": {
    "date": "2026-12-15",
-   "name": "MILTON",
-   "v": 0.09
+   "name": "CONWAY",
+   "v": 0.21
   },
   "snow": {
    "date": "2026-11-15",
@@ -356,9 +356,9 @@
  },
  "NJ": {
   "rain": {
-   "date": "2026-12-14",
-   "name": "GREAT NOTCH",
-   "v": 2.14
+   "date": "2026-12-15",
+   "name": "NR CRANDON LAKES",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-03-12",
@@ -392,9 +392,9 @@
  },
  "NY": {
   "rain": {
-   "date": "2026-12-14",
-   "name": "WHITE PLAINS",
-   "v": 2.33
+   "date": "2026-12-15",
+   "name": "NR WITHERBEE",
+   "v": 0.11
   },
   "snow": {
    "date": "2026-12-12",
@@ -429,8 +429,8 @@
  "OR": {
   "rain": {
    "date": "2026-12-14",
-   "name": "NR UKIAH",
-   "v": 0.8
+   "name": "NR HEBO",
+   "v": 0.85
   },
   "snow": {
    "date": "2026-12-14",
@@ -452,9 +452,9 @@
  },
  "RI": {
   "rain": {
-   "date": "2026-12-14",
-   "name": "PAWTUCKET",
-   "v": 1.18
+   "date": "2026-12-15",
+   "name": "KINGSTON",
+   "v": 0.2
   },
   "snow": {
    "date": "2026-03-03",
