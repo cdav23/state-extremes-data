@@ -166,7 +166,7 @@
   "rain": {
    "date": "2026-12-15",
    "name": "HENRICKS",
-   "v": 0.35
+   "v": 0.43
   },
   "snow": {
    "date": "2026-12-15",
@@ -201,8 +201,8 @@
  "LA": {
   "rain": {
    "date": "2026-12-15",
-   "name": "MOSS BLUFF",
-   "v": 0.2
+   "name": "PATTERSON",
+   "v": 0.21
   },
   "snow": {
    "date": "2026-01-25",
@@ -214,7 +214,7 @@
   "rain": {
    "date": "2026-12-15",
    "name": "SECONSETT ISLAND",
-   "v": 1.82
+   "v": 1.83
   },
   "snow": {
    "date": "2026-11-13",
@@ -370,7 +370,7 @@
   "rain": {
    "date": "2026-12-15",
    "name": "NR LAS VEGAS",
-   "v": 0.44
+   "v": 0.45
   },
   "snow": {
    "date": "2026-12-14",
@@ -382,7 +382,7 @@
   "rain": {
    "date": "2026-12-15",
    "name": "MOUNTAIN CITY",
-   "v": 0.08
+   "v": 0.1
   },
   "snow": {
    "date": "2026-12-05",
@@ -514,7 +514,7 @@
   "rain": {
    "date": "2026-12-15",
    "name": "NR OAKLEY",
-   "v": 0.11
+   "v": 0.12
   },
   "snow": {
    "date": "2026-12-06",
@@ -525,8 +525,8 @@
  "VA": {
   "rain": {
    "date": "2026-12-15",
-   "name": "NR POUNDING MILL",
-   "v": 0.61
+   "name": "GLENVAR",
+   "v": 0.63
   },
   "snow": {
    "date": "2026-12-11",
@@ -585,7 +585,7 @@
  "WY": {
   "rain": {
    "date": "2026-12-15",
-   "name": "NR MAMMOTH",
+   "name": "NR HOBACK",
    "v": 0.12
   },
   "snow": {
