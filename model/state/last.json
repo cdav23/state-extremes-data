@@ -2,7 +2,7 @@
  "AK": {
   "rain": {
    "date": "2026-12-15",
-   "name": "NR METLAKATLA",
+   "name": "NR DELTANA",
    "v": 0.09
   },
   "snow": {
@@ -30,9 +30,9 @@
    "v": 1.22
   },
   "snow": {
-   "date": "2026-12-14",
-   "name": "HOLIDAY ISLAND",
-   "v": 7.0
+   "date": "2026-12-15",
+   "name": "NR PINDALL",
+   "v": 5.5
   }
  },
  "AZ": {
@@ -86,8 +86,8 @@
  "DE": {
   "rain": {
    "date": "2026-12-15",
-   "name": "NR KENTON",
-   "v": 0.21
+   "name": "NR TOWNSEND",
+   "v": 0.33
   },
   "snow": {
    "date": "2026-03-12",
@@ -99,7 +99,7 @@
   "rain": {
    "date": "2026-12-15",
    "name": "NR HARBOUR HEIGHTS",
-   "v": 3.03
+   "v": 3.2
   },
   "snow": {
    "date": "2026-01-18",
@@ -157,9 +157,9 @@
    "v": 0.97
   },
   "snow": {
-   "date": "2026-12-14",
-   "name": "MAHOMET",
-   "v": 5.6
+   "date": "2026-12-15",
+   "name": "NR NEWTON",
+   "v": 5.0
   }
  },
  "IN": {
@@ -298,7 +298,7 @@
   "rain": {
    "date": "2026-12-15",
    "name": "TROY",
-   "v": 0.2
+   "v": 0.24
   },
   "snow": {
    "date": "2026-12-14",
@@ -537,8 +537,8 @@
  "VT": {
   "rain": {
    "date": "2026-12-15",
-   "name": "NORTH SPRINGFIELD",
-   "v": 0.24
+   "name": "NR UNDERHILL CENTER",
+   "v": 0.27
   },
   "snow": {
    "date": "2026-11-13",
