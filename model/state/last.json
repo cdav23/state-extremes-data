@@ -165,8 +165,8 @@
  "IN": {
   "rain": {
    "date": "2026-12-15",
-   "name": "POLAND",
-   "v": 0.34
+   "name": "HENRICKS",
+   "v": 0.35
   },
   "snow": {
    "date": "2026-12-15",
@@ -273,8 +273,8 @@
  "MO": {
   "rain": {
    "date": "2026-12-15",
-   "name": "NORWOOD",
-   "v": 0.21
+   "name": "NR MOUNTAIN VIEW",
+   "v": 0.22
   },
   "snow": {
    "date": "2026-12-15",
@@ -382,7 +382,7 @@
   "rain": {
    "date": "2026-12-15",
    "name": "MOUNTAIN CITY",
-   "v": 0.07
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-05",
@@ -405,8 +405,8 @@
  "OH": {
   "rain": {
    "date": "2026-12-15",
-   "name": "PERRY",
-   "v": 0.28
+   "name": "CHESTERLAND",
+   "v": 0.32
   },
   "snow": {
    "date": "2026-12-15",
@@ -454,7 +454,7 @@
   "rain": {
    "date": "2026-12-15",
    "name": "WESTERLY",
-   "v": 0.57
+   "v": 0.58
   },
   "snow": {
    "date": "2026-03-03",
@@ -490,7 +490,7 @@
   "rain": {
    "date": "2026-12-15",
    "name": "BRISTOL",
-   "v": 1.08
+   "v": 1.09
   },
   "snow": {
    "date": "2026-12-11",
@@ -514,7 +514,7 @@
   "rain": {
    "date": "2026-12-15",
    "name": "NR OAKLEY",
-   "v": 0.06
+   "v": 0.11
   },
   "snow": {
    "date": "2026-12-06",
@@ -585,7 +585,7 @@
  "WY": {
   "rain": {
    "date": "2026-12-15",
-   "name": "NR MAMMOTH",
+   "name": "ALPINE",
    "v": 0.09
   },
   "snow": {
