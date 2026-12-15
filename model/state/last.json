@@ -74,8 +74,8 @@
  "CT": {
   "rain": {
    "date": "2026-12-15",
-   "name": "WALLINGFORD CENTER",
-   "v": 0.73
+   "name": "WILLIMANTIC",
+   "v": 1.07
   },
   "snow": {
    "date": "2026-03-03",
@@ -213,8 +213,8 @@
  "MA": {
   "rain": {
    "date": "2026-12-15",
-   "name": "MILTON",
-   "v": 0.31
+   "name": "NR BARRE",
+   "v": 0.32
   },
   "snow": {
    "date": "2026-11-13",
@@ -237,8 +237,8 @@
  "ME": {
   "rain": {
    "date": "2026-12-15",
-   "name": "NR NORTH BERWICK",
-   "v": 0.32
+   "name": "PORTLAND JET",
+   "v": 0.38
   },
   "snow": {
    "date": "2026-12-06",
@@ -298,7 +298,7 @@
   "rain": {
    "date": "2026-12-14",
    "name": "NR EVARO",
-   "v": 0.19
+   "v": 0.2
   },
   "snow": {
    "date": "2026-12-14",
@@ -465,7 +465,7 @@
  "SC": {
   "rain": {
    "date": "2026-12-15",
-   "name": "SPARTANBURG",
+   "name": "NR CAESARS HEAD",
    "v": 0.05
   },
   "snow": {
