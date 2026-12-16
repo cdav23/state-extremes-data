@@ -75,7 +75,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "CHESTER",
-   "v": 0.24
+   "v": 0.25
   },
   "snow": {
    "date": "2026-03-03",
@@ -98,8 +98,8 @@
  "FL": {
   "rain": {
    "date": "2026-12-16",
-   "name": "NR WESTON",
-   "v": 0.34
+   "name": "NR KEY LARGO",
+   "v": 0.43
   },
   "snow": {
    "date": "2026-01-18",
@@ -109,9 +109,9 @@
  },
  "GA": {
   "rain": {
-   "date": "2026-12-15",
-   "name": "PEACHTREE CITY",
-   "v": 0.63
+   "date": "2026-12-16",
+   "name": "TIFTON",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-11-27",
@@ -188,9 +188,9 @@
  },
  "KY": {
   "rain": {
-   "date": "2026-12-15",
-   "name": "PIKEVILLE",
-   "v": 0.39
+   "date": "2026-12-16",
+   "name": "VERSAILLES",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-15",
@@ -237,8 +237,8 @@
  "ME": {
   "rain": {
    "date": "2026-12-16",
-   "name": "NR ANSON",
-   "v": 0.7
+   "name": "WATERVILLE",
+   "v": 0.93
   },
   "snow": {
    "date": "2026-12-06",
@@ -393,8 +393,8 @@
  "NY": {
   "rain": {
    "date": "2026-12-16",
-   "name": "WANTAGH",
-   "v": 0.11
+   "name": "EAST HAMPTON",
+   "v": 0.14
   },
   "snow": {
    "date": "2026-12-12",
@@ -442,7 +442,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "SHAMOKIN",
-   "v": 0.13
+   "v": 0.2
   },
   "snow": {
    "date": "2026-12-12",
@@ -453,8 +453,8 @@
  "RI": {
   "rain": {
    "date": "2026-12-16",
-   "name": "CHARLESTOWN",
-   "v": 0.12
+   "name": "WESTERLY",
+   "v": 0.14
   },
   "snow": {
    "date": "2026-03-03",
@@ -574,7 +574,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "PRINCE",
-   "v": 0.07
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-12",
