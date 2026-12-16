@@ -51,7 +51,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "KIRKWOOD",
-   "v": 0.27
+   "v": 0.32
   },
   "snow": {
    "date": "2026-12-04",
@@ -122,8 +122,8 @@
  "HI": {
   "rain": {
    "date": "2026-12-16",
-   "name": "NR LAUNIUPOKO",
-   "v": 0.09
+   "name": "WAIAHOLE-WAIKANE",
+   "v": 0.1
   }
  },
  "IA": {
@@ -141,8 +141,8 @@
  "ID": {
   "rain": {
    "date": "2026-12-16",
-   "name": "NR STITES",
-   "v": 0.2
+   "name": "ELK CITY",
+   "v": 0.21
   },
   "snow": {
    "date": "2026-12-15",
@@ -166,7 +166,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "WABASH",
-   "v": 0.13
+   "v": 0.15
   },
   "snow": {
    "date": "2026-12-16",
@@ -178,7 +178,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "NR JETMORE",
-   "v": 0.32
+   "v": 0.37
   },
   "snow": {
    "date": "2026-05-06",
@@ -262,12 +262,12 @@
   "rain": {
    "date": "2026-12-16",
    "name": "NR SANDSTONE",
-   "v": 0.08
+   "v": 0.1
   },
   "snow": {
-   "date": "2026-12-14",
-   "name": "NR MAKINEN",
-   "v": 3.8
+   "date": "2026-12-16",
+   "name": "WINTHROP",
+   "v": 1.0
   }
  },
  "MO": {
@@ -538,7 +538,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "NR NORWICH",
-   "v": 0.64
+   "v": 0.76
   },
   "snow": {
    "date": "2026-12-16",
