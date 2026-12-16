@@ -26,8 +26,8 @@
  "AR": {
   "rain": {
    "date": "2026-12-16",
-   "name": "ELM SPRINGS",
-   "v": 0.05
+   "name": "NR EUREKA SPRINGS",
+   "v": 0.12
   },
   "snow": {
    "date": "2026-12-15",
@@ -249,8 +249,8 @@
  "MI": {
   "rain": {
    "date": "2026-12-16",
-   "name": "PORT HOPE",
-   "v": 0.08
+   "name": "BREEDSVILLE",
+   "v": 2.2
   },
   "snow": {
    "date": "2026-12-16",
@@ -393,8 +393,8 @@
  "NY": {
   "rain": {
    "date": "2026-12-16",
-   "name": "SUFFERN",
-   "v": 0.25
+   "name": "NR JEFFERSON",
+   "v": 0.29
   },
   "snow": {
    "date": "2026-12-16",
@@ -405,8 +405,8 @@
  "OH": {
   "rain": {
    "date": "2026-12-16",
-   "name": "ASHTABULA",
-   "v": 0.12
+   "name": "NR ROCK CREEK",
+   "v": 0.16
   },
   "snow": {
    "date": "2026-12-16",
@@ -429,8 +429,8 @@
  "OR": {
   "rain": {
    "date": "2026-12-16",
-   "name": "NEWPORT MUNICIP",
-   "v": 0.09
+   "name": "NR HEBO",
+   "v": 0.12
   },
   "snow": {
    "date": "2026-12-14",
@@ -442,7 +442,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "CAMBRIDGE SPRINGS",
-   "v": 0.49
+   "v": 0.51
   },
   "snow": {
    "date": "2026-12-16",
@@ -537,8 +537,8 @@
  "VT": {
   "rain": {
    "date": "2026-12-16",
-   "name": "KILLINGTON VILLAGE",
-   "v": 0.3
+   "name": "BARRE",
+   "v": 0.31
   },
   "snow": {
    "date": "2026-11-13",
