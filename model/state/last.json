@@ -274,7 +274,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "NR EAGLE ROCK",
-   "v": 0.24
+   "v": 0.31
   },
   "snow": {
    "date": "2026-12-15",
@@ -393,8 +393,8 @@
  "NY": {
   "rain": {
    "date": "2026-12-16",
-   "name": "NR JEFFERSON",
-   "v": 0.31
+   "name": "NR STILLWATER",
+   "v": 0.33
   },
   "snow": {
    "date": "2026-12-16",
@@ -514,7 +514,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "NR OAKLEY",
-   "v": 0.09
+   "v": 0.12
   },
   "snow": {
    "date": "2026-12-06",
