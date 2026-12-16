@@ -3,12 +3,12 @@
   "rain": {
    "date": "2026-12-16",
    "name": "NR HOLLIS",
-   "v": 0.86
+   "v": 0.89
   },
   "snow": {
-   "date": "2026-12-15",
-   "name": "KODIAK",
-   "v": 10.0
+   "date": "2026-12-16",
+   "name": "NR MOSQUITO LAKE",
+   "v": 9.8
   }
  },
  "AL": {
@@ -75,7 +75,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "CHESTER",
-   "v": 0.68
+   "v": 0.81
   },
   "snow": {
    "date": "2026-03-03",
@@ -110,8 +110,8 @@
  "GA": {
   "rain": {
    "date": "2026-12-16",
-   "name": "KINGSTON",
-   "v": 0.07
+   "name": "WINDER",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-11-27",
@@ -230,7 +230,7 @@
   },
   "snow": {
    "date": "2026-12-16",
-   "name": "NR MOUNTAIN LAKE PARK",
+   "name": "NR GRANTSVILLE",
    "v": 5.0
   }
  },
@@ -260,9 +260,9 @@
  },
  "MN": {
   "rain": {
-   "date": "2026-12-14",
-   "name": "DELANO",
-   "v": 0.13
+   "date": "2026-12-16",
+   "name": "ST CLOUD",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-14",
@@ -272,9 +272,9 @@
  },
  "MO": {
   "rain": {
-   "date": "2026-12-15",
-   "name": "NR PLATO",
-   "v": 0.46
+   "date": "2026-12-16",
+   "name": "BRANSON WEST",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-15",
@@ -346,7 +346,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "NR CENTER OSSIPEE",
-   "v": 0.83
+   "v": 0.89
   },
   "snow": {
    "date": "2026-11-15",
@@ -357,8 +357,8 @@
  "NJ": {
   "rain": {
    "date": "2026-12-16",
-   "name": "RAMTOWN",
-   "v": 0.32
+   "name": "SUSSEX",
+   "v": 0.33
   },
   "snow": {
    "date": "2026-03-12",
@@ -453,8 +453,8 @@
  "RI": {
   "rain": {
    "date": "2026-12-16",
-   "name": "CHARLESTOWN",
-   "v": 0.41
+   "name": "WESTERLY",
+   "v": 0.44
   },
   "snow": {
    "date": "2026-03-03",
@@ -526,7 +526,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "WILLIAMSBURG",
-   "v": 0.14
+   "v": 0.15
   },
   "snow": {
    "date": "2026-12-16",
@@ -590,8 +590,8 @@
   },
   "snow": {
    "date": "2026-12-16",
-   "name": "NR ROZET",
-   "v": 1.3
+   "name": "NR NEWCASTLE",
+   "v": 3.0
   }
  }
 }
