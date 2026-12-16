@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "NR HOLLIS",
-   "v": 0.27
+   "v": 0.41
   },
   "snow": {
    "date": "2026-12-15",
@@ -110,8 +110,8 @@
  "GA": {
   "rain": {
    "date": "2026-12-16",
-   "name": "TIFTON",
-   "v": 0.09
+   "name": "THOMASVILLE",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-11-27",
@@ -178,7 +178,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "GOODLAND",
-   "v": 0.07
+   "v": 0.13
   },
   "snow": {
    "date": "2026-05-06",
@@ -202,7 +202,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "PATTERSON",
-   "v": 0.05
+   "v": 0.06
   },
   "snow": {
    "date": "2026-01-25",
@@ -229,9 +229,9 @@
    "v": 0.09
   },
   "snow": {
-   "date": "2026-12-12",
+   "date": "2026-12-16",
    "name": "NR ACCIDENT",
-   "v": 0.5
+   "v": 3.0
   }
  },
  "ME": {
@@ -249,8 +249,8 @@
  "MI": {
   "rain": {
    "date": "2026-12-16",
-   "name": "MUSKEGON",
-   "v": 0.06
+   "name": "PORT HOPE",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-15",
@@ -346,7 +346,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "NR CENTER OSSIPEE",
-   "v": 0.53
+   "v": 0.59
   },
   "snow": {
    "date": "2026-11-15",
@@ -370,7 +370,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "NR LAS VEGAS",
-   "v": 0.06
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-14",
@@ -525,7 +525,7 @@
  "VA": {
   "rain": {
    "date": "2026-12-16",
-   "name": "BASTIAN",
+   "name": "WILLIAMSBURG",
    "v": 0.09
   },
   "snow": {
@@ -574,7 +574,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "CHEAT LAKE",
-   "v": 0.16
+   "v": 0.17
   },
   "snow": {
    "date": "2026-12-12",
@@ -585,7 +585,7 @@
  "WY": {
   "rain": {
    "date": "2026-12-16",
-   "name": "NR HANNA",
+   "name": "NR LA BARGE",
    "v": 0.08
   },
   "snow": {
