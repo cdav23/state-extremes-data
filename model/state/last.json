@@ -63,7 +63,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "NR RANGELY",
-   "v": 0.12
+   "v": 0.13
   },
   "snow": {
    "date": "2026-12-16",
@@ -178,7 +178,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "NR JETMORE",
-   "v": 0.37
+   "v": 0.39
   },
   "snow": {
    "date": "2026-05-06",
@@ -214,7 +214,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "BARRE",
-   "v": 0.87
+   "v": 0.88
   },
   "snow": {
    "date": "2026-12-16",
@@ -273,8 +273,8 @@
  "MO": {
   "rain": {
    "date": "2026-12-16",
-   "name": "NR EAGLE ROCK",
-   "v": 0.35
+   "name": "VIBURNUM",
+   "v": 0.37
   },
   "snow": {
    "date": "2026-12-15",
@@ -398,8 +398,8 @@
   },
   "snow": {
    "date": "2026-12-16",
-   "name": "CHATEAUGAY",
-   "v": 5.0
+   "name": "PAUL SMITHS",
+   "v": 5.1
   }
  },
  "OH": {
