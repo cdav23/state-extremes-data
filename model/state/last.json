@@ -75,7 +75,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "CHESTER",
-   "v": 0.47
+   "v": 0.49
   },
   "snow": {
    "date": "2026-03-03",
@@ -111,7 +111,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "THOMASVILLE",
-   "v": 0.08
+   "v": 0.09
   },
   "snow": {
    "date": "2026-11-27",
@@ -122,8 +122,8 @@
  "HI": {
   "rain": {
    "date": "2026-12-16",
-   "name": "NR LAUNIUPOKO",
-   "v": 0.06
+   "name": "NR WAILUA HOMESTEADS",
+   "v": 0.08
   }
  },
  "IA": {
@@ -226,7 +226,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "NR ACCIDENT",
-   "v": 0.17
+   "v": 0.19
   },
   "snow": {
    "date": "2026-12-16",
@@ -285,8 +285,8 @@
  "MS": {
   "rain": {
    "date": "2026-12-16",
-   "name": "MACON",
-   "v": 0.09
+   "name": "KEARNEY PARK",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-01-24",
@@ -397,9 +397,9 @@
    "v": 0.22
   },
   "snow": {
-   "date": "2026-12-12",
-   "name": "NR MANLIUS",
-   "v": 2.7
+   "date": "2026-12-16",
+   "name": "NR BRIGHTON",
+   "v": 1.0
   }
  },
  "OH": {
@@ -429,8 +429,8 @@
  "OR": {
   "rain": {
    "date": "2026-12-16",
-   "name": "SEVENTH MOUNTAIN",
-   "v": 0.09
+   "name": "NR GATES",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-14",
