@@ -27,7 +27,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "NR EUREKA SPRINGS",
-   "v": 0.12
+   "v": 0.13
   },
   "snow": {
    "date": "2026-12-15",
@@ -153,8 +153,8 @@
  "IL": {
   "rain": {
    "date": "2026-12-16",
-   "name": "NR PATOKA",
-   "v": 0.14
+   "name": "MOUNT VERNON",
+   "v": 0.2
   },
   "snow": {
    "date": "2026-12-15",
@@ -250,7 +250,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "BREEDSVILLE",
-   "v": 2.2
+   "v": 4.5
   },
   "snow": {
    "date": "2026-12-16",
@@ -394,7 +394,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "NR JEFFERSON",
-   "v": 0.29
+   "v": 0.31
   },
   "snow": {
    "date": "2026-12-16",
@@ -429,8 +429,8 @@
  "OR": {
   "rain": {
    "date": "2026-12-16",
-   "name": "FAIRVIEW",
-   "v": 0.24
+   "name": "NR HEBO",
+   "v": 0.31
   },
   "snow": {
    "date": "2026-12-14",
@@ -526,7 +526,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "WILLIAMSBURG",
-   "v": 0.15
+   "v": 0.16
   },
   "snow": {
    "date": "2026-12-16",
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2026-12-16",
-   "name": "QUILLAYUTE STATE",
-   "v": 0.33
+   "name": "NR NEILTON",
+   "v": 0.4
   },
   "snow": {
    "date": "2026-12-13",
