@@ -201,8 +201,8 @@
  "LA": {
   "rain": {
    "date": "2026-12-16",
-   "name": "CENTRAL",
-   "v": 0.19
+   "name": "NR SUN",
+   "v": 0.18
   },
   "snow": {
    "date": "2026-01-25",
@@ -398,8 +398,8 @@
   },
   "snow": {
    "date": "2026-12-16",
-   "name": "NR BRIGHTON",
-   "v": 1.0
+   "name": "DELHI",
+   "v": 1.3
   }
  },
  "OH": {
@@ -416,9 +416,9 @@
  },
  "OK": {
   "rain": {
-   "date": "2026-12-15",
-   "name": "TALIHINA",
-   "v": 0.08
+   "date": "2026-12-16",
+   "name": "SEWARD",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-14",
@@ -446,8 +446,8 @@
   },
   "snow": {
    "date": "2026-12-16",
-   "name": "NR WATERFORD",
-   "v": 2.9
+   "name": "NR CHAMPION",
+   "v": 3.0
   }
  },
  "RI": {
