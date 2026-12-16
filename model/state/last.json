@@ -98,8 +98,8 @@
  "FL": {
   "rain": {
    "date": "2026-12-16",
-   "name": "WINDING CYPRESS",
-   "v": 0.16
+   "name": "NR AVE MARIA",
+   "v": 0.21
   },
   "snow": {
    "date": "2026-01-18",
@@ -212,9 +212,9 @@
  },
  "MA": {
   "rain": {
-   "date": "2026-12-15",
-   "name": "SECONSETT ISLAND",
-   "v": 1.83
+   "date": "2026-12-16",
+   "name": "BARRE",
+   "v": 0.2
   },
   "snow": {
    "date": "2026-11-13",
@@ -405,7 +405,7 @@
  "OH": {
   "rain": {
    "date": "2026-12-16",
-   "name": "LAKE MILTON",
+   "name": "NR ORWELL",
    "v": 0.05
   },
   "snow": {
@@ -537,8 +537,8 @@
  "VT": {
   "rain": {
    "date": "2026-12-16",
-   "name": "NR ST. JOHNSBURY",
-   "v": 0.14
+   "name": "KILLINGTON VILLAGE",
+   "v": 0.22
   },
   "snow": {
    "date": "2026-11-13",
