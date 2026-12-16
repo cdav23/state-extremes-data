@@ -62,8 +62,8 @@
  "CO": {
   "rain": {
    "date": "2026-12-16",
-   "name": "NR BONANZA",
-   "v": 0.07
+   "name": "NR LAS ANIMAS",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-15",
@@ -214,7 +214,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "SECONSETT ISLAND",
-   "v": 0.43
+   "v": 0.51
   },
   "snow": {
    "date": "2026-11-13",
@@ -526,7 +526,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "WILLIAMSBURG",
-   "v": 0.09
+   "v": 0.1
   },
   "snow": {
    "date": "2026-12-11",
@@ -577,9 +577,9 @@
    "v": 0.17
   },
   "snow": {
-   "date": "2026-12-12",
-   "name": "CANAAN HGTS",
-   "v": 3.2
+   "date": "2026-12-16",
+   "name": "NR WESTON",
+   "v": 1.5
   }
  },
  "WY": {
