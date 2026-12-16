@@ -75,7 +75,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "CHESTER",
-   "v": 0.29
+   "v": 0.36
   },
   "snow": {
    "date": "2026-03-03",
@@ -178,7 +178,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "GOODLAND",
-   "v": 0.13
+   "v": 0.14
   },
   "snow": {
    "date": "2026-05-06",
@@ -194,8 +194,8 @@
   },
   "snow": {
    "date": "2026-12-16",
-   "name": "UNION",
-   "v": 1.6
+   "name": "NR HIGH FALLS",
+   "v": 2.1
   }
  },
  "LA": {
@@ -226,7 +226,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "NR ACCIDENT",
-   "v": 0.14
+   "v": 0.17
   },
   "snow": {
    "date": "2026-12-16",
@@ -254,8 +254,8 @@
   },
   "snow": {
    "date": "2026-12-16",
-   "name": "NR ROOSEVELT PARK",
-   "v": 2.9
+   "name": "NR STONY LAKE",
+   "v": 8.0
   }
  },
  "MN": {
@@ -441,8 +441,8 @@
  "PA": {
   "rain": {
    "date": "2026-12-16",
-   "name": "SHAMOKIN",
-   "v": 0.23
+   "name": "OHIOPYLE",
+   "v": 0.25
   },
   "snow": {
    "date": "2026-12-16",
@@ -466,7 +466,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "SPARTANBURG",
-   "v": 0.05
+   "v": 0.06
   },
   "snow": {
    "date": "2026-02-08",
@@ -501,8 +501,8 @@
  "TX": {
   "rain": {
    "date": "2026-12-16",
-   "name": "BEAUMONT",
-   "v": 0.08
+   "name": "LAREDO",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-13",
@@ -574,12 +574,12 @@
   "rain": {
    "date": "2026-12-16",
    "name": "BRUCETON MILLS",
-   "v": 0.2
+   "v": 0.23
   },
   "snow": {
    "date": "2026-12-16",
-   "name": "MASONTOWN",
-   "v": 4.0
+   "name": "PARSONS",
+   "v": 5.5
   }
  },
  "WY": {
