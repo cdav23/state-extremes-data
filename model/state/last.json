@@ -49,9 +49,9 @@
  },
  "CA": {
   "rain": {
-   "date": "2026-12-15",
-   "name": "NR CARTAGO",
-   "v": 0.5
+   "date": "2026-12-16",
+   "name": "NR BIG BEND",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-04",
@@ -62,8 +62,8 @@
  "CO": {
   "rain": {
    "date": "2026-12-16",
-   "name": "NR LYONS",
-   "v": 0.08
+   "name": "NR TWIN LAKES",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-15",
@@ -98,8 +98,8 @@
  "FL": {
   "rain": {
    "date": "2026-12-16",
-   "name": "NR WESTON",
-   "v": 0.47
+   "name": "MIAMI",
+   "v": 0.49
   },
   "snow": {
    "date": "2026-01-18",
@@ -111,7 +111,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "TIFTON",
-   "v": 0.06
+   "v": 0.07
   },
   "snow": {
    "date": "2026-11-27",
@@ -190,7 +190,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "WILLIAMSBURG",
-   "v": 0.09
+   "v": 0.1
   },
   "snow": {
    "date": "2026-12-15",
@@ -248,9 +248,9 @@
  },
  "MI": {
   "rain": {
-   "date": "2026-12-15",
-   "name": "BREEDSVILLE",
-   "v": 12.0
+   "date": "2026-12-16",
+   "name": "MUSKEGON",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-15",
@@ -296,9 +296,9 @@
  },
  "MT": {
   "rain": {
-   "date": "2026-12-15",
-   "name": "TROY",
-   "v": 0.38
+   "date": "2026-12-16",
+   "name": "MALMSTROM",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-15",
@@ -369,7 +369,7 @@
  "NM": {
   "rain": {
    "date": "2026-12-16",
-   "name": "NR DULCE",
+   "name": "NR LAS VEGAS",
    "v": 0.05
   },
   "snow": {
@@ -573,8 +573,8 @@
  "WV": {
   "rain": {
    "date": "2026-12-16",
-   "name": "BRUCETON MILLS",
-   "v": 0.06
+   "name": "CHEAT LAKE",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-12",
