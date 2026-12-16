@@ -25,9 +25,9 @@
  },
  "AR": {
   "rain": {
-   "date": "2026-12-15",
-   "name": "PONCA",
-   "v": 0.22
+   "date": "2026-12-16",
+   "name": "MARIANNA",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-15",
@@ -193,9 +193,9 @@
    "v": 0.1
   },
   "snow": {
-   "date": "2026-12-15",
-   "name": "NR GUSTON",
-   "v": 1.0
+   "date": "2026-12-16",
+   "name": "UNION",
+   "v": 1.6
   }
  },
  "LA": {
@@ -297,8 +297,8 @@
  "MT": {
   "rain": {
    "date": "2026-12-16",
-   "name": "NR SNOWSLIP",
-   "v": 0.09
+   "name": "MALMSTROM",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-15",
@@ -578,8 +578,8 @@
   },
   "snow": {
    "date": "2026-12-16",
-   "name": "CHEAT LAKE",
-   "v": 3.0
+   "name": "NR REEDSVILLE",
+   "v": 3.5
   }
  },
  "WY": {
