@@ -111,7 +111,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "TIFTON",
-   "v": 0.05
+   "v": 0.06
   },
   "snow": {
    "date": "2026-11-27",
@@ -213,8 +213,8 @@
  "MA": {
   "rain": {
    "date": "2026-12-16",
-   "name": "BARRE",
-   "v": 0.21
+   "name": "SECONSETT ISLAND",
+   "v": 0.31
   },
   "snow": {
    "date": "2026-11-13",
@@ -573,8 +573,8 @@
  "WV": {
   "rain": {
    "date": "2026-12-16",
-   "name": "PRINCE",
-   "v": 0.09
+   "name": "BRUCETON MILLS",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-12",
