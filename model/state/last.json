@@ -50,8 +50,8 @@
  "CA": {
   "rain": {
    "date": "2026-12-16",
-   "name": "NR LEWISTON",
-   "v": 0.08
+   "name": "NR INDEPENDENCE",
+   "v": 0.11
   },
   "snow": {
    "date": "2026-12-04",
@@ -231,7 +231,7 @@
   "snow": {
    "date": "2026-12-16",
    "name": "NR ACCIDENT",
-   "v": 3.0
+   "v": 4.0
   }
  },
  "ME": {
@@ -393,8 +393,8 @@
  "NY": {
   "rain": {
    "date": "2026-12-16",
-   "name": "EAST HAMPTON",
-   "v": 0.17
+   "name": "NR WITHERBEE",
+   "v": 0.18
   },
   "snow": {
    "date": "2026-12-12",
@@ -585,8 +585,8 @@
  "WY": {
   "rain": {
    "date": "2026-12-16",
-   "name": "NR HANNA",
-   "v": 0.08
+   "name": "NR SUNDANCE",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-14",
