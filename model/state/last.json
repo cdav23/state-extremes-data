@@ -50,8 +50,8 @@
  "CA": {
   "rain": {
    "date": "2026-12-16",
-   "name": "NR BEAR VALLEY",
-   "v": 0.24
+   "name": "KIRKWOOD",
+   "v": 0.27
   },
   "snow": {
    "date": "2026-12-04",
@@ -142,7 +142,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "NR STITES",
-   "v": 0.07
+   "v": 0.1
   },
   "snow": {
    "date": "2026-12-15",
@@ -406,7 +406,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "BOSTON HEIGHTS",
-   "v": 0.16
+   "v": 0.2
   },
   "snow": {
    "date": "2026-12-16",
@@ -538,12 +538,12 @@
   "rain": {
    "date": "2026-12-16",
    "name": "NR NORWICH",
-   "v": 0.42
+   "v": 0.56
   },
   "snow": {
-   "date": "2026-11-13",
-   "name": "NR PERU",
-   "v": 2.7
+   "date": "2026-12-16",
+   "name": "NR EAST BARRE",
+   "v": 1.5
   }
  },
  "WA": {
