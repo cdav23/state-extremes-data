@@ -27,7 +27,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "MARIANNA",
-   "v": 0.06
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-15",
@@ -122,8 +122,8 @@
  "HI": {
   "rain": {
    "date": "2026-12-16",
-   "name": "NR LAUNIUPOKO",
-   "v": 0.05
+   "name": "NR WAILUA HOMESTEADS",
+   "v": 0.06
   }
  },
  "IA": {
@@ -169,9 +169,9 @@
    "v": 0.09
   },
   "snow": {
-   "date": "2026-12-15",
-   "name": "NR NORTH WEBSTER",
-   "v": 6.6
+   "date": "2026-12-16",
+   "name": "NR CEMENTVILLE",
+   "v": 1.4
   }
  },
  "KS": {
@@ -454,7 +454,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "CHARLESTOWN",
-   "v": 0.29
+   "v": 0.41
   },
   "snow": {
    "date": "2026-03-03",
@@ -493,9 +493,9 @@
    "v": 1.18
   },
   "snow": {
-   "date": "2026-12-11",
-   "name": "NR NEWFOUND GAP",
-   "v": 10.0
+   "date": "2026-12-16",
+   "name": "NR ROAN MOUNTAIN",
+   "v": 1.0
   }
  },
  "TX": {
@@ -529,16 +529,16 @@
    "v": 0.12
   },
   "snow": {
-   "date": "2026-12-11",
-   "name": "NR MONTEREY",
-   "v": 0.3
+   "date": "2026-12-16",
+   "name": "NR HIGHTOWN",
+   "v": 3.0
   }
  },
  "VT": {
   "rain": {
    "date": "2026-12-16",
    "name": "KILLINGTON VILLAGE",
-   "v": 0.26
+   "v": 0.28
   },
   "snow": {
    "date": "2026-11-13",
