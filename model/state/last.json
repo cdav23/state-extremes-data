@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "HYDABURG",
-   "v": 1.24
+   "v": 1.25
   },
   "snow": {
    "date": "2026-12-16",
@@ -111,7 +111,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "WINDER",
-   "v": 0.05
+   "v": 0.06
   },
   "snow": {
    "date": "2026-11-27",
@@ -177,7 +177,7 @@
  "KS": {
   "rain": {
    "date": "2026-12-16",
-   "name": "LIBERAL",
+   "name": "NR HEALY",
    "v": 0.09
   },
   "snow": {
@@ -217,9 +217,9 @@
    "v": 0.82
   },
   "snow": {
-   "date": "2026-11-13",
-   "name": "EAST HAWLEY",
-   "v": 3.0
+   "date": "2026-12-16",
+   "name": "GARDNER",
+   "v": 2.3
   }
  },
  "MD": {
@@ -238,7 +238,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "WATERVILLE",
-   "v": 1.01
+   "v": 1.09
   },
   "snow": {
    "date": "2026-12-06",
@@ -346,7 +346,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "NR CENTER OSSIPEE",
-   "v": 1.1
+   "v": 1.27
   },
   "snow": {
    "date": "2026-11-15",
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "SALEM",
-   "v": 0.5
+   "v": 0.51
   },
   "snow": {
    "date": "2026-12-14",
@@ -542,15 +542,15 @@
   },
   "snow": {
    "date": "2026-12-16",
-   "name": "NR ARLINGTON",
-   "v": 4.1
+   "name": "NR GLOVER",
+   "v": 5.4
   }
  },
  "WA": {
   "rain": {
    "date": "2026-12-16",
-   "name": "NR NEILTON",
-   "v": 0.52
+   "name": "QUILLAYUTE STATE",
+   "v": 0.53
   },
   "snow": {
    "date": "2026-12-13",
@@ -586,7 +586,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "NR HULETT",
-   "v": 0.11
+   "v": 0.13
   },
   "snow": {
    "date": "2026-12-16",
