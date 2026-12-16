@@ -50,8 +50,8 @@
  "CA": {
   "rain": {
    "date": "2026-12-16",
-   "name": "NR BIG BEND",
-   "v": 0.05
+   "name": "NR LEWISTON",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-04",
@@ -62,8 +62,8 @@
  "CO": {
   "rain": {
    "date": "2026-12-16",
-   "name": "NR TWIN LAKES",
-   "v": 0.05
+   "name": "NR BONANZA",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-15",
@@ -346,7 +346,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "GORHAM",
-   "v": 0.48
+   "v": 0.52
   },
   "snow": {
    "date": "2026-11-15",
@@ -369,8 +369,8 @@
  "NM": {
   "rain": {
    "date": "2026-12-16",
-   "name": "NR LAS VEGAS",
-   "v": 0.05
+   "name": "NR DULCE",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-14",
@@ -454,7 +454,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "CHARLESTOWN",
-   "v": 0.23
+   "v": 0.24
   },
   "snow": {
    "date": "2026-03-03",
@@ -586,7 +586,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "NR HANNA",
-   "v": 0.07
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-14",
