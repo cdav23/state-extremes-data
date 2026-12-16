@@ -26,8 +26,8 @@
  "AR": {
   "rain": {
    "date": "2026-12-16",
-   "name": "NR EUREKA SPRINGS",
-   "v": 0.13
+   "name": "NR BERRYVILLE",
+   "v": 0.15
   },
   "snow": {
    "date": "2026-12-15",
@@ -142,7 +142,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "NR STITES",
-   "v": 0.1
+   "v": 0.2
   },
   "snow": {
    "date": "2026-12-15",
@@ -213,8 +213,8 @@
  "MA": {
   "rain": {
    "date": "2026-12-16",
-   "name": "SECONSETT ISLAND",
-   "v": 0.67
+   "name": "BARRE",
+   "v": 0.82
   },
   "snow": {
    "date": "2026-11-13",
@@ -406,7 +406,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "BOSTON HEIGHTS",
-   "v": 0.2
+   "v": 0.22
   },
   "snow": {
    "date": "2026-12-16",
@@ -490,7 +490,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "UNICOI",
-   "v": 0.09
+   "v": 0.12
   },
   "snow": {
    "date": "2026-12-16",
@@ -538,12 +538,12 @@
   "rain": {
    "date": "2026-12-16",
    "name": "NR NORWICH",
-   "v": 0.56
+   "v": 0.64
   },
   "snow": {
    "date": "2026-12-16",
-   "name": "NR TUNBRIDGE",
-   "v": 3.0
+   "name": "NR ARLINGTON",
+   "v": 4.1
   }
  },
  "WA": {
