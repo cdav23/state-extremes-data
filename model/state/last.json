@@ -2,13 +2,13 @@
  "AK": {
   "rain": {
    "date": "2026-12-16",
-   "name": "SAXMAN",
+   "name": "HYDABURG",
    "v": 1.27
   },
   "snow": {
    "date": "2026-12-16",
    "name": "NR MOSQUITO LAKE",
-   "v": 9.8
+   "v": 13.0
   }
  },
  "AL": {
@@ -27,7 +27,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "NR BERRYVILLE",
-   "v": 0.15
+   "v": 0.18
   },
   "snow": {
    "date": "2026-12-15",
@@ -62,8 +62,8 @@
  "CO": {
   "rain": {
    "date": "2026-12-16",
-   "name": "DILLON",
-   "v": 0.1
+   "name": "NR RANGELY",
+   "v": 0.12
   },
   "snow": {
    "date": "2026-12-16",
@@ -177,8 +177,8 @@
  "KS": {
   "rain": {
    "date": "2026-12-16",
-   "name": "NR HEALY",
-   "v": 0.09
+   "name": "NR JETMORE",
+   "v": 0.32
   },
   "snow": {
    "date": "2026-05-06",
@@ -214,7 +214,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "BARRE",
-   "v": 0.82
+   "v": 0.87
   },
   "snow": {
    "date": "2026-12-16",
@@ -230,8 +230,8 @@
   },
   "snow": {
    "date": "2026-12-16",
-   "name": "NR GRANTSVILLE",
-   "v": 5.0
+   "name": "NR ACCIDENT",
+   "v": 5.6
   }
  },
  "ME": {
@@ -320,9 +320,9 @@
  },
  "ND": {
   "rain": {
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "name": "NR BEACH",
-   "v": 0.08
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-06",
