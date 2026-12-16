@@ -165,8 +165,8 @@
  "IN": {
   "rain": {
    "date": "2026-12-16",
-   "name": "NR HELTONVILLE",
-   "v": 0.1
+   "name": "WABASH",
+   "v": 0.13
   },
   "snow": {
    "date": "2026-12-16",
@@ -261,8 +261,8 @@
  "MN": {
   "rain": {
    "date": "2026-12-16",
-   "name": "MINNEAPOLIS",
-   "v": 0.05
+   "name": "NR SANDSTONE",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-14",
@@ -274,7 +274,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "NR EAGLE ROCK",
-   "v": 0.31
+   "v": 0.35
   },
   "snow": {
    "date": "2026-12-15",
@@ -393,8 +393,8 @@
  "NY": {
   "rain": {
    "date": "2026-12-16",
-   "name": "NR JEFFERSON",
-   "v": 0.33
+   "name": "NR STILLWATER",
+   "v": 0.35
   },
   "snow": {
    "date": "2026-12-16",
@@ -502,7 +502,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "NR KATY",
-   "v": 0.06
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-13",
