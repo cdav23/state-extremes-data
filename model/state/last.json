@@ -75,7 +75,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "CHESTER",
-   "v": 0.86
+   "v": 0.88
   },
   "snow": {
    "date": "2026-03-03",
@@ -177,7 +177,7 @@
  "KS": {
   "rain": {
    "date": "2026-12-16",
-   "name": "NR HEALY",
+   "name": "LIBERAL",
    "v": 0.09
   },
   "snow": {
@@ -261,8 +261,8 @@
  "MN": {
   "rain": {
    "date": "2026-12-16",
-   "name": "ST CLOUD",
-   "v": 0.06
+   "name": "MINNEAPOLIS",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-14",
@@ -310,7 +310,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "GAMEWELL",
-   "v": 0.2
+   "v": 0.24
   },
   "snow": {
    "date": "2026-12-11",
@@ -346,7 +346,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "NR CENTER OSSIPEE",
-   "v": 1.02
+   "v": 1.1
   },
   "snow": {
    "date": "2026-11-15",
@@ -429,8 +429,8 @@
  "OR": {
   "rain": {
    "date": "2026-12-16",
-   "name": "NR HEBO",
-   "v": 0.31
+   "name": "SALEM",
+   "v": 0.5
   },
   "snow": {
    "date": "2026-12-14",
@@ -489,7 +489,7 @@
  "TN": {
   "rain": {
    "date": "2026-12-16",
-   "name": "NR BROWNSVILLE",
+   "name": "UNICOI",
    "v": 0.09
   },
   "snow": {
@@ -526,7 +526,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "WILLIAMSBURG",
-   "v": 0.16
+   "v": 0.17
   },
   "snow": {
    "date": "2026-12-16",
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2026-12-16",
-   "name": "NR NEILTON",
-   "v": 0.4
+   "name": "QUILLAYUTE STATE",
+   "v": 0.46
   },
   "snow": {
    "date": "2026-12-13",
@@ -585,8 +585,8 @@
  "WY": {
   "rain": {
    "date": "2026-12-16",
-   "name": "NR SUNDANCE",
-   "v": 0.09
+   "name": "NR HULETT",
+   "v": 0.11
   },
   "snow": {
    "date": "2026-12-16",
