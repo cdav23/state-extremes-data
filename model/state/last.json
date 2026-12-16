@@ -178,7 +178,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "GOODLAND",
-   "v": 0.06
+   "v": 0.07
   },
   "snow": {
    "date": "2026-05-06",
@@ -297,8 +297,8 @@
  "MT": {
   "rain": {
    "date": "2026-12-16",
-   "name": "MALMSTROM",
-   "v": 0.05
+   "name": "NR SNOWSLIP",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-15",
@@ -409,9 +409,9 @@
    "v": 0.1
   },
   "snow": {
-   "date": "2026-12-15",
-   "name": "NR KTOL AIRPORT",
-   "v": 2.5
+   "date": "2026-12-16",
+   "name": "SALEM",
+   "v": 1.9
   }
  },
  "OK": {
@@ -445,16 +445,16 @@
    "v": 0.23
   },
   "snow": {
-   "date": "2026-12-12",
-   "name": "NR FRYBURG",
-   "v": 0.7
+   "date": "2026-12-16",
+   "name": "NR MONROEVILLE",
+   "v": 1.3
   }
  },
  "RI": {
   "rain": {
    "date": "2026-12-16",
    "name": "CHARLESTOWN",
-   "v": 0.25
+   "v": 0.27
   },
   "snow": {
    "date": "2026-03-03",
@@ -478,7 +478,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "HOT SPRINGS",
-   "v": 0.08
+   "v": 0.1
   },
   "snow": {
    "date": "2026-12-12",
