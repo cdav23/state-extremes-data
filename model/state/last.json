@@ -26,8 +26,8 @@
  "AR": {
   "rain": {
    "date": "2026-12-16",
-   "name": "MARIANNA",
-   "v": 0.08
+   "name": "ELM SPRINGS",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-15",
@@ -122,8 +122,8 @@
  "HI": {
   "rain": {
    "date": "2026-12-16",
-   "name": "NR WAILUA HOMESTEADS",
-   "v": 0.09
+   "name": "NR LAUNIUPOKO",
+   "v": 0.07
   }
  },
  "IA": {
@@ -178,7 +178,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "NR HEALY",
-   "v": 0.08
+   "v": 0.09
   },
   "snow": {
    "date": "2026-05-06",
@@ -238,7 +238,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "WATERVILLE",
-   "v": 0.95
+   "v": 0.96
   },
   "snow": {
    "date": "2026-12-06",
@@ -273,8 +273,8 @@
  "MO": {
   "rain": {
    "date": "2026-12-16",
-   "name": "BRANSON WEST",
-   "v": 0.07
+   "name": "NR PLATO",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-15",
@@ -393,8 +393,8 @@
  "NY": {
   "rain": {
    "date": "2026-12-16",
-   "name": "CANAJOHARIE",
-   "v": 0.24
+   "name": "SUFFERN",
+   "v": 0.25
   },
   "snow": {
    "date": "2026-12-16",
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "NR GATES",
-   "v": 0.06
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-14",
@@ -502,7 +502,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "NR KATY",
-   "v": 0.05
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-13",
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2026-12-16",
-   "name": "FORKS",
-   "v": 0.12
+   "name": "QUILLAYUTE STATE",
+   "v": 0.2
   },
   "snow": {
    "date": "2026-12-13",
