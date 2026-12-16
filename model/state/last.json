@@ -224,9 +224,9 @@
  },
  "MD": {
   "rain": {
-   "date": "2026-12-15",
-   "name": "ANNAPOLIS",
-   "v": 1.88
+   "date": "2026-12-16",
+   "name": "CAMP DAVID",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-12",
@@ -428,9 +428,9 @@
  },
  "OR": {
   "rain": {
-   "date": "2026-12-15",
-   "name": "NR GATES",
-   "v": 0.57
+   "date": "2026-12-16",
+   "name": "SEVENTH MOUNTAIN",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-14",
@@ -476,8 +476,8 @@
  },
  "SD": {
   "rain": {
-   "date": "2026-12-15",
-   "name": "SPEARFISH",
+   "date": "2026-12-16",
+   "name": "NR ANGOSTURA",
    "v": 0.05
   },
   "snow": {
