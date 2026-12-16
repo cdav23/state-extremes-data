@@ -75,7 +75,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "CHESTER",
-   "v": 0.25
+   "v": 0.26
   },
   "snow": {
    "date": "2026-03-03",
@@ -226,7 +226,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "NR ACCIDENT",
-   "v": 0.13
+   "v": 0.14
   },
   "snow": {
    "date": "2026-12-16",
@@ -253,9 +253,9 @@
    "v": 0.07
   },
   "snow": {
-   "date": "2026-12-15",
-   "name": "BAD AXE",
-   "v": 7.8
+   "date": "2026-12-16",
+   "name": "NR ROOSEVELT PARK",
+   "v": 2.9
   }
  },
  "MN": {
@@ -573,8 +573,8 @@
  "WV": {
   "rain": {
    "date": "2026-12-16",
-   "name": "NR HARMAN",
-   "v": 0.18
+   "name": "BRUCETON MILLS",
+   "v": 0.2
   },
   "snow": {
    "date": "2026-12-16",
