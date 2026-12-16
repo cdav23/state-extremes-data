@@ -284,9 +284,9 @@
  },
  "MS": {
   "rain": {
-   "date": "2026-12-15",
-   "name": "CLEVELAND",
-   "v": 0.07
+   "date": "2026-12-16",
+   "name": "NR REDWOOD",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-01-24",
@@ -308,9 +308,9 @@
  },
  "NC": {
   "rain": {
-   "date": "2026-12-15",
-   "name": "NR ROBBINSVILLE",
-   "v": 1.18
+   "date": "2026-12-16",
+   "name": "WASHINGTON",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-11",
@@ -405,7 +405,7 @@
  "OH": {
   "rain": {
    "date": "2026-12-16",
-   "name": "LAKE MILTON",
+   "name": "NR ORWELL",
    "v": 0.06
   },
   "snow": {
@@ -537,7 +537,7 @@
  "VT": {
   "rain": {
    "date": "2026-12-16",
-   "name": "KILLINGTON VILLAGE",
+   "name": "NR ST. JOHNSBURY",
    "v": 0.22
   },
   "snow": {
