@@ -274,7 +274,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "NR EAGLE ROCK",
-   "v": 0.15
+   "v": 0.24
   },
   "snow": {
    "date": "2026-12-15",
@@ -297,8 +297,8 @@
  "MT": {
   "rain": {
    "date": "2026-12-16",
-   "name": "NR ISMAY",
-   "v": 0.07
+   "name": "NR SNOWSLIP",
+   "v": 0.1
   },
   "snow": {
    "date": "2026-12-15",
@@ -380,9 +380,9 @@
  },
  "NV": {
   "rain": {
-   "date": "2026-12-15",
-   "name": "NR WELLS",
-   "v": 0.05
+   "date": "2026-12-16",
+   "name": "GLENBROOK",
+   "v": 0.1
   },
   "snow": {
    "date": "2026-12-05",
@@ -405,7 +405,7 @@
  "OH": {
   "rain": {
    "date": "2026-12-16",
-   "name": "NR ROCK CREEK",
+   "name": "BOSTON HEIGHTS",
    "v": 0.16
   },
   "snow": {
@@ -537,8 +537,8 @@
  "VT": {
   "rain": {
    "date": "2026-12-16",
-   "name": "BARRE",
-   "v": 0.34
+   "name": "NR NORWICH",
+   "v": 0.42
   },
   "snow": {
    "date": "2026-11-13",
