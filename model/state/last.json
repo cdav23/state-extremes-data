@@ -110,7 +110,7 @@
  "GA": {
   "rain": {
    "date": "2026-12-16",
-   "name": "NR BUCKHEAD",
+   "name": "KINGSTON",
    "v": 0.07
   },
   "snow": {
@@ -446,8 +446,8 @@
   },
   "snow": {
    "date": "2026-12-16",
-   "name": "NR CHAMPION",
-   "v": 3.0
+   "name": "NR OHIOPYLE",
+   "v": 4.8
   }
  },
  "RI": {
