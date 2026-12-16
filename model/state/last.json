@@ -2,8 +2,8 @@
  "AK": {
   "rain": {
    "date": "2026-12-16",
-   "name": "SAXMAN",
-   "v": 0.93
+   "name": "HYDABURG",
+   "v": 1.23
   },
   "snow": {
    "date": "2026-12-16",
@@ -62,8 +62,8 @@
  "CO": {
   "rain": {
    "date": "2026-12-16",
-   "name": "NR LAS ANIMAS",
-   "v": 0.08
+   "name": "DILLON",
+   "v": 0.1
   },
   "snow": {
    "date": "2026-12-16",
@@ -75,7 +75,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "CHESTER",
-   "v": 0.81
+   "v": 0.83
   },
   "snow": {
    "date": "2026-03-03",
@@ -123,7 +123,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "NR LAUNIUPOKO",
-   "v": 0.07
+   "v": 0.08
   }
  },
  "IA": {
@@ -238,7 +238,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "WATERVILLE",
-   "v": 0.96
+   "v": 0.97
   },
   "snow": {
    "date": "2026-12-06",
@@ -273,8 +273,8 @@
  "MO": {
   "rain": {
    "date": "2026-12-16",
-   "name": "NR PLATO",
-   "v": 0.09
+   "name": "NR EAGLE ROCK",
+   "v": 0.15
   },
   "snow": {
    "date": "2026-12-15",
@@ -310,7 +310,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "GAMEWELL",
-   "v": 0.16
+   "v": 0.2
   },
   "snow": {
    "date": "2026-12-11",
@@ -332,9 +332,9 @@
  },
  "NE": {
   "rain": {
-   "date": "2026-12-12",
-   "name": "OGALLALA",
-   "v": 0.08
+   "date": "2026-12-16",
+   "name": "AINSWORTH MUNICI",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-06",
@@ -346,7 +346,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "NR CENTER OSSIPEE",
-   "v": 0.89
+   "v": 0.96
   },
   "snow": {
    "date": "2026-11-15",
@@ -429,8 +429,8 @@
  "OR": {
   "rain": {
    "date": "2026-12-16",
-   "name": "NR GATES",
-   "v": 0.08
+   "name": "NEWPORT MUNICIP",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-14",
@@ -477,8 +477,8 @@
  "SD": {
   "rain": {
    "date": "2026-12-16",
-   "name": "HOT SPRINGS",
-   "v": 0.14
+   "name": "PINE RIDGE",
+   "v": 0.15
   },
   "snow": {
    "date": "2026-12-16",
@@ -489,8 +489,8 @@
  "TN": {
   "rain": {
    "date": "2026-12-16",
-   "name": "NR TOWNSEND",
-   "v": 0.06
+   "name": "NR BROWNSVILLE",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-16",
@@ -512,9 +512,9 @@
  },
  "UT": {
   "rain": {
-   "date": "2026-12-15",
-   "name": "MOUNTAIN GREEN",
-   "v": 0.15
+   "date": "2026-12-16",
+   "name": "UINTAH",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-06",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "QUILLAYUTE STATE",
-   "v": 0.2
+   "v": 0.32
   },
   "snow": {
    "date": "2026-12-13",
