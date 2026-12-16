@@ -214,7 +214,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "SECONSETT ISLAND",
-   "v": 0.59
+   "v": 0.63
   },
   "snow": {
    "date": "2026-11-13",
@@ -230,8 +230,8 @@
   },
   "snow": {
    "date": "2026-12-16",
-   "name": "NR ACCIDENT",
-   "v": 4.0
+   "name": "NR MOUNTAIN LAKE PARK",
+   "v": 5.0
   }
  },
  "ME": {
@@ -309,8 +309,8 @@
  "NC": {
   "rain": {
    "date": "2026-12-16",
-   "name": "BOONE",
-   "v": 0.07
+   "name": "NR CROSSNORE",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-11",
@@ -394,7 +394,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "NR WITHERBEE",
-   "v": 0.18
+   "v": 0.21
   },
   "snow": {
    "date": "2026-12-12",
@@ -410,8 +410,8 @@
   },
   "snow": {
    "date": "2026-12-16",
-   "name": "NR BEALLSVILLE",
-   "v": 2.0
+   "name": "NR HAMBDEN",
+   "v": 4.5
   }
  },
  "OK": {
@@ -446,8 +446,8 @@
   },
   "snow": {
    "date": "2026-12-16",
-   "name": "NR GRINDSTONE-ROWES R",
-   "v": 2.0
+   "name": "NR WATERFORD",
+   "v": 2.9
   }
  },
  "RI": {
@@ -481,9 +481,9 @@
    "v": 0.11
   },
   "snow": {
-   "date": "2026-12-12",
+   "date": "2026-12-16",
    "name": "NR CHEYENNE CROSSING",
-   "v": 3.1
+   "v": 5.3
   }
  },
  "TN": {
