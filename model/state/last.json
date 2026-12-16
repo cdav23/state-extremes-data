@@ -66,9 +66,9 @@
    "v": 0.08
   },
   "snow": {
-   "date": "2026-12-15",
-   "name": "NR VAIL",
-   "v": 3.4
+   "date": "2026-12-16",
+   "name": "NR OLATHE",
+   "v": 1.0
   }
  },
  "CT": {
@@ -189,8 +189,8 @@
  "KY": {
   "rain": {
    "date": "2026-12-16",
-   "name": "WILLIAMSBURG",
-   "v": 0.1
+   "name": "VERSAILLES",
+   "v": 0.13
   },
   "snow": {
    "date": "2026-12-16",
@@ -393,8 +393,8 @@
  "NY": {
   "rain": {
    "date": "2026-12-16",
-   "name": "NR WITHERBEE",
-   "v": 0.22
+   "name": "TUXEDO",
+   "v": 0.24
   },
   "snow": {
    "date": "2026-12-16",
@@ -442,7 +442,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "CAMBRIDGE SPRINGS",
-   "v": 0.29
+   "v": 0.44
   },
   "snow": {
    "date": "2026-12-16",
