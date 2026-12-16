@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "NR HOLLIS",
-   "v": 1.55
+   "v": 1.71
   },
   "snow": {
    "date": "2026-12-16",
@@ -50,8 +50,8 @@
  "CA": {
   "rain": {
    "date": "2026-12-16",
-   "name": "NR LONE PINE",
-   "v": 0.34
+   "name": "NR GASQUET",
+   "v": 0.4
   },
   "snow": {
    "date": "2026-12-04",
@@ -237,8 +237,8 @@
  "ME": {
   "rain": {
    "date": "2026-12-16",
-   "name": "NR ANSON",
-   "v": 1.2
+   "name": "NR FARMINGTON",
+   "v": 1.4
   },
   "snow": {
    "date": "2026-12-06",
@@ -309,8 +309,8 @@
  "NC": {
   "rain": {
    "date": "2026-12-16",
-   "name": "GAMEWELL",
-   "v": 0.24
+   "name": "NR CHEROKEE",
+   "v": 0.16
   },
   "snow": {
    "date": "2026-12-11",
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "FAIRVIEW",
-   "v": 0.98
+   "v": 1.0
   },
   "snow": {
    "date": "2026-12-14",
@@ -585,7 +585,7 @@
  "WY": {
   "rain": {
    "date": "2026-12-16",
-   "name": "NR SUNDANCE",
+   "name": "NR KELLY",
    "v": 0.15
   },
   "snow": {
