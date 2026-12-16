@@ -63,7 +63,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "NR BONANZA",
-   "v": 0.06
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-15",
@@ -454,7 +454,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "CHARLESTOWN",
-   "v": 0.24
+   "v": 0.25
   },
   "snow": {
    "date": "2026-03-03",
@@ -477,8 +477,8 @@
  "SD": {
   "rain": {
    "date": "2026-12-16",
-   "name": "NR ANGOSTURA",
-   "v": 0.07
+   "name": "HOT SPRINGS",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-12",
