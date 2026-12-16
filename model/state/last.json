@@ -50,8 +50,8 @@
  "CA": {
   "rain": {
    "date": "2026-12-16",
-   "name": "KIRKWOOD",
-   "v": 0.32
+   "name": "NR LONE PINE",
+   "v": 0.34
   },
   "snow": {
    "date": "2026-12-04",
@@ -141,7 +141,7 @@
  "ID": {
   "rain": {
    "date": "2026-12-16",
-   "name": "ELK CITY",
+   "name": "NR SODA SPRINGS",
    "v": 0.21
   },
   "snow": {
@@ -298,7 +298,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "SEELEY LAKE",
-   "v": 0.17
+   "v": 0.19
   },
   "snow": {
    "date": "2026-12-15",
@@ -337,9 +337,9 @@
    "v": 0.07
   },
   "snow": {
-   "date": "2026-12-06",
-   "name": "HEMINGFORD",
-   "v": 8.0
+   "date": "2026-12-16",
+   "name": "NR CHADRON",
+   "v": 2.4
   }
  },
  "NH": {
@@ -349,9 +349,9 @@
    "v": 1.42
   },
   "snow": {
-   "date": "2026-11-15",
+   "date": "2026-12-16",
    "name": "NR JEFFERSON",
-   "v": 3.0
+   "v": 5.0
   }
  },
  "NJ": {
@@ -393,8 +393,8 @@
  "NY": {
   "rain": {
    "date": "2026-12-16",
-   "name": "NR STILLWATER",
-   "v": 0.35
+   "name": "NR EAST NASSAU",
+   "v": 0.38
   },
   "snow": {
    "date": "2026-12-16",
@@ -542,15 +542,15 @@
   },
   "snow": {
    "date": "2026-12-16",
-   "name": "NR GLOVER",
-   "v": 5.4
+   "name": "BETHEL",
+   "v": 7.0
   }
  },
  "WA": {
   "rain": {
    "date": "2026-12-16",
    "name": "NR NEILTON",
-   "v": 0.74
+   "v": 0.83
   },
   "snow": {
    "date": "2026-12-13",
