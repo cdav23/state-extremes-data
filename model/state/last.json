@@ -51,7 +51,7 @@
   "rain": {
    "date": "2026-12-15",
    "name": "NR CARTAGO",
-   "v": 0.44
+   "v": 0.5
   },
   "snow": {
    "date": "2026-12-04",
@@ -97,9 +97,9 @@
  },
  "FL": {
   "rain": {
-   "date": "2026-12-15",
-   "name": "ONA",
-   "v": 3.94
+   "date": "2026-12-16",
+   "name": "WINDING CYPRESS",
+   "v": 0.16
   },
   "snow": {
    "date": "2026-01-18",
@@ -164,9 +164,9 @@
  },
  "IN": {
   "rain": {
-   "date": "2026-12-15",
-   "name": "HENRICKS",
-   "v": 0.45
+   "date": "2026-12-16",
+   "name": "NR HELTONVILLE",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-15",
@@ -237,8 +237,8 @@
  "ME": {
   "rain": {
    "date": "2026-12-16",
-   "name": "GUILFORD",
-   "v": 0.05
+   "name": "NR GREENVILLE",
+   "v": 0.1
   },
   "snow": {
    "date": "2026-12-06",
@@ -345,8 +345,8 @@
  "NH": {
   "rain": {
    "date": "2026-12-16",
-   "name": "NR CENTER SANDWICH",
-   "v": 0.15
+   "name": "LANCASTER",
+   "v": 0.18
   },
   "snow": {
    "date": "2026-11-15",
@@ -357,8 +357,8 @@
  "NJ": {
   "rain": {
    "date": "2026-12-16",
-   "name": "NR ATCO",
-   "v": 0.09
+   "name": "DEANS",
+   "v": 0.11
   },
   "snow": {
    "date": "2026-03-12",
@@ -392,9 +392,9 @@
  },
  "NY": {
   "rain": {
-   "date": "2026-12-15",
-   "name": "WESTHAMPTON BEACH",
-   "v": 0.78
+   "date": "2026-12-16",
+   "name": "NEW YORK",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-12",
@@ -440,9 +440,9 @@
  },
  "PA": {
   "rain": {
-   "date": "2026-12-15",
-   "name": "TOUGHKENAMON",
-   "v": 1.06
+   "date": "2026-12-16",
+   "name": "ELIZABETHVILLE",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-12",
@@ -476,9 +476,9 @@
  },
  "SD": {
   "rain": {
-   "date": "2026-12-12",
-   "name": "SIOUX FALLS",
-   "v": 0.11
+   "date": "2026-12-15",
+   "name": "SPEARFISH",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-12",
