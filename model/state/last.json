@@ -193,8 +193,8 @@
    "v": 0.38
   },
   "snow": {
-   "date": "2026-11-27",
-   "name": "NR BRADFORDSVILLE",
+   "date": "2026-12-15",
+   "name": "NR GUSTON",
    "v": 1.0
   }
  },
@@ -285,8 +285,8 @@
  "MS": {
   "rain": {
    "date": "2026-12-15",
-   "name": "NR BUDE",
-   "v": 0.05
+   "name": "CLEVELAND",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-01-24",
@@ -538,7 +538,7 @@
   "rain": {
    "date": "2026-12-15",
    "name": "NR CHIMNEY HILL",
-   "v": 0.44
+   "v": 0.48
   },
   "snow": {
    "date": "2026-11-13",
