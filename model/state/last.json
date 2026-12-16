@@ -202,7 +202,7 @@
   "rain": {
    "date": "2026-12-15",
    "name": "PATTERSON",
-   "v": 0.25
+   "v": 0.26
   },
   "snow": {
    "date": "2026-01-25",
@@ -226,7 +226,7 @@
   "rain": {
    "date": "2026-12-15",
    "name": "ANNAPOLIS",
-   "v": 1.77
+   "v": 1.88
   },
   "snow": {
    "date": "2026-12-12",
@@ -346,7 +346,7 @@
   "rain": {
    "date": "2026-12-15",
    "name": "NR CENTER OSSIPEE",
-   "v": 0.99
+   "v": 1.02
   },
   "snow": {
    "date": "2026-11-15",
@@ -405,8 +405,8 @@
  "OH": {
   "rain": {
    "date": "2026-12-15",
-   "name": "CHESTERLAND",
-   "v": 0.4
+   "name": "PERRY",
+   "v": 0.44
   },
   "snow": {
    "date": "2026-12-15",
@@ -526,7 +526,7 @@
   "rain": {
    "date": "2026-12-15",
    "name": "TAPPAHANNOCK",
-   "v": 1.73
+   "v": 1.84
   },
   "snow": {
    "date": "2026-12-11",
