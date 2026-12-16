@@ -250,7 +250,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "BREEDSVILLE",
-   "v": 4.5
+   "v": 6.8
   },
   "snow": {
    "date": "2026-12-16",
@@ -297,8 +297,8 @@
  "MT": {
   "rain": {
    "date": "2026-12-16",
-   "name": "NR SNOWSLIP",
-   "v": 0.1
+   "name": "NR VICTOR",
+   "v": 0.15
   },
   "snow": {
    "date": "2026-12-15",
@@ -393,7 +393,7 @@
  "NY": {
   "rain": {
    "date": "2026-12-16",
-   "name": "NR STILLWATER",
+   "name": "NR JEFFERSON",
    "v": 0.33
   },
   "snow": {
@@ -514,7 +514,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "NR OAKLEY",
-   "v": 0.12
+   "v": 1.7
   },
   "snow": {
    "date": "2026-12-06",
@@ -542,15 +542,15 @@
   },
   "snow": {
    "date": "2026-12-16",
-   "name": "NR EAST BARRE",
-   "v": 1.5
+   "name": "NR TUNBRIDGE",
+   "v": 3.0
   }
  },
  "WA": {
   "rain": {
    "date": "2026-12-16",
-   "name": "QUILLAYUTE STATE",
-   "v": 0.46
+   "name": "NR NEILTON",
+   "v": 0.52
   },
   "snow": {
    "date": "2026-12-13",
