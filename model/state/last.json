@@ -50,8 +50,8 @@
  "CA": {
   "rain": {
    "date": "2026-12-15",
-   "name": "NR LONE PINE",
-   "v": 0.41
+   "name": "NR CARTAGO",
+   "v": 0.44
   },
   "snow": {
    "date": "2026-12-04",
@@ -62,8 +62,8 @@
  "CO": {
   "rain": {
    "date": "2026-12-15",
-   "name": "BOULDER",
-   "v": 0.12
+   "name": "GRAND LAKE",
+   "v": 0.2
   },
   "snow": {
    "date": "2026-12-15",
@@ -98,8 +98,8 @@
  "FL": {
   "rain": {
    "date": "2026-12-15",
-   "name": "NR HARBOUR HEIGHTS",
-   "v": 3.91
+   "name": "ONA",
+   "v": 3.94
   },
   "snow": {
    "date": "2026-01-18",
@@ -142,7 +142,7 @@
   "rain": {
    "date": "2026-12-15",
    "name": "NR ELK CITY",
-   "v": 0.58
+   "v": 0.59
   },
   "snow": {
    "date": "2026-12-15",
@@ -345,8 +345,8 @@
  "NH": {
   "rain": {
    "date": "2026-12-15",
-   "name": "NR CENTER OSSIPEE",
-   "v": 1.08
+   "name": "CONWAY",
+   "v": 1.24
   },
   "snow": {
    "date": "2026-11-15",
