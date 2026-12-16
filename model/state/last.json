@@ -142,7 +142,7 @@
   "rain": {
    "date": "2026-12-15",
    "name": "NR ELK CITY",
-   "v": 0.59
+   "v": 0.6
   },
   "snow": {
    "date": "2026-12-15",
@@ -166,7 +166,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "NR HELTONVILLE",
-   "v": 0.06
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-15",
@@ -393,8 +393,8 @@
  "NY": {
   "rain": {
    "date": "2026-12-16",
-   "name": "WHITE PLAINS",
-   "v": 0.1
+   "name": "WANTAGH",
+   "v": 0.11
   },
   "snow": {
    "date": "2026-12-12",
@@ -572,9 +572,9 @@
  },
  "WV": {
   "rain": {
-   "date": "2026-12-15",
-   "name": "TUNNELTON",
-   "v": 0.6
+   "date": "2026-12-16",
+   "name": "PRINCE",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-12",
