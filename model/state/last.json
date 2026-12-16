@@ -51,7 +51,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "NR INDEPENDENCE",
-   "v": 0.11
+   "v": 0.14
   },
   "snow": {
    "date": "2026-12-04",
@@ -201,8 +201,8 @@
  "LA": {
   "rain": {
    "date": "2026-12-16",
-   "name": "LACOMBE",
-   "v": 0.09
+   "name": "CENTRAL",
+   "v": 0.19
   },
   "snow": {
    "date": "2026-01-25",
@@ -214,7 +214,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "SECONSETT ISLAND",
-   "v": 0.63
+   "v": 0.67
   },
   "snow": {
    "date": "2026-11-13",
@@ -394,7 +394,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "NR WITHERBEE",
-   "v": 0.21
+   "v": 0.22
   },
   "snow": {
    "date": "2026-12-12",
@@ -441,8 +441,8 @@
  "PA": {
   "rain": {
    "date": "2026-12-16",
-   "name": "OHIOPYLE",
-   "v": 0.25
+   "name": "CAMBRIDGE SPRINGS",
+   "v": 0.29
   },
   "snow": {
    "date": "2026-12-16",
@@ -526,7 +526,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "WILLIAMSBURG",
-   "v": 0.12
+   "v": 0.13
   },
   "snow": {
    "date": "2026-12-16",
