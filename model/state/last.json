@@ -7,7 +7,7 @@
   },
   "snow": {
    "date": "2026-12-15",
-   "name": "HAINES CUSTOMS",
+   "name": "KODIAK",
    "v": 10.0
   }
  },
@@ -61,9 +61,9 @@
  },
  "CO": {
   "rain": {
-   "date": "2026-12-15",
-   "name": "GRAND LAKE",
-   "v": 0.2
+   "date": "2026-12-16",
+   "name": "NR LYONS",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-15",
@@ -214,7 +214,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "BARRE",
-   "v": 0.2
+   "v": 0.21
   },
   "snow": {
    "date": "2026-11-13",
@@ -286,7 +286,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "NR REDWOOD",
-   "v": 0.05
+   "v": 0.09
   },
   "snow": {
    "date": "2026-01-24",
@@ -358,7 +358,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "RAMTOWN",
-   "v": 0.31
+   "v": 0.32
   },
   "snow": {
    "date": "2026-03-12",
@@ -500,8 +500,8 @@
  },
  "TX": {
   "rain": {
-   "date": "2026-12-15",
-   "name": "NR SAN ANTONIO",
+   "date": "2026-12-16",
+   "name": "SHAVANO PARK",
    "v": 0.08
   },
   "snow": {
@@ -538,7 +538,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "NR ST. JOHNSBURY",
-   "v": 0.22
+   "v": 0.23
   },
   "snow": {
    "date": "2026-11-13",
