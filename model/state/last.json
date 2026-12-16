@@ -2,8 +2,8 @@
  "AK": {
   "rain": {
    "date": "2026-12-16",
-   "name": "HYDABURG",
-   "v": 1.25
+   "name": "SAXMAN",
+   "v": 1.27
   },
   "snow": {
    "date": "2026-12-16",
@@ -75,12 +75,12 @@
   "rain": {
    "date": "2026-12-16",
    "name": "CHESTER",
-   "v": 0.88
+   "v": 0.89
   },
   "snow": {
-   "date": "2026-03-03",
-   "name": "NR KILLINGLY",
-   "v": 0.7
+   "date": "2026-12-16",
+   "name": "NR KENT",
+   "v": 4.0
   }
  },
  "DE": {
@@ -202,7 +202,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "NR SUN",
-   "v": 0.18
+   "v": 0.19
   },
   "snow": {
    "date": "2026-01-25",
@@ -250,7 +250,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "BREEDSVILLE",
-   "v": 6.8
+   "v": 9.1
   },
   "snow": {
    "date": "2026-12-16",
@@ -297,8 +297,8 @@
  "MT": {
   "rain": {
    "date": "2026-12-16",
-   "name": "NR VICTOR",
-   "v": 0.15
+   "name": "SEELEY LAKE",
+   "v": 0.17
   },
   "snow": {
    "date": "2026-12-15",
@@ -398,8 +398,8 @@
   },
   "snow": {
    "date": "2026-12-16",
-   "name": "NR BOVINA CENTER",
-   "v": 3.5
+   "name": "CHATEAUGAY",
+   "v": 5.0
   }
  },
  "OH": {
@@ -429,8 +429,8 @@
  "OR": {
   "rain": {
    "date": "2026-12-16",
-   "name": "SALEM",
-   "v": 0.51
+   "name": "FAIRVIEW",
+   "v": 0.54
   },
   "snow": {
    "date": "2026-12-14",
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2026-12-16",
-   "name": "QUILLAYUTE STATE",
-   "v": 0.53
+   "name": "NR NEILTON",
+   "v": 0.74
   },
   "snow": {
    "date": "2026-12-13",
@@ -585,8 +585,8 @@
  "WY": {
   "rain": {
    "date": "2026-12-16",
-   "name": "NR HULETT",
-   "v": 0.13
+   "name": "NR SUNDANCE",
+   "v": 0.15
   },
   "snow": {
    "date": "2026-12-16",
