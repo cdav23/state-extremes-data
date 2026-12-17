@@ -140,9 +140,9 @@
  },
  "ID": {
   "rain": {
-   "date": "2026-12-16",
-   "name": "ELK CITY",
-   "v": 0.59
+   "date": "2026-12-17",
+   "name": "COEUR D'ALENE",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-15",
@@ -284,9 +284,9 @@
  },
  "MS": {
   "rain": {
-   "date": "2026-12-16",
-   "name": "EAGLE BEND",
-   "v": 0.24
+   "date": "2026-12-17",
+   "name": "NR REDWOOD",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-01-24",
@@ -500,8 +500,8 @@
  },
  "TX": {
   "rain": {
-   "date": "2026-12-16",
-   "name": "PERRYTON",
+   "date": "2026-12-17",
+   "name": "SHAVANO PARK",
    "v": 0.08
   },
   "snow": {
