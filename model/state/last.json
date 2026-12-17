@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "NR HOLLIS",
-   "v": 1.82
+   "v": 1.88
   },
   "snow": {
    "date": "2026-12-16",
@@ -238,7 +238,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "NR FARMINGTON",
-   "v": 1.48
+   "v": 1.49
   },
   "snow": {
    "date": "2026-12-16",
@@ -542,8 +542,8 @@
   },
   "snow": {
    "date": "2026-12-16",
-   "name": "WATERFORD",
-   "v": 8.5
+   "name": "EAST BROWNINGTON",
+   "v": 9.3
   }
  },
  "WA": {
