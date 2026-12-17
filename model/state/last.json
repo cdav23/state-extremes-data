@@ -27,7 +27,7 @@
   "rain": {
    "date": "2026-12-17",
    "name": "MAMMOTH SPRING",
-   "v": 0.07
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-15",
@@ -99,7 +99,7 @@
   "rain": {
    "date": "2026-12-17",
    "name": "FORT LAUDERDALE",
-   "v": 2.28
+   "v": 3.28
   },
   "snow": {
    "date": "2026-01-18",
@@ -110,8 +110,8 @@
  "GA": {
   "rain": {
    "date": "2026-12-17",
-   "name": "NEW ENGLAND",
-   "v": 0.1
+   "name": "CHICKAMAUGA",
+   "v": 0.12
   },
   "snow": {
    "date": "2026-11-27",
@@ -142,7 +142,7 @@
   "rain": {
    "date": "2026-12-17",
    "name": "COEUR D'ALENE",
-   "v": 0.08
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-15",
@@ -286,7 +286,7 @@
   "rain": {
    "date": "2026-12-17",
    "name": "EAGLE BEND",
-   "v": 0.1
+   "v": 0.11
   },
   "snow": {
    "date": "2026-01-24",
@@ -489,8 +489,8 @@
  "TN": {
   "rain": {
    "date": "2026-12-17",
-   "name": "CARTHAGE",
-   "v": 0.25
+   "name": "NR LIVINGSTON",
+   "v": 0.32
   },
   "snow": {
    "date": "2026-12-17",
@@ -537,8 +537,8 @@
  "VT": {
   "rain": {
    "date": "2026-12-17",
-   "name": "RUTLAND STATE",
-   "v": 0.07
+   "name": "NR UNDERHILL CENTER",
+   "v": 0.16
   },
   "snow": {
    "date": "2026-12-17",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-17",
    "name": "NR CARSON",
-   "v": 0.51
+   "v": 0.53
   },
   "snow": {
    "date": "2026-12-13",
@@ -585,7 +585,7 @@
  "WY": {
   "rain": {
    "date": "2026-12-17",
-   "name": "NR LANDER",
+   "name": "NR KELLY",
    "v": 0.08
   },
   "snow": {
