@@ -345,8 +345,8 @@
  "NH": {
   "rain": {
    "date": "2026-12-16",
-   "name": "NR CENTER OSSIPEE",
-   "v": 1.56
+   "name": "NR WEST STEWARTSTOWN",
+   "v": 1.57
   },
   "snow": {
    "date": "2026-12-16",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "NR NEILTON",
-   "v": 0.95
+   "v": 0.96
   },
   "snow": {
    "date": "2026-12-13",
