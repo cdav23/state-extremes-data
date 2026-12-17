@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-17",
    "name": "METLAKATLA",
-   "v": 3.57
+   "v": 3.79
   },
   "snow": {
    "date": "2026-12-17",
@@ -122,8 +122,8 @@
  "HI": {
   "rain": {
    "date": "2026-12-17",
-   "name": "NR WAILUA HOMESTEADS",
-   "v": 0.26
+   "name": "WAILUA HOMESTEADS",
+   "v": 0.31
   }
  },
  "IA": {
@@ -141,8 +141,8 @@
  "ID": {
   "rain": {
    "date": "2026-12-17",
-   "name": "COEUR D'ALENE",
-   "v": 0.09
+   "name": "NR OROFINO",
+   "v": 0.1
   },
   "snow": {
    "date": "2026-12-15",
@@ -154,7 +154,7 @@
   "rain": {
    "date": "2026-12-17",
    "name": "COWDEN",
-   "v": 0.24
+   "v": 0.25
   },
   "snow": {
    "date": "2026-12-17",
@@ -249,8 +249,8 @@
  "MI": {
   "rain": {
    "date": "2026-12-17",
-   "name": "LAWTON",
-   "v": 0.5
+   "name": "ALBION",
+   "v": 2.1
   },
   "snow": {
    "date": "2026-12-17",
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-17",
    "name": "NR ESTACADA",
-   "v": 0.25
+   "v": 0.27
   },
   "snow": {
    "date": "2026-12-14",
@@ -442,7 +442,7 @@
   "rain": {
    "date": "2026-12-17",
    "name": "NR EDIE",
-   "v": 0.14
+   "v": 0.18
   },
   "snow": {
    "date": "2026-12-16",
