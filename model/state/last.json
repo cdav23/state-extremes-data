@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-17",
    "name": "METLAKATLA",
-   "v": 2.77
+   "v": 3.1
   },
   "snow": {
    "date": "2026-12-16",
@@ -153,8 +153,8 @@
  "IL": {
   "rain": {
    "date": "2026-12-17",
-   "name": "SPRINGFIELD",
-   "v": 0.2
+   "name": "COWDEN",
+   "v": 0.22
   },
   "snow": {
    "date": "2026-12-17",
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-17",
    "name": "NR ESTACADA",
-   "v": 0.21
+   "v": 0.23
   },
   "snow": {
    "date": "2026-12-14",
@@ -440,9 +440,9 @@
  },
  "PA": {
   "rain": {
-   "date": "2026-12-16",
-   "name": "CAMBRIDGE SPRINGS",
-   "v": 0.51
+   "date": "2026-12-17",
+   "name": "GUYS MILLS",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-16",
@@ -494,7 +494,7 @@
   },
   "snow": {
    "date": "2026-12-17",
-   "name": "NR HARRIMAN",
+   "name": "NR ROCKWOOD",
    "v": 1.0
   }
  },
@@ -512,9 +512,9 @@
  },
  "UT": {
   "rain": {
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "name": "NR TABIONA",
-   "v": 1.7
+   "v": 0.4
   },
   "snow": {
    "date": "2026-12-06",
