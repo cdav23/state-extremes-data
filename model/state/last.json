@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-17",
    "name": "METLAKATLA",
-   "v": 3.1
+   "v": 3.57
   },
   "snow": {
    "date": "2026-12-16",
@@ -50,8 +50,8 @@
  "CA": {
   "rain": {
    "date": "2026-12-17",
-   "name": "NR COFFEE CREEK",
-   "v": 0.21
+   "name": "PONDEROSA",
+   "v": 0.22
   },
   "snow": {
    "date": "2026-12-04",
@@ -154,7 +154,7 @@
   "rain": {
    "date": "2026-12-17",
    "name": "COWDEN",
-   "v": 0.22
+   "v": 0.24
   },
   "snow": {
    "date": "2026-12-17",
@@ -249,8 +249,8 @@
  "MI": {
   "rain": {
    "date": "2026-12-17",
-   "name": "GRAND RAPIDS",
-   "v": 0.11
+   "name": "FENNVILLE",
+   "v": 0.3
   },
   "snow": {
    "date": "2026-12-16",
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-17",
    "name": "NR ESTACADA",
-   "v": 0.23
+   "v": 0.25
   },
   "snow": {
    "date": "2026-12-14",
@@ -441,8 +441,8 @@
  "PA": {
   "rain": {
    "date": "2026-12-17",
-   "name": "GUYS MILLS",
-   "v": 0.05
+   "name": "NR EDIE",
+   "v": 0.14
   },
   "snow": {
    "date": "2026-12-16",
