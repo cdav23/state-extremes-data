@@ -98,8 +98,8 @@
  "FL": {
   "rain": {
    "date": "2026-12-17",
-   "name": "NR AVE MARIA",
-   "v": 1.1
+   "name": "WINDING CYPRESS",
+   "v": 1.14
   },
   "snow": {
    "date": "2026-01-18",
@@ -154,7 +154,7 @@
   "rain": {
    "date": "2026-12-17",
    "name": "SPRINGFIELD",
-   "v": 0.16
+   "v": 0.19
   },
   "snow": {
    "date": "2026-12-17",
@@ -165,8 +165,8 @@
  "IN": {
   "rain": {
    "date": "2026-12-17",
-   "name": "NEWBURGH",
-   "v": 0.12
+   "name": "CANNELTON",
+   "v": 0.13
   },
   "snow": {
    "date": "2026-12-16",
@@ -249,7 +249,7 @@
  "MI": {
   "rain": {
    "date": "2026-12-17",
-   "name": "PORT HOPE",
+   "name": "DETROIT",
    "v": 0.06
   },
   "snow": {
@@ -298,7 +298,7 @@
   "rain": {
    "date": "2026-12-17",
    "name": "ESSEX",
-   "v": 0.12
+   "v": 0.13
   },
   "snow": {
    "date": "2026-12-15",
@@ -309,8 +309,8 @@
  "NC": {
   "rain": {
    "date": "2026-12-17",
-   "name": "HENDERSON",
-   "v": 0.07
+   "name": "NR BETHLEHEM",
+   "v": 0.24
   },
   "snow": {
    "date": "2026-12-11",
@@ -538,7 +538,7 @@
   "rain": {
    "date": "2026-12-17",
    "name": "RUTLAND STATE",
-   "v": 0.06
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-17",
