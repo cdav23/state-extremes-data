@@ -62,8 +62,8 @@
  "CO": {
   "rain": {
    "date": "2026-12-17",
-   "name": "NR STEAMBOAT SPRINGS",
-   "v": 0.07
+   "name": "NR TWIN LAKES",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-16",
@@ -130,7 +130,7 @@
   "rain": {
    "date": "2026-12-17",
    "name": "PALO",
-   "v": 0.22
+   "v": 0.31
   },
   "snow": {
    "date": "2026-12-17",
@@ -286,7 +286,7 @@
   "rain": {
    "date": "2026-12-17",
    "name": "EAGLE BEND",
-   "v": 0.16
+   "v": 0.18
   },
   "snow": {
    "date": "2026-01-24",
@@ -314,8 +314,8 @@
   },
   "snow": {
    "date": "2026-12-17",
-   "name": "STECOAH",
-   "v": 1.0
+   "name": "NR BRYSON CITY",
+   "v": 2.0
   }
  },
  "ND": {
