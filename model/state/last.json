@@ -50,8 +50,8 @@
  "CA": {
   "rain": {
    "date": "2026-12-16",
-   "name": "NR GASQUET",
-   "v": 0.46
+   "name": "NR LONE PINE",
+   "v": 2.06
   },
   "snow": {
    "date": "2026-12-04",
@@ -394,7 +394,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "NR EAST NASSAU",
-   "v": 0.45
+   "v": 0.48
   },
   "snow": {
    "date": "2026-12-16",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "NR NEILTON",
-   "v": 0.83
+   "v": 0.87
   },
   "snow": {
    "date": "2026-12-13",
