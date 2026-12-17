@@ -50,8 +50,8 @@
  "CA": {
   "rain": {
    "date": "2026-12-17",
-   "name": "NR CARTAGO",
-   "v": 0.05
+   "name": "NR LEWISTON",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-04",
@@ -141,8 +141,8 @@
  "ID": {
   "rain": {
    "date": "2026-12-17",
-   "name": "COEUR D'ALENE",
-   "v": 0.08
+   "name": "NR PIERCE",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-15",
@@ -298,7 +298,7 @@
   "rain": {
    "date": "2026-12-17",
    "name": "HAUGAN",
-   "v": 0.06
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-15",
@@ -346,7 +346,7 @@
   "rain": {
    "date": "2026-12-17",
    "name": "NR HENNIKER",
-   "v": 0.06
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-16",
@@ -565,9 +565,9 @@
    "v": 0.05
   },
   "snow": {
-   "date": "2026-12-14",
-   "name": "NR HAWTHORNE",
-   "v": 3.1
+   "date": "2026-12-17",
+   "name": "NR LA CROSSE",
+   "v": 1.1
   }
  },
  "WV": {
