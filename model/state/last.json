@@ -130,7 +130,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "KNOXVILLE",
-   "v": 0.05
+   "v": 0.07
   },
   "snow": {
    "date": "2026-11-26",
@@ -561,8 +561,8 @@
  "WI": {
   "rain": {
    "date": "2026-12-16",
-   "name": "WAUSAU",
-   "v": 0.06
+   "name": "WISCONSIN RAPIDS",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-14",
