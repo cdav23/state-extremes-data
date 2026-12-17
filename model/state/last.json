@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-17",
    "name": "METLAKATLA",
-   "v": 0.69
+   "v": 1.12
   },
   "snow": {
    "date": "2026-12-16",
@@ -134,8 +134,8 @@
   },
   "snow": {
    "date": "2026-12-17",
-   "name": "LOWDEN",
-   "v": 1.5
+   "name": "NR CLINTON",
+   "v": 1.9
   }
  },
  "ID": {
@@ -165,8 +165,8 @@
  "IN": {
   "rain": {
    "date": "2026-12-17",
-   "name": "EVANSVILLE",
-   "v": 0.09
+   "name": "NEWBURGH",
+   "v": 0.11
   },
   "snow": {
    "date": "2026-12-16",
@@ -429,8 +429,8 @@
  "OR": {
   "rain": {
    "date": "2026-12-17",
-   "name": "NR RHODODENDRON",
-   "v": 0.16
+   "name": "NR ESTACADA",
+   "v": 0.17
   },
   "snow": {
    "date": "2026-12-14",
@@ -542,8 +542,8 @@
   },
   "snow": {
    "date": "2026-12-17",
-   "name": "NR SHREWSBURY",
-   "v": 9.5
+   "name": "NR WALDEN",
+   "v": 12.0
   }
  },
  "WA": {
