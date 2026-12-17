@@ -1,9 +1,9 @@
 {
  "AK": {
   "rain": {
-   "date": "2026-12-16",
-   "name": "NR SAXMAN",
-   "v": 2.07
+   "date": "2026-12-17",
+   "name": "NR CORDOVA",
+   "v": 0.11
   },
   "snow": {
    "date": "2026-12-16",
@@ -50,8 +50,8 @@
  "CA": {
   "rain": {
    "date": "2026-12-17",
-   "name": "NR LONE PINE",
-   "v": 0.17
+   "name": "NR CARTAGO",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-04",
@@ -99,7 +99,7 @@
   "rain": {
    "date": "2026-12-17",
    "name": "NR FLORIDA CITY",
-   "v": 0.19
+   "v": 0.22
   },
   "snow": {
    "date": "2026-01-18",
@@ -153,8 +153,8 @@
  "IL": {
   "rain": {
    "date": "2026-12-17",
-   "name": "NR OLIVE BRANCH",
-   "v": 0.1
+   "name": "CAIRO",
+   "v": 0.15
   },
   "snow": {
    "date": "2026-12-16",
@@ -428,9 +428,9 @@
  },
  "OR": {
   "rain": {
-   "date": "2026-12-16",
-   "name": "FAIRVIEW",
-   "v": 1.04
+   "date": "2026-12-17",
+   "name": "NR HEBO",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-14",
@@ -560,9 +560,9 @@
  },
  "WI": {
   "rain": {
-   "date": "2026-12-16",
-   "name": "WISCONSIN RAPIDS",
-   "v": 0.08
+   "date": "2026-12-17",
+   "name": "LA CROSSE",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-14",
