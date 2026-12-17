@@ -50,8 +50,8 @@
  "CA": {
   "rain": {
    "date": "2026-12-17",
-   "name": "NR TRINITY CENTER",
-   "v": 0.2
+   "name": "NR LITTLE VALLEY",
+   "v": 0.16
   },
   "snow": {
    "date": "2026-12-04",
@@ -78,9 +78,9 @@
    "v": 0.9
   },
   "snow": {
-   "date": "2026-12-16",
-   "name": "NR KENT",
-   "v": 4.0
+   "date": "2026-12-17",
+   "name": "NR CORNWALL BRIDGE",
+   "v": 3.5
   }
  },
  "DE": {
@@ -98,8 +98,8 @@
  "FL": {
   "rain": {
    "date": "2026-12-17",
-   "name": "NR AVE MARIA",
-   "v": 1.29
+   "name": "FORT LAUDERDALE",
+   "v": 2.28
   },
   "snow": {
    "date": "2026-01-18",
@@ -154,7 +154,7 @@
   "rain": {
    "date": "2026-12-17",
    "name": "SPRINGFIELD",
-   "v": 0.19
+   "v": 0.2
   },
   "snow": {
    "date": "2026-12-17",
@@ -201,8 +201,8 @@
  "LA": {
   "rain": {
    "date": "2026-12-17",
-   "name": "LACOMBE",
-   "v": 0.05
+   "name": "NR DELHI",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-01-25",
@@ -218,15 +218,15 @@
   },
   "snow": {
    "date": "2026-12-17",
-   "name": "EAST HAWLEY",
-   "v": 1.8
+   "name": "CHESHIRE",
+   "v": 4.4
   }
  },
  "MD": {
   "rain": {
-   "date": "2026-12-16",
-   "name": "NR ACCIDENT",
-   "v": 0.19
+   "date": "2026-12-17",
+   "name": "COLUMBIA",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-16",
@@ -249,8 +249,8 @@
  "MI": {
   "rain": {
    "date": "2026-12-17",
-   "name": "DETROIT",
-   "v": 0.06
+   "name": "MUSKEGON",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-16",
@@ -345,8 +345,8 @@
  "NH": {
   "rain": {
    "date": "2026-12-17",
-   "name": "NR CENTER OSSIPEE",
-   "v": 0.07
+   "name": "NR LOUDON",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-17",
@@ -398,8 +398,8 @@
   },
   "snow": {
    "date": "2026-12-17",
-   "name": "NR HARRIETSTOWN",
-   "v": 3.5
+   "name": "NR SALEM",
+   "v": 4.0
   }
  },
  "OH": {
@@ -562,7 +562,7 @@
   "rain": {
    "date": "2026-12-17",
    "name": "MADISON",
-   "v": 0.15
+   "v": 0.16
   },
   "snow": {
    "date": "2026-12-17",
