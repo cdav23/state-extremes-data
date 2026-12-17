@@ -6,9 +6,9 @@
    "v": 3.57
   },
   "snow": {
-   "date": "2026-12-16",
-   "name": "NR MOSQUITO LAKE",
-   "v": 20.0
+   "date": "2026-12-17",
+   "name": "HAINES CUSTOMS",
+   "v": 10.0
   }
  },
  "AL": {
@@ -63,7 +63,7 @@
   "rain": {
    "date": "2026-12-17",
    "name": "NR STEAMBOAT SPRINGS",
-   "v": 0.06
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-16",
@@ -99,7 +99,7 @@
   "rain": {
    "date": "2026-12-17",
    "name": "FORT LAUDERDALE",
-   "v": 7.91
+   "v": 8.28
   },
   "snow": {
    "date": "2026-01-18",
@@ -111,7 +111,7 @@
   "rain": {
    "date": "2026-12-17",
    "name": "NR DACULA",
-   "v": 0.95
+   "v": 0.96
   },
   "snow": {
    "date": "2026-12-17",
@@ -166,7 +166,7 @@
   "rain": {
    "date": "2026-12-17",
    "name": "HENRICKS",
-   "v": 0.18
+   "v": 0.2
   },
   "snow": {
    "date": "2026-12-16",
@@ -346,7 +346,7 @@
   "rain": {
    "date": "2026-12-17",
    "name": "NR CENTER OSSIPEE",
-   "v": 0.87
+   "v": 0.94
   },
   "snow": {
    "date": "2026-12-17",
@@ -406,7 +406,7 @@
   "rain": {
    "date": "2026-12-17",
    "name": "LEESBURG",
-   "v": 0.1
+   "v": 0.22
   },
   "snow": {
    "date": "2026-12-16",
@@ -469,9 +469,9 @@
    "v": 0.09
   },
   "snow": {
-   "date": "2026-02-08",
-   "name": "NR SENECA",
-   "v": 3.5
+   "date": "2026-12-17",
+   "name": "WALHALLA FISH HATCHERY",
+   "v": 0.5
   }
  },
  "SD": {
@@ -525,8 +525,8 @@
  "VA": {
   "rain": {
    "date": "2026-12-17",
-   "name": "NR TROUTDALE",
-   "v": 0.09
+   "name": "NORTON",
+   "v": 0.1
   },
   "snow": {
    "date": "2026-12-17",
@@ -538,7 +538,7 @@
   "rain": {
    "date": "2026-12-17",
    "name": "WOLCOTT",
-   "v": 0.18
+   "v": 0.19
   },
   "snow": {
    "date": "2026-12-17",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-17",
    "name": "NR AMANDA PARK",
-   "v": 0.81
+   "v": 0.92
   },
   "snow": {
    "date": "2026-12-13",
