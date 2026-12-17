@@ -2,8 +2,8 @@
  "AK": {
   "rain": {
    "date": "2026-12-16",
-   "name": "NR HOLLIS",
-   "v": 2.0
+   "name": "NR SAXMAN",
+   "v": 2.07
   },
   "snow": {
    "date": "2026-12-16",
@@ -49,9 +49,9 @@
  },
  "CA": {
   "rain": {
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "name": "NR LONE PINE",
-   "v": 2.92
+   "v": 0.17
   },
   "snow": {
    "date": "2026-12-04",
@@ -97,9 +97,9 @@
  },
  "FL": {
   "rain": {
-   "date": "2026-12-16",
-   "name": "NR WESTON",
-   "v": 0.62
+   "date": "2026-12-17",
+   "name": "NR FLORIDA CITY",
+   "v": 0.19
   },
   "snow": {
    "date": "2026-01-18",
@@ -238,7 +238,7 @@
   "rain": {
    "date": "2026-12-17",
    "name": "NR LIMESTONE",
-   "v": 0.64
+   "v": 0.73
   },
   "snow": {
    "date": "2026-12-16",
@@ -273,8 +273,8 @@
  "MO": {
   "rain": {
    "date": "2026-12-17",
-   "name": "NR CENTERVILLE",
-   "v": 0.06
+   "name": "NR GREENVILLE",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-15",
@@ -488,9 +488,9 @@
  },
  "TN": {
   "rain": {
-   "date": "2026-12-16",
-   "name": "UNICOI",
-   "v": 0.12
+   "date": "2026-12-17",
+   "name": "FOWLKES",
+   "v": 0.15
   },
   "snow": {
    "date": "2026-12-16",
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2026-12-17",
-   "name": "NR NORTH BONNEVILLE",
-   "v": 0.06
+   "name": "MARBLEMOUNT",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-13",
