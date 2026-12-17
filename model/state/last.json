@@ -50,8 +50,8 @@
  "CA": {
   "rain": {
    "date": "2026-12-17",
-   "name": "NR LEWISTON",
-   "v": 0.08
+   "name": "NR TRINITY CENTER",
+   "v": 0.2
   },
   "snow": {
    "date": "2026-12-04",
@@ -99,7 +99,7 @@
   "rain": {
    "date": "2026-12-17",
    "name": "NR FLORIDA CITY",
-   "v": 0.22
+   "v": 0.23
   },
   "snow": {
    "date": "2026-01-18",
@@ -153,7 +153,7 @@
  "IL": {
   "rain": {
    "date": "2026-12-17",
-   "name": "METROPOLIS",
+   "name": "CAIRO",
    "v": 0.16
   },
   "snow": {
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-17",
    "name": "NR HEBO",
-   "v": 0.09
+   "v": 0.1
   },
   "snow": {
    "date": "2026-12-14",
@@ -464,9 +464,9 @@
  },
  "SC": {
   "rain": {
-   "date": "2026-12-16",
-   "name": "SPARTANBURG",
-   "v": 0.09
+   "date": "2026-12-17",
+   "name": "EDISTO BEACH",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-02-08",
