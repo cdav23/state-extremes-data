@@ -51,7 +51,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "NR LONE PINE",
-   "v": 2.4
+   "v": 2.87
   },
   "snow": {
    "date": "2026-12-04",
@@ -236,9 +236,9 @@
  },
  "ME": {
   "rain": {
-   "date": "2026-12-16",
-   "name": "CARIBOU",
-   "v": 1.71
+   "date": "2026-12-17",
+   "name": "NR LIMESTONE",
+   "v": 0.32
   },
   "snow": {
    "date": "2026-12-16",
@@ -513,7 +513,7 @@
  "UT": {
   "rain": {
    "date": "2026-12-16",
-   "name": "NR OAKLEY",
+   "name": "NR TABIONA",
    "v": 1.7
   },
   "snow": {
