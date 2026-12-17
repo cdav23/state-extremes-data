@@ -50,7 +50,7 @@
  "CA": {
   "rain": {
    "date": "2026-12-17",
-   "name": "NR TRINITY CENTER",
+   "name": "NR LEWISTON",
    "v": 0.2
   },
   "snow": {
@@ -123,7 +123,7 @@
   "rain": {
    "date": "2026-12-17",
    "name": "NR HANA",
-   "v": 0.07
+   "v": 0.1
   }
  },
  "IA": {
@@ -189,8 +189,8 @@
  "KY": {
   "rain": {
    "date": "2026-12-17",
-   "name": "NR CERULEAN",
-   "v": 0.17
+   "name": "FAIRVIEW",
+   "v": 0.18
   },
   "snow": {
    "date": "2026-12-16",
@@ -350,8 +350,8 @@
   },
   "snow": {
    "date": "2026-12-17",
-   "name": "NR DEERFIELD",
-   "v": 1.0
+   "name": "NR MADISON",
+   "v": 1.5
   }
  },
  "NJ": {
@@ -370,7 +370,7 @@
   "rain": {
    "date": "2026-12-17",
    "name": "NR DULCE",
-   "v": 0.05
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-14",
@@ -397,9 +397,9 @@
    "v": 0.51
   },
   "snow": {
-   "date": "2026-12-16",
-   "name": "PAUL SMITHS",
-   "v": 5.1
+   "date": "2026-12-17",
+   "name": "NR PALERMO",
+   "v": 2.2
   }
  },
  "OH": {
@@ -566,8 +566,8 @@
   },
   "snow": {
    "date": "2026-12-17",
-   "name": "NR LA CROSSE",
-   "v": 1.1
+   "name": "PARDEEVILLE",
+   "v": 1.2
   }
  },
  "WV": {
