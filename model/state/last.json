@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-17",
    "name": "METLAKATLA",
-   "v": 2.39
+   "v": 2.77
   },
   "snow": {
    "date": "2026-12-16",
@@ -15,7 +15,7 @@
   "rain": {
    "date": "2026-12-17",
    "name": "NR PLEASANT GROVES",
-   "v": 0.15
+   "v": 0.16
   },
   "snow": {
    "date": "2026-03-16",
@@ -129,8 +129,8 @@
  "IA": {
   "rain": {
    "date": "2026-12-17",
-   "name": "BURLINGTON",
-   "v": 0.09
+   "name": "QUAD CITIES",
+   "v": 0.15
   },
   "snow": {
    "date": "2026-12-17",
@@ -260,9 +260,9 @@
  },
  "MN": {
   "rain": {
-   "date": "2026-12-16",
-   "name": "NR SANDSTONE",
-   "v": 0.12
+   "date": "2026-12-17",
+   "name": "NR NORTH MANKATO",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-17",
@@ -313,9 +313,9 @@
    "v": 0.24
   },
   "snow": {
-   "date": "2026-12-11",
-   "name": "NR MINNEAPOLIS",
-   "v": 4.3
+   "date": "2026-12-17",
+   "name": "MARBLE",
+   "v": 0.8
   }
  },
  "ND": {
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-17",
    "name": "NR ESTACADA",
-   "v": 0.2
+   "v": 0.21
   },
   "snow": {
    "date": "2026-12-14",
@@ -494,8 +494,8 @@
   },
   "snow": {
    "date": "2026-12-17",
-   "name": "NR OAK RIDGE",
-   "v": 0.8
+   "name": "NR HARRIMAN",
+   "v": 1.0
   }
  },
  "TX": {
