@@ -26,8 +26,8 @@
  "AR": {
   "rain": {
    "date": "2026-12-17",
-   "name": "MAMMOTH SPRING",
-   "v": 0.09
+   "name": "NR WYNNE",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-15",
@@ -50,8 +50,8 @@
  "CA": {
   "rain": {
    "date": "2026-12-17",
-   "name": "PONDEROSA",
-   "v": 0.22
+   "name": "KIRKWOOD",
+   "v": 0.23
   },
   "snow": {
    "date": "2026-12-04",
@@ -122,8 +122,8 @@
  "HI": {
   "rain": {
    "date": "2026-12-17",
-   "name": "NR HANA",
-   "v": 0.24
+   "name": "NR WAILUA HOMESTEADS",
+   "v": 0.26
   }
  },
  "IA": {
@@ -225,8 +225,8 @@
  "MD": {
   "rain": {
    "date": "2026-12-17",
-   "name": "COLUMBIA",
-   "v": 0.09
+   "name": "OAKLAND",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-16",
@@ -249,13 +249,13 @@
  "MI": {
   "rain": {
    "date": "2026-12-17",
-   "name": "FENNVILLE",
-   "v": 0.3
+   "name": "LAWTON",
+   "v": 0.5
   },
   "snow": {
-   "date": "2026-12-16",
-   "name": "NR STONY LAKE",
-   "v": 8.0
+   "date": "2026-12-17",
+   "name": "NR BELMONT",
+   "v": 2.0
   }
  },
  "MN": {
@@ -286,7 +286,7 @@
   "rain": {
    "date": "2026-12-17",
    "name": "EAGLE BEND",
-   "v": 0.13
+   "v": 0.15
   },
   "snow": {
    "date": "2026-01-24",
@@ -494,7 +494,7 @@
   },
   "snow": {
    "date": "2026-12-17",
-   "name": "NR ROCKWOOD",
+   "name": "NR KINGSTON",
    "v": 1.0
   }
  },
@@ -537,8 +537,8 @@
  "VT": {
   "rain": {
    "date": "2026-12-17",
-   "name": "DANBY",
-   "v": 0.22
+   "name": "WOLCOTT",
+   "v": 0.18
   },
   "snow": {
    "date": "2026-12-17",
