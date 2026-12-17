@@ -8,7 +8,7 @@
   "snow": {
    "date": "2026-12-16",
    "name": "NR MOSQUITO LAKE",
-   "v": 13.0
+   "v": 20.0
   }
  },
  "AL": {
@@ -394,7 +394,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "NR EAST NASSAU",
-   "v": 0.48
+   "v": 0.51
   },
   "snow": {
    "date": "2026-12-16",
@@ -542,15 +542,15 @@
   },
   "snow": {
    "date": "2026-12-16",
-   "name": "NR GREENSBORO",
-   "v": 7.6
+   "name": "MT. HOLLY",
+   "v": 8.0
   }
  },
  "WA": {
   "rain": {
    "date": "2026-12-16",
    "name": "NR NEILTON",
-   "v": 0.87
+   "v": 0.92
   },
   "snow": {
    "date": "2026-12-13",
