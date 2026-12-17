@@ -50,8 +50,8 @@
  "CA": {
   "rain": {
    "date": "2026-12-17",
-   "name": "NR COFFEE CREEK",
-   "v": 0.24
+   "name": "KIRKWOOD",
+   "v": 0.25
   },
   "snow": {
    "date": "2026-12-04",
@@ -123,7 +123,7 @@
   "rain": {
    "date": "2026-12-17",
    "name": "NR WAILUA HOMESTEADS",
-   "v": 0.37
+   "v": 0.52
   }
  },
  "IA": {
@@ -393,7 +393,7 @@
  "NY": {
   "rain": {
    "date": "2026-12-17",
-   "name": "UNADILLA FORKS",
+   "name": "HARTWICK",
    "v": 0.05
   },
   "snow": {
