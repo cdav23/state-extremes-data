@@ -110,8 +110,8 @@
  "GA": {
   "rain": {
    "date": "2026-12-17",
-   "name": "NR EPWORTH",
-   "v": 0.14
+   "name": "LILBURN",
+   "v": 0.82
   },
   "snow": {
    "date": "2026-12-17",
@@ -122,8 +122,8 @@
  "HI": {
   "rain": {
    "date": "2026-12-17",
-   "name": "PUNALUU",
-   "v": 0.19
+   "name": "NR HANA",
+   "v": 0.24
   }
  },
  "IA": {
@@ -178,7 +178,7 @@
   "rain": {
    "date": "2026-12-17",
    "name": "STRONG CITY",
-   "v": 0.14
+   "v": 0.15
   },
   "snow": {
    "date": "2026-05-06",
@@ -345,8 +345,8 @@
  "NH": {
   "rain": {
    "date": "2026-12-17",
-   "name": "NR CENTER OSSIPEE",
-   "v": 0.34
+   "name": "NORTH WOODSTOCK",
+   "v": 0.39
   },
   "snow": {
    "date": "2026-12-17",
@@ -537,8 +537,8 @@
  "VT": {
   "rain": {
    "date": "2026-12-17",
-   "name": "WOLCOTT",
-   "v": 0.16
+   "name": "DANBY",
+   "v": 0.22
   },
   "snow": {
    "date": "2026-12-17",
