@@ -50,7 +50,7 @@
  "CA": {
   "rain": {
    "date": "2026-12-17",
-   "name": "KIRKWOOD",
+   "name": "NR COFFEE CREEK",
    "v": 0.17
   },
   "snow": {
@@ -99,7 +99,7 @@
   "rain": {
    "date": "2026-12-17",
    "name": "FORT LAUDERDALE",
-   "v": 6.19
+   "v": 7.56
   },
   "snow": {
    "date": "2026-01-18",
@@ -110,13 +110,13 @@
  "GA": {
   "rain": {
    "date": "2026-12-17",
-   "name": "CHICKAMAUGA",
-   "v": 0.13
+   "name": "NR EPWORTH",
+   "v": 0.14
   },
   "snow": {
-   "date": "2026-11-27",
-   "name": "GERMANY VALLEY",
-   "v": 0.2
+   "date": "2026-12-17",
+   "name": "NR CLAYTON",
+   "v": 1.0
   }
  },
  "HI": {
@@ -165,8 +165,8 @@
  "IN": {
   "rain": {
    "date": "2026-12-17",
-   "name": "CANNELTON",
-   "v": 0.13
+   "name": "HENRICKS",
+   "v": 0.14
   },
   "snow": {
    "date": "2026-12-16",
@@ -226,7 +226,7 @@
   "rain": {
    "date": "2026-12-17",
    "name": "COLUMBIA",
-   "v": 0.07
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-16",
@@ -249,8 +249,8 @@
  "MI": {
   "rain": {
    "date": "2026-12-17",
-   "name": "DETROIT",
-   "v": 0.07
+   "name": "MUSKEGON",
+   "v": 0.15
   },
   "snow": {
    "date": "2026-12-16",
@@ -261,8 +261,8 @@
  "MN": {
   "rain": {
    "date": "2026-12-17",
-   "name": "NR NORTH MANKATO",
-   "v": 0.07
+   "name": "BLUE EARTH",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-17",
@@ -346,7 +346,7 @@
   "rain": {
    "date": "2026-12-17",
    "name": "NR CENTER OSSIPEE",
-   "v": 0.24
+   "v": 0.34
   },
   "snow": {
    "date": "2026-12-17",
@@ -406,7 +406,7 @@
   "rain": {
    "date": "2026-12-17",
    "name": "LEESBURG",
-   "v": 0.05
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-16",
@@ -524,9 +524,9 @@
  },
  "VA": {
   "rain": {
-   "date": "2026-12-16",
-   "name": "WILLIAMSBURG",
-   "v": 0.17
+   "date": "2026-12-17",
+   "name": "JONESVILLE",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-17",
@@ -537,7 +537,7 @@
  "VT": {
   "rain": {
    "date": "2026-12-17",
-   "name": "NR UNDERHILL CENTER",
+   "name": "WOLCOTT",
    "v": 0.16
   },
   "snow": {
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-17",
    "name": "NR AMANDA PARK",
-   "v": 0.59
+   "v": 0.72
   },
   "snow": {
    "date": "2026-12-13",
@@ -573,8 +573,8 @@
  "WV": {
   "rain": {
    "date": "2026-12-17",
-   "name": "PARSONS",
-   "v": 0.15
+   "name": "BOLT",
+   "v": 0.16
   },
   "snow": {
    "date": "2026-12-16",
