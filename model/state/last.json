@@ -230,8 +230,8 @@
   },
   "snow": {
    "date": "2026-12-16",
-   "name": "NR ACCIDENT",
-   "v": 5.6
+   "name": "NR GRANTSVILLE",
+   "v": 6.0
   }
  },
  "ME": {
@@ -286,7 +286,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "EAGLE BEND",
-   "v": 0.2
+   "v": 0.21
   },
   "snow": {
    "date": "2026-01-24",
@@ -346,7 +346,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "NR CENTER OSSIPEE",
-   "v": 1.52
+   "v": 1.54
   },
   "snow": {
    "date": "2026-12-16",
@@ -358,7 +358,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "MILLSTONE",
-   "v": 0.47
+   "v": 0.52
   },
   "snow": {
    "date": "2026-03-12",
@@ -542,8 +542,8 @@
   },
   "snow": {
    "date": "2026-12-16",
-   "name": "NR CABOT",
-   "v": 10.5
+   "name": "NR NORTH BENNINGTON",
+   "v": 11.0
   }
  },
  "WA": {
