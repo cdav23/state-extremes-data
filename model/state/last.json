@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "NR HOLLIS",
-   "v": 1.71
+   "v": 1.73
   },
   "snow": {
    "date": "2026-12-16",
@@ -51,7 +51,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "NR GASQUET",
-   "v": 0.4
+   "v": 0.46
   },
   "snow": {
    "date": "2026-12-04",
@@ -157,9 +157,9 @@
    "v": 0.2
   },
   "snow": {
-   "date": "2026-12-15",
-   "name": "NR LAKE OF THE WOODS",
-   "v": 5.4
+   "date": "2026-12-16",
+   "name": "HOMEWOOD",
+   "v": 4.2
   }
  },
  "IN": {
@@ -170,8 +170,8 @@
   },
   "snow": {
    "date": "2026-12-16",
-   "name": "NR CEMENTVILLE",
-   "v": 1.4
+   "name": "NR HOBART",
+   "v": 7.0
   }
  },
  "KS": {
@@ -238,7 +238,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "NR FARMINGTON",
-   "v": 1.4
+   "v": 1.48
   },
   "snow": {
    "date": "2026-12-06",
@@ -350,8 +350,8 @@
   },
   "snow": {
    "date": "2026-12-16",
-   "name": "NR JEFFERSON",
-   "v": 5.0
+   "name": "NR BETHLEHEM",
+   "v": 8.5
   }
  },
  "NJ": {
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "FAIRVIEW",
-   "v": 1.0
+   "v": 1.01
   },
   "snow": {
    "date": "2026-12-14",
