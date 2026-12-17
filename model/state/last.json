@@ -51,7 +51,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "NR LONE PINE",
-   "v": 2.06
+   "v": 2.15
   },
   "snow": {
    "date": "2026-12-04",
@@ -542,15 +542,15 @@
   },
   "snow": {
    "date": "2026-12-16",
-   "name": "EAST BROWNINGTON",
-   "v": 9.3
+   "name": "NR CABOT",
+   "v": 10.5
   }
  },
  "WA": {
   "rain": {
    "date": "2026-12-16",
    "name": "NR NEILTON",
-   "v": 0.92
+   "v": 0.93
   },
   "snow": {
    "date": "2026-12-13",
