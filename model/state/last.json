@@ -99,7 +99,7 @@
   "rain": {
    "date": "2026-12-17",
    "name": "FORT LAUDERDALE",
-   "v": 3.28
+   "v": 3.48
   },
   "snow": {
    "date": "2026-01-18",
@@ -110,7 +110,7 @@
  "GA": {
   "rain": {
    "date": "2026-12-17",
-   "name": "CHICKAMAUGA",
+   "name": "RINGGOLD",
    "v": 0.12
   },
   "snow": {
@@ -177,8 +177,8 @@
  "KS": {
   "rain": {
    "date": "2026-12-17",
-   "name": "NR EMPORIA",
-   "v": 0.06
+   "name": "STRONG CITY",
+   "v": 0.12
   },
   "snow": {
    "date": "2026-05-06",
@@ -212,9 +212,9 @@
  },
  "MA": {
   "rain": {
-   "date": "2026-12-16",
-   "name": "BARRE",
-   "v": 0.88
+   "date": "2026-12-17",
+   "name": "OXFORD",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-17",
@@ -416,9 +416,9 @@
  },
  "OK": {
   "rain": {
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "name": "SEWARD",
-   "v": 0.09
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-14",
