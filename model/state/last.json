@@ -7,7 +7,7 @@
   },
   "snow": {
    "date": "2026-12-17",
-   "name": "HAINES CUSTOMS",
+   "name": "NR WHITE PASS",
    "v": 10.0
   }
  },
@@ -50,8 +50,8 @@
  "CA": {
   "rain": {
    "date": "2026-12-17",
-   "name": "KIRKWOOD",
-   "v": 0.23
+   "name": "NR COFFEE CREEK",
+   "v": 0.24
   },
   "snow": {
    "date": "2026-12-04",
@@ -99,7 +99,7 @@
   "rain": {
    "date": "2026-12-17",
    "name": "FORT LAUDERDALE",
-   "v": 8.28
+   "v": 8.3
   },
   "snow": {
    "date": "2026-01-18",
@@ -134,7 +134,7 @@
   },
   "snow": {
    "date": "2026-12-17",
-   "name": "BELLEVUE",
+   "name": "NR MONTICELLO MUNICIP",
    "v": 2.0
   }
  },
@@ -202,7 +202,7 @@
   "rain": {
    "date": "2026-12-17",
    "name": "LACOMBE",
-   "v": 0.07
+   "v": 0.08
   },
   "snow": {
    "date": "2026-01-25",
@@ -261,8 +261,8 @@
  "MN": {
   "rain": {
    "date": "2026-12-17",
-   "name": "BLUE EARTH",
-   "v": 0.16
+   "name": "ST. CLAIR",
+   "v": 0.17
   },
   "snow": {
    "date": "2026-12-17",
@@ -314,7 +314,7 @@
   },
   "snow": {
    "date": "2026-12-17",
-   "name": "TOPTON",
+   "name": "STECOAH",
    "v": 1.0
   }
  },
@@ -406,7 +406,7 @@
   "rain": {
    "date": "2026-12-17",
    "name": "LEESBURG",
-   "v": 0.22
+   "v": 0.38
   },
   "snow": {
    "date": "2026-12-16",
@@ -526,7 +526,7 @@
   "rain": {
    "date": "2026-12-17",
    "name": "NR TROUTDALE",
-   "v": 0.17
+   "v": 0.21
   },
   "snow": {
    "date": "2026-12-17",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-17",
    "name": "NR AMANDA PARK",
-   "v": 0.92
+   "v": 1.09
   },
   "snow": {
    "date": "2026-12-13",
@@ -566,7 +566,7 @@
   },
   "snow": {
    "date": "2026-12-17",
-   "name": "GENOA",
+   "name": "NR SAINT JOSEPH",
    "v": 2.0
   }
  },
@@ -585,7 +585,7 @@
  "WY": {
   "rain": {
    "date": "2026-12-17",
-   "name": "NR ALCOVA",
+   "name": "NR COKEVILLE",
    "v": 0.06
   },
   "snow": {
