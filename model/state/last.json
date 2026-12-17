@@ -50,7 +50,7 @@
  "CA": {
   "rain": {
    "date": "2026-12-17",
-   "name": "KIRKWOOD",
+   "name": "NR LONE PINE",
    "v": 0.25
   },
   "snow": {
@@ -165,8 +165,8 @@
  "IN": {
   "rain": {
    "date": "2026-12-17",
-   "name": "HENRICKS",
-   "v": 0.2
+   "name": "FISH LAKE",
+   "v": 0.22
   },
   "snow": {
    "date": "2026-12-16",
@@ -346,7 +346,7 @@
   "rain": {
    "date": "2026-12-17",
    "name": "NR CENTER OSSIPEE",
-   "v": 0.94
+   "v": 1.04
   },
   "snow": {
    "date": "2026-12-17",
@@ -406,7 +406,7 @@
   "rain": {
    "date": "2026-12-17",
    "name": "LEESBURG",
-   "v": 0.38
+   "v": 0.46
   },
   "snow": {
    "date": "2026-12-16",
@@ -526,7 +526,7 @@
   "rain": {
    "date": "2026-12-17",
    "name": "NR TROUTDALE",
-   "v": 0.21
+   "v": 0.22
   },
   "snow": {
    "date": "2026-12-17",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-17",
    "name": "NR AMANDA PARK",
-   "v": 1.09
+   "v": 1.27
   },
   "snow": {
    "date": "2026-12-13",
@@ -585,8 +585,8 @@
  "WY": {
   "rain": {
    "date": "2026-12-17",
-   "name": "NR COKEVILLE",
-   "v": 0.06
+   "name": "NR KELLY",
+   "v": 0.1
   },
   "snow": {
    "date": "2026-12-16",
