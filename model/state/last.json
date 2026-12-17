@@ -111,7 +111,7 @@
   "rain": {
    "date": "2026-12-17",
    "name": "TIFTON",
-   "v": 0.08
+   "v": 0.09
   },
   "snow": {
    "date": "2026-11-27",
@@ -166,7 +166,7 @@
   "rain": {
    "date": "2026-12-17",
    "name": "EVANSVILLE",
-   "v": 0.05
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-16",
@@ -189,8 +189,8 @@
  "KY": {
   "rain": {
    "date": "2026-12-17",
-   "name": "FAIRVIEW",
-   "v": 0.18
+   "name": "GLASGOW",
+   "v": 0.2
   },
   "snow": {
    "date": "2026-12-16",
@@ -297,7 +297,7 @@
  "MT": {
   "rain": {
    "date": "2026-12-17",
-   "name": "HAUGAN",
+   "name": "ESSEX",
    "v": 0.11
   },
   "snow": {
@@ -398,8 +398,8 @@
   },
   "snow": {
    "date": "2026-12-17",
-   "name": "NR PALERMO",
-   "v": 2.2
+   "name": "NR MEXICO",
+   "v": 2.9
   }
  },
  "OH": {
@@ -429,7 +429,7 @@
  "OR": {
   "rain": {
    "date": "2026-12-17",
-   "name": "NR ESTACADA",
+   "name": "NR RHODODENDRON",
    "v": 0.16
   },
   "snow": {
@@ -538,12 +538,12 @@
   "rain": {
    "date": "2026-12-17",
    "name": "RUTLAND STATE",
-   "v": 0.05
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-17",
-   "name": "NR UNDERHILL CENTER",
-   "v": 3.5
+   "name": "NR SHREWSBURY",
+   "v": 9.5
   }
  },
  "WA": {
@@ -562,12 +562,12 @@
   "rain": {
    "date": "2026-12-17",
    "name": "MADISON",
-   "v": 0.09
+   "v": 0.11
   },
   "snow": {
    "date": "2026-12-17",
-   "name": "PARDEEVILLE",
-   "v": 1.2
+   "name": "DE SOTO",
+   "v": 1.8
   }
  },
  "WV": {
