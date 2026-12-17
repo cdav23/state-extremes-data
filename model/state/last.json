@@ -99,7 +99,7 @@
   "rain": {
    "date": "2026-12-17",
    "name": "MIAMI",
-   "v": 0.71
+   "v": 0.81
   },
   "snow": {
    "date": "2026-01-18",
@@ -537,8 +537,8 @@
  "VT": {
   "rain": {
    "date": "2026-12-17",
-   "name": "NR UNDERHILL CENTER",
-   "v": 0.08
+   "name": "RUTLAND STATE",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-17",
@@ -562,7 +562,7 @@
   "rain": {
    "date": "2026-12-17",
    "name": "MADISON",
-   "v": 0.07
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-17",
