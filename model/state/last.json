@@ -525,13 +525,13 @@
  "VA": {
   "rain": {
    "date": "2026-12-17",
-   "name": "NORTON",
+   "name": "NR TROUTDALE",
    "v": 0.09
   },
   "snow": {
    "date": "2026-12-17",
-   "name": "JONESVILLE",
-   "v": 1.0
+   "name": "NR JONESVILLE",
+   "v": 1.3
   }
  },
  "VT": {
@@ -585,8 +585,8 @@
  "WY": {
   "rain": {
    "date": "2026-12-17",
-   "name": "NR KELLY",
-   "v": 0.08
+   "name": "NR ALCOVA",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-16",
