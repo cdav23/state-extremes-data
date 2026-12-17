@@ -134,8 +134,8 @@
   },
   "snow": {
    "date": "2026-12-17",
-   "name": "NR CLINTON",
-   "v": 1.9
+   "name": "BELLEVUE",
+   "v": 2.0
   }
  },
  "ID": {
@@ -153,20 +153,20 @@
  "IL": {
   "rain": {
    "date": "2026-12-17",
-   "name": "CAIRO",
+   "name": "SPRINGFIELD",
    "v": 0.16
   },
   "snow": {
    "date": "2026-12-17",
-   "name": "GALENA",
-   "v": 1.5
+   "name": "ELIZABETH",
+   "v": 2.7
   }
  },
  "IN": {
   "rain": {
    "date": "2026-12-17",
-   "name": "NEWBURGH",
-   "v": 0.11
+   "name": "CANNELTON",
+   "v": 0.12
   },
   "snow": {
    "date": "2026-12-16",
@@ -189,8 +189,8 @@
  "KY": {
   "rain": {
    "date": "2026-12-17",
-   "name": "GLASGOW",
-   "v": 0.2
+   "name": "BOWLING GREEN",
+   "v": 0.34
   },
   "snow": {
    "date": "2026-12-16",
@@ -298,7 +298,7 @@
   "rain": {
    "date": "2026-12-17",
    "name": "ESSEX",
-   "v": 0.11
+   "v": 0.12
   },
   "snow": {
    "date": "2026-12-15",
@@ -562,7 +562,7 @@
   "rain": {
    "date": "2026-12-17",
    "name": "MADISON",
-   "v": 0.11
+   "v": 0.14
   },
   "snow": {
    "date": "2026-12-17",
