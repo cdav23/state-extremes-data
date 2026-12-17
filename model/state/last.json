@@ -265,9 +265,9 @@
    "v": 0.12
   },
   "snow": {
-   "date": "2026-12-16",
-   "name": "MAPLE PLAIN",
-   "v": 1.7
+   "date": "2026-12-17",
+   "name": "NR DAKOTA",
+   "v": 1.0
   }
  },
  "MO": {
@@ -286,7 +286,7 @@
   "rain": {
    "date": "2026-12-17",
    "name": "EAGLE BEND",
-   "v": 0.08
+   "v": 0.09
   },
   "snow": {
    "date": "2026-01-24",
@@ -501,8 +501,8 @@
  "TX": {
   "rain": {
    "date": "2026-12-17",
-   "name": "LAREDO",
-   "v": 0.08
+   "name": "NR BRECKENRIDGE",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-13",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-17",
    "name": "NR CARSON",
-   "v": 0.48
+   "v": 0.5
   },
   "snow": {
    "date": "2026-12-13",
@@ -566,8 +566,8 @@
   },
   "snow": {
    "date": "2026-12-17",
-   "name": "DE SOTO",
-   "v": 1.8
+   "name": "NR NORWALK",
+   "v": 2.0
   }
  },
  "WV": {
