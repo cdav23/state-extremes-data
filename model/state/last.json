@@ -110,7 +110,7 @@
  "GA": {
   "rain": {
    "date": "2026-12-17",
-   "name": "NR EPWORTH",
+   "name": "CHICKAMAUGA",
    "v": 0.13
   },
   "snow": {
@@ -122,7 +122,7 @@
  "HI": {
   "rain": {
    "date": "2026-12-17",
-   "name": "NR HANA",
+   "name": "PUNALUU",
    "v": 0.17
   }
  },
@@ -286,7 +286,7 @@
   "rain": {
    "date": "2026-12-17",
    "name": "EAGLE BEND",
-   "v": 0.11
+   "v": 0.12
   },
   "snow": {
    "date": "2026-01-24",
@@ -314,8 +314,8 @@
   },
   "snow": {
    "date": "2026-12-17",
-   "name": "MARBLE",
-   "v": 0.8
+   "name": "TOPTON",
+   "v": 1.0
   }
  },
  "ND": {
@@ -490,7 +490,7 @@
   "rain": {
    "date": "2026-12-17",
    "name": "NR LIVINGSTON",
-   "v": 0.32
+   "v": 0.34
   },
   "snow": {
    "date": "2026-12-17",
