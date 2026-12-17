@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-17",
    "name": "METLAKATLA",
-   "v": 1.58
+   "v": 1.95
   },
   "snow": {
    "date": "2026-12-16",
@@ -14,8 +14,8 @@
  "AL": {
   "rain": {
    "date": "2026-12-17",
-   "name": "GULF SHORES",
-   "v": 0.11
+   "name": "NR PLEASANT GROVES",
+   "v": 0.15
   },
   "snow": {
    "date": "2026-03-16",
@@ -98,8 +98,8 @@
  "FL": {
   "rain": {
    "date": "2026-12-17",
-   "name": "WINDING CYPRESS",
-   "v": 1.14
+   "name": "NR AVE MARIA",
+   "v": 1.16
   },
   "snow": {
    "date": "2026-01-18",
@@ -129,8 +129,8 @@
  "IA": {
   "rain": {
    "date": "2026-12-17",
-   "name": "IOWA CITY",
-   "v": 0.08
+   "name": "BURLINGTON",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-17",
@@ -217,9 +217,9 @@
    "v": 0.88
   },
   "snow": {
-   "date": "2026-12-16",
-   "name": "LENOX",
-   "v": 7.0
+   "date": "2026-12-17",
+   "name": "EAST HAWLEY",
+   "v": 1.8
   }
  },
  "MD": {
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-17",
    "name": "NR ESTACADA",
-   "v": 0.18
+   "v": 0.19
   },
   "snow": {
    "date": "2026-12-14",
@@ -490,7 +490,7 @@
   "rain": {
    "date": "2026-12-17",
    "name": "CARTHAGE",
-   "v": 0.24
+   "v": 0.25
   },
   "snow": {
    "date": "2026-12-16",
@@ -502,7 +502,7 @@
   "rain": {
    "date": "2026-12-17",
    "name": "NR BRECKENRIDGE",
-   "v": 0.07
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-13",
