@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-17",
    "name": "METLAKATLA",
-   "v": 1.12
+   "v": 1.58
   },
   "snow": {
    "date": "2026-12-16",
@@ -98,8 +98,8 @@
  "FL": {
   "rain": {
    "date": "2026-12-17",
-   "name": "MIAMI",
-   "v": 0.81
+   "name": "NR AVE MARIA",
+   "v": 0.99
   },
   "snow": {
    "date": "2026-01-18",
@@ -165,7 +165,7 @@
  "IN": {
   "rain": {
    "date": "2026-12-17",
-   "name": "CANNELTON",
+   "name": "NEWBURGH",
    "v": 0.12
   },
   "snow": {
@@ -350,8 +350,8 @@
   },
   "snow": {
    "date": "2026-12-17",
-   "name": "NR PETERBOROUGH",
-   "v": 2.0
+   "name": "NR MOUNT WASHINGTON",
+   "v": 8.7
   }
  },
  "NJ": {
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-17",
    "name": "NR ESTACADA",
-   "v": 0.17
+   "v": 0.18
   },
   "snow": {
    "date": "2026-12-14",
@@ -466,7 +466,7 @@
   "rain": {
    "date": "2026-12-17",
    "name": "EDISTO BEACH",
-   "v": 0.07
+   "v": 0.09
   },
   "snow": {
    "date": "2026-02-08",
@@ -489,8 +489,8 @@
  "TN": {
   "rain": {
    "date": "2026-12-17",
-   "name": "DOVER",
-   "v": 0.2
+   "name": "CARTHAGE",
+   "v": 0.24
   },
   "snow": {
    "date": "2026-12-16",
