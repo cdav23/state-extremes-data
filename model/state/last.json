@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-17",
    "name": "METLAKATLA",
-   "v": 1.95
+   "v": 2.39
   },
   "snow": {
    "date": "2026-12-16",
@@ -398,8 +398,8 @@
   },
   "snow": {
    "date": "2026-12-17",
-   "name": "NR SALEM",
-   "v": 4.0
+   "name": "NR AVERILL PARK",
+   "v": 6.0
   }
  },
  "OH": {
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-17",
    "name": "NR ESTACADA",
-   "v": 0.19
+   "v": 0.2
   },
   "snow": {
    "date": "2026-12-14",
@@ -493,9 +493,9 @@
    "v": 0.25
   },
   "snow": {
-   "date": "2026-12-16",
-   "name": "NR ROAN MOUNTAIN",
-   "v": 1.0
+   "date": "2026-12-17",
+   "name": "NR OAK RIDGE",
+   "v": 0.8
   }
  },
  "TX": {
@@ -572,9 +572,9 @@
  },
  "WV": {
   "rain": {
-   "date": "2026-12-16",
-   "name": "BRUCETON MILLS",
-   "v": 0.23
+   "date": "2026-12-17",
+   "name": "SOPHIA",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-16",
