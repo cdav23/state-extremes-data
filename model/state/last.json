@@ -285,8 +285,8 @@
  "MS": {
   "rain": {
    "date": "2026-12-17",
-   "name": "NR REDWOOD",
-   "v": 0.24
+   "name": "EAGLE BEND",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-01-24",
@@ -350,8 +350,8 @@
   },
   "snow": {
    "date": "2026-12-17",
-   "name": "NR MADISON",
-   "v": 1.5
+   "name": "NR PETERBOROUGH",
+   "v": 2.0
   }
  },
  "NJ": {
@@ -586,7 +586,7 @@
   "rain": {
    "date": "2026-12-17",
    "name": "NR LANDER",
-   "v": 0.07
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-16",
