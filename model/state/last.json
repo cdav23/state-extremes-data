@@ -238,7 +238,7 @@
   "rain": {
    "date": "2026-12-17",
    "name": "NR LIMESTONE",
-   "v": 0.32
+   "v": 0.51
   },
   "snow": {
    "date": "2026-12-16",
@@ -272,9 +272,9 @@
  },
  "MO": {
   "rain": {
-   "date": "2026-12-16",
-   "name": "VIBURNUM",
-   "v": 0.44
+   "date": "2026-12-17",
+   "name": "NR BUNKER",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-15",
@@ -536,9 +536,9 @@
  },
  "VT": {
   "rain": {
-   "date": "2026-12-16",
-   "name": "NR NORWICH",
-   "v": 0.99
+   "date": "2026-12-17",
+   "name": "NR UNDERHILL CENTER",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-16",
