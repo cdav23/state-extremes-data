@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-17",
    "name": "PORTAGE GLACIER CENTER",
-   "v": 0.23
+   "v": 0.38
   },
   "snow": {
    "date": "2026-12-16",
@@ -15,7 +15,7 @@
   "rain": {
    "date": "2026-12-17",
    "name": "GULF SHORES",
-   "v": 0.1
+   "v": 0.11
   },
   "snow": {
    "date": "2026-03-16",
@@ -98,8 +98,8 @@
  "FL": {
   "rain": {
    "date": "2026-12-17",
-   "name": "NR THE HAMMOCKS",
-   "v": 0.59
+   "name": "MIAMI",
+   "v": 0.71
   },
   "snow": {
    "date": "2026-01-18",
@@ -111,7 +111,7 @@
   "rain": {
    "date": "2026-12-17",
    "name": "TIFTON",
-   "v": 0.06
+   "v": 0.07
   },
   "snow": {
    "date": "2026-11-27",
@@ -129,8 +129,8 @@
  "IA": {
   "rain": {
    "date": "2026-12-17",
-   "name": "QUAD CITIES",
-   "v": 0.09
+   "name": "IOWA CITY",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-17",
@@ -190,7 +190,7 @@
   "rain": {
    "date": "2026-12-17",
    "name": "PADUCAH",
-   "v": 0.15
+   "v": 0.16
   },
   "snow": {
    "date": "2026-12-16",
@@ -489,7 +489,7 @@
  "TN": {
   "rain": {
    "date": "2026-12-17",
-   "name": "DOVER",
+   "name": "CLARKSVILLE",
    "v": 0.16
   },
   "snow": {
@@ -561,8 +561,8 @@
  "WI": {
   "rain": {
    "date": "2026-12-17",
-   "name": "LA CROSSE",
-   "v": 0.06
+   "name": "MADISON",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-17",
