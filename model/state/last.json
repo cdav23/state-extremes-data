@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "NR HOLLIS",
-   "v": 1.96
+   "v": 1.99
   },
   "snow": {
    "date": "2026-12-16",
@@ -27,7 +27,7 @@
   "rain": {
    "date": "2026-12-16",
    "name": "FAYETTEVILLE",
-   "v": 0.24
+   "v": 0.25
   },
   "snow": {
    "date": "2026-12-15",
@@ -128,9 +128,9 @@
  },
  "IA": {
   "rain": {
-   "date": "2026-12-12",
-   "name": "QUAD CITIES",
-   "v": 0.1
+   "date": "2026-12-16",
+   "name": "KNOXVILLE",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-11-26",
@@ -237,8 +237,8 @@
  "ME": {
   "rain": {
    "date": "2026-12-16",
-   "name": "CORNISH",
-   "v": 1.6
+   "name": "CARIBOU",
+   "v": 1.71
   },
   "snow": {
    "date": "2026-12-16",
@@ -561,8 +561,8 @@
  "WI": {
   "rain": {
    "date": "2026-12-16",
-   "name": "WISCONSIN RAPIDS",
-   "v": 0.05
+   "name": "WAUSAU",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-14",
