@@ -99,7 +99,7 @@
   "rain": {
    "date": "2026-12-18",
    "name": "FORT LAUDERDALE",
-   "v": 0.05
+   "v": 0.11
   },
   "snow": {
    "date": "2026-01-18",
@@ -188,9 +188,9 @@
  },
  "KY": {
   "rain": {
-   "date": "2026-12-17",
-   "name": "BOWLING GREEN",
-   "v": 0.41
+   "date": "2026-12-18",
+   "name": "HAZARD",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-16",
@@ -248,9 +248,9 @@
  },
  "MI": {
   "rain": {
-   "date": "2026-12-17",
-   "name": "FENNVILLE",
-   "v": 5.0
+   "date": "2026-12-18",
+   "name": "BREEDSVILLE",
+   "v": 1.9
   },
   "snow": {
    "date": "2026-12-17",
@@ -308,9 +308,9 @@
  },
  "NC": {
   "rain": {
-   "date": "2026-12-17",
-   "name": "NR ROBBINSVILLE",
-   "v": 0.47
+   "date": "2026-12-18",
+   "name": "ROSMAN",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-17",
