@@ -2,8 +2,8 @@
  "AK": {
   "rain": {
    "date": "2026-12-18",
-   "name": "NR PLEASANT VALLEY",
-   "v": 2.39
+   "name": "NR CENTRAL",
+   "v": 0.68
   },
   "snow": {
    "date": "2026-12-17",
@@ -141,7 +141,7 @@
  "ID": {
   "rain": {
    "date": "2026-12-18",
-   "name": "SANDPOINT",
+   "name": "NR OROFINO",
    "v": 0.49
   },
   "snow": {
@@ -166,7 +166,7 @@
   "rain": {
    "date": "2026-12-18",
    "name": "DAYTON",
-   "v": 0.12
+   "v": 0.17
   },
   "snow": {
    "date": "2026-12-16",
@@ -190,7 +190,7 @@
   "rain": {
    "date": "2026-12-18",
    "name": "CAWOOD",
-   "v": 0.17
+   "v": 0.18
   },
   "snow": {
    "date": "2026-12-16",
@@ -214,7 +214,7 @@
   "rain": {
    "date": "2026-12-18",
    "name": "OXFORD",
-   "v": 0.06
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-17",
@@ -225,8 +225,8 @@
  "MD": {
   "rain": {
    "date": "2026-12-18",
-   "name": "COLUMBIA",
-   "v": 0.09
+   "name": "NR ACCIDENT",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-16",
@@ -272,9 +272,9 @@
  },
  "MO": {
   "rain": {
-   "date": "2026-12-17",
-   "name": "COMMERCE",
-   "v": 0.15
+   "date": "2026-12-18",
+   "name": "GALENA",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-15",
@@ -286,7 +286,7 @@
   "rain": {
    "date": "2026-12-18",
    "name": "EAGLE BEND",
-   "v": 0.05
+   "v": 0.06
   },
   "snow": {
    "date": "2026-01-24",
@@ -298,7 +298,7 @@
   "rain": {
    "date": "2026-12-18",
    "name": "HAUGAN",
-   "v": 0.32
+   "v": 0.35
   },
   "snow": {
    "date": "2026-12-15",
@@ -309,8 +309,8 @@
  "NC": {
   "rain": {
    "date": "2026-12-18",
-   "name": "NR ROBBINSVILLE",
-   "v": 0.52
+   "name": "NR ROSMAN",
+   "v": 0.55
   },
   "snow": {
    "date": "2026-12-17",
@@ -346,7 +346,7 @@
   "rain": {
    "date": "2026-12-18",
    "name": "NR NORTH WOODSTOCK",
-   "v": 0.16
+   "v": 0.18
   },
   "snow": {
    "date": "2026-12-17",
@@ -562,7 +562,7 @@
   "rain": {
    "date": "2026-12-18",
    "name": "MOSINEE",
-   "v": 0.05
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-18",
