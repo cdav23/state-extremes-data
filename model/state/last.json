@@ -50,8 +50,8 @@
  "CA": {
   "rain": {
    "date": "2026-12-18",
-   "name": "NR BEAR VALLEY",
-   "v": 0.09
+   "name": "KIRKWOOD",
+   "v": 0.1
   },
   "snow": {
    "date": "2026-12-04",
@@ -111,7 +111,7 @@
   "rain": {
    "date": "2026-12-18",
    "name": "TIFTON",
-   "v": 0.07
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-17",
@@ -142,7 +142,7 @@
   "rain": {
    "date": "2026-12-18",
    "name": "COEUR D ALENE",
-   "v": 0.41
+   "v": 0.47
   },
   "snow": {
    "date": "2026-12-15",
@@ -200,9 +200,9 @@
  },
  "LA": {
   "rain": {
-   "date": "2026-12-17",
-   "name": "LACOMBE",
-   "v": 0.1
+   "date": "2026-12-18",
+   "name": "NR SORRENTO",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-01-25",
@@ -406,7 +406,7 @@
   "rain": {
    "date": "2026-12-18",
    "name": "PAINESVILLE",
-   "v": 0.24
+   "v": 0.28
   },
   "snow": {
    "date": "2026-12-16",
@@ -538,7 +538,7 @@
   "rain": {
    "date": "2026-12-18",
    "name": "RUTLAND STATE",
-   "v": 0.08
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-17",
