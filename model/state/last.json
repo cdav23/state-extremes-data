@@ -99,7 +99,7 @@
   "rain": {
    "date": "2026-12-17",
    "name": "FORT LAUDERDALE",
-   "v": 8.36
+   "v": 8.41
   },
   "snow": {
    "date": "2026-01-18",
@@ -346,7 +346,7 @@
   "rain": {
    "date": "2026-12-17",
    "name": "NR CENTER OSSIPEE",
-   "v": 1.19
+   "v": 1.24
   },
   "snow": {
    "date": "2026-12-17",
@@ -405,7 +405,7 @@
  "OH": {
   "rain": {
    "date": "2026-12-17",
-   "name": "WALTON HILLS",
+   "name": "CHESTERLAND",
    "v": 0.16
   },
   "snow": {
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-17",
    "name": "NR AMANDA PARK",
-   "v": 1.58
+   "v": 1.74
   },
   "snow": {
    "date": "2026-12-13",
