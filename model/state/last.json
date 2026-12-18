@@ -99,7 +99,7 @@
   "rain": {
    "date": "2026-12-17",
    "name": "FORT LAUDERDALE",
-   "v": 8.41
+   "v": 8.42
   },
   "snow": {
    "date": "2026-01-18",
@@ -345,8 +345,8 @@
  "NH": {
   "rain": {
    "date": "2026-12-17",
-   "name": "NR CENTER OSSIPEE",
-   "v": 1.24
+   "name": "NORTH WOODSTOCK",
+   "v": 0.39
   },
   "snow": {
    "date": "2026-12-17",
@@ -476,9 +476,9 @@
  },
  "SD": {
   "rain": {
-   "date": "2026-12-16",
-   "name": "PINE RIDGE",
-   "v": 0.16
+   "date": "2026-12-17",
+   "name": "RAPID CITY",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-16",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-17",
    "name": "NR AMANDA PARK",
-   "v": 1.74
+   "v": 1.92
   },
   "snow": {
    "date": "2026-12-13",
