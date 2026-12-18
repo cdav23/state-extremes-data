@@ -122,8 +122,8 @@
  "HI": {
   "rain": {
    "date": "2026-12-18",
-   "name": "NR WAILUA HOMESTEADS",
-   "v": 0.26
+   "name": "PUNALUU",
+   "v": 0.29
   }
  },
  "IA": {
@@ -285,7 +285,7 @@
  "MS": {
   "rain": {
    "date": "2026-12-18",
-   "name": "NR BUDE",
+   "name": "EAGLE BEND",
    "v": 0.05
   },
   "snow": {
@@ -297,8 +297,8 @@
  "MT": {
   "rain": {
    "date": "2026-12-18",
-   "name": "TROUT CREEK",
-   "v": 0.38
+   "name": "HAUGAN",
+   "v": 0.32
   },
   "snow": {
    "date": "2026-12-15",
@@ -394,7 +394,7 @@
   "rain": {
    "date": "2026-12-18",
    "name": "NR SHERMAN",
-   "v": 0.24
+   "v": 0.25
   },
   "snow": {
    "date": "2026-12-18",
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-18",
    "name": "NR GATES",
-   "v": 1.44
+   "v": 1.56
   },
   "snow": {
    "date": "2026-12-14",
@@ -477,7 +477,7 @@
  "SD": {
   "rain": {
    "date": "2026-12-18",
-   "name": "NR LEAD",
+   "name": "NR FAIRBURN",
    "v": 0.05
   },
   "snow": {
