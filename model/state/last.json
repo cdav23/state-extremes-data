@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-18",
    "name": "NR PLEASANT VALLEY",
-   "v": 1.43
+   "v": 1.73
   },
   "snow": {
    "date": "2026-12-17",
@@ -110,7 +110,7 @@
  "GA": {
   "rain": {
    "date": "2026-12-18",
-   "name": "NR BLAIRSVILLE",
+   "name": "NORCROSS",
    "v": 0.08
   },
   "snow": {
@@ -123,7 +123,7 @@
   "rain": {
    "date": "2026-12-18",
    "name": "NR WAILUA HOMESTEADS",
-   "v": 0.18
+   "v": 0.24
   }
  },
  "IA": {
@@ -190,7 +190,7 @@
   "rain": {
    "date": "2026-12-18",
    "name": "LOYALL",
-   "v": 0.13
+   "v": 0.14
   },
   "snow": {
    "date": "2026-12-16",
@@ -297,8 +297,8 @@
  "MT": {
   "rain": {
    "date": "2026-12-18",
-   "name": "TROY",
-   "v": 0.16
+   "name": "HUNGRY HORSE",
+   "v": 0.2
   },
   "snow": {
    "date": "2026-12-15",
@@ -465,8 +465,8 @@
  "SC": {
   "rain": {
    "date": "2026-12-18",
-   "name": "EDISTO BEACH",
-   "v": 0.09
+   "name": "NR CAESARS HEAD",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-17",
@@ -490,7 +490,7 @@
   "rain": {
    "date": "2026-12-18",
    "name": "MASCOT",
-   "v": 0.07
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-17",
@@ -538,7 +538,7 @@
   "rain": {
    "date": "2026-12-18",
    "name": "RUTLAND STATE",
-   "v": 0.09
+   "v": 0.17
   },
   "snow": {
    "date": "2026-12-17",
