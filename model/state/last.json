@@ -51,7 +51,7 @@
   "rain": {
    "date": "2026-12-18",
    "name": "NR LONE PINE",
-   "v": 0.49
+   "v": 0.54
   },
   "snow": {
    "date": "2026-12-04",
@@ -110,7 +110,7 @@
  "GA": {
   "rain": {
    "date": "2026-12-18",
-   "name": "NR BLAIRSVILLE",
+   "name": "NORCROSS",
    "v": 0.1
   },
   "snow": {
@@ -250,7 +250,7 @@
   "rain": {
    "date": "2026-12-18",
    "name": "FENNVILLE",
-   "v": 1.1
+   "v": 1.4
   },
   "snow": {
    "date": "2026-12-18",
@@ -512,9 +512,9 @@
  },
  "UT": {
   "rain": {
-   "date": "2026-12-17",
-   "name": "NR OAKLEY",
-   "v": 0.6
+   "date": "2026-12-18",
+   "name": "NR TABIONA",
+   "v": 3.9
   },
   "snow": {
    "date": "2026-12-06",
@@ -560,9 +560,9 @@
  },
  "WI": {
   "rain": {
-   "date": "2026-12-17",
-   "name": "MADISON",
-   "v": 0.16
+   "date": "2026-12-18",
+   "name": "MOSINEE",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-18",
