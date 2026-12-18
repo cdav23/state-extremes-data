@@ -7,7 +7,7 @@
   },
   "snow": {
    "date": "2026-12-17",
-   "name": "NR WHITE PASS",
+   "name": "HAINES CUSTOMS",
    "v": 10.0
   }
  },
@@ -99,7 +99,7 @@
   "rain": {
    "date": "2026-12-18",
    "name": "FORT LAUDERDALE",
-   "v": 0.14
+   "v": 0.18
   },
   "snow": {
    "date": "2026-01-18",
@@ -405,7 +405,7 @@
  "OH": {
   "rain": {
    "date": "2026-12-18",
-   "name": "VERMILION",
+   "name": "CHESTERLAND",
    "v": 0.08
   },
   "snow": {
@@ -428,9 +428,9 @@
  },
  "OR": {
   "rain": {
-   "date": "2026-12-17",
-   "name": "NR BARNESDALE",
-   "v": 0.92
+   "date": "2026-12-18",
+   "name": "NR WALDPORT",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-14",
@@ -548,9 +548,9 @@
  },
  "WA": {
   "rain": {
-   "date": "2026-12-17",
-   "name": "NR AMANDA PARK",
-   "v": 3.34
+   "date": "2026-12-18",
+   "name": "RYDERWOOD",
+   "v": 0.1
   },
   "snow": {
    "date": "2026-12-13",
