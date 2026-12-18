@@ -13,9 +13,9 @@
  },
  "AL": {
   "rain": {
-   "date": "2026-12-17",
-   "name": "VALLEY HEAD",
-   "v": 0.24
+   "date": "2026-12-18",
+   "name": "MERIDIANVILLE",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-03-16",
@@ -297,8 +297,8 @@
  "MT": {
   "rain": {
    "date": "2026-12-18",
-   "name": "TROUT CREEK",
-   "v": 0.33
+   "name": "HAUGAN",
+   "v": 0.24
   },
   "snow": {
    "date": "2026-12-15",
@@ -394,7 +394,7 @@
   "rain": {
    "date": "2026-12-18",
    "name": "NR SHERMAN",
-   "v": 0.23
+   "v": 0.24
   },
   "snow": {
    "date": "2026-12-18",
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-18",
    "name": "NR GATES",
-   "v": 1.34
+   "v": 1.44
   },
   "snow": {
    "date": "2026-12-14",
@@ -476,8 +476,8 @@
  },
  "SD": {
   "rain": {
-   "date": "2026-12-17",
-   "name": "RAPID CITY",
+   "date": "2026-12-18",
+   "name": "NR LEAD",
    "v": 0.05
   },
   "snow": {
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-18",
    "name": "NR RIVERPOINT",
-   "v": 1.23
+   "v": 1.24
   },
   "snow": {
    "date": "2026-12-13",
