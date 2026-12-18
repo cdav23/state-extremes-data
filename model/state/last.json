@@ -1,9 +1,9 @@
 {
  "AK": {
   "rain": {
-   "date": "2026-12-17",
-   "name": "METLAKATLA",
-   "v": 4.17
+   "date": "2026-12-18",
+   "name": "NR CORDOVA",
+   "v": 0.1
   },
   "snow": {
    "date": "2026-12-17",
@@ -49,9 +49,9 @@
  },
  "CA": {
   "rain": {
-   "date": "2026-12-17",
-   "name": "NR LONE PINE",
-   "v": 1.74
+   "date": "2026-12-18",
+   "name": "NR INDEPENDENCE",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-04",
@@ -141,8 +141,8 @@
  "ID": {
   "rain": {
    "date": "2026-12-18",
-   "name": "NR POTLATCH",
-   "v": 0.06
+   "name": "NR SPIRIT LAKE",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-15",
@@ -574,7 +574,7 @@
   "rain": {
    "date": "2026-12-18",
    "name": "STOLLINGS",
-   "v": 0.18
+   "v": 0.2
   },
   "snow": {
    "date": "2026-12-17",
