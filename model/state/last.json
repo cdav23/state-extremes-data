@@ -253,9 +253,9 @@
    "v": 1.1
   },
   "snow": {
-   "date": "2026-12-17",
-   "name": "NR BELMONT",
-   "v": 2.0
+   "date": "2026-12-18",
+   "name": "NR CEDAR SPRINGS",
+   "v": 2.5
   }
  },
  "MN": {
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-18",
    "name": "NR RIVERPOINT",
-   "v": 0.84
+   "v": 0.85
   },
   "snow": {
    "date": "2026-12-13",
@@ -584,9 +584,9 @@
  },
  "WY": {
   "rain": {
-   "date": "2026-12-17",
-   "name": "NR KELLY",
-   "v": 0.1
+   "date": "2026-12-18",
+   "name": "NR LANDER",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-16",
