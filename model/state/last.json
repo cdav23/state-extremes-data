@@ -99,7 +99,7 @@
   "rain": {
    "date": "2026-12-17",
    "name": "FORT LAUDERDALE",
-   "v": 8.34
+   "v": 8.36
   },
   "snow": {
    "date": "2026-01-18",
@@ -165,8 +165,8 @@
  "IN": {
   "rain": {
    "date": "2026-12-17",
-   "name": "FISH LAKE",
-   "v": 0.23
+   "name": "DAYTON",
+   "v": 0.24
   },
   "snow": {
    "date": "2026-12-16",
