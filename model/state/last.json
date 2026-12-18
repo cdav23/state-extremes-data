@@ -6,9 +6,9 @@
    "v": 0.68
   },
   "snow": {
-   "date": "2026-12-17",
-   "name": "HAINES CUSTOMS",
-   "v": 10.0
+   "date": "2026-12-18",
+   "name": "NR TANANA",
+   "v": 8.0
   }
  },
  "AL": {
@@ -51,7 +51,7 @@
   "rain": {
    "date": "2026-12-18",
    "name": "NR LONE PINE",
-   "v": 0.56
+   "v": 0.61
   },
   "snow": {
    "date": "2026-12-04",
@@ -399,7 +399,7 @@
   "snow": {
    "date": "2026-12-18",
    "name": "CASSADAGA",
-   "v": 3.1
+   "v": 4.2
   }
  },
  "OH": {
@@ -441,7 +441,7 @@
  "PA": {
   "rain": {
    "date": "2026-12-18",
-   "name": "UNION CITY",
+   "name": "CAMBRIDGE SPRINGS",
    "v": 0.11
   },
   "snow": {
