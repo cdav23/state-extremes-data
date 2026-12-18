@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-18",
    "name": "NR PLEASANT VALLEY",
-   "v": 1.14
+   "v": 1.43
   },
   "snow": {
    "date": "2026-12-17",
@@ -62,8 +62,8 @@
  "CO": {
   "rain": {
    "date": "2026-12-18",
-   "name": "NR LYONS",
-   "v": 0.09
+   "name": "NR MEEKER",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-16",
@@ -123,7 +123,7 @@
   "rain": {
    "date": "2026-12-18",
    "name": "NR WAILUA HOMESTEADS",
-   "v": 0.15
+   "v": 0.18
   }
  },
  "IA": {
@@ -297,8 +297,8 @@
  "MT": {
   "rain": {
    "date": "2026-12-18",
-   "name": "TROY",
-   "v": 0.12
+   "name": "HUNGRY HORSE",
+   "v": 0.15
   },
   "snow": {
    "date": "2026-12-15",
@@ -490,7 +490,7 @@
   "rain": {
    "date": "2026-12-18",
    "name": "MASCOT",
-   "v": 0.06
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-17",
