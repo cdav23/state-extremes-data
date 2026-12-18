@@ -98,8 +98,8 @@
  "FL": {
   "rain": {
    "date": "2026-12-18",
-   "name": "BOCA RATON",
-   "v": 1.15
+   "name": "MIAMI",
+   "v": 1.16
   },
   "snow": {
    "date": "2026-01-18",
@@ -309,8 +309,8 @@
  "NC": {
   "rain": {
    "date": "2026-12-18",
-   "name": "NR ROSMAN",
-   "v": 0.55
+   "name": "NR CHEROKEE",
+   "v": 0.59
   },
   "snow": {
    "date": "2026-12-17",
@@ -589,9 +589,9 @@
    "v": 0.09
   },
   "snow": {
-   "date": "2026-12-16",
+   "date": "2026-12-18",
    "name": "NR NEWCASTLE",
-   "v": 3.0
+   "v": 2.0
   }
  }
 }
