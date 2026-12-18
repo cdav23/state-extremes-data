@@ -297,8 +297,8 @@
  "MT": {
   "rain": {
    "date": "2026-12-18",
-   "name": "HUNGRY HORSE",
-   "v": 0.11
+   "name": "TROY",
+   "v": 0.12
   },
   "snow": {
    "date": "2026-12-15",
@@ -393,8 +393,8 @@
  "NY": {
   "rain": {
    "date": "2026-12-18",
-   "name": "NIAGARA FALLS",
-   "v": 0.13
+   "name": "NR SHERMAN",
+   "v": 0.14
   },
   "snow": {
    "date": "2026-12-18",
@@ -429,8 +429,8 @@
  "OR": {
   "rain": {
    "date": "2026-12-18",
-   "name": "FLORENCE",
-   "v": 0.98
+   "name": "NR GATES",
+   "v": 1.04
   },
   "snow": {
    "date": "2026-12-14",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-18",
    "name": "NR RIVERPOINT",
-   "v": 1.0
+   "v": 1.18
   },
   "snow": {
    "date": "2026-12-13",
