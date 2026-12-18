@@ -201,8 +201,8 @@
  "LA": {
   "rain": {
    "date": "2026-12-18",
-   "name": "NR SORRENTO",
-   "v": 0.08
+   "name": "ABITA SPRINGS",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-01-25",
@@ -298,7 +298,7 @@
   "rain": {
    "date": "2026-12-18",
    "name": "HAUGAN",
-   "v": 0.54
+   "v": 0.6
   },
   "snow": {
    "date": "2026-12-15",
