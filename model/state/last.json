@@ -50,8 +50,8 @@
  "CA": {
   "rain": {
    "date": "2026-12-18",
-   "name": "NR INDEPENDENCE",
-   "v": 0.05
+   "name": "NR LEWISTON",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-04",
@@ -123,7 +123,7 @@
   "rain": {
    "date": "2026-12-17",
    "name": "NR WAILUA HOMESTEADS",
-   "v": 1.37
+   "v": 1.42
   }
  },
  "IA": {
@@ -190,7 +190,7 @@
   "rain": {
    "date": "2026-12-18",
    "name": "LOYALL",
-   "v": 0.09
+   "v": 0.12
   },
   "snow": {
    "date": "2026-12-16",
@@ -392,8 +392,8 @@
  },
  "NY": {
   "rain": {
-   "date": "2026-12-17",
-   "name": "HARTWICK",
+   "date": "2026-12-18",
+   "name": "NIAGARA FALLS",
    "v": 0.05
   },
   "snow": {
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2026-12-18",
-   "name": "NR RIVERPOINT",
-   "v": 0.41
+   "name": "NR GREENWATER",
+   "v": 0.46
   },
   "snow": {
    "date": "2026-12-13",
