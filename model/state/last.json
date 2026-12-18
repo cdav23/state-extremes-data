@@ -99,7 +99,7 @@
   "rain": {
    "date": "2026-12-18",
    "name": "MIAMI",
-   "v": 1.32
+   "v": 1.33
   },
   "snow": {
    "date": "2026-01-18",
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2026-12-18",
-   "name": "NR RIVERPOINT",
-   "v": 1.25
+   "name": "STAMPEDE PASS",
+   "v": 1.27
   },
   "snow": {
    "date": "2026-12-18",
