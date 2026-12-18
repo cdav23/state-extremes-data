@@ -298,7 +298,7 @@
   "rain": {
    "date": "2026-12-18",
    "name": "HAUGAN",
-   "v": 0.47
+   "v": 0.54
   },
   "snow": {
    "date": "2026-12-15",
@@ -409,9 +409,9 @@
    "v": 0.43
   },
   "snow": {
-   "date": "2026-12-16",
-   "name": "NR HAMBDEN",
-   "v": 4.5
+   "date": "2026-12-18",
+   "name": "NR RUSSELL CENTER",
+   "v": 2.8
   }
  },
  "OK": {
