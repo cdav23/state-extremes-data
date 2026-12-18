@@ -99,7 +99,7 @@
   "rain": {
    "date": "2026-12-17",
    "name": "FORT LAUDERDALE",
-   "v": 8.32
+   "v": 8.34
   },
   "snow": {
    "date": "2026-01-18",
@@ -346,7 +346,7 @@
   "rain": {
    "date": "2026-12-17",
    "name": "NR CENTER OSSIPEE",
-   "v": 1.14
+   "v": 1.19
   },
   "snow": {
    "date": "2026-12-17",
@@ -405,8 +405,8 @@
  "OH": {
   "rain": {
    "date": "2026-12-17",
-   "name": "WILLIAMSPORT",
-   "v": 0.12
+   "name": "WALTON HILLS",
+   "v": 0.16
   },
   "snow": {
    "date": "2026-12-16",
@@ -525,8 +525,8 @@
  "VA": {
   "rain": {
    "date": "2026-12-17",
-   "name": "NR TROUTDALE",
-   "v": 0.28
+   "name": "NR SUGAR GROVE",
+   "v": 1.19
   },
   "snow": {
    "date": "2026-12-17",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-17",
    "name": "NR AMANDA PARK",
-   "v": 1.44
+   "v": 1.58
   },
   "snow": {
    "date": "2026-12-13",
