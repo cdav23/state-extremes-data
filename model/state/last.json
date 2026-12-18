@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-17",
    "name": "METLAKATLA",
-   "v": 3.8
+   "v": 3.81
   },
   "snow": {
    "date": "2026-12-17",
@@ -51,7 +51,7 @@
   "rain": {
    "date": "2026-12-17",
    "name": "NR LONE PINE",
-   "v": 0.34
+   "v": 1.48
   },
   "snow": {
    "date": "2026-12-04",
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-17",
    "name": "NR ESTACADA",
-   "v": 0.37
+   "v": 0.39
   },
   "snow": {
    "date": "2026-12-14",
@@ -578,8 +578,8 @@
   },
   "snow": {
    "date": "2026-12-17",
-   "name": "NR BECKLEY",
-   "v": 1.0
+   "name": "NR STANAFORD",
+   "v": 1.2
   }
  },
  "WY": {
