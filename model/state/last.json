@@ -51,7 +51,7 @@
   "rain": {
    "date": "2026-12-18",
    "name": "NR LONE PINE",
-   "v": 0.54
+   "v": 0.56
   },
   "snow": {
    "date": "2026-12-04",
@@ -249,8 +249,8 @@
  "MI": {
   "rain": {
    "date": "2026-12-18",
-   "name": "FENNVILLE",
-   "v": 1.4
+   "name": "PARCHMENT",
+   "v": 1.9
   },
   "snow": {
    "date": "2026-12-18",
