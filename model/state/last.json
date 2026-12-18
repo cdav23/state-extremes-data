@@ -98,8 +98,8 @@
  "FL": {
   "rain": {
    "date": "2026-12-18",
-   "name": "FORT LAUDERDALE",
-   "v": 0.23
+   "name": "BOCA RATON",
+   "v": 1.1
   },
   "snow": {
    "date": "2026-01-18",
@@ -310,7 +310,7 @@
   "rain": {
    "date": "2026-12-18",
    "name": "ANDREWS",
-   "v": 0.06
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-17",
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-18",
    "name": "FAIRVIEW",
-   "v": 0.31
+   "v": 0.49
   },
   "snow": {
    "date": "2026-12-14",
@@ -526,7 +526,7 @@
   "rain": {
    "date": "2026-12-18",
    "name": "NR CLINTWOOD",
-   "v": 0.08
+   "v": 0.1
   },
   "snow": {
    "date": "2026-12-17",
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2026-12-18",
-   "name": "NR MCCLEARY",
-   "v": 0.3
+   "name": "NR PORTER",
+   "v": 0.4
   },
   "snow": {
    "date": "2026-12-13",
