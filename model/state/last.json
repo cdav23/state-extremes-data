@@ -140,9 +140,9 @@
  },
  "ID": {
   "rain": {
-   "date": "2026-12-17",
-   "name": "NR PIERCE",
-   "v": 0.21
+   "date": "2026-12-18",
+   "name": "NR POTLATCH",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-15",
@@ -429,8 +429,8 @@
  "OR": {
   "rain": {
    "date": "2026-12-18",
-   "name": "NR WALDPORT",
-   "v": 0.09
+   "name": "FAIRVIEW",
+   "v": 0.31
   },
   "snow": {
    "date": "2026-12-14",
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2026-12-18",
-   "name": "RYDERWOOD",
-   "v": 0.1
+   "name": "NR PORTER",
+   "v": 0.24
   },
   "snow": {
    "date": "2026-12-13",
@@ -573,8 +573,8 @@
  "WV": {
   "rain": {
    "date": "2026-12-18",
-   "name": "SARAH ANN",
-   "v": 0.16
+   "name": "STOLLINGS",
+   "v": 0.18
   },
   "snow": {
    "date": "2026-12-17",
