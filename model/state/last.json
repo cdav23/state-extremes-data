@@ -189,8 +189,8 @@
  "KY": {
   "rain": {
    "date": "2026-12-18",
-   "name": "NR EAST BERNSTADT",
-   "v": 0.08
+   "name": "LOYALL",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-16",
@@ -525,7 +525,7 @@
  "VA": {
   "rain": {
    "date": "2026-12-18",
-   "name": "FRANKLIN",
+   "name": "NR CLINTWOOD",
    "v": 0.08
   },
   "snow": {
