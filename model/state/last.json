@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-17",
    "name": "METLAKATLA",
-   "v": 4.08
+   "v": 4.17
   },
   "snow": {
    "date": "2026-12-17",
@@ -51,7 +51,7 @@
   "rain": {
    "date": "2026-12-17",
    "name": "NR LONE PINE",
-   "v": 1.71
+   "v": 1.74
   },
   "snow": {
    "date": "2026-12-04",
@@ -189,7 +189,7 @@
  "KY": {
   "rain": {
    "date": "2026-12-18",
-   "name": "HAZARD",
+   "name": "JENKINS",
    "v": 0.05
   },
   "snow": {
@@ -249,8 +249,8 @@
  "MI": {
   "rain": {
    "date": "2026-12-18",
-   "name": "BREEDSVILLE",
-   "v": 1.9
+   "name": "FENNVILLE",
+   "v": 0.8
   },
   "snow": {
    "date": "2026-12-17",
@@ -404,9 +404,9 @@
  },
  "OH": {
   "rain": {
-   "date": "2026-12-17",
-   "name": "WALTON HILLS",
-   "v": 0.2
+   "date": "2026-12-18",
+   "name": "VERMILION",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-16",
@@ -573,8 +573,8 @@
  "WV": {
   "rain": {
    "date": "2026-12-18",
-   "name": "DELBARTON",
-   "v": 0.08
+   "name": "STOLLINGS",
+   "v": 0.12
   },
   "snow": {
    "date": "2026-12-17",
