@@ -99,7 +99,7 @@
   "rain": {
    "date": "2026-12-18",
    "name": "FORT LAUDERDALE",
-   "v": 0.11
+   "v": 0.13
   },
   "snow": {
    "date": "2026-01-18",
@@ -429,8 +429,8 @@
  "OR": {
   "rain": {
    "date": "2026-12-17",
-   "name": "NR BARNESDALE",
-   "v": 0.75
+   "name": "FAIRVIEW",
+   "v": 0.82
   },
   "snow": {
    "date": "2026-12-14",
@@ -573,8 +573,8 @@
  "WV": {
   "rain": {
    "date": "2026-12-18",
-   "name": "STOLLINGS",
-   "v": 0.12
+   "name": "SARAH ANN",
+   "v": 0.16
   },
   "snow": {
    "date": "2026-12-17",
