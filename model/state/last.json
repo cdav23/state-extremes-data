@@ -2,7 +2,7 @@
  "AK": {
   "rain": {
    "date": "2026-12-18",
-   "name": "NR CORDOVA",
+   "name": "YAKUTAT",
    "v": 0.17
   },
   "snow": {
@@ -50,8 +50,8 @@
  "CA": {
   "rain": {
    "date": "2026-12-18",
-   "name": "NR LEWISTON",
-   "v": 0.08
+   "name": "NR INDEPENDENCE",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-04",
@@ -121,9 +121,9 @@
  },
  "HI": {
   "rain": {
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "name": "NR WAILUA HOMESTEADS",
-   "v": 1.42
+   "v": 0.06
   }
  },
  "IA": {
@@ -141,8 +141,8 @@
  "ID": {
   "rain": {
    "date": "2026-12-18",
-   "name": "COEUR D ALENE",
-   "v": 0.11
+   "name": "SANDPOINT",
+   "v": 0.14
   },
   "snow": {
    "date": "2026-12-15",
@@ -190,7 +190,7 @@
   "rain": {
    "date": "2026-12-18",
    "name": "LOYALL",
-   "v": 0.12
+   "v": 0.13
   },
   "snow": {
    "date": "2026-12-16",
@@ -236,9 +236,9 @@
  },
  "ME": {
   "rain": {
-   "date": "2026-12-17",
-   "name": "NR LIMESTONE",
-   "v": 0.73
+   "date": "2026-12-18",
+   "name": "NR ROCKLAND",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-17",
@@ -368,9 +368,9 @@
  },
  "NM": {
   "rain": {
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "name": "NR DULCE",
-   "v": 0.09
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-14",
@@ -416,9 +416,9 @@
  },
  "OK": {
   "rain": {
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "name": "SEWARD",
-   "v": 0.09
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-14",
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2026-12-18",
-   "name": "NR RIVERPOINT",
-   "v": 0.63
+   "name": "NR GREENWATER",
+   "v": 0.65
   },
   "snow": {
    "date": "2026-12-13",
