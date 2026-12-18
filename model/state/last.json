@@ -226,7 +226,7 @@
   "rain": {
    "date": "2026-12-18",
    "name": "COLUMBIA",
-   "v": 0.07
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-16",
@@ -237,8 +237,8 @@
  "ME": {
   "rain": {
    "date": "2026-12-18",
-   "name": "NR ROCKLAND",
-   "v": 0.07
+   "name": "NR GREENVILLE",
+   "v": 0.11
   },
   "snow": {
    "date": "2026-12-17",
@@ -297,8 +297,8 @@
  "MT": {
   "rain": {
    "date": "2026-12-18",
-   "name": "HAUGAN",
-   "v": 0.32
+   "name": "TROUT CREEK",
+   "v": 0.38
   },
   "snow": {
    "date": "2026-12-15",
@@ -501,8 +501,8 @@
  "TX": {
   "rain": {
    "date": "2026-12-18",
-   "name": "SHAVANO PARK",
-   "v": 0.08
+   "name": "SAN ANTONIO",
+   "v": 0.16
   },
   "snow": {
    "date": "2026-12-13",
