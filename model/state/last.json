@@ -225,8 +225,8 @@
  "MD": {
   "rain": {
    "date": "2026-12-18",
-   "name": "NR OAKLAND",
-   "v": 0.06
+   "name": "COLUMBIA",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-16",
@@ -297,8 +297,8 @@
  "MT": {
   "rain": {
    "date": "2026-12-18",
-   "name": "HAUGAN",
-   "v": 0.24
+   "name": "TROUT CREEK",
+   "v": 0.33
   },
   "snow": {
    "date": "2026-12-15",
@@ -310,7 +310,7 @@
   "rain": {
    "date": "2026-12-18",
    "name": "NR ROBBINSVILLE",
-   "v": 0.48
+   "v": 0.52
   },
   "snow": {
    "date": "2026-12-17",
@@ -346,7 +346,7 @@
   "rain": {
    "date": "2026-12-18",
    "name": "NR LOUDON",
-   "v": 0.12
+   "v": 0.13
   },
   "snow": {
    "date": "2026-12-17",
@@ -406,7 +406,7 @@
   "rain": {
    "date": "2026-12-18",
    "name": "CLEVELAND BURKE LAKEFRONT",
-   "v": 0.38
+   "v": 0.43
   },
   "snow": {
    "date": "2026-12-16",
@@ -441,8 +441,8 @@
  "PA": {
   "rain": {
    "date": "2026-12-18",
-   "name": "ERIE",
-   "v": 0.1
+   "name": "UNION CITY",
+   "v": 0.11
   },
   "snow": {
    "date": "2026-12-16",
