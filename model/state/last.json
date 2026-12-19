@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-19",
    "name": "NR SAXMAN",
-   "v": 0.18
+   "v": 0.23
   },
   "snow": {
    "date": "2026-12-18",
@@ -50,8 +50,8 @@
  "CA": {
   "rain": {
    "date": "2026-12-19",
-   "name": "NR LONE PINE",
-   "v": 0.12
+   "name": "NR GASQUET",
+   "v": 0.15
   },
   "snow": {
    "date": "2026-12-04",
@@ -142,7 +142,7 @@
   "rain": {
    "date": "2026-12-19",
    "name": "NR FAIRFIELD",
-   "v": 0.47
+   "v": 0.54
   },
   "snow": {
    "date": "2026-12-15",
@@ -309,8 +309,8 @@
  "NC": {
   "rain": {
    "date": "2026-12-19",
-   "name": "NR ROBBINSVILLE",
-   "v": 0.16
+   "name": "NR ANDREWS",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-17",
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-19",
    "name": "NR CASCADE LOCKS",
-   "v": 0.52
+   "v": 0.65
   },
   "snow": {
    "date": "2026-12-14",
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2026-12-19",
-   "name": "NR RAINIER",
-   "v": 0.42
+   "name": "NR NORTH BONNEVILLE",
+   "v": 0.45
   },
   "snow": {
    "date": "2026-12-18",
