@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-18",
    "name": "SAXMAN",
-   "v": 0.92
+   "v": 0.99
   },
   "snow": {
    "date": "2026-12-18",
@@ -98,8 +98,8 @@
  "FL": {
   "rain": {
    "date": "2026-12-19",
-   "name": "HOLLYWOOD",
-   "v": 0.24
+   "name": "FORT LAUDERDALE",
+   "v": 0.59
   },
   "snow": {
    "date": "2026-01-18",
@@ -142,7 +142,7 @@
   "rain": {
    "date": "2026-12-18",
    "name": "NR ELK CITY",
-   "v": 1.05
+   "v": 1.06
   },
   "snow": {
    "date": "2026-12-15",
@@ -392,9 +392,9 @@
  },
  "NY": {
   "rain": {
-   "date": "2026-12-18",
-   "name": "NR LACONA",
-   "v": 0.31
+   "date": "2026-12-19",
+   "name": "PAUL SMITHS",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-18",
