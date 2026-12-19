@@ -261,7 +261,7 @@
  "MN": {
   "rain": {
    "date": "2026-12-19",
-   "name": "BAUDETTE",
+   "name": "DULUTH",
    "v": 0.05
   },
   "snow": {
@@ -297,8 +297,8 @@
  "MT": {
   "rain": {
    "date": "2026-12-19",
-   "name": "NR SNOWSLIP",
-   "v": 0.26
+   "name": "ESSEX",
+   "v": 0.27
   },
   "snow": {
    "date": "2026-12-15",
