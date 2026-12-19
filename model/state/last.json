@@ -51,7 +51,7 @@
   "rain": {
    "date": "2026-12-19",
    "name": "NR GASQUET",
-   "v": 0.24
+   "v": 0.26
   },
   "snow": {
    "date": "2026-12-04",
@@ -145,9 +145,9 @@
    "v": 0.85
   },
   "snow": {
-   "date": "2026-12-15",
-   "name": "NR OROGRANDE",
-   "v": 2.0
+   "date": "2026-12-19",
+   "name": "NR EAST PORTAL",
+   "v": 10.0
   }
  },
  "IL": {
@@ -261,8 +261,8 @@
  "MN": {
   "rain": {
    "date": "2026-12-19",
-   "name": "DULUTH",
-   "v": 0.07
+   "name": "NR GRYGLA",
+   "v": 0.11
   },
   "snow": {
    "date": "2026-12-19",
@@ -272,8 +272,8 @@
  },
  "MO": {
   "rain": {
-   "date": "2026-12-18",
-   "name": "GALENA",
+   "date": "2026-12-19",
+   "name": "MANCHESTER",
    "v": 0.09
   },
   "snow": {
@@ -286,7 +286,7 @@
   "rain": {
    "date": "2026-12-19",
    "name": "HATTIESBURG",
-   "v": 0.07
+   "v": 0.09
   },
   "snow": {
    "date": "2026-01-24",
@@ -553,9 +553,9 @@
    "v": 0.6
   },
   "snow": {
-   "date": "2026-12-18",
-   "name": "NR MOUNT BAKER",
-   "v": 14.0
+   "date": "2026-12-19",
+   "name": "STEVENS PASS",
+   "v": 23.0
   }
  },
  "WI": {
@@ -586,7 +586,7 @@
   "rain": {
    "date": "2026-12-19",
    "name": "NR ALTA",
-   "v": 0.24
+   "v": 0.26
   },
   "snow": {
    "date": "2026-12-18",
