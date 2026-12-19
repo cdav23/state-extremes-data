@@ -98,8 +98,8 @@
  "FL": {
   "rain": {
    "date": "2026-12-19",
-   "name": "MELBOURNE ORLANDO",
-   "v": 0.07
+   "name": "FORT LAUDERDALE",
+   "v": 0.21
   },
   "snow": {
    "date": "2026-01-18",
@@ -298,7 +298,7 @@
   "rain": {
    "date": "2026-12-18",
    "name": "HAUGAN",
-   "v": 0.75
+   "v": 0.79
   },
   "snow": {
    "date": "2026-12-15",
