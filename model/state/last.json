@@ -50,8 +50,8 @@
  "CA": {
   "rain": {
    "date": "2026-12-19",
-   "name": "NR LONE PINE",
-   "v": 0.05
+   "name": "NR GASQUET",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-04",
@@ -141,8 +141,8 @@
  "ID": {
   "rain": {
    "date": "2026-12-19",
-   "name": "ELK CITY",
-   "v": 0.19
+   "name": "NR FAIRFIELD",
+   "v": 0.23
   },
   "snow": {
    "date": "2026-12-15",
@@ -297,8 +297,8 @@
  "MT": {
   "rain": {
    "date": "2026-12-19",
-   "name": "NR SNOWSLIP",
-   "v": 0.12
+   "name": "ESSEX",
+   "v": 0.15
   },
   "snow": {
    "date": "2026-12-15",
@@ -308,9 +308,9 @@
  },
  "NC": {
   "rain": {
-   "date": "2026-12-18",
+   "date": "2026-12-19",
    "name": "NR ROBBINSVILLE",
-   "v": 0.67
+   "v": 0.16
   },
   "snow": {
    "date": "2026-12-17",
@@ -584,8 +584,8 @@
  },
  "WY": {
   "rain": {
-   "date": "2026-12-18",
-   "name": "NR LA BARGE",
+   "date": "2026-12-19",
+   "name": "NR ALTA",
    "v": 0.09
   },
   "snow": {
