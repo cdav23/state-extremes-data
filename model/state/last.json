@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-19",
    "name": "NR SAXMAN",
-   "v": 0.49
+   "v": 0.55
   },
   "snow": {
    "date": "2026-12-18",
@@ -128,9 +128,9 @@
  },
  "IA": {
   "rain": {
-   "date": "2026-12-18",
-   "name": "PALO",
-   "v": 0.09
+   "date": "2026-12-19",
+   "name": "ST. DONATUS",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-17",
@@ -142,7 +142,7 @@
   "rain": {
    "date": "2026-12-19",
    "name": "NR FAIRFIELD",
-   "v": 1.13
+   "v": 1.22
   },
   "snow": {
    "date": "2026-12-19",
@@ -249,8 +249,8 @@
  "MI": {
   "rain": {
    "date": "2026-12-19",
-   "name": "SAULT STE MARIE",
-   "v": 0.08
+   "name": "HART",
+   "v": 0.8
   },
   "snow": {
    "date": "2026-12-18",
@@ -261,13 +261,13 @@
  "MN": {
   "rain": {
    "date": "2026-12-19",
-   "name": "NR GRYGLA",
-   "v": 0.13
+   "name": "NR QUAMBA",
+   "v": 0.18
   },
   "snow": {
    "date": "2026-12-19",
    "name": "NR GRAND MARAIS",
-   "v": 4.4
+   "v": 4.8
   }
  },
  "MO": {
@@ -346,7 +346,7 @@
   "rain": {
    "date": "2026-12-19",
    "name": "NR LOUDON",
-   "v": 0.09
+   "v": 0.1
   },
   "snow": {
    "date": "2026-12-17",
@@ -501,8 +501,8 @@
  "TX": {
   "rain": {
    "date": "2026-12-19",
-   "name": "LAREDO",
-   "v": 0.05
+   "name": "SAN ANTONIO",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-13",
@@ -512,9 +512,9 @@
  },
  "UT": {
   "rain": {
-   "date": "2026-12-18",
-   "name": "NR TABIONA",
-   "v": 7.2
+   "date": "2026-12-19",
+   "name": "LOGAN",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-06",
@@ -585,8 +585,8 @@
  "WY": {
   "rain": {
    "date": "2026-12-19",
-   "name": "NR ALTA",
-   "v": 0.26
+   "name": "NR HOBACK",
+   "v": 0.3
   },
   "snow": {
    "date": "2026-12-18",
