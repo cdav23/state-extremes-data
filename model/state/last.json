@@ -344,9 +344,9 @@
  },
  "NH": {
   "rain": {
-   "date": "2026-12-18",
-   "name": "NR NORTH WOODSTOCK",
-   "v": 0.21
+   "date": "2026-12-19",
+   "name": "NR LOUDON",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-17",
@@ -442,7 +442,7 @@
   "rain": {
    "date": "2026-12-19",
    "name": "BRADFORD",
-   "v": 0.05
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-18",
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2026-12-19",
-   "name": "SOUTH HILL",
-   "v": 0.54
+   "name": "NR YACOLT",
+   "v": 0.59
   },
   "snow": {
    "date": "2026-12-18",
@@ -586,7 +586,7 @@
   "rain": {
    "date": "2026-12-19",
    "name": "NR ALTA",
-   "v": 0.18
+   "v": 0.24
   },
   "snow": {
    "date": "2026-12-18",
