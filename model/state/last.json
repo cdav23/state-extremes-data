@@ -62,7 +62,7 @@
  "CO": {
   "rain": {
    "date": "2026-12-19",
-   "name": "FRASER",
+   "name": "NR STEAMBOAT SPRINGS",
    "v": 0.1
   },
   "snow": {
@@ -297,7 +297,7 @@
  "MT": {
   "rain": {
    "date": "2026-12-19",
-   "name": "NR SNOWSLIP",
+   "name": "ESSEX",
    "v": 0.46
   },
   "snow": {
@@ -549,7 +549,7 @@
  "WA": {
   "rain": {
    "date": "2026-12-19",
-   "name": "NR BUCKLEY",
+   "name": "AUBURN",
    "v": 0.8
   },
   "snow": {
