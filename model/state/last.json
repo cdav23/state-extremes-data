@@ -122,7 +122,7 @@
  "HI": {
   "rain": {
    "date": "2026-12-19",
-   "name": "PEARL CITY",
+   "name": "URBAN HONOLULU",
    "v": 0.1
   }
  },
@@ -429,8 +429,8 @@
  "OR": {
   "rain": {
    "date": "2026-12-19",
-   "name": "NR CASCADE LOCKS",
-   "v": 0.86
+   "name": "BROOKINGS",
+   "v": 1.02
   },
   "snow": {
    "date": "2026-12-14",
