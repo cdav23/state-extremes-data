@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-19",
    "name": "NR SAXMAN",
-   "v": 0.23
+   "v": 0.28
   },
   "snow": {
    "date": "2026-12-18",
@@ -142,7 +142,7 @@
   "rain": {
    "date": "2026-12-19",
    "name": "NR FAIRFIELD",
-   "v": 0.54
+   "v": 0.63
   },
   "snow": {
    "date": "2026-12-15",
@@ -397,9 +397,9 @@
    "v": 0.09
   },
   "snow": {
-   "date": "2026-12-18",
-   "name": "CASSADAGA",
-   "v": 4.2
+   "date": "2026-12-19",
+   "name": "NR SPRINGVILLE",
+   "v": 1.7
   }
  },
  "OH": {
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-19",
    "name": "NR CASCADE LOCKS",
-   "v": 0.65
+   "v": 0.75
   },
   "snow": {
    "date": "2026-12-14",
@@ -466,7 +466,7 @@
   "rain": {
    "date": "2026-12-19",
    "name": "EDISTO BEACH",
-   "v": 0.05
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-17",
