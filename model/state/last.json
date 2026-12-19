@@ -99,7 +99,7 @@
   "rain": {
    "date": "2026-12-18",
    "name": "MIAMI",
-   "v": 1.33
+   "v": 1.37
   },
   "snow": {
    "date": "2026-01-18",
@@ -309,8 +309,8 @@
  "NC": {
   "rain": {
    "date": "2026-12-18",
-   "name": "NR ROSMAN",
-   "v": 0.63
+   "name": "NR ROBBINSVILLE",
+   "v": 0.67
   },
   "snow": {
    "date": "2026-12-17",
@@ -410,8 +410,8 @@
   },
   "snow": {
    "date": "2026-12-18",
-   "name": "NR RUSSELL CENTER",
-   "v": 2.8
+   "name": "PEPPER PIKE",
+   "v": 3.2
   }
  },
  "OK": {
@@ -441,13 +441,13 @@
  "PA": {
   "rain": {
    "date": "2026-12-18",
-   "name": "CAMBRIDGE SPRINGS",
-   "v": 0.11
+   "name": "UNION CITY",
+   "v": 0.12
   },
   "snow": {
-   "date": "2026-12-16",
-   "name": "NR EDINBORO",
-   "v": 6.6
+   "date": "2026-12-18",
+   "name": "NR HARBORCREEK",
+   "v": 2.0
   }
  },
  "RI": {
@@ -577,9 +577,9 @@
    "v": 0.24
   },
   "snow": {
-   "date": "2026-12-17",
-   "name": "NR STANAFORD",
-   "v": 1.2
+   "date": "2026-12-18",
+   "name": "NR MACARTHUR",
+   "v": 2.0
   }
  },
  "WY": {
