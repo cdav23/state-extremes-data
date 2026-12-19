@@ -265,9 +265,9 @@
    "v": 0.07
   },
   "snow": {
-   "date": "2026-12-17",
-   "name": "NR MANKATO",
-   "v": 2.2
+   "date": "2026-12-19",
+   "name": "NR CHISHOLM",
+   "v": 1.7
   }
  },
  "MO": {
@@ -398,8 +398,8 @@
   },
   "snow": {
    "date": "2026-12-19",
-   "name": "NR SPRINGVILLE",
-   "v": 1.7
+   "name": "NR CONSTABLEVILLE",
+   "v": 4.8
   }
  },
  "OH": {
@@ -429,8 +429,8 @@
  "OR": {
   "rain": {
    "date": "2026-12-19",
-   "name": "NR CASCADE LOCKS",
-   "v": 0.75
+   "name": "BROOKINGS",
+   "v": 0.77
   },
   "snow": {
    "date": "2026-12-14",
