@@ -51,7 +51,7 @@
   "rain": {
    "date": "2026-12-18",
    "name": "NR LONE PINE",
-   "v": 0.64
+   "v": 0.69
   },
   "snow": {
    "date": "2026-12-04",
@@ -142,7 +142,7 @@
   "rain": {
    "date": "2026-12-18",
    "name": "NR ELK CITY",
-   "v": 0.64
+   "v": 0.74
   },
   "snow": {
    "date": "2026-12-15",
@@ -393,8 +393,8 @@
  "NY": {
   "rain": {
    "date": "2026-12-18",
-   "name": "NR SHERMAN",
-   "v": 0.26
+   "name": "NR LACONA",
+   "v": 0.31
   },
   "snow": {
    "date": "2026-12-18",
