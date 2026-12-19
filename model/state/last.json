@@ -122,8 +122,8 @@
  "HI": {
   "rain": {
    "date": "2026-12-19",
-   "name": "NR WAINIHA",
-   "v": 0.08
+   "name": "NR WAILUA HOMESTEADS",
+   "v": 0.09
   }
  },
  "IA": {
@@ -297,8 +297,8 @@
  "MT": {
   "rain": {
    "date": "2026-12-19",
-   "name": "ESSEX",
-   "v": 0.24
+   "name": "NR SNOWSLIP",
+   "v": 0.26
   },
   "snow": {
    "date": "2026-12-15",
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2026-12-19",
-   "name": "NR BUCKLEY",
-   "v": 0.4
+   "name": "NR RAINIER",
+   "v": 0.42
   },
   "snow": {
    "date": "2026-12-18",
