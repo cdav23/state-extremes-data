@@ -12,7 +12,7 @@ one request, IEM HADS gauges in batches, NWS snow reports in one request)
 and keeps the day's readings in a store file that the workflow carries
 from run to run. A missing or stale store just means one bigger fetch.
 """
-import argparse, csv, gzip, io, json, re, statistics, sys, time, urllib.request
+import argparse, csv, gzip, io, json, re, statistics, sys, threading, time, urllib.error, urllib.request
 from collections import defaultdict
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -28,6 +28,7 @@ from geo import Map  # noqa: E402
 IEM = "https://mesonet.agron.iastate.edu"
 HADS_BATCH = 450          # station ids per HADS request (URL length limit)
 HADS_LOOKBACK = 3         # hours: satellite-relayed gauges arrive late
+HADS_BUDGET = 240         # seconds: past this, the rest of the gauge batches wait for the next run
 ASOS_LOOKBACK = 0.75      # hours
 LAST = HERE / "state" / "last.json"
 
@@ -36,12 +37,44 @@ def log(*a):
     print(*a, flush=True)
 
 
+class RateLimited(Exception):
+    """IEM answered 429 Too Many Requests: retrying only makes it worse."""
+
+
+def _fetch(url, timeout):
+    """One request with a hard wall-clock limit: urlopen's timeout only covers
+    a silent socket, and a server that trickles or stalls can hold it far longer.
+    A request that runs over is left to its (daemon) thread."""
+    box = {}
+
+    def go():
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=timeout) as r:
+                box["v"] = r.read().decode("utf-8", "replace")
+        except BaseException as e:
+            box["e"] = e
+    t = threading.Thread(target=go, daemon=True)
+    t.start()
+    t.join(timeout + 5)
+    if t.is_alive():
+        raise TimeoutError(f"no full reply in {timeout + 5} s")
+    if "e" in box:
+        raise box["e"]
+    return box["v"]
+
+
 def get(url, tries=4, timeout=120):
     for i in range(tries):
         try:
             time.sleep(1.0)
-            with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=timeout) as r:
-                return r.read().decode("utf-8", "replace")
+            return _fetch(url, timeout)
+        except urllib.error.HTTPError as e:
+            if e.code == 429:
+                raise RateLimited(url[:100]) from e
+            if i == tries - 1:
+                raise
+            log("  retry", url[:100], e)
+            time.sleep(8 * (i + 1))
         except Exception as e:
             if i == tries - 1:
                 raise
@@ -86,7 +119,7 @@ def fetch_asos(stores, sts, ets, day_of):
     url = (f"{IEM}/cgi-bin/request/asos.py?{nets}&data=tmpf&data=p01i&data=gust&data=relh&sts={iso(sts)}&ets={iso(ets)}"
            "&tz=Etc/UTC&format=onlycomma&latlon=no&missing=M&trace=T&report_type=3&report_type=4")
     n = 0
-    for r in csv.DictReader(io.StringIO(get(url, timeout=300))):
+    for r in csv.DictReader(io.StringIO(get(url, tries=2, timeout=120))):
         s = stores(r["station"])
         if s is None:
             continue
@@ -118,10 +151,21 @@ def fetch_asos(stores, sts, ets, day_of):
 def fetch_hads(ids, stores, sts, ets, day_of):
     """-> (readings, failed batches, batches)"""
     n = bad = 0
+    nb = (len(ids) + HADS_BATCH - 1) // HADS_BATCH
+    t0 = time.time()
     for i in range(0, len(ids), HADS_BATCH):
+        if time.time() - t0 > HADS_BUDGET:
+            log(f"  hads out of time, {nb - i // HADS_BATCH} batches left for the next run")
+            bad += nb - i // HADS_BATCH
+            break
         qs = "&".join("stations=" + s for s in ids[i:i + HADS_BATCH])
         try:
-            txt = get(f"{IEM}/cgi-bin/request/hads.py?{qs}&sts={iso(sts)}&ets={iso(ets)}&what=txt&delim=comma")
+            txt = get(f"{IEM}/cgi-bin/request/hads.py?{qs}&sts={iso(sts)}&ets={iso(ets)}&what=txt&delim=comma",
+                      tries=1, timeout=60)
+        except RateLimited:
+            log(f"  hads rate-limited (429), {nb - i // HADS_BATCH} batches left for the next run")
+            bad += nb - i // HADS_BATCH
+            break
         except Exception as e:
             log("  hads batch failed", i, e)
             bad += 1
@@ -152,12 +196,12 @@ def fetch_hads(ids, stores, sts, ets, day_of):
                     hk = t.strftime("%d%H")
                     s["R"][hk] = max(s["R"].get(hk, 0), float(row[j]))
                     break
-    return n, bad, (len(ids) + HADS_BATCH - 1) // HADS_BATCH
+    return n, bad, nb
 
 
 def fetch_snow(sts, ets):
     """NWS local storm reports of snow, by state: {ST: [{name, v, lat, lon, t}]}."""
-    g = json.loads(get(f"{IEM}/geojson/lsr.geojson?sts={iso(sts)}&ets={iso(ets)}"))
+    g = json.loads(get(f"{IEM}/geojson/lsr.geojson?sts={iso(sts)}&ets={iso(ets)}", tries=2, timeout=60))
     out = defaultdict(list)
     for ft in g.get("features", []):
         p = ft["properties"]
