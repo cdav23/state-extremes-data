@@ -50,8 +50,8 @@
  "CA": {
   "rain": {
    "date": "2026-12-20",
-   "name": "NR WEOTT",
-   "v": 1.27
+   "name": "NR TRINITY CENTER",
+   "v": 1.5
   },
   "snow": {
    "date": "2026-12-04",
@@ -99,7 +99,7 @@
   "rain": {
    "date": "2026-12-20",
    "name": "WEST PALM BEACH",
-   "v": 0.07
+   "v": 0.08
   },
   "snow": {
    "date": "2026-01-18",
@@ -123,7 +123,7 @@
   "rain": {
    "date": "2026-12-20",
    "name": "NR LAUNIUPOKO",
-   "v": 2.17
+   "v": 2.39
   }
  },
  "IA": {
@@ -273,8 +273,8 @@
  "MO": {
   "rain": {
    "date": "2026-12-20",
-   "name": "GALENA",
-   "v": 0.09
+   "name": "ST. THOMAS",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-15",
@@ -405,7 +405,7 @@
  "OH": {
   "rain": {
    "date": "2026-12-20",
-   "name": "PAINESVILLE",
+   "name": "AQUILLA",
    "v": 0.16
   },
   "snow": {
@@ -502,7 +502,7 @@
   "rain": {
    "date": "2026-12-20",
    "name": "WEST COLUMBIA",
-   "v": 1.18
+   "v": 1.23
   },
   "snow": {
    "date": "2026-12-13",
@@ -525,8 +525,8 @@
  "VA": {
   "rain": {
    "date": "2026-12-20",
-   "name": "INNSBROOK",
-   "v": 0.06
+   "name": "LEESYLVANIA",
+   "v": 0.11
   },
   "snow": {
    "date": "2026-12-17",
