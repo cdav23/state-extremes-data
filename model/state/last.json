@@ -50,8 +50,8 @@
  "CA": {
   "rain": {
    "date": "2026-12-20",
-   "name": "NR SCOTIA",
-   "v": 1.04
+   "name": "NR WEOTT",
+   "v": 1.18
   },
   "snow": {
    "date": "2026-12-04",
@@ -142,7 +142,7 @@
   "rain": {
    "date": "2026-12-20",
    "name": "NR STITES",
-   "v": 0.78
+   "v": 0.82
   },
   "snow": {
    "date": "2026-12-20",
@@ -226,7 +226,7 @@
   "rain": {
    "date": "2026-12-20",
    "name": "OAKLAND",
-   "v": 0.14
+   "v": 0.16
   },
   "snow": {
    "date": "2026-12-19",
@@ -237,8 +237,8 @@
  "ME": {
   "rain": {
    "date": "2026-12-20",
-   "name": "NR ASHLAND",
-   "v": 0.05
+   "name": "NR ROCKLAND",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-17",
@@ -514,7 +514,7 @@
   "rain": {
    "date": "2026-12-20",
    "name": "NR HUNTSVILLE",
-   "v": 0.08
+   "v": 0.12
   },
   "snow": {
    "date": "2026-12-06",
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2026-12-20",
-   "name": "OLYMPIA",
-   "v": 0.76
+   "name": "NAPAVINE",
+   "v": 0.86
   },
   "snow": {
    "date": "2026-12-20",
@@ -573,8 +573,8 @@
  "WV": {
   "rain": {
    "date": "2026-12-20",
-   "name": "NR HUTTONSVILLE",
-   "v": 0.24
+   "name": "TUNNELTON",
+   "v": 0.32
   },
   "snow": {
    "date": "2026-12-19",
@@ -586,7 +586,7 @@
   "rain": {
    "date": "2026-12-20",
    "name": "SHERIDAN",
-   "v": 0.48
+   "v": 0.54
   },
   "snow": {
    "date": "2026-12-18",
