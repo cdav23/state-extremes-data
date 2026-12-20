@@ -123,7 +123,7 @@
   "rain": {
    "date": "2026-12-20",
    "name": "NR LAUNIUPOKO",
-   "v": 0.73
+   "v": 0.79
   }
  },
  "IA": {
@@ -202,7 +202,7 @@
   "rain": {
    "date": "2026-12-20",
    "name": "HAMMOND",
-   "v": 0.06
+   "v": 0.07
   },
   "snow": {
    "date": "2026-01-25",
@@ -238,7 +238,7 @@
   "rain": {
    "date": "2026-12-20",
    "name": "NR WOODLAND",
-   "v": 0.05
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-17",
@@ -297,8 +297,8 @@
  "MT": {
   "rain": {
    "date": "2026-12-20",
-   "name": "LIVINGSTON",
-   "v": 0.34
+   "name": "NR WILSALL",
+   "v": 0.8
   },
   "snow": {
    "date": "2026-12-20",
@@ -406,7 +406,7 @@
   "rain": {
    "date": "2026-12-20",
    "name": "PAINESVILLE",
-   "v": 0.08
+   "v": 0.12
   },
   "snow": {
    "date": "2026-12-19",
@@ -501,8 +501,8 @@
  "TX": {
   "rain": {
    "date": "2026-12-20",
-   "name": "NR HARWOOD",
-   "v": 0.16
+   "name": "NR AUSTWELL",
+   "v": 0.38
   },
   "snow": {
    "date": "2026-12-13",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-20",
    "name": "YAKIMA AIR TERMINAL",
-   "v": 0.39
+   "v": 0.47
   },
   "snow": {
    "date": "2026-12-19",
