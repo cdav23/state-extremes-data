@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-20",
    "name": "SAXMAN",
-   "v": 0.82
+   "v": 0.89
   },
   "snow": {
    "date": "2026-12-18",
@@ -50,8 +50,8 @@
  "CA": {
   "rain": {
    "date": "2026-12-20",
-   "name": "FORT DICK",
-   "v": 0.15
+   "name": "NR LONE PINE",
+   "v": 0.49
   },
   "snow": {
    "date": "2026-12-04",
@@ -97,9 +97,9 @@
  },
  "FL": {
   "rain": {
-   "date": "2026-12-19",
-   "name": "FORT LAUDERDALE",
-   "v": 1.02
+   "date": "2026-12-20",
+   "name": "LAKEWOOD RANCH",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-01-18",
@@ -122,8 +122,8 @@
  "HI": {
   "rain": {
    "date": "2026-12-20",
-   "name": "NR WAILUA HOMESTEADS",
-   "v": 0.47
+   "name": "NR LAUNIUPOKO",
+   "v": 0.73
   }
  },
  "IA": {
@@ -145,9 +145,9 @@
    "v": 0.36
   },
   "snow": {
-   "date": "2026-12-19",
-   "name": "NR EAST PORTAL",
-   "v": 10.0
+   "date": "2026-12-20",
+   "name": "NR GRANGEVILLE",
+   "v": 5.5
   }
  },
  "IL": {
@@ -236,9 +236,9 @@
  },
  "ME": {
   "rain": {
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "name": "NR WOODLAND",
-   "v": 0.13
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-17",
@@ -302,8 +302,8 @@
   },
   "snow": {
    "date": "2026-12-20",
-   "name": "NR BOZEMAN",
-   "v": 9.0
+   "name": "NR LOST TRAIL PASS",
+   "v": 18.0
   }
  },
  "NC": {
@@ -344,9 +344,9 @@
  },
  "NH": {
   "rain": {
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "name": "NR LOUDON",
-   "v": 0.11
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-17",
@@ -393,7 +393,7 @@
  "NY": {
   "rain": {
    "date": "2026-12-20",
-   "name": "NR COPENHAGEN",
+   "name": "NR CROGHAN",
    "v": 0.06
   },
   "snow": {
@@ -524,9 +524,9 @@
  },
  "VA": {
   "rain": {
-   "date": "2026-12-19",
-   "name": "CHANTILLY",
-   "v": 0.05
+   "date": "2026-12-20",
+   "name": "LEESYLVANIA",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-17",
