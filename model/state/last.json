@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-19",
    "name": "NR SAXMAN",
-   "v": 0.64
+   "v": 0.66
   },
   "snow": {
    "date": "2026-12-18",
@@ -141,8 +141,8 @@
  "ID": {
   "rain": {
    "date": "2026-12-19",
-   "name": "NR PLACERVILLE",
-   "v": 1.72
+   "name": "NR FAIRFIELD",
+   "v": 1.74
   },
   "snow": {
    "date": "2026-12-19",
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-19",
    "name": "BROOKINGS",
-   "v": 3.65
+   "v": 3.72
   },
   "snow": {
    "date": "2026-12-14",
@@ -525,8 +525,8 @@
  "VA": {
   "rain": {
    "date": "2026-12-19",
-   "name": "FRANKLIN",
-   "v": 0.09
+   "name": "CHANTILLY",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-17",
