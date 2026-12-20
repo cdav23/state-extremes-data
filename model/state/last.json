@@ -141,8 +141,8 @@
  "ID": {
   "rain": {
    "date": "2026-12-20",
-   "name": "NR ELK CITY",
-   "v": 0.37
+   "name": "ELK CITY",
+   "v": 0.4
   },
   "snow": {
    "date": "2026-12-20",
@@ -272,9 +272,9 @@
  },
  "MO": {
   "rain": {
-   "date": "2026-12-19",
-   "name": "ST. THOMAS",
-   "v": 0.08
+   "date": "2026-12-20",
+   "name": "GALENA",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-15",
