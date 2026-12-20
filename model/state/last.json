@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-19",
    "name": "KETCHIKAN",
-   "v": 0.7
+   "v": 0.85
   },
   "snow": {
    "date": "2026-12-18",
@@ -49,9 +49,9 @@
  },
  "CA": {
   "rain": {
-   "date": "2026-12-19",
-   "name": "NR LONE PINE",
-   "v": 0.74
+   "date": "2026-12-20",
+   "name": "KIRKWOOD",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-04",
@@ -123,7 +123,7 @@
   "rain": {
    "date": "2026-12-19",
    "name": "MILILANI MAUKA",
-   "v": 0.58
+   "v": 0.94
   }
  },
  "IA": {
@@ -200,9 +200,9 @@
  },
  "LA": {
   "rain": {
-   "date": "2026-12-19",
-   "name": "NR DELHI",
-   "v": 0.09
+   "date": "2026-12-20",
+   "name": "NR SORRENTO",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-01-25",
@@ -301,9 +301,9 @@
    "v": 0.05
   },
   "snow": {
-   "date": "2026-12-19",
-   "name": "BADGER PASS SNOTEL",
-   "v": 11.0
+   "date": "2026-12-20",
+   "name": "NR BOZEMAN",
+   "v": 9.0
   }
  },
  "NC": {
@@ -356,9 +356,9 @@
  },
  "NJ": {
   "rain": {
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "name": "MILLSTONE",
-   "v": 0.06
+   "v": 0.07
   },
   "snow": {
    "date": "2026-03-12",
@@ -429,8 +429,8 @@
  "OR": {
   "rain": {
    "date": "2026-12-20",
-   "name": "AUMSVILLE",
-   "v": 0.06
+   "name": "NR MAPLETON",
+   "v": 0.15
   },
   "snow": {
    "date": "2026-12-14",
@@ -548,9 +548,9 @@
  },
  "WA": {
   "rain": {
-   "date": "2026-12-19",
-   "name": "AUBURN",
-   "v": 1.48
+   "date": "2026-12-20",
+   "name": "LAKE GOODWIN",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-19",
