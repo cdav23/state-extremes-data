@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-20",
    "name": "SAXMAN",
-   "v": 1.0
+   "v": 1.03
   },
   "snow": {
    "date": "2026-12-18",
@@ -25,9 +25,9 @@
  },
  "AR": {
   "rain": {
-   "date": "2026-12-19",
-   "name": "MARIANNA",
-   "v": 0.06
+   "date": "2026-12-20",
+   "name": "MAMMOTH SPRING",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-15",
@@ -141,8 +141,8 @@
  "ID": {
   "rain": {
    "date": "2026-12-20",
-   "name": "GRANGEVILLE",
-   "v": 0.36
+   "name": "NR ELK CITY",
+   "v": 0.37
   },
   "snow": {
    "date": "2026-12-20",
@@ -165,8 +165,8 @@
  "IN": {
   "rain": {
    "date": "2026-12-20",
-   "name": "HOLIDAY WOODS",
-   "v": 0.06
+   "name": "LAGRO",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-16",
@@ -249,8 +249,8 @@
  "MI": {
   "rain": {
    "date": "2026-12-20",
-   "name": "PELLSTON",
-   "v": 0.15
+   "name": "DOWLING",
+   "v": 3.3
   },
   "snow": {
    "date": "2026-12-20",
@@ -393,8 +393,8 @@
  "NY": {
   "rain": {
    "date": "2026-12-20",
-   "name": "MAYVILLE",
-   "v": 0.1
+   "name": "BELLEVILLE",
+   "v": 0.13
   },
   "snow": {
    "date": "2026-12-19",
@@ -440,9 +440,9 @@
  },
  "PA": {
   "rain": {
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "name": "GUYS MILLS",
-   "v": 0.11
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-19",
