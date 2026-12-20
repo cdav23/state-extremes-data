@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-19",
    "name": "NR SAXMAN",
-   "v": 0.63
+   "v": 0.64
   },
   "snow": {
    "date": "2026-12-18",
@@ -50,8 +50,8 @@
  "CA": {
   "rain": {
    "date": "2026-12-19",
-   "name": "NR GASQUET",
-   "v": 0.66
+   "name": "NR LONE PINE",
+   "v": 0.67
   },
   "snow": {
    "date": "2026-12-04",
@@ -302,7 +302,7 @@
   },
   "snow": {
    "date": "2026-12-19",
-   "name": "MULE CREEK SNOLTEL",
+   "name": "BADGER PASS SNOTEL",
    "v": 11.0
   }
  },
