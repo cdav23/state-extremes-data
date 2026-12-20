@@ -2,8 +2,8 @@
  "AK": {
   "rain": {
    "date": "2026-12-20",
-   "name": "NR METLAKATLA",
-   "v": 0.11
+   "name": "SAXMAN",
+   "v": 0.23
   },
   "snow": {
    "date": "2026-12-18",
@@ -50,7 +50,7 @@
  "CA": {
   "rain": {
    "date": "2026-12-20",
-   "name": "NR LONE PINE",
+   "name": "FORT DICK",
    "v": 0.08
   },
   "snow": {
@@ -122,8 +122,8 @@
  "HI": {
   "rain": {
    "date": "2026-12-20",
-   "name": "HILO",
-   "v": 0.09
+   "name": "NR HALAULA",
+   "v": 0.11
   }
  },
  "IA": {
@@ -501,7 +501,7 @@
  "TX": {
   "rain": {
    "date": "2026-12-20",
-   "name": "INGLESIDE",
+   "name": "FALFURRIAS",
    "v": 0.07
   },
   "snow": {
