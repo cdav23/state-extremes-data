@@ -123,7 +123,7 @@
   "rain": {
    "date": "2026-12-19",
    "name": "MILILANI MAUKA",
-   "v": 0.94
+   "v": 1.12
   }
  },
  "IA": {
@@ -142,7 +142,7 @@
   "rain": {
    "date": "2026-12-20",
    "name": "GRANGEVILLE",
-   "v": 0.09
+   "v": 0.13
   },
   "snow": {
    "date": "2026-12-19",
@@ -297,8 +297,8 @@
  "MT": {
   "rain": {
    "date": "2026-12-20",
-   "name": "NR FORT SMITH",
-   "v": 0.05
+   "name": "BUTTE",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-20",
@@ -368,9 +368,9 @@
  },
  "NM": {
   "rain": {
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "name": "NR DULCE",
-   "v": 0.05
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-14",
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-20",
    "name": "NR MAPLETON",
-   "v": 0.15
+   "v": 0.25
   },
   "snow": {
    "date": "2026-12-14",
@@ -500,9 +500,9 @@
  },
  "TX": {
   "rain": {
-   "date": "2026-12-19",
-   "name": "SAN ANTONIO",
-   "v": 0.08
+   "date": "2026-12-20",
+   "name": "INGLESIDE",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-13",
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2026-12-20",
-   "name": "LAKE GOODWIN",
-   "v": 0.06
+   "name": "WALLA WALLA RGN",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-19",
@@ -584,9 +584,9 @@
  },
  "WY": {
   "rain": {
-   "date": "2026-12-19",
-   "name": "NR ALTA",
-   "v": 0.44
+   "date": "2026-12-20",
+   "name": "SHERIDAN",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-18",
