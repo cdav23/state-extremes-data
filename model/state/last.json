@@ -165,8 +165,8 @@
  "IN": {
   "rain": {
    "date": "2026-12-19",
-   "name": "SHELBY",
-   "v": 0.1
+   "name": "MERRILLVILLE",
+   "v": 0.14
   },
   "snow": {
    "date": "2026-12-16",
@@ -297,8 +297,8 @@
  "MT": {
   "rain": {
    "date": "2026-12-19",
-   "name": "ESSEX",
-   "v": 0.49
+   "name": "NR LAME DEER",
+   "v": 0.54
   },
   "snow": {
    "date": "2026-12-15",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-19",
    "name": "AUBURN",
-   "v": 0.97
+   "v": 1.48
   },
   "snow": {
    "date": "2026-12-19",
