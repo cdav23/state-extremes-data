@@ -213,8 +213,8 @@
  "MA": {
   "rain": {
    "date": "2026-12-20",
-   "name": "DEDHAM",
-   "v": 0.05
+   "name": "HYANNIS",
+   "v": 0.1
   },
   "snow": {
    "date": "2026-12-17",
@@ -298,7 +298,7 @@
   "rain": {
    "date": "2026-12-20",
    "name": "LIVINGSTON",
-   "v": 0.33
+   "v": 0.34
   },
   "snow": {
    "date": "2026-12-20",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-20",
    "name": "YAKIMA AIR TERMINAL",
-   "v": 0.28
+   "v": 0.39
   },
   "snow": {
    "date": "2026-12-19",
