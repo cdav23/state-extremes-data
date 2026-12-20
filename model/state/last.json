@@ -27,7 +27,7 @@
   "rain": {
    "date": "2026-12-20",
    "name": "MAMMOTH SPRING",
-   "v": 0.06
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-15",
@@ -141,8 +141,8 @@
  "ID": {
   "rain": {
    "date": "2026-12-20",
-   "name": "NR SALMON",
-   "v": 0.59
+   "name": "NR STITES",
+   "v": 0.78
   },
   "snow": {
    "date": "2026-12-20",
@@ -202,7 +202,7 @@
   "rain": {
    "date": "2026-12-20",
    "name": "NR DELHI",
-   "v": 0.08
+   "v": 0.09
   },
   "snow": {
    "date": "2026-01-25",
