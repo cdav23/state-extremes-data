@@ -122,8 +122,8 @@
  "HI": {
   "rain": {
    "date": "2026-12-20",
-   "name": "NR OLINDA",
-   "v": 1.0
+   "name": "NR LAUNIUPOKO",
+   "v": 1.24
   }
  },
  "IA": {
@@ -141,8 +141,8 @@
  "ID": {
   "rain": {
    "date": "2026-12-20",
-   "name": "NR YELLOW PINE",
-   "v": 0.55
+   "name": "NR SALMON",
+   "v": 0.59
   },
   "snow": {
    "date": "2026-12-20",
@@ -262,7 +262,7 @@
   "rain": {
    "date": "2026-12-20",
    "name": "NR ELY",
-   "v": 0.07
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-20",
@@ -284,8 +284,8 @@
  },
  "MS": {
   "rain": {
-   "date": "2026-12-19",
-   "name": "NR BUDE",
+   "date": "2026-12-20",
+   "name": "HATTIESBURG",
    "v": 0.05
   },
   "snow": {
@@ -309,7 +309,7 @@
  "NC": {
   "rain": {
    "date": "2026-12-20",
-   "name": "NR ROBBINSVILLE",
+   "name": "NR CHEROKEE",
    "v": 0.16
   },
   "snow": {
@@ -429,8 +429,8 @@
  "OR": {
   "rain": {
    "date": "2026-12-20",
-   "name": "ODELL",
-   "v": 1.1
+   "name": "CHERRY GROVE",
+   "v": 1.23
   },
   "snow": {
    "date": "2026-12-20",
@@ -502,7 +502,7 @@
   "rain": {
    "date": "2026-12-20",
    "name": "PALACIOS",
-   "v": 0.71
+   "v": 0.91
   },
   "snow": {
    "date": "2026-12-13",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-20",
    "name": "YAKIMA AIR TERMINAL",
-   "v": 0.57
+   "v": 0.59
   },
   "snow": {
    "date": "2026-12-20",
@@ -573,8 +573,8 @@
  "WV": {
   "rain": {
    "date": "2026-12-20",
-   "name": "NR BAYARD",
-   "v": 0.2
+   "name": "TUNNELTON",
+   "v": 0.24
   },
   "snow": {
    "date": "2026-12-19",
