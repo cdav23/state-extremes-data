@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-20",
    "name": "SAXMAN",
-   "v": 0.4
+   "v": 0.68
   },
   "snow": {
    "date": "2026-12-18",
@@ -122,7 +122,7 @@
  "HI": {
   "rain": {
    "date": "2026-12-20",
-   "name": "NR WAIMEA",
+   "name": "NR WAILUA HOMESTEADS",
    "v": 0.41
   }
  },
@@ -201,8 +201,8 @@
  "LA": {
   "rain": {
    "date": "2026-12-20",
-   "name": "NR SORRENTO",
-   "v": 0.08
+   "name": "HAMMOND",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-01-25",
@@ -253,9 +253,9 @@
    "v": 0.15
   },
   "snow": {
-   "date": "2026-12-18",
-   "name": "NR CARLSHEND",
-   "v": 5.0
+   "date": "2026-12-20",
+   "name": "NR SAULT STE. MARIE",
+   "v": 4.3
   }
  },
  "MN": {
@@ -298,7 +298,7 @@
   "rain": {
    "date": "2026-12-20",
    "name": "BUTTE",
-   "v": 0.23
+   "v": 0.25
   },
   "snow": {
    "date": "2026-12-20",
@@ -501,8 +501,8 @@
  "TX": {
   "rain": {
    "date": "2026-12-20",
-   "name": "FALFURRIAS",
-   "v": 0.13
+   "name": "NR HARWOOD",
+   "v": 0.14
   },
   "snow": {
    "date": "2026-12-13",
@@ -586,7 +586,7 @@
   "rain": {
    "date": "2026-12-20",
    "name": "SHERIDAN",
-   "v": 0.25
+   "v": 0.29
   },
   "snow": {
    "date": "2026-12-18",
