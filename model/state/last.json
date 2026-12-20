@@ -140,9 +140,9 @@
  },
  "ID": {
   "rain": {
-   "date": "2026-12-19",
-   "name": "NR FAIRFIELD",
-   "v": 1.74
+   "date": "2026-12-20",
+   "name": "GRANGEVILLE",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-19",
@@ -250,7 +250,7 @@
   "rain": {
    "date": "2026-12-20",
    "name": "PELLSTON",
-   "v": 0.13
+   "v": 0.15
   },
   "snow": {
    "date": "2026-12-18",
@@ -428,9 +428,9 @@
  },
  "OR": {
   "rain": {
-   "date": "2026-12-19",
-   "name": "BROOKINGS",
-   "v": 3.84
+   "date": "2026-12-20",
+   "name": "AUMSVILLE",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-14",
