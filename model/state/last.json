@@ -141,8 +141,8 @@
  "ID": {
   "rain": {
    "date": "2026-12-20",
-   "name": "ELK CITY",
-   "v": 0.4
+   "name": "NR YELLOW PINE",
+   "v": 0.55
   },
   "snow": {
    "date": "2026-12-20",
@@ -224,9 +224,9 @@
  },
  "MD": {
   "rain": {
-   "date": "2026-12-18",
-   "name": "NR ACCIDENT",
-   "v": 0.07
+   "date": "2026-12-20",
+   "name": "OAKLAND",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-19",
@@ -274,7 +274,7 @@
   "rain": {
    "date": "2026-12-20",
    "name": "GALENA",
-   "v": 0.05
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-15",
@@ -561,8 +561,8 @@
  "WI": {
   "rain": {
    "date": "2026-12-20",
-   "name": "LAND O LAKES",
-   "v": 0.09
+   "name": "NR EAGLE RIVER",
+   "v": 0.11
   },
   "snow": {
    "date": "2026-12-20",
