@@ -98,8 +98,8 @@
  "FL": {
   "rain": {
    "date": "2026-12-20",
-   "name": "LAKEWOOD RANCH",
-   "v": 0.09
+   "name": "WEST PALM BEACH",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-01-18",
@@ -226,7 +226,7 @@
   "rain": {
    "date": "2026-12-20",
    "name": "OAKLAND",
-   "v": 0.05
+   "v": 0.1
   },
   "snow": {
    "date": "2026-12-19",
@@ -237,8 +237,8 @@
  "ME": {
   "rain": {
    "date": "2026-12-20",
-   "name": "NR WOODLAND",
-   "v": 0.09
+   "name": "NR ROCKLAND",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-17",
@@ -274,7 +274,7 @@
   "rain": {
    "date": "2026-12-20",
    "name": "GALENA",
-   "v": 0.06
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-15",
@@ -297,8 +297,8 @@
  "MT": {
   "rain": {
    "date": "2026-12-20",
-   "name": "NR WILSALL",
-   "v": 0.82
+   "name": "FOUR CORNERS",
+   "v": 0.91
   },
   "snow": {
    "date": "2026-12-20",
@@ -562,7 +562,7 @@
   "rain": {
    "date": "2026-12-20",
    "name": "NR EAGLE RIVER",
-   "v": 0.11
+   "v": 0.13
   },
   "snow": {
    "date": "2026-12-20",
@@ -586,7 +586,7 @@
   "rain": {
    "date": "2026-12-20",
    "name": "SHERIDAN",
-   "v": 0.35
+   "v": 0.36
   },
   "snow": {
    "date": "2026-12-18",
