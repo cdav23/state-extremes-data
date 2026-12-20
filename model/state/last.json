@@ -51,7 +51,7 @@
   "rain": {
    "date": "2026-12-20",
    "name": "NR SCOTIA",
-   "v": 0.59
+   "v": 1.04
   },
   "snow": {
    "date": "2026-12-04",
@@ -237,7 +237,7 @@
  "ME": {
   "rain": {
    "date": "2026-12-20",
-   "name": "NR ROCKLAND",
+   "name": "NR ASHLAND",
    "v": 0.05
   },
   "snow": {
@@ -250,7 +250,7 @@
   "rain": {
    "date": "2026-12-20",
    "name": "DOWLING",
-   "v": 3.3
+   "v": 4.1
   },
   "snow": {
    "date": "2026-12-20",
@@ -394,7 +394,7 @@
   "rain": {
    "date": "2026-12-20",
    "name": "NR COPENHAGEN",
-   "v": 0.25
+   "v": 0.26
   },
   "snow": {
    "date": "2026-12-19",
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2026-12-20",
-   "name": "YAKIMA AIR TERMINAL",
-   "v": 0.61
+   "name": "NAPAVINE",
+   "v": 0.67
   },
   "snow": {
    "date": "2026-12-20",
