@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-20",
    "name": "SAXMAN",
-   "v": 1.09
+   "v": 1.1
   },
   "snow": {
    "date": "2026-12-20",
@@ -27,7 +27,7 @@
   "rain": {
    "date": "2026-12-20",
    "name": "MAMMOTH SPRING",
-   "v": 0.08
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-15",
@@ -201,8 +201,8 @@
  "LA": {
   "rain": {
    "date": "2026-12-20",
-   "name": "NR DELHI",
-   "v": 0.09
+   "name": "HAMMOND",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-01-25",
@@ -226,7 +226,7 @@
   "rain": {
    "date": "2026-12-20",
    "name": "OAKLAND",
-   "v": 0.1
+   "v": 0.14
   },
   "snow": {
    "date": "2026-12-19",
@@ -285,8 +285,8 @@
  "MS": {
   "rain": {
    "date": "2026-12-20",
-   "name": "HATTIESBURG",
-   "v": 0.05
+   "name": "NR BUDE",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-01-24",
