@@ -429,8 +429,8 @@
  "OR": {
   "rain": {
    "date": "2026-12-20",
-   "name": "NR BARNESDALE",
-   "v": 2.31
+   "name": "NR HEBO",
+   "v": 2.59
   },
   "snow": {
    "date": "2026-12-20",
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2026-12-20",
-   "name": "SEATTLE",
-   "v": 1.17
+   "name": "NAPAVINE",
+   "v": 1.19
   },
   "snow": {
    "date": "2026-12-20",
