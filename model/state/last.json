@@ -51,7 +51,7 @@
   "rain": {
    "date": "2026-12-20",
    "name": "NR WEOTT",
-   "v": 1.32
+   "v": 1.33
   },
   "snow": {
    "date": "2026-12-04",
@@ -141,8 +141,8 @@
  "ID": {
   "rain": {
    "date": "2026-12-20",
-   "name": "NR ELK CITY",
-   "v": 0.9
+   "name": "NR STITES",
+   "v": 1.01
   },
   "snow": {
    "date": "2026-12-20",
