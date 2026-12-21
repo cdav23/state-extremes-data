@@ -500,9 +500,9 @@
  },
  "TX": {
   "rain": {
-   "date": "2026-12-20",
-   "name": "WEST COLUMBIA",
-   "v": 1.28
+   "date": "2026-12-21",
+   "name": "ANGLETON",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-13",
@@ -554,8 +554,8 @@
   },
   "snow": {
    "date": "2026-12-20",
-   "name": "PLAIN",
-   "v": 9.0
+   "name": "NR LEAVENWORTH",
+   "v": 10.5
   }
  },
  "WI": {
