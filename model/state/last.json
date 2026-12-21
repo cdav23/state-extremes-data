@@ -2,8 +2,8 @@
  "AK": {
   "rain": {
    "date": "2026-12-21",
-   "name": "KING COVE",
-   "v": 0.52
+   "name": "COLD BAY",
+   "v": 0.58
   },
   "snow": {
    "date": "2026-12-20",
@@ -25,9 +25,9 @@
  },
  "AR": {
   "rain": {
-   "date": "2026-12-20",
-   "name": "MAMMOTH SPRING",
-   "v": 0.09
+   "date": "2026-12-21",
+   "name": "MARIANNA",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-15",
@@ -123,7 +123,7 @@
   "rain": {
    "date": "2026-12-21",
    "name": "WAINAKU",
-   "v": 1.15
+   "v": 1.64
   }
  },
  "IA": {
@@ -237,8 +237,8 @@
  "ME": {
   "rain": {
    "date": "2026-12-21",
-   "name": "PORTLAND JET",
-   "v": 0.06
+   "name": "FRYEBERG",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-17",
@@ -345,8 +345,8 @@
  "NH": {
   "rain": {
    "date": "2026-12-21",
-   "name": "NEWMARKET",
-   "v": 0.13
+   "name": "NR CENTER SANDWICH",
+   "v": 0.14
   },
   "snow": {
    "date": "2026-12-21",
@@ -429,8 +429,8 @@
  "OR": {
   "rain": {
    "date": "2026-12-21",
-   "name": "NR NESIKA BEACH",
-   "v": 0.23
+   "name": "ODELL",
+   "v": 0.2
   },
   "snow": {
    "date": "2026-12-20",
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2026-12-21",
-   "name": "NR OCEAN CITY",
-   "v": 0.7
+   "name": "AUBURN",
+   "v": 0.72
   },
   "snow": {
    "date": "2026-12-20",
@@ -585,8 +585,8 @@
  "WY": {
   "rain": {
    "date": "2026-12-21",
-   "name": "ALTA",
-   "v": 0.07
+   "name": "NR ALTA",
+   "v": 0.1
   },
   "snow": {
    "date": "2026-12-20",
