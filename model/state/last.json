@@ -50,8 +50,8 @@
  "CA": {
   "rain": {
    "date": "2026-12-21",
-   "name": "LA HONDA",
-   "v": 0.19
+   "name": "NR THREE RIVERS",
+   "v": 0.23
   },
   "snow": {
    "date": "2026-12-04",
@@ -97,9 +97,9 @@
  },
  "FL": {
   "rain": {
-   "date": "2026-12-20",
-   "name": "PLANT CITY",
-   "v": 0.07
+   "date": "2026-12-21",
+   "name": "LAKEWOOD RANCH",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-01-18",
@@ -123,7 +123,7 @@
   "rain": {
    "date": "2026-12-20",
    "name": "NR LAUNIUPOKO",
-   "v": 3.38
+   "v": 3.65
   }
  },
  "IA": {
@@ -141,8 +141,8 @@
  "ID": {
   "rain": {
    "date": "2026-12-21",
-   "name": "BONNERS FERRY",
-   "v": 0.09
+   "name": "NR ELK CITY",
+   "v": 0.18
   },
   "snow": {
    "date": "2026-12-20",
@@ -298,7 +298,7 @@
   "rain": {
    "date": "2026-12-21",
    "name": "LIBBY",
-   "v": 0.1
+   "v": 0.3
   },
   "snow": {
    "date": "2026-12-20",
@@ -356,9 +356,9 @@
  },
  "NJ": {
   "rain": {
-   "date": "2026-12-20",
+   "date": "2026-12-21",
    "name": "MILLSTONE",
-   "v": 0.09
+   "v": 0.05
   },
   "snow": {
    "date": "2026-03-12",
@@ -368,9 +368,9 @@
  },
  "NM": {
   "rain": {
-   "date": "2026-12-20",
-   "name": "NR LAKE VALLEY",
-   "v": 0.09
+   "date": "2026-12-21",
+   "name": "NR DULCE",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-14",
@@ -381,8 +381,8 @@
  "NV": {
   "rain": {
    "date": "2026-12-21",
-   "name": "NR DENIO",
-   "v": 0.06
+   "name": "RENO",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-05",
@@ -394,7 +394,7 @@
   "rain": {
    "date": "2026-12-21",
    "name": "NR LACONA",
-   "v": 0.23
+   "v": 0.28
   },
   "snow": {
    "date": "2026-12-19",
@@ -428,9 +428,9 @@
  },
  "OR": {
   "rain": {
-   "date": "2026-12-20",
-   "name": "NR BARNESDALE",
-   "v": 3.04
+   "date": "2026-12-21",
+   "name": "ODELL",
+   "v": 0.2
   },
   "snow": {
    "date": "2026-12-20",
@@ -476,8 +476,8 @@
  },
  "SD": {
   "rain": {
-   "date": "2026-12-20",
-   "name": "NR FAITH",
+   "date": "2026-12-21",
+   "name": "CROOKS",
    "v": 0.07
   },
   "snow": {
@@ -512,9 +512,9 @@
  },
  "UT": {
   "rain": {
-   "date": "2026-12-20",
-   "name": "NR HUNTSVILLE",
-   "v": 0.19
+   "date": "2026-12-21",
+   "name": "WOODLAND HILLS",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-06",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-21",
    "name": "KAYAK POINT",
-   "v": 0.16
+   "v": 0.26
   },
   "snow": {
    "date": "2026-12-20",
