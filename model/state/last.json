@@ -2,8 +2,8 @@
  "AK": {
   "rain": {
    "date": "2026-12-21",
-   "name": "SAND POINT",
-   "v": 0.08
+   "name": "KING COVE",
+   "v": 0.19
   },
   "snow": {
    "date": "2026-12-20",
@@ -212,9 +212,9 @@
  },
  "MA": {
   "rain": {
-   "date": "2026-12-20",
-   "name": "HYANNIS",
-   "v": 0.1
+   "date": "2026-12-21",
+   "name": "ORANGE",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-17",
@@ -536,9 +536,9 @@
  },
  "VT": {
   "rain": {
-   "date": "2026-12-18",
-   "name": "RUTLAND STATE",
-   "v": 0.22
+   "date": "2026-12-21",
+   "name": "BENNINGTON MORE STATE",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-17",
