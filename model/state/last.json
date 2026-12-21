@@ -75,7 +75,7 @@
   "rain": {
    "date": "2026-12-21",
    "name": "NORWICH",
-   "v": 0.05
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-17",
@@ -241,9 +241,9 @@
    "v": 0.08
   },
   "snow": {
-   "date": "2026-12-17",
-   "name": "NR RANGELEY",
-   "v": 14.0
+   "date": "2026-12-21",
+   "name": "NR LIMINGTON",
+   "v": 2.0
   }
  },
  "MI": {
@@ -297,7 +297,7 @@
  "MT": {
   "rain": {
    "date": "2026-12-21",
-   "name": "WEST GLACIER",
+   "name": "LIBBY",
    "v": 0.52
   },
   "snow": {
@@ -350,8 +350,8 @@
   },
   "snow": {
    "date": "2026-12-21",
-   "name": "NR DEERFIELD",
-   "v": 1.5
+   "name": "NR WOLFEBORO",
+   "v": 3.0
   }
  },
  "NJ": {
@@ -585,8 +585,8 @@
  "WY": {
   "rain": {
    "date": "2026-12-21",
-   "name": "NR ALTA",
-   "v": 0.1
+   "name": "NR MAMMOTH",
+   "v": 0.27
   },
   "snow": {
    "date": "2026-12-20",
