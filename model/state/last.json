@@ -123,7 +123,7 @@
   "rain": {
    "date": "2026-12-20",
    "name": "NR LAUNIUPOKO",
-   "v": 2.49
+   "v": 2.81
   }
  },
  "IA": {
@@ -380,9 +380,9 @@
  },
  "NV": {
   "rain": {
-   "date": "2026-12-16",
-   "name": "GLENBROOK",
-   "v": 0.1
+   "date": "2026-12-20",
+   "name": "NR WASHOE VALLEY",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-05",
@@ -406,7 +406,7 @@
   "rain": {
    "date": "2026-12-20",
    "name": "AQUILLA",
-   "v": 0.2
+   "v": 0.24
   },
   "snow": {
    "date": "2026-12-19",
@@ -502,7 +502,7 @@
   "rain": {
    "date": "2026-12-20",
    "name": "WEST COLUMBIA",
-   "v": 1.27
+   "v": 1.28
   },
   "snow": {
    "date": "2026-12-13",
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2026-12-20",
-   "name": "NAPAVINE",
-   "v": 1.19
+   "name": "SEATTLE",
+   "v": 1.33
   },
   "snow": {
    "date": "2026-12-20",
