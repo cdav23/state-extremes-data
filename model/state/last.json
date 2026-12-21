@@ -51,7 +51,7 @@
   "rain": {
    "date": "2026-12-21",
    "name": "NR CARTAGO",
-   "v": 2.24
+   "v": 2.32
   },
   "snow": {
    "date": "2026-12-04",
@@ -142,7 +142,7 @@
   "rain": {
    "date": "2026-12-21",
    "name": "BONNERS FERRY",
-   "v": 0.43
+   "v": 0.47
   },
   "snow": {
    "date": "2026-12-20",
@@ -297,8 +297,8 @@
  "MT": {
   "rain": {
    "date": "2026-12-21",
-   "name": "LIBBY",
-   "v": 0.5
+   "name": "WEST GLACIER",
+   "v": 0.52
   },
   "snow": {
    "date": "2026-12-20",
@@ -429,8 +429,8 @@
  "OR": {
   "rain": {
    "date": "2026-12-21",
-   "name": "ODELL",
-   "v": 0.2
+   "name": "MCMINNVILLE",
+   "v": 0.28
   },
   "snow": {
    "date": "2026-12-20",
