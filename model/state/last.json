@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-21",
    "name": "COLD BAY",
-   "v": 0.58
+   "v": 0.64
   },
   "snow": {
    "date": "2026-12-20",
@@ -54,9 +54,9 @@
    "v": 2.32
   },
   "snow": {
-   "date": "2026-12-04",
-   "name": "NR SODA SPRINGS",
-   "v": 16.3
+   "date": "2026-12-21",
+   "name": "NR KIRKWOOD MEADOWS",
+   "v": 15.0
   }
  },
  "CO": {
@@ -123,7 +123,7 @@
   "rain": {
    "date": "2026-12-21",
    "name": "WAINAKU",
-   "v": 1.64
+   "v": 1.67
   }
  },
  "IA": {
@@ -237,8 +237,8 @@
  "ME": {
   "rain": {
    "date": "2026-12-21",
-   "name": "FRYEBERG",
-   "v": 0.08
+   "name": "WISCASSET",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-21",
@@ -297,8 +297,8 @@
  "MT": {
   "rain": {
    "date": "2026-12-21",
-   "name": "LIBBY",
-   "v": 0.52
+   "name": "ESSEX",
+   "v": 0.6
   },
   "snow": {
    "date": "2026-12-20",
@@ -345,8 +345,8 @@
  "NH": {
   "rain": {
    "date": "2026-12-21",
-   "name": "NORTH WOODSTOCK",
-   "v": 0.21
+   "name": "NR CENTER SANDWICH",
+   "v": 0.23
   },
   "snow": {
    "date": "2026-12-21",
@@ -429,8 +429,8 @@
  "OR": {
   "rain": {
    "date": "2026-12-21",
-   "name": "MCMINNVILLE",
-   "v": 0.28
+   "name": "NR REEDSPORT",
+   "v": 0.22
   },
   "snow": {
    "date": "2026-12-20",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-21",
    "name": "AUBURN",
-   "v": 0.72
+   "v": 0.93
   },
   "snow": {
    "date": "2026-12-20",
