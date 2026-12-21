@@ -146,8 +146,8 @@
   },
   "snow": {
    "date": "2026-12-20",
-   "name": "GRANGEVILLE",
-   "v": 5.9
+   "name": "PORTHILL",
+   "v": 6.0
   }
  },
  "IL": {
@@ -248,9 +248,9 @@
  },
  "MI": {
   "rain": {
-   "date": "2026-12-20",
-   "name": "NR LUDINGTON",
-   "v": 6.3
+   "date": "2026-12-21",
+   "name": "SAULT STE MARIE",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-20",
@@ -393,8 +393,8 @@
  "NY": {
   "rain": {
    "date": "2026-12-21",
-   "name": "PHILADELPHIA",
-   "v": 0.07
+   "name": "OSWEGO",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-19",
@@ -550,12 +550,12 @@
   "rain": {
    "date": "2026-12-20",
    "name": "SEATTLE",
-   "v": 1.64
+   "v": 1.72
   },
   "snow": {
    "date": "2026-12-20",
-   "name": "NR UNDERWOOD",
-   "v": 4.3
+   "name": "NR CARLTON",
+   "v": 9.0
   }
  },
  "WI": {
