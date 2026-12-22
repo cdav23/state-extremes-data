@@ -26,8 +26,8 @@
  "AR": {
   "rain": {
    "date": "2026-12-22",
-   "name": "NR BIGELOW",
-   "v": 0.38
+   "name": "TWIN GROVES",
+   "v": 0.5
   },
   "snow": {
    "date": "2026-12-15",
@@ -261,13 +261,13 @@
  "MN": {
   "rain": {
    "date": "2026-12-22",
-   "name": "ROCHESTER",
+   "name": "KELLOGG",
    "v": 0.09
   },
   "snow": {
    "date": "2026-12-22",
-   "name": "NR SAINT MATHIAS",
-   "v": 1.0
+   "name": "NR BRAINERD",
+   "v": 2.0
   }
  },
  "MO": {
@@ -429,8 +429,8 @@
  "OR": {
   "rain": {
    "date": "2026-12-22",
-   "name": "SANDY",
-   "v": 0.55
+   "name": "NR MAPLETON",
+   "v": 0.52
   },
   "snow": {
    "date": "2026-12-22",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-22",
    "name": "NAPAVINE",
-   "v": 0.28
+   "v": 0.36
   },
   "snow": {
    "date": "2026-12-22",
