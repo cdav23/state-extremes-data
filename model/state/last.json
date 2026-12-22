@@ -2,8 +2,8 @@
  "AK": {
   "rain": {
    "date": "2026-12-21",
-   "name": "KING COVE",
-   "v": 0.87
+   "name": "NR PILOT POINT",
+   "v": 1.68
   },
   "snow": {
    "date": "2026-12-20",
@@ -26,7 +26,7 @@
  "AR": {
   "rain": {
    "date": "2026-12-21",
-   "name": "MARIANNA",
+   "name": "MARKED TREE",
    "v": 0.05
   },
   "snow": {
@@ -37,9 +37,9 @@
  },
  "AZ": {
   "rain": {
-   "date": "2026-12-15",
-   "name": "NR SAN MIGUEL",
-   "v": 0.07
+   "date": "2026-12-21",
+   "name": "NR TAT MOMOLI",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-05",
@@ -51,12 +51,12 @@
   "rain": {
    "date": "2026-12-21",
    "name": "NR CARTAGO",
-   "v": 2.32
+   "v": 2.47
   },
   "snow": {
    "date": "2026-12-21",
-   "name": "NR KIRKWOOD MEADOWS",
-   "v": 15.0
+   "name": "HEAVENLY SKI BASE",
+   "v": 18.0
   }
  },
  "CO": {
@@ -123,7 +123,7 @@
   "rain": {
    "date": "2026-12-21",
    "name": "WAINAKU",
-   "v": 1.67
+   "v": 2.27
   }
  },
  "IA": {
@@ -146,8 +146,8 @@
   },
   "snow": {
    "date": "2026-12-21",
-   "name": "NR POCATELLO",
-   "v": 2.0
+   "name": "NR NAPLES",
+   "v": 8.5
   }
  },
  "IL": {
@@ -238,19 +238,19 @@
   "rain": {
    "date": "2026-12-21",
    "name": "BETHEL",
-   "v": 0.27
+   "v": 0.28
   },
   "snow": {
    "date": "2026-12-21",
-   "name": "NR LIMINGTON",
-   "v": 2.0
+   "name": "NR OWLS HEAD",
+   "v": 5.0
   }
  },
  "MI": {
   "rain": {
    "date": "2026-12-21",
-   "name": "NR CHATHAM",
-   "v": 0.05
+   "name": "SAULT STE MARIE",
+   "v": 0.12
   },
   "snow": {
    "date": "2026-12-20",
@@ -284,9 +284,9 @@
  },
  "MS": {
   "rain": {
-   "date": "2026-12-20",
-   "name": "NR BUDE",
-   "v": 0.09
+   "date": "2026-12-21",
+   "name": "HATTIESBURG",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-01-24",
@@ -298,12 +298,12 @@
   "rain": {
    "date": "2026-12-21",
    "name": "ESSEX",
-   "v": 0.89
+   "v": 0.91
   },
   "snow": {
-   "date": "2026-12-20",
-   "name": "NR LOST TRAIL PASS",
-   "v": 18.0
+   "date": "2026-12-21",
+   "name": "NR LIBBY",
+   "v": 15.0
   }
  },
  "NC": {
@@ -345,13 +345,13 @@
  "NH": {
   "rain": {
    "date": "2026-12-21",
-   "name": "NORTH WOODSTOCK",
-   "v": 0.25
+   "name": "NR CENTER SANDWICH",
+   "v": 0.28
   },
   "snow": {
    "date": "2026-12-21",
-   "name": "NR WOLFEBORO",
-   "v": 3.0
+   "name": "NR JACKSON",
+   "v": 4.7
   }
  },
  "NJ": {
@@ -381,25 +381,25 @@
  "NV": {
   "rain": {
    "date": "2026-12-21",
-   "name": "RENO",
-   "v": 0.63
+   "name": "NR LUND",
+   "v": 0.22
   },
   "snow": {
-   "date": "2026-12-05",
-   "name": "CORRAL CANYON SNOTEL",
-   "v": 25.0
+   "date": "2026-12-21",
+   "name": "MT. ROSE SKI BASE",
+   "v": 13.0
   }
  },
  "NY": {
   "rain": {
    "date": "2026-12-21",
-   "name": "LAKE DELTA",
-   "v": 0.52
+   "name": "NR CAMDEN",
+   "v": 0.73
   },
   "snow": {
    "date": "2026-12-21",
    "name": "NR CONSTABLEVILLE",
-   "v": 5.0
+   "v": 6.4
   }
  },
  "OH": {
@@ -430,12 +430,12 @@
   "rain": {
    "date": "2026-12-21",
    "name": "MCMINNVILLE",
-   "v": 0.75
+   "v": 0.8
   },
   "snow": {
-   "date": "2026-12-20",
-   "name": "PARKDALE",
-   "v": 4.8
+   "date": "2026-12-21",
+   "name": "NR DAYTON",
+   "v": 15.0
   }
  },
  "PA": {
@@ -501,8 +501,8 @@
  "TX": {
   "rain": {
    "date": "2026-12-21",
-   "name": "ANGLETON",
-   "v": 0.21
+   "name": "SHAVANO PARK",
+   "v": 0.74
   },
   "snow": {
    "date": "2026-12-13",
@@ -513,8 +513,8 @@
  "UT": {
   "rain": {
    "date": "2026-12-21",
-   "name": "LOGAN",
-   "v": 0.2
+   "name": "NR TABIONA",
+   "v": 7.81
   },
   "snow": {
    "date": "2026-12-06",
@@ -538,7 +538,7 @@
   "rain": {
    "date": "2026-12-21",
    "name": "MORRISVILLE",
-   "v": 0.34
+   "v": 0.35
   },
   "snow": {
    "date": "2026-12-21",
@@ -549,13 +549,13 @@
  "WA": {
   "rain": {
    "date": "2026-12-21",
-   "name": "CENTRALIA",
-   "v": 1.01
+   "name": "AUBURN",
+   "v": 3.76
   },
   "snow": {
-   "date": "2026-12-20",
-   "name": "NR LEAVENWORTH",
-   "v": 10.5
+   "date": "2026-12-21",
+   "name": "MINERAL",
+   "v": 14.2
   }
  },
  "WI": {
@@ -573,8 +573,8 @@
  "WV": {
   "rain": {
    "date": "2026-12-21",
-   "name": "KOPPERSTON",
-   "v": 0.22
+   "name": "BOLT",
+   "v": 0.2
   },
   "snow": {
    "date": "2026-12-19",
@@ -586,7 +586,7 @@
   "rain": {
    "date": "2026-12-21",
    "name": "NR MAMMOTH",
-   "v": 0.27
+   "v": 0.29
   },
   "snow": {
    "date": "2026-12-20",
