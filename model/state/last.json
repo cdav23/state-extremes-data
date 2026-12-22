@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-22",
    "name": "SEWARD",
-   "v": 1.6
+   "v": 1.78
   },
   "snow": {
    "date": "2026-12-20",
@@ -15,7 +15,7 @@
   "rain": {
    "date": "2026-12-22",
    "name": "DOTHAN",
-   "v": 0.27
+   "v": 0.28
   },
   "snow": {
    "date": "2026-03-16",
@@ -111,7 +111,7 @@
   "rain": {
    "date": "2026-12-22",
    "name": "BLAKELY",
-   "v": 0.28
+   "v": 0.31
   },
   "snow": {
    "date": "2026-12-17",
@@ -201,8 +201,8 @@
  "LA": {
   "rain": {
    "date": "2026-12-22",
-   "name": "NR SORRENTO",
-   "v": 0.73
+   "name": "NEW ORLEANS",
+   "v": 0.84
   },
   "snow": {
    "date": "2026-01-25",
@@ -262,7 +262,7 @@
   "rain": {
    "date": "2026-12-22",
    "name": "ROCHESTER",
-   "v": 0.08
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-22",
@@ -382,7 +382,7 @@
   "rain": {
    "date": "2026-12-22",
    "name": "GLENBROOK",
-   "v": 0.18
+   "v": 0.26
   },
   "snow": {
    "date": "2026-12-21",
@@ -393,8 +393,8 @@
  "NY": {
   "rain": {
    "date": "2026-12-22",
-   "name": "NR FRANKLIN",
-   "v": 0.08
+   "name": "UNADILLA FORKS",
+   "v": 0.12
   },
   "snow": {
    "date": "2026-12-22",
@@ -513,8 +513,8 @@
  "UT": {
   "rain": {
    "date": "2026-12-22",
-   "name": "SALT LAKE CITY",
-   "v": 0.17
+   "name": "ENTERPRISE",
+   "v": 0.18
   },
   "snow": {
    "date": "2026-12-22",
@@ -562,7 +562,7 @@
   "rain": {
    "date": "2026-12-22",
    "name": "RHINELANDER",
-   "v": 0.08
+   "v": 0.1
   },
   "snow": {
    "date": "2026-12-20",
