@@ -15,7 +15,7 @@
   "rain": {
    "date": "2026-12-22",
    "name": "DOTHAN",
-   "v": 0.26
+   "v": 0.27
   },
   "snow": {
    "date": "2026-03-16",
@@ -123,7 +123,7 @@
   "rain": {
    "date": "2026-12-22",
    "name": "NR LAUNIUPOKO",
-   "v": 1.05
+   "v": 1.16
   }
  },
  "IA": {
@@ -201,8 +201,8 @@
  "LA": {
   "rain": {
    "date": "2026-12-22",
-   "name": "DEQUINCY",
-   "v": 0.6
+   "name": "NR SORRENTO",
+   "v": 0.73
   },
   "snow": {
    "date": "2026-01-25",
@@ -249,8 +249,8 @@
  "MI": {
   "rain": {
    "date": "2026-12-22",
-   "name": "ESCANABA",
-   "v": 0.15
+   "name": "NR NAUBINWAY",
+   "v": 0.19
   },
   "snow": {
    "date": "2026-12-20",
@@ -310,7 +310,7 @@
   "rain": {
    "date": "2026-12-22",
    "name": "SYLVA",
-   "v": 0.16
+   "v": 0.19
   },
   "snow": {
    "date": "2026-12-17",
@@ -374,15 +374,15 @@
   },
   "snow": {
    "date": "2026-12-22",
-   "name": "SANTA FE",
-   "v": 4.0
+   "name": "NR LLANO LARGO",
+   "v": 9.0
   }
  },
  "NV": {
   "rain": {
    "date": "2026-12-22",
    "name": "GLENBROOK",
-   "v": 0.14
+   "v": 0.18
   },
   "snow": {
    "date": "2026-12-21",
@@ -393,8 +393,8 @@
  "NY": {
   "rain": {
    "date": "2026-12-22",
-   "name": "UNADILLA FORKS",
-   "v": 0.09
+   "name": "NR FRANKLIN",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-22",
@@ -429,8 +429,8 @@
  "OR": {
   "rain": {
    "date": "2026-12-22",
-   "name": "NR MAPLETON",
-   "v": 0.47
+   "name": "SANDY",
+   "v": 0.55
   },
   "snow": {
    "date": "2026-12-22",
@@ -524,7 +524,7 @@
  },
  "VA": {
   "rain": {
-   "date": "2026-12-21",
+   "date": "2026-12-22",
    "name": "LEESYLVANIA",
    "v": 0.08
   },
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-22",
    "name": "NAPAVINE",
-   "v": 0.21
+   "v": 0.28
   },
   "snow": {
    "date": "2026-12-22",
@@ -573,8 +573,8 @@
  "WV": {
   "rain": {
    "date": "2026-12-22",
-   "name": "NR HILLSBORO",
-   "v": 0.24
+   "name": "VALLEY HEAD",
+   "v": 0.2
   },
   "snow": {
    "date": "2026-12-19",
