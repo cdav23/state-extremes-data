@@ -62,8 +62,8 @@
  "CO": {
   "rain": {
    "date": "2026-12-21",
-   "name": "GRAND LAKE",
-   "v": 0.1
+   "name": "NR STEAMBOAT SPRINGS",
+   "v": 0.13
   },
   "snow": {
    "date": "2026-12-16",
@@ -302,8 +302,8 @@
   },
   "snow": {
    "date": "2026-12-21",
-   "name": "NR LIBBY",
-   "v": 15.0
+   "name": "NR DE BORGIA",
+   "v": 18.0
   }
  },
  "NC": {
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-21",
    "name": "MCMINNVILLE",
-   "v": 0.8
+   "v": 0.84
   },
   "snow": {
    "date": "2026-12-21",
