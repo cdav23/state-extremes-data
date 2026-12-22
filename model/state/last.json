@@ -178,7 +178,7 @@
   "rain": {
    "date": "2026-12-22",
    "name": "BEAUMONT",
-   "v": 0.35
+   "v": 0.41
   },
   "snow": {
    "date": "2026-05-06",
@@ -250,7 +250,7 @@
   "rain": {
    "date": "2026-12-22",
    "name": "NR NAUBINWAY",
-   "v": 0.29
+   "v": 0.3
   },
   "snow": {
    "date": "2026-12-20",
@@ -285,8 +285,8 @@
  "MS": {
   "rain": {
    "date": "2026-12-22",
-   "name": "NR WIGGINS",
-   "v": 0.76
+   "name": "NR GULF HILLS",
+   "v": 0.79
   },
   "snow": {
    "date": "2026-01-24",
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2026-12-22",
-   "name": "NAPAVINE",
-   "v": 0.53
+   "name": "NR RYDERWOOD",
+   "v": 0.74
   },
   "snow": {
    "date": "2026-12-22",
