@@ -50,7 +50,7 @@
  "CA": {
   "rain": {
    "date": "2026-12-22",
-   "name": "BUCKHORN",
+   "name": "NR SCOTIA",
    "v": 0.21
   },
   "snow": {
@@ -398,8 +398,8 @@
   },
   "snow": {
    "date": "2026-12-22",
-   "name": "HIGHMARKET",
-   "v": 1.9
+   "name": "NR OLMSTEDVILLE",
+   "v": 5.2
   }
  },
  "OH": {
@@ -541,16 +541,16 @@
    "v": 0.35
   },
   "snow": {
-   "date": "2026-12-21",
-   "name": "SMUGGLERS NOTCH",
-   "v": 4.4
+   "date": "2026-12-22",
+   "name": "NR SOUTH ALBANY",
+   "v": 5.8
   }
  },
  "WA": {
   "rain": {
    "date": "2026-12-22",
-   "name": "NAPAVINE",
-   "v": 0.09
+   "name": "WILDERNESS RIM",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-21",
