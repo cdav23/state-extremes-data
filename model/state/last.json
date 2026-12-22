@@ -2,8 +2,8 @@
  "AK": {
   "rain": {
    "date": "2026-12-22",
-   "name": "SEWARD",
-   "v": 0.71
+   "name": "HOMER",
+   "v": 0.76
   },
   "snow": {
    "date": "2026-12-20",
@@ -26,8 +26,8 @@
  "AR": {
   "rain": {
    "date": "2026-12-22",
-   "name": "MARIANNA",
-   "v": 0.09
+   "name": "NR OZONE",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-15",
@@ -242,8 +242,8 @@
   },
   "snow": {
    "date": "2026-12-22",
-   "name": "BANGOR AIRPORT",
-   "v": 1.8
+   "name": "NR VIENNA",
+   "v": 4.3
   }
  },
  "MI": {
@@ -369,8 +369,8 @@
  "NM": {
   "rain": {
    "date": "2026-12-22",
-   "name": "NR REDROCK",
-   "v": 0.21
+   "name": "SANTA",
+   "v": 0.25
   },
   "snow": {
    "date": "2026-12-22",
@@ -418,7 +418,7 @@
   "rain": {
    "date": "2026-12-22",
    "name": "SEWARD",
-   "v": 0.07
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-14",
@@ -517,9 +517,9 @@
    "v": 0.09
   },
   "snow": {
-   "date": "2026-12-06",
-   "name": "NR LA SAL JCT ARPT",
-   "v": 1.6
+   "date": "2026-12-22",
+   "name": "NR VERNAL",
+   "v": 2.3
   }
  },
  "VA": {
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2026-12-22",
-   "name": "NR PACKWOOD",
-   "v": 0.09
+   "name": "NAPAVINE",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-21",
