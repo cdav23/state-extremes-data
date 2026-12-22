@@ -26,8 +26,8 @@
  "AR": {
   "rain": {
    "date": "2026-12-22",
-   "name": "HOT SPRINGS",
-   "v": 0.36
+   "name": "NR BIGELOW",
+   "v": 0.38
   },
   "snow": {
    "date": "2026-12-15",
@@ -123,7 +123,7 @@
   "rain": {
    "date": "2026-12-22",
    "name": "NR LAUNIUPOKO",
-   "v": 1.16
+   "v": 1.19
   }
  },
  "IA": {
@@ -285,8 +285,8 @@
  "MS": {
   "rain": {
    "date": "2026-12-22",
-   "name": "NR BILOXI",
-   "v": 0.51
+   "name": "NR WIGGINS",
+   "v": 0.68
   },
   "snow": {
    "date": "2026-01-24",
@@ -310,7 +310,7 @@
   "rain": {
    "date": "2026-12-22",
    "name": "SYLVA",
-   "v": 0.19
+   "v": 0.21
   },
   "snow": {
    "date": "2026-12-17",
@@ -501,8 +501,8 @@
  "TX": {
   "rain": {
    "date": "2026-12-22",
-   "name": "NR EAGLE LAKE",
-   "v": 0.24
+   "name": "SUGAR LAND",
+   "v": 1.04
   },
   "snow": {
    "date": "2026-12-13",
