@@ -2,8 +2,8 @@
  "AK": {
   "rain": {
    "date": "2026-12-22",
-   "name": "SEWARD",
-   "v": 1.86
+   "name": "PORTAGE GLACIER CENTER",
+   "v": 1.97
   },
   "snow": {
    "date": "2026-12-20",
@@ -26,8 +26,8 @@
  "AR": {
   "rain": {
    "date": "2026-12-22",
-   "name": "TWIN GROVES",
-   "v": 0.52
+   "name": "LITTLE ROCK",
+   "v": 0.78
   },
   "snow": {
    "date": "2026-12-15",
@@ -98,8 +98,8 @@
  "FL": {
   "rain": {
    "date": "2026-12-22",
-   "name": "PENSACOLA",
-   "v": 0.92
+   "name": "ROEVILLE",
+   "v": 1.43
   },
   "snow": {
    "date": "2026-01-18",
@@ -177,8 +177,8 @@
  "KS": {
   "rain": {
    "date": "2026-12-22",
-   "name": "EUREKA",
-   "v": 0.08
+   "name": "SILVERDALE",
+   "v": 0.12
   },
   "snow": {
    "date": "2026-05-06",
@@ -261,8 +261,8 @@
  "MN": {
   "rain": {
    "date": "2026-12-22",
-   "name": "PINE RIVER REGIO",
-   "v": 0.12
+   "name": "ORR",
+   "v": 0.13
   },
   "snow": {
    "date": "2026-12-22",
@@ -273,8 +273,8 @@
  "MO": {
   "rain": {
    "date": "2026-12-22",
-   "name": "SIKESTON",
-   "v": 0.15
+   "name": "CAPE GIRARDEAU",
+   "v": 0.19
   },
   "snow": {
    "date": "2026-12-15",
@@ -320,8 +320,8 @@
  },
  "ND": {
   "rain": {
-   "date": "2026-12-20",
-   "name": "NR BEACH",
+   "date": "2026-12-22",
+   "name": "MINOT",
    "v": 0.05
   },
   "snow": {
@@ -382,7 +382,7 @@
   "rain": {
    "date": "2026-12-22",
    "name": "GLENBROOK",
-   "v": 0.26
+   "v": 0.29
   },
   "snow": {
    "date": "2026-12-21",
@@ -417,8 +417,8 @@
  "OK": {
   "rain": {
    "date": "2026-12-22",
-   "name": "SWEETWATER",
-   "v": 0.09
+   "name": "ALTUS",
+   "v": 0.25
   },
   "snow": {
    "date": "2026-12-14",
@@ -501,8 +501,8 @@
  "TX": {
   "rain": {
    "date": "2026-12-22",
-   "name": "NR KATY",
-   "v": 1.66
+   "name": "HOUSTON",
+   "v": 1.67
   },
   "snow": {
    "date": "2026-12-13",
@@ -514,7 +514,7 @@
   "rain": {
    "date": "2026-12-22",
    "name": "SALT LAKE CITY",
-   "v": 0.18
+   "v": 0.19
   },
   "snow": {
    "date": "2026-12-22",
@@ -561,8 +561,8 @@
  "WI": {
   "rain": {
    "date": "2026-12-22",
-   "name": "WOODRUFF",
-   "v": 0.14
+   "name": "NR TOMAHAWK",
+   "v": 0.15
   },
   "snow": {
    "date": "2026-12-20",
