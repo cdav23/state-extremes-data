@@ -9,11 +9,14 @@ state flag.
 
 Each run fetches only what is new since the last run (IEM ASOS airports in
 one request, IEM HADS gauges in batches, NWS snow reports in one request)
+When IEM is down, airport readings come from aviationweather.gov instead
+(no gauges or new snow reports until IEM is back).
 and keeps the day's readings in a store file that the workflow carries
 from run to run. A missing or stale store just means one bigger fetch.
 """
 import argparse, csv, gzip, io, json, re, statistics, sys, threading, time, urllib.error, urllib.request
 from collections import defaultdict
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -26,6 +29,10 @@ from common import STATES, UA, miles, short_name  # noqa: E402
 from geo import Map  # noqa: E402
 
 IEM = "https://mesonet.agron.iastate.edu"
+AWC = "https://aviationweather.gov/api/data/metar"
+AWC_ROWS = 400            # aviationweather.gov returns at most this many reports per request (newest first)
+AWC_THREADS = 4          # requests at a time (the site allows 100 a minute)
+AWC_BUDGET = 300          # seconds: airports not caught up by then finish on the next run
 HADS_BATCH = 450          # station ids per HADS request (URL length limit)
 HADS_LOOKBACK = 3         # hours: satellite-relayed gauges arrive late
 HADS_BUDGET = 240         # seconds: past this, the rest of the gauge batches wait for the next run
@@ -146,6 +153,107 @@ def fetch_asos(stores, sts, ets, day_of):
             hk = (t + timedelta(minutes=8)).strftime("%d%H")
             s["R"][hk] = max(s["R"].get(hk, 0), v)
     return n
+
+
+def iem_up():
+    """Quick look before the IEM requests, so a dead server doesn't burn
+    the job's time on timeouts."""
+    for i in range(2):
+        try:
+            _fetch(IEM + "/", 20)
+            return True
+        except urllib.error.HTTPError as e:
+            if e.code < 500:
+                return True
+        except Exception:
+            pass
+        time.sleep(5)
+    return False
+
+
+def icao(sid, st):
+    if len(sid) != 3:
+        return sid
+    return ("PA" if st == "AK" else "PH" if st == "HI" else "K") + sid
+
+
+def awc_rows(rows, by_icao, stores, day_of):
+    n = 0
+    for r in rows:
+        sid = by_icao.get(r.get("icaoId"))
+        s = stores(sid) if sid else None
+        if s is None or not r.get("obsTime"):
+            continue
+        t = datetime.fromtimestamp(r["obsTime"], timezone.utc)
+        if not day_of(sid, t):
+            continue
+        m = umin(t)
+        n += 1
+        c = r.get("temp")
+        tg = re.search(r" T([01])(\d{3})([01])(\d{3})", r.get("rawOb") or "")
+        if tg:   # remarks T-group: tenths of a degree
+            c = int(tg[2]) / 10 * (-1 if tg[1] == "1" else 1)
+        if c is not None:
+            s["T"].append([m, round((c * 9 / 5 + 32) * 10)])
+        g = r.get("wgst")
+        if g:
+            v = float(g) * 1.15078
+            if v <= 130 and v > (s["G"] or [0])[0]:
+                s["G"] = [round(v, 1), m]
+        d = r.get("dewp")
+        if c is not None and d is not None:
+            h = 100 * np.exp(17.625 * d / (243.04 + d)) / np.exp(17.625 * c / (243.04 + c))
+            if 5 <= h <= 100 and h < (s["H"] or [999])[0]:
+                s["H"] = [round(float(h), 1), m]
+        p = r.get("precip")
+        if p is not None:
+            v = max(float(p), 0.0001)
+            hk = (t + timedelta(minutes=8)).strftime("%d%H")
+            s["R"][hk] = max(s["R"].get(hk, 0), v)
+    return n
+
+
+def fetch_awc(asos, stores, marks, base, now, day_of):
+    """Airport reports from aviationweather.gov while IEM is down.
+    asos: {sid: state}; marks: {sid: iso time fetched up to}; base: window
+    start for airports with no mark. -> (readings, airports caught up, airports)"""
+    by_icao = {icao(sid, st): sid for sid, st in asos.items()}
+    groups = defaultdict(list)
+    for code, sid in by_icao.items():
+        t = datetime.fromisoformat(marks[sid]) - timedelta(hours=ASOS_LOOKBACK) if sid in marks else base
+        hrs = max(1, min(24, -(-(now - t) // timedelta(hours=1))))
+        groups[hrs].append(code)
+    todo = []
+    for hrs, codes in sorted(groups.items()):
+        size = max(4, AWC_ROWS // (hrs * 2 + 2))
+        todo += [(codes[i:i + size], hrs) for i in range(0, len(codes), size)]
+
+    def ask(job):
+        codes, hrs = job
+        try:
+            return json.loads(get(f"{AWC}?ids={','.join(codes)}&format=json&hours={hrs}", tries=3, timeout=60) or "[]")
+        except Exception as e:
+            log("  awc batch failed", hrs, codes[0], e)
+            return None
+
+    n = done = 0
+    t0 = time.time()
+    with ThreadPoolExecutor(AWC_THREADS) as pool:
+        while todo and time.time() - t0 < AWC_BUDGET:
+            jobs, todo = todo[:AWC_THREADS * 4], todo[AWC_THREADS * 4:]
+            for (codes, hrs), rows in zip(jobs, pool.map(ask, jobs)):
+                if rows is None:
+                    continue
+                if len(rows) >= AWC_ROWS and len(codes) > 1:
+                    # cut off: the oldest reports are missing, so ask in halves
+                    h = len(codes) // 2
+                    todo += [(codes[:h], hrs), (codes[h:], hrs)]
+                    continue
+                n += awc_rows(rows, by_icao, stores, day_of)
+                for code in codes:
+                    marks[by_icao[code]] = now.isoformat()
+                done += len(codes)
+    return n, done, len(by_icao)
 
 
 def fetch_hads(ids, stores, sts, ets, day_of):
@@ -543,27 +651,39 @@ def main():
     # from everything already stored, and its "fetched up to" mark stays put
     # so the next run asks for the missed window again.
     sa = since("asos_to", ASOS_LOOKBACK)
-    asos_ok = True
-    try:
-        n = fetch_asos(stores, sa, now + timedelta(minutes=1), day_of)
-        store["asos_to"] = now.isoformat()
-        log(f"asos {n} obs since {sa:%H:%MZ}")
-    except Exception as e:
-        asos_ok = False
-        log(f"asos FAILED this run, kept stored readings: {e}")
-    dcp = sorted(s for s, m in stns.items() if m["net"] == "DCP")
-    sh = since("hads_to", HADS_LOOKBACK)
-    n, bad, nb = fetch_hads(dcp, stores, sh, now + timedelta(minutes=1), day_of)
-    if bad == 0:
-        store["hads_to"] = now.isoformat()
-    log(f"hads {n} obs since {sh:%H:%MZ} ({len(dcp)} gauges, {bad}/{nb} batches failed)")
-    if not asos_ok and bad == nb:
-        raise SystemExit("IEM unreachable: airport and gauge requests all failed")
+    up = iem_up()
+    asos_ok = up
+    if up:
+        try:
+            n = fetch_asos(stores, sa, now + timedelta(minutes=1), day_of)
+            store["asos_to"] = now.isoformat()
+            store.pop("awc_to", None)
+            log(f"asos {n} obs since {sa:%H:%MZ}")
+        except Exception as e:
+            asos_ok = False
+            log(f"asos FAILED this run, kept stored readings: {e}")
+    else:
+        log("IEM not answering: skipping its airport, gauge and snow requests")
+    if not asos_ok:
+        asos = {sid: m["st"] for sid, m in stns.items() if m["net"] != "DCP"}
+        n, done, na = fetch_awc(asos, stores, store.setdefault("awc_to", {}), sa, now, day_of)
+        log(f"aviationweather.gov {n} obs ({done}/{na} airports caught up)")
+        if n == 0 and not up:
+            raise SystemExit("IEM and aviationweather.gov both unreachable")
+    if up:
+        dcp = sorted(s for s, m in stns.items() if m["net"] == "DCP")
+        sh = since("hads_to", HADS_LOOKBACK)
+        n, bad, nb = fetch_hads(dcp, stores, sh, now + timedelta(minutes=1), day_of)
+        if bad == 0:
+            store["hads_to"] = now.isoformat()
+        log(f"hads {n} obs since {sh:%H:%MZ} ({len(dcp)} gauges, {bad}/{nb} batches failed)")
     # dedupe readings that came in twice (overlapping windows)
     for s in store["stn"].values():
         s["T"] = sorted({m: v for m, v in s["T"]}.items())
         s["T"] = [list(x) for x in s["T"]]
     try:
+        if not up:
+            raise RuntimeError("IEM down")
         snow = fetch_snow(earliest, now + timedelta(minutes=1))
         store["snow"] = snow
     except Exception as e:
