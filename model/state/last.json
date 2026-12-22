@@ -99,7 +99,7 @@
   "rain": {
    "date": "2026-12-22",
    "name": "TRI",
-   "v": 0.2
+   "v": 0.21
   },
   "snow": {
    "date": "2026-01-18",
@@ -123,7 +123,7 @@
   "rain": {
    "date": "2026-12-22",
    "name": "NR LAUNIUPOKO",
-   "v": 0.91
+   "v": 0.93
   }
  },
  "IA": {
@@ -202,7 +202,7 @@
   "rain": {
    "date": "2026-12-22",
    "name": "DEQUINCY",
-   "v": 0.52
+   "v": 0.6
   },
   "snow": {
    "date": "2026-01-25",
@@ -237,7 +237,7 @@
  "ME": {
   "rain": {
    "date": "2026-12-22",
-   "name": "NR ROCKLAND",
+   "name": "NR BINGHAM",
    "v": 0.07
   },
   "snow": {
@@ -301,9 +301,9 @@
    "v": 0.26
   },
   "snow": {
-   "date": "2026-12-21",
-   "name": "NR DE BORGIA",
-   "v": 18.0
+   "date": "2026-12-22",
+   "name": "NR FRENCHTOWN",
+   "v": 4.5
   }
  },
  "NC": {
@@ -345,8 +345,8 @@
  "NH": {
   "rain": {
    "date": "2026-12-22",
-   "name": "NR WEST STEWARTSTOWN",
-   "v": 0.06
+   "name": "NR LOUDON",
+   "v": 0.1
   },
   "snow": {
    "date": "2026-12-21",
@@ -369,8 +369,8 @@
  "NM": {
   "rain": {
    "date": "2026-12-22",
-   "name": "SANTA",
-   "v": 0.27
+   "name": "NR MAYHILL",
+   "v": 0.31
   },
   "snow": {
    "date": "2026-12-22",
@@ -398,8 +398,8 @@
   },
   "snow": {
    "date": "2026-12-22",
-   "name": "NR OLMSTEDVILLE",
-   "v": 5.2
+   "name": "NR HARRIETSTOWN",
+   "v": 7.2
   }
  },
  "OH": {
@@ -542,8 +542,8 @@
   },
   "snow": {
    "date": "2026-12-22",
-   "name": "NR SOUTH ALBANY",
-   "v": 5.8
+   "name": "NR WALDEN",
+   "v": 7.0
   }
  },
  "WA": {
@@ -586,7 +586,7 @@
   "rain": {
    "date": "2026-12-22",
    "name": "NR ALTA",
-   "v": 0.08
+   "v": 0.14
   },
   "snow": {
    "date": "2026-12-20",
