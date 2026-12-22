@@ -176,9 +176,9 @@
  },
  "KS": {
   "rain": {
-   "date": "2026-12-17",
-   "name": "STRONG CITY",
-   "v": 0.15
+   "date": "2026-12-22",
+   "name": "EUREKA",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-05-06",
@@ -250,7 +250,7 @@
   "rain": {
    "date": "2026-12-22",
    "name": "NR NAUBINWAY",
-   "v": 0.27
+   "v": 0.29
   },
   "snow": {
    "date": "2026-12-20",
@@ -262,19 +262,19 @@
   "rain": {
    "date": "2026-12-22",
    "name": "PINE RIVER REGIO",
-   "v": 0.1
+   "v": 0.12
   },
   "snow": {
    "date": "2026-12-22",
-   "name": "NR BRAINERD",
-   "v": 2.0
+   "name": "NR MOTLEY",
+   "v": 3.0
   }
  },
  "MO": {
   "rain": {
    "date": "2026-12-22",
-   "name": "CAPE GIRARDEAU",
-   "v": 0.14
+   "name": "SIKESTON",
+   "v": 0.15
   },
   "snow": {
    "date": "2026-12-15",
