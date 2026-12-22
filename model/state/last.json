@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-22",
    "name": "SEWARD",
-   "v": 1.78
+   "v": 1.86
   },
   "snow": {
    "date": "2026-12-20",
@@ -99,7 +99,7 @@
   "rain": {
    "date": "2026-12-22",
    "name": "PENSACOLA",
-   "v": 0.58
+   "v": 0.64
   },
   "snow": {
    "date": "2026-01-18",
@@ -273,8 +273,8 @@
  "MO": {
   "rain": {
    "date": "2026-12-22",
-   "name": "SIKESTON",
-   "v": 0.06
+   "name": "CAPE GIRARDEAU",
+   "v": 0.14
   },
   "snow": {
    "date": "2026-12-15",
@@ -370,7 +370,7 @@
   "rain": {
    "date": "2026-12-22",
    "name": "SANTA",
-   "v": 0.43
+   "v": 0.44
   },
   "snow": {
    "date": "2026-12-22",
@@ -501,8 +501,8 @@
  "TX": {
   "rain": {
    "date": "2026-12-22",
-   "name": "SUGAR LAND",
-   "v": 1.04
+   "name": "PEARLAND",
+   "v": 1.26
   },
   "snow": {
    "date": "2026-12-13",
@@ -513,7 +513,7 @@
  "UT": {
   "rain": {
    "date": "2026-12-22",
-   "name": "ENTERPRISE",
+   "name": "SALT LAKE CITY",
    "v": 0.18
   },
   "snow": {
@@ -562,7 +562,7 @@
   "rain": {
    "date": "2026-12-22",
    "name": "RHINELANDER",
-   "v": 0.1
+   "v": 0.11
   },
   "snow": {
    "date": "2026-12-20",
