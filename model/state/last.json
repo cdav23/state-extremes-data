@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-21",
    "name": "NR PILOT POINT",
-   "v": 1.75
+   "v": 1.76
   },
   "snow": {
    "date": "2026-12-20",
@@ -49,9 +49,9 @@
  },
  "CA": {
   "rain": {
-   "date": "2026-12-21",
-   "name": "NR LONE PINE",
-   "v": 4.97
+   "date": "2026-12-22",
+   "name": "NR TRINITY CENTER",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-21",
@@ -63,7 +63,7 @@
   "rain": {
    "date": "2026-12-22",
    "name": "ASPEN",
-   "v": 0.07
+   "v": 0.19
   },
   "snow": {
    "date": "2026-12-16",
@@ -380,9 +380,9 @@
  },
  "NV": {
   "rain": {
-   "date": "2026-12-21",
-   "name": "NR LUND",
-   "v": 0.29
+   "date": "2026-12-22",
+   "name": "RENO",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-21",
@@ -428,9 +428,9 @@
  },
  "OR": {
   "rain": {
-   "date": "2026-12-21",
-   "name": "MCMINNVILLE",
-   "v": 1.05
+   "date": "2026-12-22",
+   "name": "BEAVERCREEK",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-21",
