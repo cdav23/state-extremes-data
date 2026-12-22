@@ -2,8 +2,8 @@
  "AK": {
   "rain": {
    "date": "2026-12-22",
-   "name": "PORTAGE GLACIER CENTER",
-   "v": 1.18
+   "name": "SEWARD",
+   "v": 1.42
   },
   "snow": {
    "date": "2026-12-20",
@@ -14,8 +14,8 @@
  "AL": {
   "rain": {
    "date": "2026-12-22",
-   "name": "NR GORDON",
-   "v": 0.05
+   "name": "DOTHAN",
+   "v": 0.26
   },
   "snow": {
    "date": "2026-03-16",
@@ -27,7 +27,7 @@
   "rain": {
    "date": "2026-12-22",
    "name": "MARIANNA",
-   "v": 0.17
+   "v": 0.2
   },
   "snow": {
    "date": "2026-12-15",
@@ -98,8 +98,8 @@
  "FL": {
   "rain": {
    "date": "2026-12-22",
-   "name": "PENSACOLA",
-   "v": 0.34
+   "name": "ROEVILLE",
+   "v": 0.82
   },
   "snow": {
    "date": "2026-01-18",
@@ -110,8 +110,8 @@
  "GA": {
   "rain": {
    "date": "2026-12-22",
-   "name": "KINGSTON",
-   "v": 0.05
+   "name": "MOULTRIE",
+   "v": 0.1
   },
   "snow": {
    "date": "2026-12-17",
@@ -250,7 +250,7 @@
   "rain": {
    "date": "2026-12-22",
    "name": "ESCANABA",
-   "v": 0.12
+   "v": 0.14
   },
   "snow": {
    "date": "2026-12-20",
@@ -285,8 +285,8 @@
  "MS": {
   "rain": {
    "date": "2026-12-22",
-   "name": "TUNICA",
-   "v": 0.06
+   "name": "GULFPORT",
+   "v": 0.19
   },
   "snow": {
    "date": "2026-01-24",
@@ -345,7 +345,7 @@
  "NH": {
   "rain": {
    "date": "2026-12-22",
-   "name": "NR LOUDON",
+   "name": "CENTER OSSIPEE",
    "v": 0.1
   },
   "snow": {
@@ -381,8 +381,8 @@
  "NV": {
   "rain": {
    "date": "2026-12-22",
-   "name": "GLENBROOK",
-   "v": 0.09
+   "name": "NR KINGSTON",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-21",
@@ -393,8 +393,8 @@
  "NY": {
   "rain": {
    "date": "2026-12-22",
-   "name": "LAKE DELTA",
-   "v": 0.05
+   "name": "UNADILLA FORKS",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-22",
@@ -514,7 +514,7 @@
   "rain": {
    "date": "2026-12-22",
    "name": "SALT LAKE CITY",
-   "v": 0.16
+   "v": 0.17
   },
   "snow": {
    "date": "2026-12-22",
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2026-12-22",
-   "name": "WILDERNESS RIM",
-   "v": 0.05
+   "name": "NAPAVINE",
+   "v": 0.17
   },
   "snow": {
    "date": "2026-12-21",
