@@ -250,7 +250,7 @@
   "rain": {
    "date": "2026-12-22",
    "name": "ESCANABA",
-   "v": 0.14
+   "v": 0.15
   },
   "snow": {
    "date": "2026-12-20",
@@ -285,8 +285,8 @@
  "MS": {
   "rain": {
    "date": "2026-12-22",
-   "name": "GULFPORT",
-   "v": 0.45
+   "name": "NR BILOXI",
+   "v": 0.51
   },
   "snow": {
    "date": "2026-01-24",
@@ -429,8 +429,8 @@
  "OR": {
   "rain": {
    "date": "2026-12-22",
-   "name": "SANDY",
-   "v": 0.45
+   "name": "NR MAPLETON",
+   "v": 0.47
   },
   "snow": {
    "date": "2026-12-22",
@@ -490,7 +490,7 @@
   "rain": {
    "date": "2026-12-22",
    "name": "MILLINGTON",
-   "v": 0.37
+   "v": 0.54
   },
   "snow": {
    "date": "2026-12-17",
@@ -501,8 +501,8 @@
  "TX": {
   "rain": {
    "date": "2026-12-22",
-   "name": "BEAUMONT",
-   "v": 0.16
+   "name": "GARWOOD",
+   "v": 0.24
   },
   "snow": {
    "date": "2026-12-13",
