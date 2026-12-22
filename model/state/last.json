@@ -26,8 +26,8 @@
  "AR": {
   "rain": {
    "date": "2026-12-22",
-   "name": "NR VANDERVOORT",
-   "v": 0.12
+   "name": "MARIANNA",
+   "v": 0.16
   },
   "snow": {
    "date": "2026-12-15",
@@ -51,7 +51,7 @@
   "rain": {
    "date": "2026-12-22",
    "name": "NR SCOTIA",
-   "v": 0.21
+   "v": 0.25
   },
   "snow": {
    "date": "2026-12-21",
@@ -560,9 +560,9 @@
  },
  "WI": {
   "rain": {
-   "date": "2026-12-20",
-   "name": "NR EAGLE RIVER",
-   "v": 0.14
+   "date": "2026-12-22",
+   "name": "WAUSAUKEE",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-20",
