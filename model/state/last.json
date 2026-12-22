@@ -14,8 +14,8 @@
  "AL": {
   "rain": {
    "date": "2026-12-22",
-   "name": "DOTHAN",
-   "v": 0.09
+   "name": "NR GORDON",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-03-16",
@@ -98,8 +98,8 @@
  "FL": {
   "rain": {
    "date": "2026-12-22",
-   "name": "TRI",
-   "v": 0.21
+   "name": "PENSACOLA",
+   "v": 0.34
   },
   "snow": {
    "date": "2026-01-18",
@@ -284,9 +284,9 @@
  },
  "MS": {
   "rain": {
-   "date": "2026-12-21",
-   "name": "HATTIESBURG",
-   "v": 0.05
+   "date": "2026-12-22",
+   "name": "TUNICA",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-01-24",
@@ -429,8 +429,8 @@
  "OR": {
   "rain": {
    "date": "2026-12-22",
-   "name": "SANDY",
-   "v": 0.37
+   "name": "NR BARNESDALE",
+   "v": 0.38
   },
   "snow": {
    "date": "2026-12-21",
@@ -488,9 +488,9 @@
  },
  "TN": {
   "rain": {
-   "date": "2026-12-18",
-   "name": "MASCOT",
-   "v": 0.08
+   "date": "2026-12-22",
+   "name": "MILLINGTON",
+   "v": 0.13
   },
   "snow": {
    "date": "2026-12-17",
