@@ -2,8 +2,8 @@
  "AK": {
   "rain": {
    "date": "2026-12-22",
-   "name": "HOMER",
-   "v": 0.7
+   "name": "SEWARD",
+   "v": 0.71
   },
   "snow": {
    "date": "2026-12-20",
@@ -98,8 +98,8 @@
  "FL": {
   "rain": {
    "date": "2026-12-22",
-   "name": "WEST PALM BEACH",
-   "v": 0.05
+   "name": "ROEVILLE",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-01-18",
@@ -375,7 +375,7 @@
   "snow": {
    "date": "2026-12-22",
    "name": "NR AGUA FRIA",
-   "v": 1.0
+   "v": 2.0
   }
  },
  "NV": {
@@ -397,9 +397,9 @@
    "v": 0.73
   },
   "snow": {
-   "date": "2026-12-21",
-   "name": "NR HINCKLEY",
-   "v": 8.0
+   "date": "2026-12-22",
+   "name": "HIGHMARKET",
+   "v": 1.9
   }
  },
  "OH": {
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-22",
    "name": "SANDY",
-   "v": 0.22
+   "v": 0.23
   },
   "snow": {
    "date": "2026-12-21",
