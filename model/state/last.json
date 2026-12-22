@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-21",
    "name": "NR PILOT POINT",
-   "v": 1.74
+   "v": 1.75
   },
   "snow": {
    "date": "2026-12-20",
@@ -38,8 +38,8 @@
  "AZ": {
   "rain": {
    "date": "2026-12-21",
-   "name": "NR TAT MOMOLI",
-   "v": 0.09
+   "name": "NR ALAMO LAKE",
+   "v": 0.17
   },
   "snow": {
    "date": "2026-12-05",
