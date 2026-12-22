@@ -39,12 +39,12 @@
   "rain": {
    "date": "2026-12-22",
    "name": "FLAGSTAFF",
-   "v": 0.12
+   "v": 0.24
   },
   "snow": {
    "date": "2026-12-22",
-   "name": "NR DOWNTOWN FLAGSTAFF",
-   "v": 5.0
+   "name": "NR BELLEMONT (NWS FLA",
+   "v": 7.2
   }
  },
  "CA": {
@@ -109,9 +109,9 @@
  },
  "GA": {
   "rain": {
-   "date": "2026-12-19",
-   "name": "TIFTON",
-   "v": 0.08
+   "date": "2026-12-22",
+   "name": "KINGSTON",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-17",
@@ -123,7 +123,7 @@
   "rain": {
    "date": "2026-12-21",
    "name": "WAINAKU",
-   "v": 3.14
+   "v": 3.24
   }
  },
  "IA": {
@@ -140,9 +140,9 @@
  },
  "ID": {
   "rain": {
-   "date": "2026-12-21",
-   "name": "BONNERS FERRY",
-   "v": 0.54
+   "date": "2026-12-22",
+   "name": "NR PLACERVILLE",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-21",
@@ -250,7 +250,7 @@
   "rain": {
    "date": "2026-12-22",
    "name": "PORT HOPE",
-   "v": 0.05
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-20",
