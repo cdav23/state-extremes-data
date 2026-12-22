@@ -27,7 +27,7 @@
   "rain": {
    "date": "2026-12-22",
    "name": "HOT SPRINGS",
-   "v": 0.32
+   "v": 0.35
   },
   "snow": {
    "date": "2026-12-15",
@@ -250,7 +250,7 @@
   "rain": {
    "date": "2026-12-22",
    "name": "NR NAUBINWAY",
-   "v": 0.19
+   "v": 0.24
   },
   "snow": {
    "date": "2026-12-20",
@@ -265,9 +265,9 @@
    "v": 0.08
   },
   "snow": {
-   "date": "2026-12-20",
-   "name": "NR GRAND MARAIS",
-   "v": 7.0
+   "date": "2026-12-22",
+   "name": "NR SAINT MATHIAS",
+   "v": 1.0
   }
  },
  "MO": {
@@ -394,7 +394,7 @@
   "rain": {
    "date": "2026-12-22",
    "name": "NR FRANKLIN",
-   "v": 0.05
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-22",
@@ -501,7 +501,7 @@
  "TX": {
   "rain": {
    "date": "2026-12-22",
-   "name": "GARWOOD",
+   "name": "NR EAGLE LAKE",
    "v": 0.24
   },
   "snow": {
