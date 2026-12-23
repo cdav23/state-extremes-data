@@ -51,7 +51,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "NR LONE PINE",
-   "v": 0.15
+   "v": 0.18
   },
   "snow": {
    "date": "2026-12-21",
@@ -129,7 +129,7 @@
  "IA": {
   "rain": {
    "date": "2026-12-23",
-   "name": "INDEPENDENCE",
+   "name": "NR WAUKON",
    "v": 0.83
   },
   "snow": {
@@ -178,7 +178,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "TOPEKA",
-   "v": 0.72
+   "v": 0.73
   },
   "snow": {
    "date": "2026-12-23",
@@ -249,8 +249,8 @@
  "MI": {
   "rain": {
    "date": "2026-12-23",
-   "name": "MENDON",
-   "v": 9.3
+   "name": "MOUNT PLEASANT",
+   "v": 10.4
   },
   "snow": {
    "date": "2026-12-20",
@@ -262,7 +262,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "NR HOKAH",
-   "v": 0.94
+   "v": 0.97
   },
   "snow": {
    "date": "2026-12-23",
@@ -346,7 +346,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "NR LOUDON",
-   "v": 0.06
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-21",
@@ -421,16 +421,16 @@
    "v": 0.55
   },
   "snow": {
-   "date": "2026-12-22",
-   "name": "GRIGGS",
-   "v": 4.5
+   "date": "2026-12-23",
+   "name": "NR MCKNIGHT",
+   "v": 1.0
   }
  },
  "OR": {
   "rain": {
    "date": "2026-12-23",
    "name": "NR HEBO",
-   "v": 0.56
+   "v": 0.62
   },
   "snow": {
    "date": "2026-12-22",
@@ -441,8 +441,8 @@
  "PA": {
   "rain": {
    "date": "2026-12-23",
-   "name": "PITTSBURGH",
-   "v": 0.13
+   "name": "MEADOWOOD",
+   "v": 0.15
   },
   "snow": {
    "date": "2026-12-19",
@@ -490,7 +490,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "NR GATLINBURG",
-   "v": 1.22
+   "v": 1.26
   },
   "snow": {
    "date": "2026-12-17",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "NR PE ELL",
-   "v": 0.42
+   "v": 0.46
   },
   "snow": {
    "date": "2026-12-22",
