@@ -122,8 +122,8 @@
  "HI": {
   "rain": {
    "date": "2026-12-22",
-   "name": "NR LAUNIUPOKO",
-   "v": 1.46
+   "name": "NR OLINDA",
+   "v": 1.88
   }
  },
  "IA": {
@@ -154,7 +154,7 @@
   "rain": {
    "date": "2026-12-22",
    "name": "CAIRO",
-   "v": 0.43
+   "v": 0.52
   },
   "snow": {
    "date": "2026-12-17",
@@ -418,7 +418,7 @@
   "rain": {
    "date": "2026-12-22",
    "name": "NR COPAN",
-   "v": 1.34
+   "v": 1.39
   },
   "snow": {
    "date": "2026-12-22",
@@ -466,7 +466,7 @@
   "rain": {
    "date": "2026-12-22",
    "name": "MONCKS CORNER",
-   "v": 0.58
+   "v": 0.59
   },
   "snow": {
    "date": "2026-12-17",
@@ -506,8 +506,8 @@
   },
   "snow": {
    "date": "2026-12-22",
-   "name": "NR DALHART",
-   "v": 1.0
+   "name": "NR CACTUS",
+   "v": 3.0
   }
  },
  "UT": {
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-22",
    "name": "NR RYDERWOOD",
-   "v": 0.88
+   "v": 0.91
   },
   "snow": {
    "date": "2026-12-22",
