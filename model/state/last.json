@@ -38,8 +38,8 @@
  "AZ": {
   "rain": {
    "date": "2026-12-23",
-   "name": "NR MORENCI",
-   "v": 0.12
+   "name": "NR EAST FORK",
+   "v": 0.17
   },
   "snow": {
    "date": "2026-12-23",
@@ -99,7 +99,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "TRI",
-   "v": 9.82
+   "v": 9.92
   },
   "snow": {
    "date": "2026-01-18",
@@ -110,8 +110,8 @@
  "GA": {
   "rain": {
    "date": "2026-12-23",
-   "name": "NR BRINSON",
-   "v": 6.49
+   "name": "NR NEWTON",
+   "v": 6.9
   },
   "snow": {
    "date": "2026-12-17",
@@ -238,7 +238,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "NR GREENVILLE",
-   "v": 0.13
+   "v": 0.17
   },
   "snow": {
    "date": "2026-12-22",
@@ -310,7 +310,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "SPARTA",
-   "v": 3.29
+   "v": 3.55
   },
   "snow": {
    "date": "2026-12-17",
@@ -321,8 +321,8 @@
  "ND": {
   "rain": {
    "date": "2026-12-23",
-   "name": "RANDS",
-   "v": 0.05
+   "name": "NR BEACH",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-06",
@@ -345,8 +345,8 @@
  "NH": {
   "rain": {
    "date": "2026-12-23",
-   "name": "NR LOUDON",
-   "v": 0.1
+   "name": "NR COLEBROOK",
+   "v": 0.14
   },
   "snow": {
    "date": "2026-12-21",
@@ -358,7 +358,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "MILLSTONE",
-   "v": 0.09
+   "v": 0.1
   },
   "snow": {
    "date": "2026-03-12",
@@ -382,7 +382,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "GLENBROOK",
-   "v": 0.24
+   "v": 0.33
   },
   "snow": {
    "date": "2026-12-21",
@@ -406,7 +406,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "CANDLEWOOD LAKE",
-   "v": 1.27
+   "v": 1.35
   },
   "snow": {
    "date": "2026-12-19",
@@ -442,7 +442,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "HERMITAGE",
-   "v": 0.5
+   "v": 0.52
   },
   "snow": {
    "date": "2026-12-19",
@@ -466,7 +466,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "NR CAESARS HEAD",
-   "v": 3.08
+   "v": 3.14
   },
   "snow": {
    "date": "2026-12-17",
@@ -525,8 +525,8 @@
  "VA": {
   "rain": {
    "date": "2026-12-23",
-   "name": "MILLBORO",
-   "v": 3.0
+   "name": "NR MEADOWS OF DAN",
+   "v": 3.17
   },
   "snow": {
    "date": "2026-12-17",
@@ -537,8 +537,8 @@
  "VT": {
   "rain": {
    "date": "2026-12-23",
-   "name": "RICHFORD",
-   "v": 0.17
+   "name": "NR CHIMNEY HILL",
+   "v": 0.22
   },
   "snow": {
    "date": "2026-12-22",
