@@ -49,9 +49,9 @@
  },
  "CA": {
   "rain": {
-   "date": "2026-12-22",
-   "name": "NR STRAWBERRY",
-   "v": 2.0
+   "date": "2026-12-23",
+   "name": "NR MARKLEEVILLE",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-21",
@@ -130,7 +130,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "INDEPENDENCE",
-   "v": 0.5
+   "v": 0.61
   },
   "snow": {
    "date": "2026-12-17",
@@ -154,7 +154,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "MOUNT VERNON",
-   "v": 0.84
+   "v": 0.93
   },
   "snow": {
    "date": "2026-12-17",
@@ -201,8 +201,8 @@
  "LA": {
   "rain": {
    "date": "2026-12-23",
-   "name": "BATON ROUGE",
-   "v": 0.82
+   "name": "BOGALUSA",
+   "v": 0.99
   },
   "snow": {
    "date": "2026-01-25",
@@ -273,8 +273,8 @@
  "MO": {
   "rain": {
    "date": "2026-12-23",
-   "name": "KANSAS CITY",
-   "v": 0.68
+   "name": "SEDALIA",
+   "v": 0.72
   },
   "snow": {
    "date": "2026-12-15",
@@ -309,8 +309,8 @@
  "NC": {
   "rain": {
    "date": "2026-12-23",
-   "name": "CHARLOTTE",
-   "v": 0.51
+   "name": "NR MOCKSVILLE",
+   "v": 0.55
   },
   "snow": {
    "date": "2026-12-17",
@@ -489,8 +489,8 @@
  "TN": {
   "rain": {
    "date": "2026-12-23",
-   "name": "CLARKSVILLE",
-   "v": 0.6
+   "name": "NR ADAMS",
+   "v": 0.61
   },
   "snow": {
    "date": "2026-12-17",
@@ -525,8 +525,8 @@
  "VA": {
   "rain": {
    "date": "2026-12-23",
-   "name": "NR CANA",
-   "v": 0.13
+   "name": "NR BLACKSBURG",
+   "v": 0.27
   },
   "snow": {
    "date": "2026-12-17",
