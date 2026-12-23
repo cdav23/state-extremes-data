@@ -2,8 +2,8 @@
  "AK": {
   "rain": {
    "date": "2026-12-23",
-   "name": "NR HOLLIS",
-   "v": 0.35
+   "name": "NR SAXMAN",
+   "v": 0.59
   },
   "snow": {
    "date": "2026-12-20",
@@ -50,8 +50,8 @@
  "CA": {
   "rain": {
    "date": "2026-12-23",
-   "name": "NR INDEPENDENCE",
-   "v": 0.05
+   "name": "NR CARTAGO",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-21",
@@ -63,7 +63,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "NR ROXBOROUGH PARK",
-   "v": 0.05
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-22",
@@ -129,8 +129,8 @@
  "IA": {
   "rain": {
    "date": "2026-12-23",
-   "name": "INDEPENDENCE",
-   "v": 0.65
+   "name": "NR WAUKON",
+   "v": 0.67
   },
   "snow": {
    "date": "2026-12-17",
@@ -202,7 +202,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "BOGALUSA",
-   "v": 1.61
+   "v": 1.95
   },
   "snow": {
    "date": "2026-01-25",
@@ -273,8 +273,8 @@
  "MO": {
   "rain": {
    "date": "2026-12-23",
-   "name": "SEDALIA",
-   "v": 0.72
+   "name": "VAN BUREN",
+   "v": 0.92
   },
   "snow": {
    "date": "2026-12-15",
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "NR HEBO",
-   "v": 0.1
+   "v": 0.17
   },
   "snow": {
    "date": "2026-12-22",
@@ -512,9 +512,9 @@
  },
  "UT": {
   "rain": {
-   "date": "2026-12-22",
-   "name": "SALT LAKE CITY",
-   "v": 0.24
+   "date": "2026-12-23",
+   "name": "NR FREMONT",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-22",
@@ -525,8 +525,8 @@
  "VA": {
   "rain": {
    "date": "2026-12-23",
-   "name": "NR BLACKSBURG",
-   "v": 0.28
+   "name": "NR MEADOWS OF DAN",
+   "v": 0.42
   },
   "snow": {
    "date": "2026-12-17",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "CHEHALIS",
-   "v": 0.09
+   "v": 0.16
   },
   "snow": {
    "date": "2026-12-22",
