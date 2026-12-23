@@ -110,8 +110,8 @@
  "GA": {
   "rain": {
    "date": "2026-12-23",
-   "name": "ATTAPULGUS",
-   "v": 4.01
+   "name": "NR NEWTON",
+   "v": 4.58
   },
   "snow": {
    "date": "2026-12-17",
@@ -134,8 +134,8 @@
   },
   "snow": {
    "date": "2026-12-23",
-   "name": "NR WEST DES MOINES",
-   "v": 11.0
+   "name": "WINTERSET",
+   "v": 14.3
   }
  },
  "ID": {
@@ -202,7 +202,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "BOGALUSA",
-   "v": 2.88
+   "v": 3.0
   },
   "snow": {
    "date": "2026-01-25",
@@ -266,8 +266,8 @@
   },
   "snow": {
    "date": "2026-12-23",
-   "name": "NR ROCHESTER",
-   "v": 6.0
+   "name": "CHATFIELD",
+   "v": 7.7
   }
  },
  "MO": {
@@ -393,8 +393,8 @@
  "NY": {
   "rain": {
    "date": "2026-12-23",
-   "name": "NR FRANKLIN",
-   "v": 0.12
+   "name": "NIAGARA FALLS",
+   "v": 0.14
   },
   "snow": {
    "date": "2026-12-22",
@@ -514,7 +514,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "NR FREMONT",
-   "v": 0.06
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-22",
@@ -562,11 +562,11 @@
   "rain": {
    "date": "2026-12-23",
    "name": "PRAIRIE DU CHIEN",
-   "v": 1.03
+   "v": 1.04
   },
   "snow": {
    "date": "2026-12-23",
-   "name": "NR MONTANA",
+   "name": "MENOMONIE",
    "v": 4.0
   }
  },
