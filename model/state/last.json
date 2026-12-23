@@ -14,8 +14,8 @@
  "AL": {
   "rain": {
    "date": "2026-12-23",
-   "name": "MOBILE",
-   "v": 7.66
+   "name": "BREWTON",
+   "v": 7.88
   },
   "snow": {
    "date": "2026-03-16",
@@ -63,7 +63,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "NR LYONS",
-   "v": 0.06
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-22",
@@ -99,7 +99,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "VERNON",
-   "v": 5.23
+   "v": 6.75
   },
   "snow": {
    "date": "2026-01-18",
@@ -226,7 +226,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "BLOOMINGTON",
-   "v": 0.16
+   "v": 0.17
   },
   "snow": {
    "date": "2026-12-19",
@@ -274,7 +274,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "VAN BUREN",
-   "v": 0.93
+   "v": 0.95
   },
   "snow": {
    "date": "2026-12-23",
@@ -344,9 +344,9 @@
  },
  "NH": {
   "rain": {
-   "date": "2026-12-22",
-   "name": "CENTER OSSIPEE",
-   "v": 0.11
+   "date": "2026-12-23",
+   "name": "NR LOUDON",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-21",
@@ -358,7 +358,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "MILLSTONE",
-   "v": 0.05
+   "v": 0.06
   },
   "snow": {
    "date": "2026-03-12",
@@ -370,12 +370,12 @@
   "rain": {
    "date": "2026-12-23",
    "name": "NR SAN CRISTOBAL",
-   "v": 0.05
+   "v": 0.06
   },
   "snow": {
-   "date": "2026-12-22",
-   "name": "NR SANTA FE SKI AREA",
-   "v": 11.0
+   "date": "2026-12-23",
+   "name": "NR SANTA FE",
+   "v": 13.0
   }
  },
  "NV": {
@@ -394,7 +394,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "NR FRANKLIN",
-   "v": 0.07
+   "v": 0.11
   },
   "snow": {
    "date": "2026-12-22",
@@ -526,7 +526,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "NR MEADOWS OF DAN",
-   "v": 0.64
+   "v": 0.66
   },
   "snow": {
    "date": "2026-12-17",
@@ -562,12 +562,12 @@
   "rain": {
    "date": "2026-12-23",
    "name": "PRAIRIE DU CHIEN",
-   "v": 0.98
+   "v": 0.99
   },
   "snow": {
    "date": "2026-12-23",
-   "name": "NR BUTTERNUT",
-   "v": 2.0
+   "name": "NR MONTANA",
+   "v": 4.0
   }
  },
  "WV": {
