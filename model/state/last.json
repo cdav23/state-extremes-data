@@ -15,7 +15,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "MOBILE",
-   "v": 5.1
+   "v": 5.35
   },
   "snow": {
    "date": "2026-03-16",
@@ -27,7 +27,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "NR OLA",
-   "v": 1.4
+   "v": 1.42
   },
   "snow": {
    "date": "2026-12-15",
@@ -99,7 +99,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "NR EAST MILTON",
-   "v": 1.44
+   "v": 1.46
   },
   "snow": {
    "date": "2026-01-18",
@@ -110,8 +110,8 @@
  "GA": {
   "rain": {
    "date": "2026-12-23",
-   "name": "AMERICUS",
-   "v": 1.05
+   "name": "LA GRANGE",
+   "v": 1.37
   },
   "snow": {
    "date": "2026-12-17",
@@ -165,8 +165,8 @@
  "IN": {
   "rain": {
    "date": "2026-12-23",
-   "name": "DAVIESS CITY",
-   "v": 0.36
+   "name": "CANNELTON",
+   "v": 0.68
   },
   "snow": {
    "date": "2026-12-16",
@@ -178,19 +178,19 @@
   "rain": {
    "date": "2026-12-23",
    "name": "NR OVERLAND PARK",
-   "v": 0.56
+   "v": 0.57
   },
   "snow": {
    "date": "2026-12-23",
    "name": "NR FT. DODGE",
-   "v": 6.7
+   "v": 11.0
   }
  },
  "KY": {
   "rain": {
    "date": "2026-12-23",
    "name": "HENDERSON CITY",
-   "v": 0.62
+   "v": 0.67
   },
   "snow": {
    "date": "2026-12-18",
@@ -261,8 +261,8 @@
  "MN": {
   "rain": {
    "date": "2026-12-23",
-   "name": "NR HOUSTON",
-   "v": 0.26
+   "name": "BROWNSVILLE",
+   "v": 0.36
   },
   "snow": {
    "date": "2026-12-22",
@@ -286,7 +286,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "NR BILOXI",
-   "v": 2.17
+   "v": 2.3
   },
   "snow": {
    "date": "2026-01-24",
@@ -309,8 +309,8 @@
  "NC": {
   "rain": {
    "date": "2026-12-23",
-   "name": "NR MOCKSVILLE",
-   "v": 0.55
+   "name": "NR ROSMAN",
+   "v": 0.59
   },
   "snow": {
    "date": "2026-12-17",
@@ -465,8 +465,8 @@
  "SC": {
   "rain": {
    "date": "2026-12-23",
-   "name": "CLEMSON",
-   "v": 0.33
+   "name": "NR CAESARS HEAD",
+   "v": 0.42
   },
   "snow": {
    "date": "2026-12-17",
@@ -489,8 +489,8 @@
  "TN": {
   "rain": {
    "date": "2026-12-23",
-   "name": "NR ADAMS",
-   "v": 0.61
+   "name": "CLARKSVILLE",
+   "v": 0.62
   },
   "snow": {
    "date": "2026-12-17",
@@ -501,8 +501,8 @@
  "TX": {
   "rain": {
    "date": "2026-12-23",
-   "name": "EAST BERNARD",
-   "v": 0.6
+   "name": "NR ATASCOCITA",
+   "v": 1.36
   },
   "snow": {
    "date": "2026-12-22",
@@ -562,7 +562,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "PRAIRIE DU CHIEN",
-   "v": 0.65
+   "v": 0.85
   },
   "snow": {
    "date": "2026-12-20",
@@ -574,7 +574,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "NR HILLSBORO",
-   "v": 0.16
+   "v": 0.24
   },
   "snow": {
    "date": "2026-12-19",
