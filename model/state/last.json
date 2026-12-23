@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-22",
    "name": "PORTAGE GLACIER CENTER",
-   "v": 2.22
+   "v": 2.32
   },
   "snow": {
    "date": "2026-12-20",
@@ -99,7 +99,7 @@
   "rain": {
    "date": "2026-12-22",
    "name": "PENSACOLA",
-   "v": 2.5
+   "v": 2.69
   },
   "snow": {
    "date": "2026-01-18",
@@ -129,8 +129,8 @@
  "IA": {
   "rain": {
    "date": "2026-12-22",
-   "name": "PALO",
-   "v": 0.05
+   "name": "LAMONI",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-17",
@@ -177,8 +177,8 @@
  "KS": {
   "rain": {
    "date": "2026-12-22",
-   "name": "IOLA",
-   "v": 0.6
+   "name": "PARSONS",
+   "v": 0.86
   },
   "snow": {
    "date": "2026-05-06",
@@ -201,8 +201,8 @@
  "LA": {
   "rain": {
    "date": "2026-12-22",
-   "name": "DEQUINCY",
-   "v": 2.77
+   "name": "COLFAX",
+   "v": 3.2
   },
   "snow": {
    "date": "2026-01-25",
@@ -262,7 +262,7 @@
   "rain": {
    "date": "2026-12-22",
    "name": "ORR",
-   "v": 0.21
+   "v": 0.25
   },
   "snow": {
    "date": "2026-12-22",
@@ -273,8 +273,8 @@
  "MO": {
   "rain": {
    "date": "2026-12-22",
-   "name": "LEE S SUMMIT",
-   "v": 0.23
+   "name": "ST JOSEPH",
+   "v": 0.43
   },
   "snow": {
    "date": "2026-12-15",
@@ -322,7 +322,7 @@
   "rain": {
    "date": "2026-12-22",
    "name": "MINOT",
-   "v": 0.06
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-06",
@@ -490,7 +490,7 @@
   "rain": {
    "date": "2026-12-22",
    "name": "MILLINGTON",
-   "v": 0.59
+   "v": 0.67
   },
   "snow": {
    "date": "2026-12-17",
@@ -501,8 +501,8 @@
  "TX": {
   "rain": {
    "date": "2026-12-22",
-   "name": "NR HULL",
-   "v": 2.76
+   "name": "HENDERSON",
+   "v": 3.2
   },
   "snow": {
    "date": "2026-12-13",
@@ -514,7 +514,7 @@
   "rain": {
    "date": "2026-12-22",
    "name": "SALT LAKE CITY",
-   "v": 0.2
+   "v": 0.21
   },
   "snow": {
    "date": "2026-12-22",
