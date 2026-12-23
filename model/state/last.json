@@ -110,8 +110,8 @@
  "GA": {
   "rain": {
    "date": "2026-12-23",
-   "name": "LUMPKIN",
-   "v": 2.08
+   "name": "FORT GAINES",
+   "v": 2.59
   },
   "snow": {
    "date": "2026-12-17",
@@ -123,7 +123,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "HILO",
-   "v": 0.1
+   "v": 0.11
   }
  },
  "IA": {
@@ -266,8 +266,8 @@
   },
   "snow": {
    "date": "2026-12-23",
-   "name": "NR LA PRAIRIE",
-   "v": 5.0
+   "name": "COLERAINE",
+   "v": 5.2
   }
  },
  "MO": {
@@ -368,9 +368,9 @@
  },
  "NM": {
   "rain": {
-   "date": "2026-12-22",
-   "name": "SANTA",
-   "v": 0.44
+   "date": "2026-12-23",
+   "name": "NR SAN CRISTOBAL",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-22",
@@ -392,9 +392,9 @@
  },
  "NY": {
   "rain": {
-   "date": "2026-12-22",
-   "name": "UNADILLA FORKS",
-   "v": 0.12
+   "date": "2026-12-23",
+   "name": "NR FRANKLIN",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-22",
@@ -526,7 +526,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "NR MEADOWS OF DAN",
-   "v": 0.62
+   "v": 0.64
   },
   "snow": {
    "date": "2026-12-17",
