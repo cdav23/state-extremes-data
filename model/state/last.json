@@ -15,7 +15,7 @@
   "rain": {
    "date": "2026-12-22",
    "name": "FOLEY",
-   "v": 1.49
+   "v": 1.5
   },
   "snow": {
    "date": "2026-03-16",
@@ -177,8 +177,8 @@
  "KS": {
   "rain": {
    "date": "2026-12-22",
-   "name": "PARSONS",
-   "v": 0.86
+   "name": "INDEPENDENCE",
+   "v": 0.93
   },
   "snow": {
    "date": "2026-05-06",
