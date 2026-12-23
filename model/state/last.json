@@ -273,8 +273,8 @@
  "MO": {
   "rain": {
    "date": "2026-12-23",
-   "name": "VAN BUREN",
-   "v": 0.98
+   "name": "POPULAR BLUFF",
+   "v": 1.03
   },
   "snow": {
    "date": "2026-12-23",
@@ -309,8 +309,8 @@
  "NC": {
   "rain": {
    "date": "2026-12-23",
-   "name": "HIGHLANDS",
-   "v": 2.66
+   "name": "NR BREVARD",
+   "v": 2.72
   },
   "snow": {
    "date": "2026-12-17",
