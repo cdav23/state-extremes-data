@@ -123,7 +123,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "NR KAPALUA",
-   "v": 0.13
+   "v": 0.14
   }
  },
  "IA": {
@@ -345,8 +345,8 @@
  "NH": {
   "rain": {
    "date": "2026-12-23",
-   "name": "NR COLEBROOK",
-   "v": 0.12
+   "name": "NR LOUDON",
+   "v": 0.1
   },
   "snow": {
    "date": "2026-12-21",
@@ -574,7 +574,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "NR MARLINTON",
-   "v": 1.16
+   "v": 1.24
   },
   "snow": {
    "date": "2026-12-19",
