@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "NR HOLLIS",
-   "v": 1.28
+   "v": 1.53
   },
   "snow": {
    "date": "2026-12-23",
@@ -98,8 +98,8 @@
  "FL": {
   "rain": {
    "date": "2026-12-23",
-   "name": "MILTON",
-   "v": 4.45
+   "name": "VERNON",
+   "v": 5.23
   },
   "snow": {
    "date": "2026-01-18",
@@ -110,8 +110,8 @@
  "GA": {
   "rain": {
    "date": "2026-12-23",
-   "name": "AMERICUS",
-   "v": 2.0
+   "name": "LUMPKIN",
+   "v": 2.08
   },
   "snow": {
    "date": "2026-12-17",
@@ -189,8 +189,8 @@
  "KY": {
   "rain": {
    "date": "2026-12-23",
-   "name": "HENDERSON CITY",
-   "v": 0.67
+   "name": "PADUCAH",
+   "v": 1.46
   },
   "snow": {
    "date": "2026-12-18",
@@ -249,8 +249,8 @@
  "MI": {
   "rain": {
    "date": "2026-12-23",
-   "name": "NR ITHACA",
-   "v": 8.4
+   "name": "MENDON",
+   "v": 9.3
   },
   "snow": {
    "date": "2026-12-20",
@@ -262,7 +262,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "NR HOKAH",
-   "v": 0.78
+   "v": 0.87
   },
   "snow": {
    "date": "2026-12-23",
@@ -310,7 +310,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "HIGHLANDS",
-   "v": 1.73
+   "v": 2.13
   },
   "snow": {
    "date": "2026-12-17",
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "NR HEBO",
-   "v": 0.42
+   "v": 0.5
   },
   "snow": {
    "date": "2026-12-22",
@@ -489,8 +489,8 @@
  "TN": {
   "rain": {
    "date": "2026-12-23",
-   "name": "PETROS",
-   "v": 0.72
+   "name": "PALMERSVILLE",
+   "v": 0.91
   },
   "snow": {
    "date": "2026-12-17",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "NR PE ELL",
-   "v": 0.33
+   "v": 0.38
   },
   "snow": {
    "date": "2026-12-22",
@@ -567,7 +567,7 @@
   "snow": {
    "date": "2026-12-23",
    "name": "NR BUTTERNUT",
-   "v": 1.6
+   "v": 2.0
   }
  },
  "WV": {
