@@ -15,7 +15,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "MOBILE",
-   "v": 7.1
+   "v": 7.42
   },
   "snow": {
    "date": "2026-03-16",
@@ -98,8 +98,8 @@
  "FL": {
   "rain": {
    "date": "2026-12-23",
-   "name": "MILTON",
-   "v": 3.95
+   "name": "NR WALLACE",
+   "v": 4.04
   },
   "snow": {
    "date": "2026-01-18",
@@ -110,8 +110,8 @@
  "GA": {
   "rain": {
    "date": "2026-12-23",
-   "name": "FORT GAINES",
-   "v": 1.88
+   "name": "AMERICUS",
+   "v": 2.0
   },
   "snow": {
    "date": "2026-12-17",
@@ -129,8 +129,8 @@
  "IA": {
   "rain": {
    "date": "2026-12-23",
-   "name": "DES MOINES",
-   "v": 1.64
+   "name": "INDEPENDENCE",
+   "v": 0.83
   },
   "snow": {
    "date": "2026-12-17",
@@ -153,8 +153,8 @@
  "IL": {
   "rain": {
    "date": "2026-12-23",
-   "name": "MOUNT VERNON",
-   "v": 1.09
+   "name": "MATTOON",
+   "v": 1.2
   },
   "snow": {
    "date": "2026-12-17",
@@ -178,7 +178,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "TOPEKA",
-   "v": 0.71
+   "v": 0.72
   },
   "snow": {
    "date": "2026-12-23",
@@ -286,7 +286,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "PASCAGOULA",
-   "v": 3.68
+   "v": 3.7
   },
   "snow": {
    "date": "2026-01-24",
@@ -406,7 +406,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "HAMILTON",
-   "v": 0.53
+   "v": 0.66
   },
   "snow": {
    "date": "2026-12-19",
@@ -466,7 +466,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "NR CAESARS HEAD",
-   "v": 1.29
+   "v": 1.87
   },
   "snow": {
    "date": "2026-12-17",
@@ -489,8 +489,8 @@
  "TN": {
   "rain": {
    "date": "2026-12-23",
-   "name": "NR GATLINBURG",
-   "v": 0.67
+   "name": "PETROS",
+   "v": 0.72
   },
   "snow": {
    "date": "2026-12-17",
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2026-12-23",
-   "name": "CHEHALIS",
-   "v": 0.27
+   "name": "NR PE ELL",
+   "v": 0.33
   },
   "snow": {
    "date": "2026-12-22",
@@ -562,7 +562,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "PRAIRIE DU CHIEN",
-   "v": 0.92
+   "v": 0.97
   },
   "snow": {
    "date": "2026-12-23",
