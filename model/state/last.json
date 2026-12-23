@@ -97,9 +97,9 @@
  },
  "FL": {
   "rain": {
-   "date": "2026-12-22",
-   "name": "PENSACOLA",
-   "v": 2.71
+   "date": "2026-12-23",
+   "name": "VERNON",
+   "v": 0.31
   },
   "snow": {
    "date": "2026-01-18",
@@ -110,8 +110,8 @@
  "GA": {
   "rain": {
    "date": "2026-12-23",
-   "name": "NR DAWSONVILLE",
-   "v": 0.07
+   "name": "CAMILLA",
+   "v": 0.11
   },
   "snow": {
    "date": "2026-12-17",
@@ -188,9 +188,9 @@
  },
  "KY": {
   "rain": {
-   "date": "2026-12-22",
-   "name": "WICKLIFFE",
-   "v": 0.08
+   "date": "2026-12-23",
+   "name": "PADUCAH",
+   "v": 0.49
   },
   "snow": {
    "date": "2026-12-18",
@@ -248,9 +248,9 @@
  },
  "MI": {
   "rain": {
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "name": "HICKORY CORNERS",
-   "v": 1.3
+   "v": 1.5
   },
   "snow": {
    "date": "2026-12-20",
@@ -286,7 +286,7 @@
   "rain": {
    "date": "2026-12-22",
    "name": "GULFPORT",
-   "v": 1.41
+   "v": 2.16
   },
   "snow": {
    "date": "2026-01-24",
@@ -309,8 +309,8 @@
  "NC": {
   "rain": {
    "date": "2026-12-23",
-   "name": "NR ROSMAN",
-   "v": 0.08
+   "name": "CHARLOTTE",
+   "v": 0.18
   },
   "snow": {
    "date": "2026-12-17",
@@ -464,9 +464,9 @@
  },
  "SC": {
   "rain": {
-   "date": "2026-12-22",
-   "name": "BLACKVILLE",
-   "v": 0.62
+   "date": "2026-12-23",
+   "name": "CLEMSON",
+   "v": 0.1
   },
   "snow": {
    "date": "2026-12-17",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-22",
    "name": "NR RYDERWOOD",
-   "v": 0.95
+   "v": 0.97
   },
   "snow": {
    "date": "2026-12-22",
