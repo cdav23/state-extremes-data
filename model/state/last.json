@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "NR HOLLIS",
-   "v": 2.36
+   "v": 2.4
   },
   "snow": {
    "date": "2026-12-23",
@@ -38,8 +38,8 @@
  "AZ": {
   "rain": {
    "date": "2026-12-23",
-   "name": "NR ALPINE",
-   "v": 0.07
+   "name": "NR MORENCI",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-23",
@@ -110,8 +110,8 @@
  "GA": {
   "rain": {
    "date": "2026-12-23",
-   "name": "NR NEWTON",
-   "v": 4.58
+   "name": "NR BRINSON",
+   "v": 4.73
   },
   "snow": {
    "date": "2026-12-17",
@@ -154,7 +154,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "NR SIMPSON",
-   "v": 1.57
+   "v": 1.66
   },
   "snow": {
    "date": "2026-12-17",
@@ -226,7 +226,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "BLOOMINGTON",
-   "v": 0.17
+   "v": 0.18
   },
   "snow": {
    "date": "2026-12-19",
@@ -296,9 +296,9 @@
  },
  "MT": {
   "rain": {
-   "date": "2026-12-22",
-   "name": "ST. REGIS",
-   "v": 0.27
+   "date": "2026-12-23",
+   "name": "NR VICTOR",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-22",
@@ -309,8 +309,8 @@
  "NC": {
   "rain": {
    "date": "2026-12-23",
-   "name": "HIGHLANDS",
-   "v": 2.88
+   "name": "NR ROSMAN",
+   "v": 2.99
   },
   "snow": {
    "date": "2026-12-17",
@@ -370,7 +370,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "NR LAS VEGAS",
-   "v": 0.1
+   "v": 0.21
   },
   "snow": {
    "date": "2026-12-23",
@@ -393,8 +393,8 @@
  "NY": {
   "rain": {
    "date": "2026-12-23",
-   "name": "HARTWICK",
-   "v": 0.12
+   "name": "NIAGARA FALLS",
+   "v": 0.3
   },
   "snow": {
    "date": "2026-12-22",
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "NR HEBO",
-   "v": 0.74
+   "v": 0.82
   },
   "snow": {
    "date": "2026-12-22",
@@ -441,8 +441,8 @@
  "PA": {
   "rain": {
    "date": "2026-12-23",
-   "name": "NEW CASTLE",
-   "v": 0.37
+   "name": "CAMBRIDGE SPRINGS",
+   "v": 0.44
   },
   "snow": {
    "date": "2026-12-19",
@@ -466,7 +466,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "NR CAESARS HEAD",
-   "v": 2.95
+   "v": 2.96
   },
   "snow": {
    "date": "2026-12-17",
@@ -490,7 +490,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "FOWLKES",
-   "v": 2.29
+   "v": 2.4
   },
   "snow": {
    "date": "2026-12-17",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "NR PE ELL",
-   "v": 0.52
+   "v": 0.57
   },
   "snow": {
    "date": "2026-12-22",
