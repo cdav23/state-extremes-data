@@ -3,12 +3,12 @@
   "rain": {
    "date": "2026-12-23",
    "name": "NR HOLLIS",
-   "v": 2.4
+   "v": 2.41
   },
   "snow": {
    "date": "2026-12-23",
-   "name": "NR KLUKWAN",
-   "v": 8.0
+   "name": "NR MOSQUITO LAKE",
+   "v": 9.0
   }
  },
  "AL": {
@@ -99,7 +99,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "TRI",
-   "v": 9.34
+   "v": 9.71
   },
   "snow": {
    "date": "2026-01-18",
@@ -122,8 +122,8 @@
  "HI": {
   "rain": {
    "date": "2026-12-23",
-   "name": "HILO",
-   "v": 0.11
+   "name": "NR KAPALUA",
+   "v": 0.13
   }
  },
  "IA": {
@@ -226,7 +226,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "BLOOMINGTON",
-   "v": 0.18
+   "v": 0.19
   },
   "snow": {
    "date": "2026-12-19",
@@ -309,8 +309,8 @@
  "NC": {
   "rain": {
    "date": "2026-12-23",
-   "name": "NR ROSMAN",
-   "v": 2.99
+   "name": "SPARTA",
+   "v": 3.29
   },
   "snow": {
    "date": "2026-12-17",
@@ -345,8 +345,8 @@
  "NH": {
   "rain": {
    "date": "2026-12-23",
-   "name": "NR LOUDON",
-   "v": 0.1
+   "name": "NR COLEBROOK",
+   "v": 0.12
   },
   "snow": {
    "date": "2026-12-21",
@@ -370,7 +370,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "NR LAS VEGAS",
-   "v": 0.21
+   "v": 0.22
   },
   "snow": {
    "date": "2026-12-23",
@@ -382,7 +382,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "GLENBROOK",
-   "v": 0.12
+   "v": 0.24
   },
   "snow": {
    "date": "2026-12-21",
@@ -406,7 +406,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "CANDLEWOOD LAKE",
-   "v": 1.11
+   "v": 1.27
   },
   "snow": {
    "date": "2026-12-19",
@@ -441,8 +441,8 @@
  "PA": {
   "rain": {
    "date": "2026-12-23",
-   "name": "CAMBRIDGE SPRINGS",
-   "v": 0.44
+   "name": "HERMITAGE",
+   "v": 0.5
   },
   "snow": {
    "date": "2026-12-19",
@@ -466,7 +466,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "NR CAESARS HEAD",
-   "v": 2.96
+   "v": 3.08
   },
   "snow": {
    "date": "2026-12-17",
@@ -537,7 +537,7 @@
  "VT": {
   "rain": {
    "date": "2026-12-23",
-   "name": "NR CHIMNEY HILL",
+   "name": "RICHFORD",
    "v": 0.17
   },
   "snow": {
@@ -562,11 +562,11 @@
   "rain": {
    "date": "2026-12-23",
    "name": "PRAIRIE DU CHIEN",
-   "v": 1.06
+   "v": 1.08
   },
   "snow": {
    "date": "2026-12-23",
-   "name": "DURAND",
+   "name": "NR CAMERON",
    "v": 5.0
   }
  },
@@ -574,7 +574,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "NR MARLINTON",
-   "v": 1.04
+   "v": 1.16
   },
   "snow": {
    "date": "2026-12-19",
@@ -586,7 +586,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "NR ALTA",
-   "v": 0.06
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-20",
