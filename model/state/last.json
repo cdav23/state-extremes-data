@@ -6,16 +6,16 @@
    "v": 1.28
   },
   "snow": {
-   "date": "2026-12-20",
-   "name": "NR ESTER",
-   "v": 1.1
+   "date": "2026-12-23",
+   "name": "NR KLUKWAN",
+   "v": 8.0
   }
  },
  "AL": {
   "rain": {
    "date": "2026-12-23",
    "name": "MOBILE",
-   "v": 7.05
+   "v": 7.06
   },
   "snow": {
    "date": "2026-03-16",
@@ -129,8 +129,8 @@
  "IA": {
   "rain": {
    "date": "2026-12-23",
-   "name": "CEDAR RAPIDS",
-   "v": 0.78
+   "name": "DES MOINES",
+   "v": 1.64
   },
   "snow": {
    "date": "2026-12-17",
@@ -153,8 +153,8 @@
  "IL": {
   "rain": {
    "date": "2026-12-23",
-   "name": "EFFINGHAM",
-   "v": 0.99
+   "name": "MOUNT VERNON",
+   "v": 1.09
   },
   "snow": {
    "date": "2026-12-17",
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "NR HEBO",
-   "v": 0.33
+   "v": 0.42
   },
   "snow": {
    "date": "2026-12-22",
