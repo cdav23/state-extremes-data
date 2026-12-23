@@ -62,8 +62,8 @@
  "CO": {
   "rain": {
    "date": "2026-12-23",
-   "name": "NR BATTLEMENT MESA",
-   "v": 0.75
+   "name": "NR MEEKER",
+   "v": 0.22
   },
   "snow": {
    "date": "2026-12-23",
@@ -189,8 +189,8 @@
  "KY": {
   "rain": {
    "date": "2026-12-23",
-   "name": "MARION",
-   "v": 1.82
+   "name": "PADUCAH",
+   "v": 1.98
   },
   "snow": {
    "date": "2026-12-18",
@@ -202,7 +202,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "BOGALUSA",
-   "v": 2.14
+   "v": 2.88
   },
   "snow": {
    "date": "2026-01-25",
@@ -309,8 +309,8 @@
  "NC": {
   "rain": {
    "date": "2026-12-23",
-   "name": "HIGHLANDS",
-   "v": 2.79
+   "name": "NR BREVARD",
+   "v": 2.83
   },
   "snow": {
    "date": "2026-12-17",
@@ -333,8 +333,8 @@
  "NE": {
   "rain": {
    "date": "2026-12-23",
-   "name": "FALLS CITY",
-   "v": 0.08
+   "name": "KRAMER",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-23",
@@ -358,7 +358,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "MILLSTONE",
-   "v": 0.06
+   "v": 0.07
   },
   "snow": {
    "date": "2026-03-12",
@@ -393,8 +393,8 @@
  "NY": {
   "rain": {
    "date": "2026-12-23",
-   "name": "NR OLD FORGE",
-   "v": 0.08
+   "name": "NR FRANKLIN",
+   "v": 0.12
   },
   "snow": {
    "date": "2026-12-22",
@@ -526,7 +526,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "NR MEADOWS OF DAN",
-   "v": 0.84
+   "v": 1.17
   },
   "snow": {
    "date": "2026-12-17",
