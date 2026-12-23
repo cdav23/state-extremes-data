@@ -14,8 +14,8 @@
  "AL": {
   "rain": {
    "date": "2026-12-23",
-   "name": "MOBILE",
-   "v": 0.09
+   "name": "PRATTVILLE",
+   "v": 0.29
   },
   "snow": {
    "date": "2026-03-16",
@@ -26,8 +26,8 @@
  "AR": {
   "rain": {
    "date": "2026-12-23",
-   "name": "CHEROKEE CITY",
-   "v": 0.27
+   "name": "NR OLA",
+   "v": 0.81
   },
   "snow": {
    "date": "2026-12-15",
@@ -129,8 +129,8 @@
  "IA": {
   "rain": {
    "date": "2026-12-23",
-   "name": "BELLE PLAINE",
-   "v": 0.24
+   "name": "NR PELLA",
+   "v": 0.33
   },
   "snow": {
    "date": "2026-12-17",
@@ -153,8 +153,8 @@
  "IL": {
   "rain": {
    "date": "2026-12-23",
-   "name": "GRAND TOWER",
-   "v": 0.2
+   "name": "MOUNT VERNON",
+   "v": 0.43
   },
   "snow": {
    "date": "2026-12-17",
@@ -189,8 +189,8 @@
  "KY": {
   "rain": {
    "date": "2026-12-23",
-   "name": "MARION",
-   "v": 0.44
+   "name": "HENDERSON CITY",
+   "v": 0.52
   },
   "snow": {
    "date": "2026-12-18",
@@ -201,8 +201,8 @@
  "LA": {
   "rain": {
    "date": "2026-12-23",
-   "name": "BROWNFIELDS",
-   "v": 0.15
+   "name": "BOGALUSA",
+   "v": 0.65
   },
   "snow": {
    "date": "2026-01-25",
@@ -249,8 +249,8 @@
  "MI": {
   "rain": {
    "date": "2026-12-23",
-   "name": "NR VERMONTVILLE",
-   "v": 3.3
+   "name": "EAST LANSING",
+   "v": 4.3
   },
   "snow": {
    "date": "2026-12-20",
@@ -273,8 +273,8 @@
  "MO": {
   "rain": {
    "date": "2026-12-23",
-   "name": "NR GRANDVIEW",
-   "v": 0.2
+   "name": "CLINTON",
+   "v": 0.48
   },
   "snow": {
    "date": "2026-12-15",
@@ -417,8 +417,8 @@
  "OK": {
   "rain": {
    "date": "2026-12-23",
-   "name": "NR CLOUD CREEK",
-   "v": 0.22
+   "name": "NR HOCHATOWN",
+   "v": 0.53
   },
   "snow": {
    "date": "2026-12-22",
@@ -489,8 +489,8 @@
  "TN": {
   "rain": {
    "date": "2026-12-23",
-   "name": "NR NASHVILLE-DAVIDSON",
-   "v": 0.19
+   "name": "MCEWEN",
+   "v": 0.38
   },
   "snow": {
    "date": "2026-12-17",
@@ -501,8 +501,8 @@
  "TX": {
   "rain": {
    "date": "2026-12-23",
-   "name": "HELOTES",
-   "v": 0.16
+   "name": "NEW BRAUNFELS",
+   "v": 0.4
   },
   "snow": {
    "date": "2026-12-22",
@@ -524,9 +524,9 @@
  },
  "VA": {
   "rain": {
-   "date": "2026-12-22",
-   "name": "LEESYLVANIA",
-   "v": 0.08
+   "date": "2026-12-23",
+   "name": "NR CANA",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-17",
@@ -560,9 +560,9 @@
  },
  "WI": {
   "rain": {
-   "date": "2026-12-22",
-   "name": "WOODRUFF",
-   "v": 0.25
+   "date": "2026-12-23",
+   "name": "WAUTOMA",
+   "v": 0.15
   },
   "snow": {
    "date": "2026-12-20",
