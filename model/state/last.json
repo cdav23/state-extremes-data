@@ -39,7 +39,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "NR MORENCI",
-   "v": 0.08
+   "v": 0.1
   },
   "snow": {
    "date": "2026-12-23",
@@ -51,7 +51,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "NR MARKLEEVILLE",
-   "v": 0.62
+   "v": 0.67
   },
   "snow": {
    "date": "2026-12-21",
@@ -110,8 +110,8 @@
  "GA": {
   "rain": {
    "date": "2026-12-23",
-   "name": "NR BRINSON",
-   "v": 4.73
+   "name": "NR NEWTON",
+   "v": 5.8
   },
   "snow": {
    "date": "2026-12-17",
@@ -202,7 +202,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "BOGALUSA",
-   "v": 3.0
+   "v": 3.01
   },
   "snow": {
    "date": "2026-01-25",
@@ -285,8 +285,8 @@
  "MS": {
   "rain": {
    "date": "2026-12-23",
-   "name": "NR BELZONI",
-   "v": 4.0
+   "name": "NR ISOLA",
+   "v": 18.71
   },
   "snow": {
    "date": "2026-01-24",
@@ -345,8 +345,8 @@
  "NH": {
   "rain": {
    "date": "2026-12-23",
-   "name": "NR COLEBROOK",
-   "v": 0.09
+   "name": "NR LOUDON",
+   "v": 0.1
   },
   "snow": {
    "date": "2026-12-21",
@@ -358,7 +358,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "MILLSTONE",
-   "v": 0.07
+   "v": 0.09
   },
   "snow": {
    "date": "2026-03-12",
@@ -381,8 +381,8 @@
  "NV": {
   "rain": {
    "date": "2026-12-23",
-   "name": "RENO",
-   "v": 0.09
+   "name": "GLENBROOK",
+   "v": 0.12
   },
   "snow": {
    "date": "2026-12-21",
@@ -526,7 +526,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "NR MEADOWS OF DAN",
-   "v": 1.65
+   "v": 2.13
   },
   "snow": {
    "date": "2026-12-17",
@@ -537,8 +537,8 @@
  "VT": {
   "rain": {
    "date": "2026-12-23",
-   "name": "NR ARLINGTON",
-   "v": 0.2
+   "name": "NR CHIMNEY HILL",
+   "v": 0.17
   },
   "snow": {
    "date": "2026-12-22",
