@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "NR HOLLIS",
-   "v": 2.21
+   "v": 2.36
   },
   "snow": {
    "date": "2026-12-23",
@@ -50,8 +50,8 @@
  "CA": {
   "rain": {
    "date": "2026-12-23",
-   "name": "KIRKWOOD",
-   "v": 0.18
+   "name": "NR MARKLEEVILLE",
+   "v": 0.62
   },
   "snow": {
    "date": "2026-12-21",
@@ -111,7 +111,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "ATTAPULGUS",
-   "v": 3.98
+   "v": 4.01
   },
   "snow": {
    "date": "2026-12-17",
@@ -153,8 +153,8 @@
  "IL": {
   "rain": {
    "date": "2026-12-23",
-   "name": "METROPOLIS",
-   "v": 1.4
+   "name": "NR SIMPSON",
+   "v": 1.57
   },
   "snow": {
    "date": "2026-12-17",
@@ -237,8 +237,8 @@
  "ME": {
   "rain": {
    "date": "2026-12-23",
-   "name": "NR ROCKLAND",
-   "v": 0.06
+   "name": "NR GREENVILLE",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-22",
@@ -266,7 +266,7 @@
   },
   "snow": {
    "date": "2026-12-23",
-   "name": "STEWARTVILLE",
+   "name": "NR ROCHESTER",
    "v": 6.0
   }
  },
@@ -278,15 +278,15 @@
   },
   "snow": {
    "date": "2026-12-23",
-   "name": "NR HOPKINS",
-   "v": 5.0
+   "name": "MARYVILLE",
+   "v": 5.5
   }
  },
  "MS": {
   "rain": {
    "date": "2026-12-23",
-   "name": "PASCAGOULA",
-   "v": 3.72
+   "name": "NR ISOLA",
+   "v": 15.83
   },
   "snow": {
    "date": "2026-01-24",
@@ -309,8 +309,8 @@
  "NC": {
   "rain": {
    "date": "2026-12-23",
-   "name": "NR BREVARD",
-   "v": 2.83
+   "name": "HIGHLANDS",
+   "v": 2.85
   },
   "snow": {
    "date": "2026-12-17",
@@ -345,8 +345,8 @@
  "NH": {
   "rain": {
    "date": "2026-12-23",
-   "name": "NR LOUDON",
-   "v": 0.08
+   "name": "NR COLEBROOK",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-21",
@@ -369,8 +369,8 @@
  "NM": {
   "rain": {
    "date": "2026-12-23",
-   "name": "NR SAN CRISTOBAL",
-   "v": 0.09
+   "name": "NR LAS VEGAS",
+   "v": 0.1
   },
   "snow": {
    "date": "2026-12-23",
@@ -393,8 +393,8 @@
  "NY": {
   "rain": {
    "date": "2026-12-23",
-   "name": "WORCESTER",
-   "v": 0.17
+   "name": "NR FRANKLIN",
+   "v": 0.12
   },
   "snow": {
    "date": "2026-12-22",
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "NR HEBO",
-   "v": 0.68
+   "v": 0.74
   },
   "snow": {
    "date": "2026-12-22",
@@ -490,7 +490,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "FOWLKES",
-   "v": 2.05
+   "v": 2.29
   },
   "snow": {
    "date": "2026-12-17",
@@ -536,9 +536,9 @@
  },
  "VT": {
   "rain": {
-   "date": "2026-12-21",
-   "name": "MORRISVILLE",
-   "v": 0.35
+   "date": "2026-12-23",
+   "name": "RICHFORD",
+   "v": 0.14
   },
   "snow": {
    "date": "2026-12-22",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "NR PE ELL",
-   "v": 0.49
+   "v": 0.52
   },
   "snow": {
    "date": "2026-12-22",
@@ -574,7 +574,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "NR MARLINTON",
-   "v": 0.56
+   "v": 0.84
   },
   "snow": {
    "date": "2026-12-19",
@@ -586,7 +586,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "NR ALTA",
-   "v": 0.05
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-20",
