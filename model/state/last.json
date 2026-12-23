@@ -62,8 +62,8 @@
  "CO": {
   "rain": {
    "date": "2026-12-23",
-   "name": "NR LYONS",
-   "v": 0.09
+   "name": "NR BATTLEMENT MESA",
+   "v": 0.75
   },
   "snow": {
    "date": "2026-12-23",
@@ -99,7 +99,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "VERNON",
-   "v": 6.75
+   "v": 6.84
   },
   "snow": {
    "date": "2026-01-18",
@@ -274,11 +274,11 @@
   "rain": {
    "date": "2026-12-23",
    "name": "VAN BUREN",
-   "v": 0.95
+   "v": 0.98
   },
   "snow": {
    "date": "2026-12-23",
-   "name": "SKIDMORE",
+   "name": "MARYVILLE",
    "v": 5.0
   }
  },
@@ -370,7 +370,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "NR SAN CRISTOBAL",
-   "v": 0.06
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-23",
@@ -526,7 +526,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "NR MEADOWS OF DAN",
-   "v": 0.66
+   "v": 0.84
   },
   "snow": {
    "date": "2026-12-17",
