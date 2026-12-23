@@ -42,9 +42,9 @@
    "v": 0.07
   },
   "snow": {
-   "date": "2026-12-22",
-   "name": "NR BELLEMONT (NWS FLA",
-   "v": 7.2
+   "date": "2026-12-23",
+   "name": "NR DOWNTOWN FLAGSTAFF",
+   "v": 5.0
   }
  },
  "CA": {
@@ -133,9 +133,9 @@
    "v": 0.83
   },
   "snow": {
-   "date": "2026-12-17",
-   "name": "NR MONTICELLO MUNICIP",
-   "v": 2.0
+   "date": "2026-12-23",
+   "name": "NR WEST DES MOINES",
+   "v": 11.0
   }
  },
  "ID": {
@@ -166,7 +166,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "EVANSVILLE",
-   "v": 1.59
+   "v": 1.65
   },
   "snow": {
    "date": "2026-12-16",
@@ -262,7 +262,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "NR HOKAH",
-   "v": 0.87
+   "v": 0.94
   },
   "snow": {
    "date": "2026-12-23",
@@ -277,8 +277,8 @@
    "v": 0.93
   },
   "snow": {
-   "date": "2026-12-15",
-   "name": "NR HOUSTON",
+   "date": "2026-12-23",
+   "name": "NR HOPKINS",
    "v": 5.0
   }
  },
@@ -418,7 +418,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "NR HOCHATOWN",
-   "v": 0.54
+   "v": 0.55
   },
   "snow": {
    "date": "2026-12-22",
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "NR HEBO",
-   "v": 0.5
+   "v": 0.56
   },
   "snow": {
    "date": "2026-12-22",
@@ -441,7 +441,7 @@
  "PA": {
   "rain": {
    "date": "2026-12-23",
-   "name": "PITTSBURGH",
+   "name": "MEADOWOOD",
    "v": 0.12
   },
   "snow": {
@@ -489,8 +489,8 @@
  "TN": {
   "rain": {
    "date": "2026-12-23",
-   "name": "PALMERSVILLE",
-   "v": 0.91
+   "name": "NR GATLINBURG",
+   "v": 1.22
   },
   "snow": {
    "date": "2026-12-17",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "NR PE ELL",
-   "v": 0.38
+   "v": 0.42
   },
   "snow": {
    "date": "2026-12-22",
@@ -562,7 +562,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "PRAIRIE DU CHIEN",
-   "v": 0.97
+   "v": 0.98
   },
   "snow": {
    "date": "2026-12-23",
