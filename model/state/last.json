@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-22",
    "name": "PORTAGE GLACIER CENTER",
-   "v": 2.55
+   "v": 2.66
   },
   "snow": {
    "date": "2026-12-20",
@@ -15,7 +15,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "MOBILE",
-   "v": 2.57
+   "v": 5.1
   },
   "snow": {
    "date": "2026-03-16",
@@ -26,8 +26,8 @@
  "AR": {
   "rain": {
    "date": "2026-12-23",
-   "name": "J LYNN HELMS",
-   "v": 1.06
+   "name": "NR OLA",
+   "v": 1.4
   },
   "snow": {
    "date": "2026-12-15",
@@ -98,8 +98,8 @@
  "FL": {
   "rain": {
    "date": "2026-12-23",
-   "name": "DUKE",
-   "v": 0.64
+   "name": "NR EAST MILTON",
+   "v": 1.44
   },
   "snow": {
    "date": "2026-01-18",
@@ -111,7 +111,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "AMERICUS",
-   "v": 0.7
+   "v": 1.05
   },
   "snow": {
    "date": "2026-12-17",
@@ -165,8 +165,8 @@
  "IN": {
   "rain": {
    "date": "2026-12-23",
-   "name": "GOSHEN",
-   "v": 0.17
+   "name": "DAVIESS CITY",
+   "v": 0.36
   },
   "snow": {
    "date": "2026-12-16",
@@ -177,8 +177,8 @@
  "KS": {
   "rain": {
    "date": "2026-12-23",
-   "name": "LAWRENCE",
-   "v": 0.54
+   "name": "NR OVERLAND PARK",
+   "v": 0.56
   },
   "snow": {
    "date": "2026-12-23",
@@ -190,7 +190,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "HENDERSON CITY",
-   "v": 0.58
+   "v": 0.62
   },
   "snow": {
    "date": "2026-12-18",
@@ -261,8 +261,8 @@
  "MN": {
   "rain": {
    "date": "2026-12-23",
-   "name": "BROWNSVILLE",
-   "v": 0.14
+   "name": "NR HOUSTON",
+   "v": 0.26
   },
   "snow": {
    "date": "2026-12-22",
@@ -274,7 +274,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "KANSAS CITY",
-   "v": 0.62
+   "v": 0.68
   },
   "snow": {
    "date": "2026-12-15",
@@ -285,8 +285,8 @@
  "MS": {
   "rain": {
    "date": "2026-12-23",
-   "name": "PASCAGOULA",
-   "v": 1.76
+   "name": "NR BILOXI",
+   "v": 2.17
   },
   "snow": {
    "date": "2026-01-24",
@@ -309,7 +309,7 @@
  "NC": {
   "rain": {
    "date": "2026-12-23",
-   "name": "NR MOCKSVILLE",
+   "name": "CHARLOTTE",
    "v": 0.51
   },
   "snow": {
@@ -466,7 +466,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "CLEMSON",
-   "v": 0.29
+   "v": 0.33
   },
   "snow": {
    "date": "2026-12-17",
@@ -501,8 +501,8 @@
  "TX": {
   "rain": {
    "date": "2026-12-23",
-   "name": "KYLE",
-   "v": 0.51
+   "name": "EAST BERNARD",
+   "v": 0.6
   },
   "snow": {
    "date": "2026-12-22",
@@ -525,8 +525,8 @@
  "VA": {
   "rain": {
    "date": "2026-12-23",
-   "name": "NR BLACKSBURG",
-   "v": 0.12
+   "name": "NR CANA",
+   "v": 0.13
   },
   "snow": {
    "date": "2026-12-17",
@@ -561,8 +561,8 @@
  "WI": {
   "rain": {
    "date": "2026-12-23",
-   "name": "WAUPACA",
-   "v": 0.29
+   "name": "PRAIRIE DU CHIEN",
+   "v": 0.65
   },
   "snow": {
    "date": "2026-12-20",
@@ -572,9 +572,9 @@
  },
  "WV": {
   "rain": {
-   "date": "2026-12-22",
-   "name": "VALLEY HEAD",
-   "v": 0.2
+   "date": "2026-12-23",
+   "name": "NR HILLSBORO",
+   "v": 0.16
   },
   "snow": {
    "date": "2026-12-19",
