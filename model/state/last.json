@@ -2,8 +2,8 @@
  "AK": {
   "rain": {
    "date": "2026-12-23",
-   "name": "NR SAXMAN",
-   "v": 0.59
+   "name": "HYDABURG",
+   "v": 0.66
   },
   "snow": {
    "date": "2026-12-20",
@@ -15,7 +15,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "MOBILE",
-   "v": 6.5
+   "v": 6.77
   },
   "snow": {
    "date": "2026-03-16",
@@ -99,7 +99,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "MILTON",
-   "v": 3.25
+   "v": 3.35
   },
   "snow": {
    "date": "2026-01-18",
@@ -111,7 +111,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "LA GRANGE",
-   "v": 1.41
+   "v": 1.42
   },
   "snow": {
    "date": "2026-12-17",
@@ -177,8 +177,8 @@
  "KS": {
   "rain": {
    "date": "2026-12-23",
-   "name": "NR OVERLAND PARK",
-   "v": 0.57
+   "name": "LAWRENCE",
+   "v": 0.58
   },
   "snow": {
    "date": "2026-12-23",
@@ -224,9 +224,9 @@
  },
  "MD": {
   "rain": {
-   "date": "2026-12-20",
-   "name": "OAKLAND",
-   "v": 0.17
+   "date": "2026-12-23",
+   "name": "CUMBERLAND",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-19",
@@ -285,8 +285,8 @@
  "MS": {
   "rain": {
    "date": "2026-12-23",
-   "name": "LONG BEACH",
-   "v": 2.46
+   "name": "PASCAGOULA",
+   "v": 2.59
   },
   "snow": {
    "date": "2026-01-24",
@@ -404,9 +404,9 @@
  },
  "OH": {
   "rain": {
-   "date": "2026-12-20",
-   "name": "PAINESVILLE",
-   "v": 0.16
+   "date": "2026-12-23",
+   "name": "CINCINNAT",
+   "v": 0.2
   },
   "snow": {
    "date": "2026-12-19",
@@ -465,7 +465,7 @@
  "SC": {
   "rain": {
    "date": "2026-12-23",
-   "name": "NR CAESARS HEAD",
+   "name": "CLEMSON",
    "v": 0.51
   },
   "snow": {
