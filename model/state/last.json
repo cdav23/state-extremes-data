@@ -99,7 +99,7 @@
   "rain": {
    "date": "2026-12-22",
    "name": "PENSACOLA",
-   "v": 1.98
+   "v": 2.5
   },
   "snow": {
    "date": "2026-01-18",
@@ -123,7 +123,7 @@
   "rain": {
    "date": "2026-12-22",
    "name": "NR LAUNIUPOKO",
-   "v": 1.35
+   "v": 1.4
   }
  },
  "IA": {
@@ -154,7 +154,7 @@
   "rain": {
    "date": "2026-12-22",
    "name": "CAIRO",
-   "v": 0.33
+   "v": 0.38
   },
   "snow": {
    "date": "2026-12-17",
@@ -177,8 +177,8 @@
  "KS": {
   "rain": {
    "date": "2026-12-22",
-   "name": "CHANUTE",
-   "v": 0.52
+   "name": "IOLA",
+   "v": 0.6
   },
   "snow": {
    "date": "2026-05-06",
@@ -201,8 +201,8 @@
  "LA": {
   "rain": {
    "date": "2026-12-22",
-   "name": "NR DEQUINCY",
-   "v": 1.58
+   "name": "DEQUINCY",
+   "v": 2.77
   },
   "snow": {
    "date": "2026-01-25",
@@ -321,7 +321,7 @@
  "ND": {
   "rain": {
    "date": "2026-12-22",
-   "name": "LIMA",
+   "name": "MINOT",
    "v": 0.06
   },
   "snow": {
@@ -417,8 +417,8 @@
  "OK": {
   "rain": {
    "date": "2026-12-22",
-   "name": "LAWTON",
-   "v": 0.55
+   "name": "WHIPPOORWILL",
+   "v": 0.78
   },
   "snow": {
    "date": "2026-12-14",
@@ -429,8 +429,8 @@
  "OR": {
   "rain": {
    "date": "2026-12-22",
-   "name": "NR MAPLETON",
-   "v": 0.6
+   "name": "DRAIN",
+   "v": 0.64
   },
   "snow": {
    "date": "2026-12-22",
@@ -465,8 +465,8 @@
  "SC": {
   "rain": {
    "date": "2026-12-22",
-   "name": "AWENDAW",
-   "v": 0.43
+   "name": "MONCKS CORNER",
+   "v": 0.48
   },
   "snow": {
    "date": "2026-12-17",
@@ -501,8 +501,8 @@
  "TX": {
   "rain": {
    "date": "2026-12-22",
-   "name": "NR LIBERTY",
-   "v": 2.67
+   "name": "NR HULL",
+   "v": 2.76
   },
   "snow": {
    "date": "2026-12-13",
@@ -586,7 +586,7 @@
   "rain": {
    "date": "2026-12-22",
    "name": "NR ALTA",
-   "v": 0.22
+   "v": 0.24
   },
   "snow": {
    "date": "2026-12-20",
