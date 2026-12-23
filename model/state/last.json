@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "METLAKATLA",
-   "v": 2.42
+   "v": 2.54
   },
   "snow": {
    "date": "2026-12-23",
@@ -110,8 +110,8 @@
  "GA": {
   "rain": {
    "date": "2026-12-23",
-   "name": "NR NEWTON",
-   "v": 6.46
+   "name": "NR BRINSON",
+   "v": 6.49
   },
   "snow": {
    "date": "2026-12-17",
@@ -278,8 +278,8 @@
   },
   "snow": {
    "date": "2026-12-23",
-   "name": "MARYVILLE",
-   "v": 5.5
+   "name": "SHERIDAN",
+   "v": 6.0
   }
  },
  "MS": {
@@ -297,8 +297,8 @@
  "MT": {
   "rain": {
    "date": "2026-12-23",
-   "name": "CONDON",
-   "v": 0.08
+   "name": "NR HAMILTON",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-22",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "NR PE ELL",
-   "v": 0.65
+   "v": 0.7
   },
   "snow": {
    "date": "2026-12-22",
