@@ -111,7 +111,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "NR NEWTON",
-   "v": 6.9
+   "v": 7.27
   },
   "snow": {
    "date": "2026-12-17",
@@ -225,8 +225,8 @@
  "MD": {
   "rain": {
    "date": "2026-12-23",
-   "name": "CUMBERLAND",
-   "v": 0.19
+   "name": "NR LITTLE ORLEANS",
+   "v": 0.22
   },
   "snow": {
    "date": "2026-12-19",
@@ -513,8 +513,8 @@
  "UT": {
   "rain": {
    "date": "2026-12-23",
-   "name": "UINTAH",
-   "v": 0.09
+   "name": "NR FILLMORE",
+   "v": 0.1
   },
   "snow": {
    "date": "2026-12-23",
@@ -526,7 +526,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "NR MEADOWS OF DAN",
-   "v": 3.17
+   "v": 3.58
   },
   "snow": {
    "date": "2026-12-17",
