@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-22",
    "name": "PORTAGE GLACIER CENTER",
-   "v": 2.39
+   "v": 2.42
   },
   "snow": {
    "date": "2026-12-20",
@@ -13,9 +13,9 @@
  },
  "AL": {
   "rain": {
-   "date": "2026-12-22",
-   "name": "FOLEY",
-   "v": 1.85
+   "date": "2026-12-23",
+   "name": "MOBILE",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-03-16",
@@ -25,9 +25,9 @@
  },
  "AR": {
   "rain": {
-   "date": "2026-12-22",
-   "name": "WALNUT RIDGE",
-   "v": 1.23
+   "date": "2026-12-23",
+   "name": "CHEROKEE CITY",
+   "v": 0.27
   },
   "snow": {
    "date": "2026-12-15",
@@ -98,8 +98,8 @@
  "FL": {
   "rain": {
    "date": "2026-12-23",
-   "name": "VERNON",
-   "v": 0.31
+   "name": "PENSACOLA",
+   "v": 0.52
   },
   "snow": {
    "date": "2026-01-18",
@@ -110,8 +110,8 @@
  "GA": {
   "rain": {
    "date": "2026-12-23",
-   "name": "CAMILLA",
-   "v": 0.11
+   "name": "CORNELIA",
+   "v": 0.22
   },
   "snow": {
    "date": "2026-12-17",
@@ -128,9 +128,9 @@
  },
  "IA": {
   "rain": {
-   "date": "2026-12-22",
-   "name": "LAMONI",
-   "v": 0.71
+   "date": "2026-12-23",
+   "name": "BELLE PLAINE",
+   "v": 0.24
   },
   "snow": {
    "date": "2026-12-17",
@@ -152,9 +152,9 @@
  },
  "IL": {
   "rain": {
-   "date": "2026-12-22",
-   "name": "CAIRO",
-   "v": 0.69
+   "date": "2026-12-23",
+   "name": "GRAND TOWER",
+   "v": 0.2
   },
   "snow": {
    "date": "2026-12-17",
@@ -164,9 +164,9 @@
  },
  "IN": {
   "rain": {
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "name": "GOSHEN",
-   "v": 0.1
+   "v": 0.13
   },
   "snow": {
    "date": "2026-12-16",
@@ -176,21 +176,21 @@
  },
  "KS": {
   "rain": {
-   "date": "2026-12-22",
-   "name": "PARSONS",
-   "v": 2.01
+   "date": "2026-12-23",
+   "name": "NR OVERLAND PARK",
+   "v": 0.28
   },
   "snow": {
-   "date": "2026-05-06",
-   "name": "NR COOLIDGE",
-   "v": 1.8
+   "date": "2026-12-23",
+   "name": "NR FT. DODGE",
+   "v": 6.7
   }
  },
  "KY": {
   "rain": {
    "date": "2026-12-23",
-   "name": "PADUCAH",
-   "v": 0.49
+   "name": "MARION",
+   "v": 0.44
   },
   "snow": {
    "date": "2026-12-18",
@@ -200,9 +200,9 @@
  },
  "LA": {
   "rain": {
-   "date": "2026-12-22",
-   "name": "COLFAX",
-   "v": 4.48
+   "date": "2026-12-23",
+   "name": "BROWNFIELDS",
+   "v": 0.15
   },
   "snow": {
    "date": "2026-01-25",
@@ -249,8 +249,8 @@
  "MI": {
   "rain": {
    "date": "2026-12-23",
-   "name": "HICKORY CORNERS",
-   "v": 1.5
+   "name": "NR VERMONTVILLE",
+   "v": 3.3
   },
   "snow": {
    "date": "2026-12-20",
@@ -272,9 +272,9 @@
  },
  "MO": {
   "rain": {
-   "date": "2026-12-22",
-   "name": "KANSAS CITY",
-   "v": 1.26
+   "date": "2026-12-23",
+   "name": "NR GRANDVIEW",
+   "v": 0.2
   },
   "snow": {
    "date": "2026-12-15",
@@ -284,9 +284,9 @@
  },
  "MS": {
   "rain": {
-   "date": "2026-12-22",
-   "name": "GULFPORT",
-   "v": 2.16
+   "date": "2026-12-23",
+   "name": "NR BILOXI",
+   "v": 1.43
   },
   "snow": {
    "date": "2026-01-24",
@@ -310,7 +310,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "CHARLOTTE",
-   "v": 0.18
+   "v": 0.38
   },
   "snow": {
    "date": "2026-12-17",
@@ -382,7 +382,7 @@
   "rain": {
    "date": "2026-12-22",
    "name": "GLENBROOK",
-   "v": 0.29
+   "v": 0.31
   },
   "snow": {
    "date": "2026-12-21",
@@ -416,9 +416,9 @@
  },
  "OK": {
   "rain": {
-   "date": "2026-12-22",
-   "name": "NR COPAN",
-   "v": 1.63
+   "date": "2026-12-23",
+   "name": "NR CLOUD CREEK",
+   "v": 0.22
   },
   "snow": {
    "date": "2026-12-22",
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-22",
    "name": "DRAIN",
-   "v": 0.71
+   "v": 0.72
   },
   "snow": {
    "date": "2026-12-22",
@@ -466,7 +466,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "CLEMSON",
-   "v": 0.1
+   "v": 0.25
   },
   "snow": {
    "date": "2026-12-17",
@@ -488,9 +488,9 @@
  },
  "TN": {
   "rain": {
-   "date": "2026-12-22",
-   "name": "MILLINGTON",
-   "v": 1.64
+   "date": "2026-12-23",
+   "name": "NR NASHVILLE-DAVIDSON",
+   "v": 0.19
   },
   "snow": {
    "date": "2026-12-17",
@@ -500,9 +500,9 @@
  },
  "TX": {
   "rain": {
-   "date": "2026-12-22",
-   "name": "HENDERSON",
-   "v": 3.25
+   "date": "2026-12-23",
+   "name": "HELOTES",
+   "v": 0.16
   },
   "snow": {
    "date": "2026-12-22",
@@ -514,7 +514,7 @@
   "rain": {
    "date": "2026-12-22",
    "name": "SALT LAKE CITY",
-   "v": 0.23
+   "v": 0.24
   },
   "snow": {
    "date": "2026-12-22",
