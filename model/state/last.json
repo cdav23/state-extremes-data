@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-22",
    "name": "PORTAGE GLACIER CENTER",
-   "v": 2.37
+   "v": 2.38
   },
   "snow": {
    "date": "2026-12-20",
@@ -15,7 +15,7 @@
   "rain": {
    "date": "2026-12-22",
    "name": "FOLEY",
-   "v": 1.62
+   "v": 1.85
   },
   "snow": {
    "date": "2026-03-16",
@@ -27,7 +27,7 @@
   "rain": {
    "date": "2026-12-22",
    "name": "WALNUT RIDGE",
-   "v": 1.18
+   "v": 1.23
   },
   "snow": {
    "date": "2026-12-15",
@@ -67,8 +67,8 @@
   },
   "snow": {
    "date": "2026-12-22",
-   "name": "NR TELLURIDE",
-   "v": 7.0
+   "name": "NR BRECKENRIDGE",
+   "v": 8.0
   }
  },
  "CT": {
@@ -129,8 +129,8 @@
  "IA": {
   "rain": {
    "date": "2026-12-22",
-   "name": "DAVIS CITY",
-   "v": 0.3
+   "name": "LAMONI",
+   "v": 0.54
   },
   "snow": {
    "date": "2026-12-17",
@@ -165,8 +165,8 @@
  "IN": {
   "rain": {
    "date": "2026-12-22",
-   "name": "HENRICKS",
-   "v": 0.05
+   "name": "GOSHEN",
+   "v": 0.1
   },
   "snow": {
    "date": "2026-12-16",
@@ -178,7 +178,7 @@
   "rain": {
    "date": "2026-12-22",
    "name": "PARSONS",
-   "v": 1.75
+   "v": 1.94
   },
   "snow": {
    "date": "2026-05-06",
@@ -188,9 +188,9 @@
  },
  "KY": {
   "rain": {
-   "date": "2026-12-19",
-   "name": "BOSTON",
-   "v": 0.05
+   "date": "2026-12-22",
+   "name": "PADUCAH",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-18",
@@ -201,8 +201,8 @@
  "LA": {
   "rain": {
    "date": "2026-12-22",
-   "name": "DEQUINCY",
-   "v": 3.28
+   "name": "NEW ORLEANS",
+   "v": 3.44
   },
   "snow": {
    "date": "2026-01-25",
@@ -274,7 +274,7 @@
   "rain": {
    "date": "2026-12-22",
    "name": "KANSAS CITY",
-   "v": 0.86
+   "v": 0.94
   },
   "snow": {
    "date": "2026-12-15",
@@ -285,8 +285,8 @@
  "MS": {
   "rain": {
    "date": "2026-12-22",
-   "name": "NR GULF HILLS",
-   "v": 0.83
+   "name": "GULFPORT",
+   "v": 0.86
   },
   "snow": {
    "date": "2026-01-24",
@@ -514,7 +514,7 @@
   "rain": {
    "date": "2026-12-22",
    "name": "SALT LAKE CITY",
-   "v": 0.22
+   "v": 0.23
   },
   "snow": {
    "date": "2026-12-22",
