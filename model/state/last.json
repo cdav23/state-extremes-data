@@ -15,7 +15,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "MOBILE",
-   "v": 6.77
+   "v": 6.87
   },
   "snow": {
    "date": "2026-03-16",
@@ -98,8 +98,8 @@
  "FL": {
   "rain": {
    "date": "2026-12-23",
-   "name": "MILTON",
-   "v": 3.35
+   "name": "NR WALLACE",
+   "v": 3.56
   },
   "snow": {
    "date": "2026-01-18",
@@ -110,8 +110,8 @@
  "GA": {
   "rain": {
    "date": "2026-12-23",
-   "name": "LA GRANGE",
-   "v": 1.42
+   "name": "WASHINGTON",
+   "v": 1.66
   },
   "snow": {
    "date": "2026-12-17",
@@ -129,8 +129,8 @@
  "IA": {
   "rain": {
    "date": "2026-12-23",
-   "name": "KNOXVILLE",
-   "v": 0.68
+   "name": "CEDAR RAPIDS",
+   "v": 0.77
   },
   "snow": {
    "date": "2026-12-17",
@@ -166,7 +166,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "EVANSVILLE",
-   "v": 1.5
+   "v": 1.51
   },
   "snow": {
    "date": "2026-12-16",
@@ -177,8 +177,8 @@
  "KS": {
   "rain": {
    "date": "2026-12-23",
-   "name": "LAWRENCE",
-   "v": 0.59
+   "name": "TOPEKA",
+   "v": 0.66
   },
   "snow": {
    "date": "2026-12-23",
@@ -285,8 +285,8 @@
  "MS": {
   "rain": {
    "date": "2026-12-23",
-   "name": "NR MOSS POINT",
-   "v": 2.66
+   "name": "PASCAGOULA",
+   "v": 2.73
   },
   "snow": {
    "date": "2026-01-24",
@@ -440,9 +440,9 @@
  },
  "PA": {
   "rain": {
-   "date": "2026-12-21",
-   "name": "UNION DALE",
-   "v": 0.14
+   "date": "2026-12-23",
+   "name": "INDIANA",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-19",
@@ -465,8 +465,8 @@
  "SC": {
   "rain": {
    "date": "2026-12-23",
-   "name": "NR CAESARS HEAD",
-   "v": 0.56
+   "name": "CLEMSON",
+   "v": 0.97
   },
   "snow": {
    "date": "2026-12-17",
