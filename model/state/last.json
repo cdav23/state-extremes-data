@@ -50,7 +50,7 @@
  "CA": {
   "rain": {
    "date": "2026-12-23",
-   "name": "NR LONE PINE",
+   "name": "KIRKWOOD",
    "v": 0.18
   },
   "snow": {
@@ -98,8 +98,8 @@
  "FL": {
   "rain": {
    "date": "2026-12-23",
-   "name": "VERNON",
-   "v": 6.88
+   "name": "TRI",
+   "v": 7.67
   },
   "snow": {
    "date": "2026-01-18",
@@ -166,7 +166,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "EVANSVILLE",
-   "v": 2.21
+   "v": 2.22
   },
   "snow": {
    "date": "2026-12-16",
@@ -178,7 +178,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "TOPEKA",
-   "v": 0.73
+   "v": 0.74
   },
   "snow": {
    "date": "2026-12-23",
@@ -190,7 +190,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "PADUCAH",
-   "v": 1.98
+   "v": 2.57
   },
   "snow": {
    "date": "2026-12-18",
@@ -274,7 +274,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "POPULAR BLUFF",
-   "v": 1.03
+   "v": 1.06
   },
   "snow": {
    "date": "2026-12-23",
@@ -286,7 +286,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "PASCAGOULA",
-   "v": 3.71
+   "v": 3.72
   },
   "snow": {
    "date": "2026-01-24",
@@ -393,8 +393,8 @@
  "NY": {
   "rain": {
    "date": "2026-12-23",
-   "name": "NR FRANKLIN",
-   "v": 0.12
+   "name": "WORCESTER",
+   "v": 0.17
   },
   "snow": {
    "date": "2026-12-22",
@@ -441,8 +441,8 @@
  "PA": {
   "rain": {
    "date": "2026-12-23",
-   "name": "CAMBRIDGE SPRINGS",
-   "v": 0.19
+   "name": "NEW CASTLE",
+   "v": 0.33
   },
   "snow": {
    "date": "2026-12-19",
