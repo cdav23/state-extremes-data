@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-22",
    "name": "PORTAGE GLACIER CENTER",
-   "v": 2.53
+   "v": 2.55
   },
   "snow": {
    "date": "2026-12-20",
@@ -14,8 +14,8 @@
  "AL": {
   "rain": {
    "date": "2026-12-23",
-   "name": "BREWTON",
-   "v": 0.95
+   "name": "MOBILE",
+   "v": 2.56
   },
   "snow": {
    "date": "2026-03-16",
@@ -37,9 +37,9 @@
  },
  "AZ": {
   "rain": {
-   "date": "2026-12-22",
-   "name": "TAYLOR",
-   "v": 3.36
+   "date": "2026-12-23",
+   "name": "NR ALPINE",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-22",
@@ -129,8 +129,8 @@
  "IA": {
   "rain": {
    "date": "2026-12-23",
-   "name": "CEDAR RAPIDS",
-   "v": 0.48
+   "name": "INDEPENDENCE",
+   "v": 0.5
   },
   "snow": {
    "date": "2026-12-17",
@@ -153,8 +153,8 @@
  "IL": {
   "rain": {
    "date": "2026-12-23",
-   "name": "FLORA",
-   "v": 0.46
+   "name": "MOUNT VERNON",
+   "v": 0.84
   },
   "snow": {
    "date": "2026-12-17",
@@ -250,7 +250,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "EAST LANSING",
-   "v": 4.3
+   "v": 5.3
   },
   "snow": {
    "date": "2026-12-20",
@@ -260,9 +260,9 @@
  },
  "MN": {
   "rain": {
-   "date": "2026-12-22",
-   "name": "ORR",
-   "v": 0.27
+   "date": "2026-12-23",
+   "name": "BROWNSVILLE",
+   "v": 0.14
   },
   "snow": {
    "date": "2026-12-22",
@@ -309,8 +309,8 @@
  "NC": {
   "rain": {
    "date": "2026-12-23",
-   "name": "CHARLOTTE",
-   "v": 0.5
+   "name": "NR MOCKSVILLE",
+   "v": 0.51
   },
   "snow": {
    "date": "2026-12-17",
@@ -418,7 +418,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "NR HOCHATOWN",
-   "v": 0.53
+   "v": 0.54
   },
   "snow": {
    "date": "2026-12-22",
@@ -502,7 +502,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "KYLE",
-   "v": 0.48
+   "v": 0.51
   },
   "snow": {
    "date": "2026-12-22",
@@ -525,8 +525,8 @@
  "VA": {
   "rain": {
    "date": "2026-12-23",
-   "name": "NR CANA",
-   "v": 0.1
+   "name": "NR BLACKSBURG",
+   "v": 0.12
   },
   "snow": {
    "date": "2026-12-17",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-22",
    "name": "NR RYDERWOOD",
-   "v": 0.97
+   "v": 0.99
   },
   "snow": {
    "date": "2026-12-22",
