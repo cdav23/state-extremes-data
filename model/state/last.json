@@ -266,8 +266,8 @@
   },
   "snow": {
    "date": "2026-12-22",
-   "name": "NR JENKINS",
-   "v": 3.7
+   "name": "NR GRAND RAPIDS",
+   "v": 5.5
   }
  },
  "MO": {
@@ -562,7 +562,7 @@
   "rain": {
    "date": "2026-12-22",
    "name": "WOODRUFF",
-   "v": 0.17
+   "v": 0.21
   },
   "snow": {
    "date": "2026-12-20",
