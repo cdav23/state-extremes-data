@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "NR HOLLIS",
-   "v": 1.76
+   "v": 1.95
   },
   "snow": {
    "date": "2026-12-23",
@@ -66,9 +66,9 @@
    "v": 0.09
   },
   "snow": {
-   "date": "2026-12-22",
-   "name": "NR BRECKENRIDGE",
-   "v": 8.0
+   "date": "2026-12-23",
+   "name": "NR WETMORE",
+   "v": 8.5
   }
  },
  "CT": {
@@ -110,8 +110,8 @@
  "GA": {
   "rain": {
    "date": "2026-12-23",
-   "name": "AMERICUS",
-   "v": 2.75
+   "name": "ATTAPULGUS",
+   "v": 3.96
   },
   "snow": {
    "date": "2026-12-17",
@@ -278,7 +278,7 @@
   },
   "snow": {
    "date": "2026-12-23",
-   "name": "NR HOPKINS",
+   "name": "SKIDMORE",
    "v": 5.0
   }
  },
@@ -310,7 +310,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "HIGHLANDS",
-   "v": 2.4
+   "v": 2.66
   },
   "snow": {
    "date": "2026-12-17",
@@ -337,9 +337,9 @@
    "v": 0.08
   },
   "snow": {
-   "date": "2026-12-16",
-   "name": "NR CHADRON",
-   "v": 2.4
+   "date": "2026-12-23",
+   "name": "RULO",
+   "v": 5.5
   }
  },
  "NH": {
@@ -505,9 +505,9 @@
    "v": 1.56
   },
   "snow": {
-   "date": "2026-12-22",
-   "name": "NR CACTUS",
-   "v": 3.0
+   "date": "2026-12-23",
+   "name": "NR BUSHLAND",
+   "v": 1.5
   }
  },
  "UT": {
@@ -574,7 +574,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "NR MARLINTON",
-   "v": 0.44
+   "v": 0.48
   },
   "snow": {
    "date": "2026-12-19",
