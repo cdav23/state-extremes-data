@@ -63,7 +63,7 @@
   "rain": {
    "date": "2026-12-22",
    "name": "NR MONTROSE",
-   "v": 0.4
+   "v": 0.41
   },
   "snow": {
    "date": "2026-12-22",
@@ -250,7 +250,7 @@
   "rain": {
    "date": "2026-12-22",
    "name": "NR NAUBINWAY",
-   "v": 0.32
+   "v": 0.34
   },
   "snow": {
    "date": "2026-12-20",
@@ -262,7 +262,7 @@
   "rain": {
    "date": "2026-12-22",
    "name": "ORR",
-   "v": 0.2
+   "v": 0.21
   },
   "snow": {
    "date": "2026-12-22",
@@ -273,8 +273,8 @@
  "MO": {
   "rain": {
    "date": "2026-12-22",
-   "name": "CAPE GIRARDEAU",
-   "v": 0.2
+   "name": "LEE S SUMMIT",
+   "v": 0.23
   },
   "snow": {
    "date": "2026-12-15",
@@ -417,8 +417,8 @@
  "OK": {
   "rain": {
    "date": "2026-12-22",
-   "name": "WHIPPOORWILL",
-   "v": 0.78
+   "name": "NR COPAN",
+   "v": 1.11
   },
   "snow": {
    "date": "2026-12-14",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-22",
    "name": "NR RYDERWOOD",
-   "v": 0.8
+   "v": 0.84
   },
   "snow": {
    "date": "2026-12-22",
