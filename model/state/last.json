@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "NR HOLLIS",
-   "v": 1.95
+   "v": 2.21
   },
   "snow": {
    "date": "2026-12-23",
@@ -67,8 +67,8 @@
   },
   "snow": {
    "date": "2026-12-23",
-   "name": "NR WETMORE",
-   "v": 8.5
+   "name": "NR CUCHARA",
+   "v": 10.1
   }
  },
  "CT": {
@@ -111,7 +111,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "ATTAPULGUS",
-   "v": 3.96
+   "v": 3.98
   },
   "snow": {
    "date": "2026-12-17",
@@ -166,7 +166,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "EVANSVILLE",
-   "v": 2.17
+   "v": 2.21
   },
   "snow": {
    "date": "2026-12-16",
@@ -202,7 +202,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "BOGALUSA",
-   "v": 1.96
+   "v": 2.14
   },
   "snow": {
    "date": "2026-01-25",
@@ -262,12 +262,12 @@
   "rain": {
    "date": "2026-12-23",
    "name": "NR HOKAH",
-   "v": 0.97
+   "v": 0.98
   },
   "snow": {
    "date": "2026-12-23",
-   "name": "COLERAINE",
-   "v": 5.2
+   "name": "NR CHESTER",
+   "v": 5.5
   }
  },
  "MO": {
@@ -278,7 +278,7 @@
   },
   "snow": {
    "date": "2026-12-23",
-   "name": "MARYVILLE",
+   "name": "NR HOPKINS",
    "v": 5.0
   }
  },
@@ -309,8 +309,8 @@
  "NC": {
   "rain": {
    "date": "2026-12-23",
-   "name": "NR BREVARD",
-   "v": 2.72
+   "name": "HIGHLANDS",
+   "v": 2.79
   },
   "snow": {
    "date": "2026-12-17",
@@ -393,8 +393,8 @@
  "NY": {
   "rain": {
    "date": "2026-12-23",
-   "name": "NR FRANKLIN",
-   "v": 0.11
+   "name": "NR OLD FORGE",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-22",
@@ -406,7 +406,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "CANDLEWOOD LAKE",
-   "v": 0.79
+   "v": 1.11
   },
   "snow": {
    "date": "2026-12-19",
@@ -466,7 +466,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "NR CAESARS HEAD",
-   "v": 2.53
+   "v": 2.95
   },
   "snow": {
    "date": "2026-12-17",
@@ -562,7 +562,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "PRAIRIE DU CHIEN",
-   "v": 1.01
+   "v": 1.03
   },
   "snow": {
    "date": "2026-12-23",
@@ -574,7 +574,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "NR MARLINTON",
-   "v": 0.48
+   "v": 0.56
   },
   "snow": {
    "date": "2026-12-19",
