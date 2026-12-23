@@ -1,9 +1,9 @@
 {
  "AK": {
   "rain": {
-   "date": "2026-12-22",
-   "name": "PORTAGE GLACIER CENTER",
-   "v": 2.66
+   "date": "2026-12-23",
+   "name": "NR SAXMAN",
+   "v": 0.31
   },
   "snow": {
    "date": "2026-12-20",
@@ -15,7 +15,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "MOBILE",
-   "v": 5.35
+   "v": 5.61
   },
   "snow": {
    "date": "2026-03-16",
@@ -39,7 +39,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "NR ALPINE",
-   "v": 0.06
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-22",
@@ -50,7 +50,7 @@
  "CA": {
   "rain": {
    "date": "2026-12-23",
-   "name": "NR MARKLEEVILLE",
+   "name": "NR INDEPENDENCE",
    "v": 0.05
   },
   "snow": {
@@ -61,9 +61,9 @@
  },
  "CO": {
   "rain": {
-   "date": "2026-12-22",
-   "name": "NR MONTROSE",
-   "v": 0.41
+   "date": "2026-12-23",
+   "name": "NR ROXBOROUGH PARK",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-22",
@@ -98,8 +98,8 @@
  "FL": {
   "rain": {
    "date": "2026-12-23",
-   "name": "NR EAST MILTON",
-   "v": 1.46
+   "name": "MILTON",
+   "v": 1.88
   },
   "snow": {
    "date": "2026-01-18",
@@ -154,7 +154,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "MOUNT VERNON",
-   "v": 0.93
+   "v": 0.96
   },
   "snow": {
    "date": "2026-12-17",
@@ -202,7 +202,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "BOGALUSA",
-   "v": 0.99
+   "v": 1.61
   },
   "snow": {
    "date": "2026-01-25",
@@ -309,8 +309,8 @@
  "NC": {
   "rain": {
    "date": "2026-12-23",
-   "name": "NR ROSMAN",
-   "v": 0.59
+   "name": "NR MOCKSVILLE",
+   "v": 0.6
   },
   "snow": {
    "date": "2026-12-17",
@@ -380,9 +380,9 @@
  },
  "NV": {
   "rain": {
-   "date": "2026-12-22",
-   "name": "GLENBROOK",
-   "v": 0.31
+   "date": "2026-12-23",
+   "name": "RENO",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-21",
@@ -428,9 +428,9 @@
  },
  "OR": {
   "rain": {
-   "date": "2026-12-22",
-   "name": "DRAIN",
-   "v": 0.72
+   "date": "2026-12-23",
+   "name": "NR HEBO",
+   "v": 0.1
   },
   "snow": {
    "date": "2026-12-22",
@@ -548,9 +548,9 @@
  },
  "WA": {
   "rain": {
-   "date": "2026-12-22",
-   "name": "NR RYDERWOOD",
-   "v": 0.99
+   "date": "2026-12-23",
+   "name": "CHEHALIS",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-22",
