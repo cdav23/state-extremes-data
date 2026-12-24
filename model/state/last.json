@@ -6,9 +6,9 @@
    "v": 0.57
   },
   "snow": {
-   "date": "2026-12-23",
-   "name": "HAINES CUSTOMS",
-   "v": 24.0
+   "date": "2026-12-24",
+   "name": "NR PALMER",
+   "v": 4.0
   }
  },
  "AL": {
@@ -63,7 +63,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "NR BROOK FOREST",
-   "v": 0.15
+   "v": 0.21
   },
   "snow": {
    "date": "2026-12-24",
@@ -165,7 +165,7 @@
  "IN": {
   "rain": {
    "date": "2026-12-24",
-   "name": "CLERMONT",
+   "name": "INDIANAPOLIS",
    "v": 0.07
   },
   "snow": {
@@ -382,7 +382,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "NR BAKER",
-   "v": 0.1
+   "v": 0.11
   },
   "snow": {
    "date": "2026-12-21",
@@ -441,8 +441,8 @@
  "PA": {
   "rain": {
    "date": "2026-12-24",
-   "name": "POTTSVILLE",
-   "v": 3.28
+   "name": "DELANO",
+   "v": 3.29
   },
   "snow": {
    "date": "2026-12-19",
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2026-12-24",
-   "name": "NR ABERDEEN GARDENS",
-   "v": 2.17
+   "name": "NR ASHFORD",
+   "v": 2.23
   },
   "snow": {
    "date": "2026-12-22",
