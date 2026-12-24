@@ -2,8 +2,8 @@
  "AK": {
   "rain": {
    "date": "2026-12-24",
-   "name": "NR CENTRAL",
-   "v": 0.68
+   "name": "NR SAXMAN",
+   "v": 0.71
   },
   "snow": {
    "date": "2026-12-24",
@@ -38,8 +38,8 @@
  "AZ": {
   "rain": {
    "date": "2026-12-24",
-   "name": "NR EAST FORK",
-   "v": 0.24
+   "name": "NR BYLAS",
+   "v": 0.19
   },
   "snow": {
    "date": "2026-12-23",
@@ -63,7 +63,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "NR BROOK FOREST",
-   "v": 0.21
+   "v": 0.25
   },
   "snow": {
    "date": "2026-12-24",
@@ -297,8 +297,8 @@
  "MT": {
   "rain": {
    "date": "2026-12-24",
-   "name": "BROWNING",
-   "v": 0.13
+   "name": "WEST GLACIER",
+   "v": 0.16
   },
   "snow": {
    "date": "2026-12-22",
@@ -346,7 +346,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "NR CENTER SANDWICH",
-   "v": 2.55
+   "v": 2.75
   },
   "snow": {
    "date": "2026-12-21",
@@ -394,7 +394,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "TANNERSVILLE",
-   "v": 5.82
+   "v": 5.91
   },
   "snow": {
    "date": "2026-12-22",
@@ -406,7 +406,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "TIPPECANOE",
-   "v": 0.6
+   "v": 0.61
   },
   "snow": {
    "date": "2026-12-19",
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "NR KNAPPA",
-   "v": 3.36
+   "v": 3.38
   },
   "snow": {
    "date": "2026-12-22",
@@ -441,8 +441,8 @@
  "PA": {
   "rain": {
    "date": "2026-12-24",
-   "name": "POTTSVILLE",
-   "v": 3.47
+   "name": "DELANO",
+   "v": 3.6
   },
   "snow": {
    "date": "2026-12-19",
@@ -526,7 +526,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "MELFA",
-   "v": 5.3
+   "v": 5.31
   },
   "snow": {
    "date": "2026-12-17",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "NR ASHFORD",
-   "v": 2.23
+   "v": 2.29
   },
   "snow": {
    "date": "2026-12-22",
