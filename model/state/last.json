@@ -87,7 +87,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "DAGSBORO",
-   "v": 3.26
+   "v": 3.49
   },
   "snow": {
    "date": "2026-03-12",
@@ -111,7 +111,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "PEMBROKE",
-   "v": 3.07
+   "v": 3.08
   },
   "snow": {
    "date": "2026-12-17",
@@ -357,8 +357,8 @@
  "NJ": {
   "rain": {
    "date": "2026-12-24",
-   "name": "SOMERVILLE",
-   "v": 3.35
+   "name": "GREAT NOTCH",
+   "v": 3.67
   },
   "snow": {
    "date": "2026-03-12",
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "NR KNAPPA",
-   "v": 1.52
+   "v": 1.9
   },
   "snow": {
    "date": "2026-12-22",
@@ -501,8 +501,8 @@
  "TX": {
   "rain": {
    "date": "2026-12-24",
-   "name": "LAREDO",
-   "v": 0.09
+   "name": "NR LULING",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-23",
@@ -537,8 +537,8 @@
  "VT": {
   "rain": {
    "date": "2026-12-24",
-   "name": "NR ISLAND POND",
-   "v": 0.76
+   "name": "HARMONYVILLE",
+   "v": 0.8
   },
   "snow": {
    "date": "2026-12-22",
