@@ -74,8 +74,8 @@
  "CT": {
   "rain": {
    "date": "2026-12-24",
-   "name": "DANBURY",
-   "v": 3.46
+   "name": "OXFORD",
+   "v": 3.6
   },
   "snow": {
    "date": "2026-12-17",
@@ -87,7 +87,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "DAGSBORO",
-   "v": 3.49
+   "v": 3.74
   },
   "snow": {
    "date": "2026-03-12",
@@ -121,9 +121,9 @@
  },
  "HI": {
   "rain": {
-   "date": "2026-12-23",
-   "name": "NR KAPALUA",
-   "v": 0.59
+   "date": "2026-12-24",
+   "name": "NR LAUNIUPOKO",
+   "v": 0.05
   }
  },
  "IA": {
@@ -133,16 +133,16 @@
    "v": 0.06
   },
   "snow": {
-   "date": "2026-12-23",
-   "name": "NR WINTERSET",
-   "v": 14.7
+   "date": "2026-12-24",
+   "name": "SAINT ANSGAR",
+   "v": 10.9
   }
  },
  "ID": {
   "rain": {
    "date": "2026-12-24",
-   "name": "IDAHO CITY",
-   "v": 0.06
+   "name": "NR ISLAND PARK",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-21",
@@ -153,7 +153,7 @@
  "IL": {
   "rain": {
    "date": "2026-12-24",
-   "name": "PEORIA",
+   "name": "CHICAGO",
    "v": 0.06
   },
   "snow": {
@@ -262,7 +262,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "NR SANDSTONE",
-   "v": 0.1
+   "v": 0.11
   },
   "snow": {
    "date": "2026-12-24",
@@ -357,8 +357,8 @@
  "NJ": {
   "rain": {
    "date": "2026-12-24",
-   "name": "SHORT HILLS",
-   "v": 3.68
+   "name": "ESSEX FELLS",
+   "v": 3.88
   },
   "snow": {
    "date": "2026-03-12",
@@ -561,8 +561,8 @@
  "WI": {
   "rain": {
    "date": "2026-12-24",
-   "name": "WAUSAUKEE",
-   "v": 0.07
+   "name": "NR MINONG",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-24",
