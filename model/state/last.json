@@ -86,8 +86,8 @@
  "DE": {
   "rain": {
    "date": "2026-12-24",
-   "name": "GEORGETOWN",
-   "v": 2.58
+   "name": "NR DELMAR",
+   "v": 3.01
   },
   "snow": {
    "date": "2026-03-12",
@@ -98,8 +98,8 @@
  "FL": {
   "rain": {
    "date": "2026-12-24",
-   "name": "TALLAHASSEE",
-   "v": 1.99
+   "name": "LAKE CITY",
+   "v": 2.11
   },
   "snow": {
    "date": "2026-01-18",
@@ -226,7 +226,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "POWELLVILLE",
-   "v": 2.38
+   "v": 2.61
   },
   "snow": {
    "date": "2026-12-19",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "NR AMANDA PARK",
-   "v": 1.91
+   "v": 1.92
   },
   "snow": {
    "date": "2026-12-22",
@@ -573,8 +573,8 @@
  "WV": {
   "rain": {
    "date": "2026-12-24",
-   "name": "SUTTON",
-   "v": 0.73
+   "name": "NR FRANKLIN",
+   "v": 1.15
   },
   "snow": {
    "date": "2026-12-19",
