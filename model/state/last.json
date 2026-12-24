@@ -97,9 +97,9 @@
  },
  "FL": {
   "rain": {
-   "date": "2026-12-23",
-   "name": "TRI",
-   "v": 10.75
+   "date": "2026-12-24",
+   "name": "NR PORT ST. JOE",
+   "v": 0.3
   },
   "snow": {
    "date": "2026-01-18",
@@ -109,9 +109,9 @@
  },
  "GA": {
   "rain": {
-   "date": "2026-12-23",
-   "name": "ALAPAHA",
-   "v": 11.18
+   "date": "2026-12-24",
+   "name": "PEMBROKE",
+   "v": 0.61
   },
   "snow": {
    "date": "2026-12-17",
@@ -123,13 +123,13 @@
   "rain": {
    "date": "2026-12-23",
    "name": "NR KAPALUA",
-   "v": 0.48
+   "v": 0.49
   }
  },
  "IA": {
   "rain": {
    "date": "2026-12-23",
-   "name": "NR WAUKON",
+   "name": "CEDAR RAPIDS",
    "v": 0.85
   },
   "snow": {
@@ -224,9 +224,9 @@
  },
  "MD": {
   "rain": {
-   "date": "2026-12-23",
-   "name": "CAMP DAVID",
-   "v": 1.76
+   "date": "2026-12-24",
+   "name": "REISTERSTOWN",
+   "v": 0.59
   },
   "snow": {
    "date": "2026-12-19",
@@ -248,9 +248,9 @@
  },
  "MI": {
   "rain": {
-   "date": "2026-12-23",
-   "name": "HICKORY CORNERS",
-   "v": 19.5
+   "date": "2026-12-24",
+   "name": "ADRIAN",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-20",
@@ -308,9 +308,9 @@
  },
  "NC": {
   "rain": {
-   "date": "2026-12-23",
-   "name": "SPARTA",
-   "v": 4.32
+   "date": "2026-12-24",
+   "name": "LINVILLE",
+   "v": 0.28
   },
   "snow": {
    "date": "2026-12-17",
@@ -356,9 +356,9 @@
  },
  "NJ": {
   "rain": {
-   "date": "2026-12-23",
-   "name": "MILLSTONE",
-   "v": 0.1
+   "date": "2026-12-24",
+   "name": "FOLSOM",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-03-12",
@@ -369,8 +369,8 @@
  "NM": {
   "rain": {
    "date": "2026-12-23",
-   "name": "NR LAS VEGAS",
-   "v": 0.22
+   "name": "NR DULCE",
+   "v": 0.23
   },
   "snow": {
    "date": "2026-12-23",
@@ -404,9 +404,9 @@
  },
  "OH": {
   "rain": {
-   "date": "2026-12-23",
-   "name": "CANDLEWOOD LAKE",
-   "v": 1.43
+   "date": "2026-12-24",
+   "name": "BERKEY",
+   "v": 0.24
   },
   "snow": {
    "date": "2026-12-19",
@@ -464,9 +464,9 @@
  },
  "SC": {
   "rain": {
-   "date": "2026-12-23",
-   "name": "NORTH MYRTLE BEACH",
-   "v": 3.54
+   "date": "2026-12-24",
+   "name": "DEBORDIEU COLONY",
+   "v": 1.06
   },
   "snow": {
    "date": "2026-12-17",
@@ -476,9 +476,9 @@
  },
  "SD": {
   "rain": {
-   "date": "2026-12-21",
-   "name": "CROOKS",
-   "v": 0.07
+   "date": "2026-12-23",
+   "name": "BROOKINGS",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-22",
@@ -524,9 +524,9 @@
  },
  "VA": {
   "rain": {
-   "date": "2026-12-23",
-   "name": "NR MEADOWS OF DAN",
-   "v": 4.39
+   "date": "2026-12-24",
+   "name": "STAUNTON",
+   "v": 0.37
   },
   "snow": {
    "date": "2026-12-17",
@@ -572,9 +572,9 @@
  },
  "WV": {
   "rain": {
-   "date": "2026-12-23",
-   "name": "NR MARLINTON",
-   "v": 1.6
+   "date": "2026-12-24",
+   "name": "SHANNONDALE",
+   "v": 0.28
   },
   "snow": {
    "date": "2026-12-19",
