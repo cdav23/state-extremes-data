@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "KETCHIKAN",
-   "v": 2.81
+   "v": 2.82
   },
   "snow": {
    "date": "2026-12-23",
@@ -15,7 +15,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "NR GORDON",
-   "v": 8.99
+   "v": 9.07
   },
   "snow": {
    "date": "2026-03-16",
@@ -50,8 +50,8 @@
  "CA": {
   "rain": {
    "date": "2026-12-23",
-   "name": "NR MARKLEEVILLE",
-   "v": 0.69
+   "name": "NR LONE PINE",
+   "v": 0.8
   },
   "snow": {
    "date": "2026-12-21",
@@ -87,7 +87,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "WILMINGTON",
-   "v": 0.1
+   "v": 0.16
   },
   "snow": {
    "date": "2026-03-12",
@@ -111,7 +111,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "ALAPAHA",
-   "v": 10.33
+   "v": 11.18
   },
   "snow": {
    "date": "2026-12-17",
@@ -238,7 +238,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "NR GREENVILLE",
-   "v": 0.22
+   "v": 0.25
   },
   "snow": {
    "date": "2026-12-22",
@@ -249,8 +249,8 @@
  "MI": {
   "rain": {
    "date": "2026-12-23",
-   "name": "NR ITHACA",
-   "v": 18.7
+   "name": "HICKORY CORNERS",
+   "v": 19.5
   },
   "snow": {
    "date": "2026-12-20",
@@ -286,7 +286,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "NR ISOLA",
-   "v": 29.49
+   "v": 30.8
   },
   "snow": {
    "date": "2026-01-24",
@@ -345,8 +345,8 @@
  "NH": {
   "rain": {
    "date": "2026-12-23",
-   "name": "NR NORTH HAVERHILL",
-   "v": 0.2
+   "name": "NR WEST STEWARTSTOWN",
+   "v": 0.26
   },
   "snow": {
    "date": "2026-12-21",
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "NR HEBO",
-   "v": 1.36
+   "v": 1.46
   },
   "snow": {
    "date": "2026-12-22",
@@ -490,7 +490,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "FOWLKES",
-   "v": 2.85
+   "v": 2.89
   },
   "snow": {
    "date": "2026-12-17",
@@ -526,7 +526,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "NR MEADOWS OF DAN",
-   "v": 4.34
+   "v": 4.39
   },
   "snow": {
    "date": "2026-12-17",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "NR NEILTON",
-   "v": 1.37
+   "v": 1.56
   },
   "snow": {
    "date": "2026-12-22",
