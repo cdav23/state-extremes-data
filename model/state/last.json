@@ -75,7 +75,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "DANBURY",
-   "v": 0.33
+   "v": 0.8
   },
   "snow": {
    "date": "2026-12-17",
@@ -86,8 +86,8 @@
  "DE": {
   "rain": {
    "date": "2026-12-24",
-   "name": "GEORGETOWN",
-   "v": 1.08
+   "name": "NR SEAFORD",
+   "v": 1.23
   },
   "snow": {
    "date": "2026-03-12",
@@ -99,7 +99,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "TALLAHASSEE",
-   "v": 1.63
+   "v": 1.72
   },
   "snow": {
    "date": "2026-01-18",
@@ -212,9 +212,9 @@
  },
  "MA": {
   "rain": {
-   "date": "2026-12-21",
-   "name": "LAWRENCE",
-   "v": 0.17
+   "date": "2026-12-24",
+   "name": "PITTSFIELD",
+   "v": 0.1
   },
   "snow": {
    "date": "2026-12-21",
@@ -226,7 +226,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "SALISBURY",
-   "v": 1.52
+   "v": 1.64
   },
   "snow": {
    "date": "2026-12-19",
@@ -238,7 +238,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "FRENCHVILLE",
-   "v": 0.14
+   "v": 0.15
   },
   "snow": {
    "date": "2026-12-22",
@@ -262,7 +262,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "NR SANDSTONE",
-   "v": 0.06
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-24",
@@ -310,7 +310,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "WILMINGTON",
-   "v": 5.08
+   "v": 5.7
   },
   "snow": {
    "date": "2026-12-17",
@@ -345,8 +345,8 @@
  "NH": {
   "rain": {
    "date": "2026-12-24",
-   "name": "NR CANAAN",
-   "v": 0.35
+   "name": "NR WEST STEWARTSTOWN",
+   "v": 0.4
   },
   "snow": {
    "date": "2026-12-21",
@@ -357,8 +357,8 @@
  "NJ": {
   "rain": {
    "date": "2026-12-24",
-   "name": "CHESILHURST",
-   "v": 1.01
+   "name": "KINNELON",
+   "v": 1.36
   },
   "snow": {
    "date": "2026-03-12",
@@ -393,8 +393,8 @@
  "NY": {
   "rain": {
    "date": "2026-12-24",
-   "name": "OTISVILLE",
-   "v": 0.96
+   "name": "TUXEDO",
+   "v": 1.04
   },
   "snow": {
    "date": "2026-12-22",
@@ -405,8 +405,8 @@
  "OH": {
   "rain": {
    "date": "2026-12-24",
-   "name": "TIPPECANOE",
-   "v": 0.37
+   "name": "SARAHSVILLE",
+   "v": 0.4
   },
   "snow": {
    "date": "2026-12-19",
@@ -502,7 +502,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "LUBBOCK",
-   "v": 0.09
+   "v": 0.1
   },
   "snow": {
    "date": "2026-12-23",
@@ -526,7 +526,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "SUFFOLK",
-   "v": 2.41
+   "v": 3.08
   },
   "snow": {
    "date": "2026-12-17",
@@ -537,8 +537,8 @@
  "VT": {
   "rain": {
    "date": "2026-12-24",
-   "name": "NR CHIMNEY HILL",
-   "v": 0.16
+   "name": "HARMONYVILLE",
+   "v": 0.21
   },
   "snow": {
    "date": "2026-12-22",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "NR AMANDA PARK",
-   "v": 0.94
+   "v": 1.36
   },
   "snow": {
    "date": "2026-12-22",
@@ -574,7 +574,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "HOLDEN",
-   "v": 0.59
+   "v": 0.63
   },
   "snow": {
    "date": "2026-12-19",
