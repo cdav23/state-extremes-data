@@ -14,8 +14,8 @@
  "AL": {
   "rain": {
    "date": "2026-12-24",
-   "name": "CAIRNS",
-   "v": 0.09
+   "name": "FORT RUCKER",
+   "v": 0.14
   },
   "snow": {
    "date": "2026-03-16",
@@ -75,7 +75,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "DANBURY",
-   "v": 1.14
+   "v": 1.58
   },
   "snow": {
    "date": "2026-12-17",
@@ -87,7 +87,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "GEORGETOWN",
-   "v": 2.21
+   "v": 2.45
   },
   "snow": {
    "date": "2026-03-12",
@@ -99,7 +99,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "TALLAHASSEE",
-   "v": 1.79
+   "v": 1.81
   },
   "snow": {
    "date": "2026-01-18",
@@ -214,7 +214,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "PITTSFIELD",
-   "v": 0.19
+   "v": 0.26
   },
   "snow": {
    "date": "2026-12-21",
@@ -226,7 +226,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "SALISBURY",
-   "v": 2.05
+   "v": 2.37
   },
   "snow": {
    "date": "2026-12-19",
@@ -262,7 +262,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "NR SANDSTONE",
-   "v": 0.08
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-24",
@@ -358,7 +358,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "MILLVILLE",
-   "v": 2.18
+   "v": 2.89
   },
   "snow": {
    "date": "2026-03-12",
@@ -466,7 +466,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "NORTH MYRTLE BEACH",
-   "v": 3.24
+   "v": 3.25
   },
   "snow": {
    "date": "2026-12-17",
@@ -490,7 +490,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "SNEEDVILLE",
-   "v": 0.59
+   "v": 0.6
   },
   "snow": {
    "date": "2026-12-17",
@@ -501,8 +501,8 @@
  "TX": {
   "rain": {
    "date": "2026-12-24",
-   "name": "LUBBOCK",
-   "v": 0.1
+   "name": "LAREDO",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-23",
@@ -526,7 +526,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "SUFFOLK",
-   "v": 3.84
+   "v": 4.61
   },
   "snow": {
    "date": "2026-12-17",
@@ -537,8 +537,8 @@
  "VT": {
   "rain": {
    "date": "2026-12-24",
-   "name": "KILLINGTON VILLAGE",
-   "v": 0.34
+   "name": "HARMONYVILLE",
+   "v": 0.39
   },
   "snow": {
    "date": "2026-12-22",
