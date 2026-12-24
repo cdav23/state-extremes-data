@@ -2,8 +2,8 @@
  "AK": {
   "rain": {
    "date": "2026-12-24",
-   "name": "NR PLEASANT VALLEY",
-   "v": 2.32
+   "name": "SAXMAN",
+   "v": 0.49
   },
   "snow": {
    "date": "2026-12-23",
@@ -15,7 +15,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "FORT RUCKER",
-   "v": 0.26
+   "v": 0.27
   },
   "snow": {
    "date": "2026-03-16",
@@ -99,7 +99,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "PUNTA GORDA",
-   "v": 2.77
+   "v": 2.78
   },
   "snow": {
    "date": "2026-01-18",
@@ -141,8 +141,8 @@
  "ID": {
   "rain": {
    "date": "2026-12-24",
-   "name": "COEUR D'ALENE",
-   "v": 0.13
+   "name": "SANDPOINT",
+   "v": 0.19
   },
   "snow": {
    "date": "2026-12-21",
@@ -154,7 +154,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "CHICAGO",
-   "v": 0.06
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-17",
@@ -214,7 +214,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "WESTFIELD",
-   "v": 1.78
+   "v": 1.98
   },
   "snow": {
    "date": "2026-12-21",
@@ -226,7 +226,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "OCEAN CITY",
-   "v": 3.65
+   "v": 4.08
   },
   "snow": {
    "date": "2026-12-19",
@@ -238,7 +238,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "BETHEL",
-   "v": 1.29
+   "v": 1.59
   },
   "snow": {
    "date": "2026-12-22",
@@ -262,7 +262,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "NR SANDSTONE",
-   "v": 0.13
+   "v": 0.14
   },
   "snow": {
    "date": "2026-12-24",
@@ -298,7 +298,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "NR SNOWSLIP",
-   "v": 0.1
+   "v": 0.12
   },
   "snow": {
    "date": "2026-12-22",
@@ -310,7 +310,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "WILMINGTON",
-   "v": 10.25
+   "v": 10.43
   },
   "snow": {
    "date": "2026-12-17",
@@ -369,8 +369,8 @@
  "NM": {
   "rain": {
    "date": "2026-12-24",
-   "name": "DORA",
-   "v": 0.08
+   "name": "TATUM",
+   "v": 0.11
   },
   "snow": {
    "date": "2026-12-24",
@@ -381,8 +381,8 @@
  "NV": {
   "rain": {
    "date": "2026-12-24",
-   "name": "GLENBROOK",
-   "v": 0.09
+   "name": "NR CALIENTE",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-21",
@@ -453,8 +453,8 @@
  "RI": {
   "rain": {
    "date": "2026-12-24",
-   "name": "PROVIDENCE",
-   "v": 1.24
+   "name": "PAWTUCKET",
+   "v": 1.31
   },
   "snow": {
    "date": "2026-03-03",
@@ -466,7 +466,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "NORTH MYRTLE BEACH",
-   "v": 5.15
+   "v": 5.17
   },
   "snow": {
    "date": "2026-12-17",
@@ -513,7 +513,7 @@
  "UT": {
   "rain": {
    "date": "2026-12-24",
-   "name": "NR FILLMORE",
+   "name": "NR OAKLEY",
    "v": 0.1
   },
   "snow": {
@@ -526,7 +526,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "MELFA",
-   "v": 4.8
+   "v": 5.11
   },
   "snow": {
    "date": "2026-12-17",
@@ -537,8 +537,8 @@
  "VT": {
   "rain": {
    "date": "2026-12-24",
-   "name": "NR CHIMNEY HILL",
-   "v": 1.75
+   "name": "HARMONYVILLE",
+   "v": 1.93
   },
   "snow": {
    "date": "2026-12-22",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "NR ABERDEEN GARDENS",
-   "v": 2.1
+   "v": 2.16
   },
   "snow": {
    "date": "2026-12-22",
@@ -573,8 +573,8 @@
  "WV": {
   "rain": {
    "date": "2026-12-24",
-   "name": "NR FRANKLIN",
-   "v": 1.27
+   "name": "MARTINSBURG",
+   "v": 1.31
   },
   "snow": {
    "date": "2026-12-19",
