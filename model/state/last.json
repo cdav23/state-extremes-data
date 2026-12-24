@@ -2,8 +2,8 @@
  "AK": {
   "rain": {
    "date": "2026-12-24",
-   "name": "NR SAXMAN",
-   "v": 0.32
+   "name": "NR PLEASANT VALLEY",
+   "v": 0.83
   },
   "snow": {
    "date": "2026-12-23",
@@ -15,7 +15,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "FORT RUCKER",
-   "v": 0.18
+   "v": 0.24
   },
   "snow": {
    "date": "2026-03-16",
@@ -74,8 +74,8 @@
  "CT": {
   "rain": {
    "date": "2026-12-24",
-   "name": "DANBURY",
-   "v": 2.04
+   "name": "OXFORD",
+   "v": 2.56
   },
   "snow": {
    "date": "2026-12-17",
@@ -98,8 +98,8 @@
  "FL": {
   "rain": {
    "date": "2026-12-24",
-   "name": "LAKE CITY",
-   "v": 2.11
+   "name": "TALLAHASSEE",
+   "v": 2.25
   },
   "snow": {
    "date": "2026-01-18",
@@ -214,7 +214,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "NORTH ADAMS",
-   "v": 0.45
+   "v": 0.66
   },
   "snow": {
    "date": "2026-12-21",
@@ -225,8 +225,8 @@
  "MD": {
   "rain": {
    "date": "2026-12-24",
-   "name": "POWELLVILLE",
-   "v": 2.61
+   "name": "OCEAN CITY",
+   "v": 3.1
   },
   "snow": {
    "date": "2026-12-19",
@@ -237,8 +237,8 @@
  "ME": {
   "rain": {
    "date": "2026-12-24",
-   "name": "GREENVILLE",
-   "v": 0.25
+   "name": "RANGELEY",
+   "v": 0.28
   },
   "snow": {
    "date": "2026-12-22",
@@ -253,9 +253,9 @@
    "v": 5.6
   },
   "snow": {
-   "date": "2026-12-20",
-   "name": "NR PAINESDALE",
-   "v": 4.9
+   "date": "2026-12-24",
+   "name": "NR IRONWOOD",
+   "v": 5.0
   }
  },
  "MN": {
@@ -310,7 +310,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "WILMINGTON",
-   "v": 5.87
+   "v": 5.88
   },
   "snow": {
    "date": "2026-12-17",
@@ -358,7 +358,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "MILLVILLE",
-   "v": 3.17
+   "v": 3.23
   },
   "snow": {
    "date": "2026-03-12",
@@ -454,7 +454,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "WESTERLY",
-   "v": 0.08
+   "v": 0.11
   },
   "snow": {
    "date": "2026-03-03",
@@ -466,7 +466,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "NORTH MYRTLE BEACH",
-   "v": 3.34
+   "v": 3.39
   },
   "snow": {
    "date": "2026-12-17",
