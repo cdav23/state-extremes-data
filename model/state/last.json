@@ -87,7 +87,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "DAGSBORO",
-   "v": 3.84
+   "v": 4.08
   },
   "snow": {
    "date": "2026-03-12",
@@ -226,7 +226,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "OCEAN CITY",
-   "v": 3.4
+   "v": 3.46
   },
   "snow": {
    "date": "2026-12-19",
@@ -345,8 +345,8 @@
  "NH": {
   "rain": {
    "date": "2026-12-24",
-   "name": "NR NORTH WOODSTOCK",
-   "v": 1.38
+   "name": "NR CENTER SANDWICH",
+   "v": 1.41
   },
   "snow": {
    "date": "2026-12-21",
@@ -358,7 +358,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "RINGWOOD",
-   "v": 4.09
+   "v": 4.16
   },
   "snow": {
    "date": "2026-03-12",
@@ -369,8 +369,8 @@
  "NM": {
   "rain": {
    "date": "2026-12-24",
-   "name": "NR DULCE",
-   "v": 0.06
+   "name": "NR LAS VEGAS",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-24",
@@ -393,8 +393,8 @@
  "NY": {
   "rain": {
    "date": "2026-12-24",
-   "name": "TANNERSVILLE",
-   "v": 5.13
+   "name": "POINT LOOKOUT",
+   "v": 6.9
   },
   "snow": {
    "date": "2026-12-22",
@@ -441,8 +441,8 @@
  "PA": {
   "rain": {
    "date": "2026-12-24",
-   "name": "DELANO",
-   "v": 2.89
+   "name": "POTTSVILLE",
+   "v": 2.9
   },
   "snow": {
    "date": "2026-12-19",
@@ -466,7 +466,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "NORTH MYRTLE BEACH",
-   "v": 5.12
+   "v": 5.13
   },
   "snow": {
    "date": "2026-12-17",
@@ -562,7 +562,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "NR MINONG",
-   "v": 0.09
+   "v": 0.1
   },
   "snow": {
    "date": "2026-12-24",
