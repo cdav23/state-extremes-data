@@ -51,7 +51,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "NR GASQUET",
-   "v": 0.49
+   "v": 0.72
   },
   "snow": {
    "date": "2026-12-21",
@@ -74,8 +74,8 @@
  "CT": {
   "rain": {
    "date": "2026-12-24",
-   "name": "DANBURY",
-   "v": 4.75
+   "name": "OXFORD",
+   "v": 4.8
   },
   "snow": {
    "date": "2026-12-17",
@@ -87,7 +87,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "DAGSBORO",
-   "v": 4.16
+   "v": 4.39
   },
   "snow": {
    "date": "2026-03-12",
@@ -111,7 +111,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "PEMBROKE",
-   "v": 3.34
+   "v": 3.48
   },
   "snow": {
    "date": "2026-12-17",
@@ -122,8 +122,8 @@
  "HI": {
   "rain": {
    "date": "2026-12-24",
-   "name": "TIKI GARDENS",
-   "v": 0.07
+   "name": "NR KAPALUA",
+   "v": 0.08
   }
  },
  "IA": {
@@ -176,9 +176,9 @@
  },
  "KS": {
   "rain": {
-   "date": "2026-12-23",
-   "name": "TOPEKA",
-   "v": 0.75
+   "date": "2026-12-24",
+   "name": "NR PRATT",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-24",
@@ -238,7 +238,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "BETHEL",
-   "v": 1.71
+   "v": 2.23
   },
   "snow": {
    "date": "2026-12-22",
@@ -285,8 +285,8 @@
  "MS": {
   "rain": {
    "date": "2026-12-24",
-   "name": "PINE BELT",
-   "v": 0.09
+   "name": "NR BUDE",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-01-24",
@@ -345,8 +345,8 @@
  "NH": {
   "rain": {
    "date": "2026-12-24",
-   "name": "NR NORTH WOODSTOCK",
-   "v": 2.0
+   "name": "NR CENTER SANDWICH",
+   "v": 2.18
   },
   "snow": {
    "date": "2026-12-21",
@@ -358,7 +358,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "RINGWOOD",
-   "v": 4.3
+   "v": 4.36
   },
   "snow": {
    "date": "2026-03-12",
@@ -369,8 +369,8 @@
  "NM": {
   "rain": {
    "date": "2026-12-24",
-   "name": "TRUCHAS",
-   "v": 0.13
+   "name": "NR EAST PECOS",
+   "v": 0.18
   },
   "snow": {
    "date": "2026-12-24",
@@ -441,8 +441,8 @@
  "PA": {
   "rain": {
    "date": "2026-12-24",
-   "name": "DELANO",
-   "v": 3.1
+   "name": "POTTSVILLE",
+   "v": 3.11
   },
   "snow": {
    "date": "2026-12-19",
@@ -574,7 +574,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "HEDGESVILLE",
-   "v": 1.39
+   "v": 1.43
   },
   "snow": {
    "date": "2026-12-19",
