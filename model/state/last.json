@@ -15,7 +15,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "NR GORDON",
-   "v": 8.9
+   "v": 8.99
   },
   "snow": {
    "date": "2026-03-16",
@@ -238,7 +238,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "NR GREENVILLE",
-   "v": 0.21
+   "v": 0.22
   },
   "snow": {
    "date": "2026-12-22",
@@ -286,7 +286,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "NR ISOLA",
-   "v": 28.18
+   "v": 29.49
   },
   "snow": {
    "date": "2026-01-24",
@@ -345,7 +345,7 @@
  "NH": {
   "rain": {
    "date": "2026-12-23",
-   "name": "NR WEST STEWARTSTOWN",
+   "name": "NR NORTH HAVERHILL",
    "v": 0.2
   },
   "snow": {
@@ -526,7 +526,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "NR MEADOWS OF DAN",
-   "v": 4.27
+   "v": 4.34
   },
   "snow": {
    "date": "2026-12-17",
@@ -538,7 +538,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "NR ARLINGTON",
-   "v": 0.69
+   "v": 0.7
   },
   "snow": {
    "date": "2026-12-22",
