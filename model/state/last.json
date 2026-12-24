@@ -14,8 +14,8 @@
  "AL": {
   "rain": {
    "date": "2026-12-24",
-   "name": "FORT RUCKER",
-   "v": 0.27
+   "name": "COLUMBIA",
+   "v": 0.28
   },
   "snow": {
    "date": "2026-03-16",
@@ -51,7 +51,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "NR GASQUET",
-   "v": 0.72
+   "v": 0.87
   },
   "snow": {
    "date": "2026-12-21",
@@ -86,8 +86,8 @@
  "DE": {
   "rain": {
    "date": "2026-12-24",
-   "name": "DAGSBORO",
-   "v": 4.39
+   "name": "BETHANY BEACH",
+   "v": 4.64
   },
   "snow": {
    "date": "2026-03-12",
@@ -111,7 +111,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "PEMBROKE",
-   "v": 3.48
+   "v": 3.49
   },
   "snow": {
    "date": "2026-12-17",
@@ -272,9 +272,9 @@
  },
  "MO": {
   "rain": {
-   "date": "2026-12-23",
-   "name": "POPULAR BLUFF",
-   "v": 1.07
+   "date": "2026-12-24",
+   "name": "PLATTE CITY",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-24",
@@ -310,7 +310,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "WILMINGTON",
-   "v": 10.49
+   "v": 10.51
   },
   "snow": {
    "date": "2026-12-17",
@@ -346,7 +346,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "NR CENTER SANDWICH",
-   "v": 2.18
+   "v": 2.55
   },
   "snow": {
    "date": "2026-12-21",
@@ -358,7 +358,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "RINGWOOD",
-   "v": 4.36
+   "v": 4.4
   },
   "snow": {
    "date": "2026-03-12",
@@ -369,8 +369,8 @@
  "NM": {
   "rain": {
    "date": "2026-12-24",
-   "name": "TRUCHAS",
-   "v": 0.2
+   "name": "NR MORA",
+   "v": 0.24
   },
   "snow": {
    "date": "2026-12-24",
@@ -418,7 +418,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "SEWARD",
-   "v": 0.05
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-23",
@@ -441,8 +441,8 @@
  "PA": {
   "rain": {
    "date": "2026-12-24",
-   "name": "DELANO",
-   "v": 3.18
+   "name": "POTTSVILLE",
+   "v": 3.28
   },
   "snow": {
    "date": "2026-12-19",
@@ -454,7 +454,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "PROVIDENCE",
-   "v": 1.64
+   "v": 1.82
   },
   "snow": {
    "date": "2026-03-03",
@@ -538,7 +538,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "HARMONYVILLE",
-   "v": 2.09
+   "v": 2.19
   },
   "snow": {
    "date": "2026-12-22",
@@ -562,7 +562,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "NR MINONG",
-   "v": 0.11
+   "v": 0.12
   },
   "snow": {
    "date": "2026-12-24",
@@ -574,7 +574,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "HEDGESVILLE",
-   "v": 1.43
+   "v": 1.47
   },
   "snow": {
    "date": "2026-12-19",
@@ -585,8 +585,8 @@
  "WY": {
   "rain": {
    "date": "2026-12-24",
-   "name": "NR LA BARGE",
-   "v": 0.07
+   "name": "NR ROCK RIVER",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-20",
