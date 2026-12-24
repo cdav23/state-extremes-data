@@ -14,8 +14,8 @@
  "AL": {
   "rain": {
    "date": "2026-12-23",
-   "name": "BREWTON",
-   "v": 8.59
+   "name": "NR GORDON",
+   "v": 8.9
   },
   "snow": {
    "date": "2026-03-16",
@@ -122,8 +122,8 @@
  "HI": {
   "rain": {
    "date": "2026-12-23",
-   "name": "NR OLINDA",
-   "v": 0.15
+   "name": "NR KAPALUA",
+   "v": 0.4
   }
  },
  "IA": {
@@ -286,7 +286,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "NR ISOLA",
-   "v": 26.87
+   "v": 28.18
   },
   "snow": {
    "date": "2026-01-24",
@@ -345,7 +345,7 @@
  "NH": {
   "rain": {
    "date": "2026-12-23",
-   "name": "NR COLEBROOK",
+   "name": "NR NORTH HAVERHILL",
    "v": 0.17
   },
   "snow": {
@@ -526,7 +526,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "NR MEADOWS OF DAN",
-   "v": 4.1
+   "v": 4.27
   },
   "snow": {
    "date": "2026-12-17",
@@ -567,7 +567,7 @@
   "snow": {
    "date": "2026-12-23",
    "name": "NR HERBSTER",
-   "v": 8.0
+   "v": 9.0
   }
  },
  "WV": {
