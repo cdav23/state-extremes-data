@@ -38,7 +38,7 @@
  "AZ": {
   "rain": {
    "date": "2026-12-24",
-   "name": "HEBER-OVERGAARD",
+   "name": "NR EAST FORK",
    "v": 0.08
   },
   "snow": {
@@ -123,7 +123,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "TIKI GARDENS",
-   "v": 0.06
+   "v": 0.07
   }
  },
  "IA": {
@@ -141,7 +141,7 @@
  "ID": {
   "rain": {
    "date": "2026-12-24",
-   "name": "SANDPOINT",
+   "name": "COEUR D'ALENE",
    "v": 0.13
   },
   "snow": {
@@ -226,7 +226,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "OCEAN CITY",
-   "v": 3.54
+   "v": 3.65
   },
   "snow": {
    "date": "2026-12-19",
@@ -267,7 +267,7 @@
   "snow": {
    "date": "2026-12-24",
    "name": "NR ELY",
-   "v": 14.8
+   "v": 15.0
   }
  },
  "MO": {
@@ -345,8 +345,8 @@
  "NH": {
   "rain": {
    "date": "2026-12-24",
-   "name": "NR CENTER SANDWICH",
-   "v": 1.41
+   "name": "NR NORTH WOODSTOCK",
+   "v": 1.6
   },
   "snow": {
    "date": "2026-12-21",
@@ -374,8 +374,8 @@
   },
   "snow": {
    "date": "2026-12-24",
-   "name": "NR FORT SUMNER",
-   "v": 3.0
+   "name": "NR SANTA FE",
+   "v": 14.0
   }
  },
  "NV": {
@@ -454,7 +454,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "PROVIDENCE",
-   "v": 1.08
+   "v": 1.24
   },
   "snow": {
    "date": "2026-03-03",
@@ -512,9 +512,9 @@
  },
  "UT": {
   "rain": {
-   "date": "2026-12-23",
-   "name": "UINTAH",
-   "v": 0.11
+   "date": "2026-12-24",
+   "name": "NR FILLMORE",
+   "v": 0.1
   },
   "snow": {
    "date": "2026-12-23",
@@ -537,8 +537,8 @@
  "VT": {
   "rain": {
    "date": "2026-12-24",
-   "name": "HARMONYVILLE",
-   "v": 1.66
+   "name": "NR CHIMNEY HILL",
+   "v": 1.75
   },
   "snow": {
    "date": "2026-12-22",
