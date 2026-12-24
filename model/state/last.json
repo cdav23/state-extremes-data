@@ -50,8 +50,8 @@
  "CA": {
   "rain": {
    "date": "2026-12-24",
-   "name": "NR MARKLEEVILLE",
-   "v": 0.16
+   "name": "NR LONE PINE",
+   "v": 0.15
   },
   "snow": {
    "date": "2026-12-21",
@@ -202,7 +202,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "SUN",
-   "v": 0.07
+   "v": 0.08
   },
   "snow": {
    "date": "2026-01-25",
@@ -266,8 +266,8 @@
   },
   "snow": {
    "date": "2026-12-24",
-   "name": "NR DUXBURY",
-   "v": 9.0
+   "name": "NR PAYNE",
+   "v": 11.2
   }
  },
  "MO": {
@@ -442,7 +442,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "DELANO",
-   "v": 2.46
+   "v": 2.48
   },
   "snow": {
    "date": "2026-12-19",
