@@ -111,7 +111,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "PEMBROKE",
-   "v": 3.0
+   "v": 3.07
   },
   "snow": {
    "date": "2026-12-17",
@@ -225,8 +225,8 @@
  "MD": {
   "rain": {
    "date": "2026-12-24",
-   "name": "SALISBURY",
-   "v": 2.37
+   "name": "POWELLVILLE",
+   "v": 2.38
   },
   "snow": {
    "date": "2026-12-19",
@@ -237,7 +237,7 @@
  "ME": {
   "rain": {
    "date": "2026-12-24",
-   "name": "NR ASHLAND",
+   "name": "GREENVILLE",
    "v": 0.19
   },
   "snow": {
@@ -266,7 +266,7 @@
   },
   "snow": {
    "date": "2026-12-24",
-   "name": "CAMBRIDGE",
+   "name": "NR DUXBURY",
    "v": 9.0
   }
  },
@@ -406,7 +406,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "VINCENT",
-   "v": 0.55
+   "v": 0.59
   },
   "snow": {
    "date": "2026-12-19",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "NR AMANDA PARK",
-   "v": 1.74
+   "v": 1.91
   },
   "snow": {
    "date": "2026-12-22",
@@ -566,15 +566,15 @@
   },
   "snow": {
    "date": "2026-12-24",
-   "name": "EAU CLAIRE",
-   "v": 7.0
+   "name": "NR CORNUCOPIA",
+   "v": 17.0
   }
  },
  "WV": {
   "rain": {
    "date": "2026-12-24",
    "name": "SUTTON",
-   "v": 0.71
+   "v": 0.73
   },
   "snow": {
    "date": "2026-12-19",
