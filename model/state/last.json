@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "NR PLEASANT VALLEY",
-   "v": 1.57
+   "v": 2.02
   },
   "snow": {
    "date": "2026-12-23",
@@ -75,7 +75,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "OXFORD",
-   "v": 3.6
+   "v": 4.04
   },
   "snow": {
    "date": "2026-12-17",
@@ -98,8 +98,8 @@
  "FL": {
   "rain": {
    "date": "2026-12-24",
-   "name": "TALLAHASSEE",
-   "v": 2.31
+   "name": "PUNTA GORDA",
+   "v": 2.39
   },
   "snow": {
    "date": "2026-01-18",
@@ -141,8 +141,8 @@
  "ID": {
   "rain": {
    "date": "2026-12-24",
-   "name": "NR ISLAND PARK",
-   "v": 0.08
+   "name": "SANDPOINT",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-21",
@@ -165,8 +165,8 @@
  "IN": {
   "rain": {
    "date": "2026-12-24",
-   "name": "KENDALLVILLE",
-   "v": 0.06
+   "name": "INDIANAPOLIS",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-16",
@@ -214,7 +214,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "NORTH ADAMS",
-   "v": 1.21
+   "v": 1.54
   },
   "snow": {
    "date": "2026-12-21",
@@ -226,7 +226,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "OCEAN CITY",
-   "v": 3.22
+   "v": 3.25
   },
   "snow": {
    "date": "2026-12-19",
@@ -238,7 +238,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "BETHEL",
-   "v": 0.78
+   "v": 0.99
   },
   "snow": {
    "date": "2026-12-22",
@@ -262,7 +262,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "NR SANDSTONE",
-   "v": 0.11
+   "v": 0.12
   },
   "snow": {
    "date": "2026-12-24",
@@ -298,7 +298,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "NR SNOWSLIP",
-   "v": 0.08
+   "v": 0.1
   },
   "snow": {
    "date": "2026-12-22",
@@ -310,7 +310,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "WILMINGTON",
-   "v": 8.72
+   "v": 9.57
   },
   "snow": {
    "date": "2026-12-17",
@@ -374,8 +374,8 @@
   },
   "snow": {
    "date": "2026-12-24",
-   "name": "NR GLADSTONE",
-   "v": 2.0
+   "name": "NR FORT SUMNER",
+   "v": 3.0
   }
  },
  "NV": {
@@ -453,8 +453,8 @@
  "RI": {
   "rain": {
    "date": "2026-12-24",
-   "name": "PROVIDENCE",
-   "v": 0.4
+   "name": "PAWTUCKET",
+   "v": 0.58
   },
   "snow": {
    "date": "2026-03-03",
@@ -466,7 +466,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "NORTH MYRTLE BEACH",
-   "v": 5.11
+   "v": 5.12
   },
   "snow": {
    "date": "2026-12-17",
@@ -478,7 +478,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "BROOKINGS",
-   "v": 0.05
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-22",
@@ -501,7 +501,7 @@
  "TX": {
   "rain": {
    "date": "2026-12-24",
-   "name": "NR BRECKENRIDGE",
+   "name": "CORSICANA",
    "v": 0.05
   },
   "snow": {
@@ -526,7 +526,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "SUFFOLK",
-   "v": 4.69
+   "v": 4.71
   },
   "snow": {
    "date": "2026-12-17",
@@ -537,8 +537,8 @@
  "VT": {
   "rain": {
    "date": "2026-12-24",
-   "name": "NR CHIMNEY HILL",
-   "v": 1.13
+   "name": "HARMONYVILLE",
+   "v": 1.34
   },
   "snow": {
    "date": "2026-12-22",
