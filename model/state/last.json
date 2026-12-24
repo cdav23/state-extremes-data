@@ -1,9 +1,9 @@
 {
  "AK": {
   "rain": {
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "name": "KETCHIKAN",
-   "v": 2.86
+   "v": 0.15
   },
   "snow": {
    "date": "2026-12-23",
@@ -87,7 +87,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "GEORGETOWN",
-   "v": 0.93
+   "v": 1.08
   },
   "snow": {
    "date": "2026-03-12",
@@ -111,7 +111,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "PEMBROKE",
-   "v": 2.47
+   "v": 2.59
   },
   "snow": {
    "date": "2026-12-17",
@@ -190,7 +190,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "PIKEVILLE",
-   "v": 0.66
+   "v": 0.67
   },
   "snow": {
    "date": "2026-12-18",
@@ -200,9 +200,9 @@
  },
  "LA": {
   "rain": {
-   "date": "2026-12-23",
-   "name": "BOGALUSA",
-   "v": 3.01
+   "date": "2026-12-24",
+   "name": "SUN",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-01-25",
@@ -346,7 +346,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "NR CANAAN",
-   "v": 0.22
+   "v": 0.35
   },
   "snow": {
    "date": "2026-12-21",
@@ -357,8 +357,8 @@
  "NJ": {
   "rain": {
    "date": "2026-12-24",
-   "name": "CALIFON",
-   "v": 0.9
+   "name": "CHESILHURST",
+   "v": 1.01
   },
   "snow": {
    "date": "2026-03-12",
@@ -380,9 +380,9 @@
  },
  "NV": {
   "rain": {
-   "date": "2026-12-23",
-   "name": "GLENBROOK",
-   "v": 0.44
+   "date": "2026-12-24",
+   "name": "RENO",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-21",
@@ -393,8 +393,8 @@
  "NY": {
   "rain": {
    "date": "2026-12-24",
-   "name": "TUXEDO",
-   "v": 0.6
+   "name": "OTISVILLE",
+   "v": 0.96
   },
   "snow": {
    "date": "2026-12-22",
@@ -405,8 +405,8 @@
  "OH": {
   "rain": {
    "date": "2026-12-24",
-   "name": "SARAHSVILLE",
-   "v": 0.32
+   "name": "TIPPECANOE",
+   "v": 0.37
   },
   "snow": {
    "date": "2026-12-19",
@@ -429,8 +429,8 @@
  "OR": {
   "rain": {
    "date": "2026-12-24",
-   "name": "NR GATES",
-   "v": 0.22
+   "name": "NR KNAPPA",
+   "v": 0.32
   },
   "snow": {
    "date": "2026-12-22",
@@ -441,8 +441,8 @@
  "PA": {
   "rain": {
    "date": "2026-12-24",
-   "name": "LANDINGVILLE",
-   "v": 1.91
+   "name": "DELANO",
+   "v": 2.24
   },
   "snow": {
    "date": "2026-12-19",
@@ -537,8 +537,8 @@
  "VT": {
   "rain": {
    "date": "2026-12-24",
-   "name": "HARMONYVILLE",
-   "v": 0.13
+   "name": "NR CHIMNEY HILL",
+   "v": 0.16
   },
   "snow": {
    "date": "2026-12-22",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "NR AMANDA PARK",
-   "v": 0.9
+   "v": 0.94
   },
   "snow": {
    "date": "2026-12-22",
