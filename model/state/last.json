@@ -15,7 +15,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "COLUMBIA",
-   "v": 0.06
+   "v": 0.08
   },
   "snow": {
    "date": "2026-03-16",
@@ -73,9 +73,9 @@
  },
  "CT": {
   "rain": {
-   "date": "2026-12-21",
-   "name": "NORWICH",
-   "v": 0.06
+   "date": "2026-12-24",
+   "name": "DANBURY",
+   "v": 0.12
   },
   "snow": {
    "date": "2026-12-17",
@@ -86,8 +86,8 @@
  "DE": {
   "rain": {
    "date": "2026-12-24",
-   "name": "GREENVILLE",
-   "v": 0.4
+   "name": "GEORGETOWN",
+   "v": 0.63
   },
   "snow": {
    "date": "2026-03-12",
@@ -99,7 +99,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "TALLAHASSEE",
-   "v": 1.61
+   "v": 1.62
   },
   "snow": {
    "date": "2026-01-18",
@@ -111,7 +111,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "PEMBROKE",
-   "v": 2.39
+   "v": 2.44
   },
   "snow": {
    "date": "2026-12-17",
@@ -130,7 +130,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "DES MOINES",
-   "v": 0.05
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-23",
@@ -165,8 +165,8 @@
  "IN": {
   "rain": {
    "date": "2026-12-24",
-   "name": "KENDALLVILLE",
-   "v": 0.05
+   "name": "FORT WAYNE",
+   "v": 0.23
   },
   "snow": {
    "date": "2026-12-16",
@@ -225,8 +225,8 @@
  "MD": {
   "rain": {
    "date": "2026-12-24",
-   "name": "TOWSON",
-   "v": 0.86
+   "name": "NR JARRETTSVILLE",
+   "v": 0.93
   },
   "snow": {
    "date": "2026-12-19",
@@ -237,8 +237,8 @@
  "ME": {
   "rain": {
    "date": "2026-12-24",
-   "name": "NR EAGLE LAKE",
-   "v": 0.06
+   "name": "NR PRESQUE ISLE",
+   "v": 0.11
   },
   "snow": {
    "date": "2026-12-22",
@@ -310,7 +310,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "NR SHALLOTTE",
-   "v": 2.39
+   "v": 3.37
   },
   "snow": {
    "date": "2026-12-17",
@@ -357,8 +357,8 @@
  "NJ": {
   "rain": {
    "date": "2026-12-24",
-   "name": "MORRISTOWN",
-   "v": 0.52
+   "name": "PITTSTOWN",
+   "v": 0.6
   },
   "snow": {
    "date": "2026-03-12",
@@ -368,9 +368,9 @@
  },
  "NM": {
   "rain": {
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "name": "NR DULCE",
-   "v": 0.28
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-23",
@@ -405,7 +405,7 @@
  "OH": {
   "rain": {
    "date": "2026-12-24",
-   "name": "BERKEY",
+   "name": "DEERSVILLE",
    "v": 0.28
   },
   "snow": {
@@ -441,8 +441,8 @@
  "PA": {
   "rain": {
    "date": "2026-12-24",
-   "name": "LANDINGVILLE",
-   "v": 1.43
+   "name": "POTTSVILLE",
+   "v": 1.6
   },
   "snow": {
    "date": "2026-12-19",
@@ -466,7 +466,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "NORTH MYRTLE BEACH",
-   "v": 2.95
+   "v": 3.21
   },
   "snow": {
    "date": "2026-12-17",
@@ -489,8 +489,8 @@
  "TN": {
   "rain": {
    "date": "2026-12-24",
-   "name": "KNOXVILLE",
-   "v": 0.37
+   "name": "SNEEDVILLE",
+   "v": 0.55
   },
   "snow": {
    "date": "2026-12-17",
@@ -502,7 +502,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "LUBBOCK",
-   "v": 0.08
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-23",
@@ -525,8 +525,8 @@
  "VA": {
   "rain": {
    "date": "2026-12-24",
-   "name": "NEWPORT NEWS",
-   "v": 0.97
+   "name": "SUFFOLK",
+   "v": 1.53
   },
   "snow": {
    "date": "2026-12-17",
@@ -548,9 +548,9 @@
  },
  "WA": {
   "rain": {
-   "date": "2026-12-23",
-   "name": "NR AMANDA PARK",
-   "v": 2.31
+   "date": "2026-12-24",
+   "name": "RYDERWOOD",
+   "v": 0.1
   },
   "snow": {
    "date": "2026-12-22",
@@ -584,9 +584,9 @@
  },
  "WY": {
   "rain": {
-   "date": "2026-12-23",
-   "name": "NR KELLY",
-   "v": 0.31
+   "date": "2026-12-24",
+   "name": "NR LA BARGE",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-20",
