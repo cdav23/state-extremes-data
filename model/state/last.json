@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "KETCHIKAN",
-   "v": 2.82
+   "v": 2.84
   },
   "snow": {
    "date": "2026-12-23",
@@ -13,9 +13,9 @@
  },
  "AL": {
   "rain": {
-   "date": "2026-12-23",
-   "name": "NR GORDON",
-   "v": 9.1
+   "date": "2026-12-24",
+   "name": "COLUMBIA",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-03-16",
@@ -128,9 +128,9 @@
  },
  "IA": {
   "rain": {
-   "date": "2026-12-23",
-   "name": "CEDAR RAPIDS",
-   "v": 0.85
+   "date": "2026-12-24",
+   "name": "DES MOINES",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-23",
@@ -165,8 +165,8 @@
  "IN": {
   "rain": {
    "date": "2026-12-24",
-   "name": "FORT WAYNE",
-   "v": 0.08
+   "name": "KENDALLVILLE",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-16",
@@ -250,7 +250,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "HICKORY CORNERS",
-   "v": 5.1
+   "v": 5.6
   },
   "snow": {
    "date": "2026-12-20",
@@ -260,14 +260,14 @@
  },
  "MN": {
   "rain": {
-   "date": "2026-12-23",
-   "name": "NR HOKAH",
-   "v": 0.98
+   "date": "2026-12-24",
+   "name": "FRONTENAC",
+   "v": 0.1
   },
   "snow": {
    "date": "2026-12-24",
-   "name": "NR DALBO",
-   "v": 7.0
+   "name": "CAMBRIDGE",
+   "v": 9.0
   }
  },
  "MO": {
@@ -345,8 +345,8 @@
  "NH": {
   "rain": {
    "date": "2026-12-24",
-   "name": "NR WEST STEWARTSTOWN",
-   "v": 0.16
+   "name": "NR CANAAN",
+   "v": 0.11
   },
   "snow": {
    "date": "2026-12-21",
@@ -357,8 +357,8 @@
  "NJ": {
   "rain": {
    "date": "2026-12-24",
-   "name": "FOLSOM",
-   "v": 0.37
+   "name": "MORRISTOWN",
+   "v": 0.52
   },
   "snow": {
    "date": "2026-03-12",
@@ -394,7 +394,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "NR GRAHAMSVILLE",
-   "v": 0.17
+   "v": 0.33
   },
   "snow": {
    "date": "2026-12-22",
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "NR HEBO",
-   "v": 1.63
+   "v": 1.66
   },
   "snow": {
    "date": "2026-12-22",
@@ -441,8 +441,8 @@
  "PA": {
   "rain": {
    "date": "2026-12-24",
-   "name": "WILLIAMSPORT",
-   "v": 1.23
+   "name": "LANDINGVILLE",
+   "v": 1.43
   },
   "snow": {
    "date": "2026-12-19",
@@ -466,7 +466,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "NORTH MYRTLE BEACH",
-   "v": 2.81
+   "v": 2.95
   },
   "snow": {
    "date": "2026-12-17",
@@ -537,7 +537,7 @@
  "VT": {
   "rain": {
    "date": "2026-12-24",
-   "name": "NR ISLAND POND",
+   "name": "NR CHIMNEY HILL",
    "v": 0.08
   },
   "snow": {
