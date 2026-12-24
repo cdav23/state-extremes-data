@@ -99,7 +99,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "PUNTA GORDA",
-   "v": 2.79
+   "v": 2.83
   },
   "snow": {
    "date": "2026-01-18",
@@ -111,7 +111,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "PEMBROKE",
-   "v": 3.56
+   "v": 3.58
   },
   "snow": {
    "date": "2026-12-17",
@@ -226,7 +226,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "OCEAN CITY",
-   "v": 4.54
+   "v": 4.55
   },
   "snow": {
    "date": "2026-12-19",
@@ -286,7 +286,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "NR BUDE",
-   "v": 0.07
+   "v": 0.08
   },
   "snow": {
    "date": "2026-01-24",
@@ -345,8 +345,8 @@
  "NH": {
   "rain": {
    "date": "2026-12-24",
-   "name": "NR CENTER SANDWICH",
-   "v": 2.89
+   "name": "NR NORTH WOODSTOCK",
+   "v": 2.94
   },
   "snow": {
    "date": "2026-12-21",
@@ -514,7 +514,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "NR FILLMORE",
-   "v": 0.32
+   "v": 0.35
   },
   "snow": {
    "date": "2026-12-23",
