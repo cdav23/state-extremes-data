@@ -14,8 +14,8 @@
  "AL": {
   "rain": {
    "date": "2026-12-24",
-   "name": "COLUMBIA",
-   "v": 0.08
+   "name": "CAIRNS",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-03-16",
@@ -75,7 +75,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "DANBURY",
-   "v": 0.8
+   "v": 1.14
   },
   "snow": {
    "date": "2026-12-17",
@@ -87,7 +87,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "GEORGETOWN",
-   "v": 1.34
+   "v": 2.15
   },
   "snow": {
    "date": "2026-03-12",
@@ -99,7 +99,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "TALLAHASSEE",
-   "v": 1.72
+   "v": 1.79
   },
   "snow": {
    "date": "2026-01-18",
@@ -111,7 +111,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "PEMBROKE",
-   "v": 2.85
+   "v": 2.91
   },
   "snow": {
    "date": "2026-12-17",
@@ -140,9 +140,9 @@
  },
  "ID": {
   "rain": {
-   "date": "2026-12-23",
-   "name": "NR LOWMAN",
-   "v": 0.09
+   "date": "2026-12-24",
+   "name": "IDAHO CITY",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-21",
@@ -214,7 +214,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "PITTSFIELD",
-   "v": 0.1
+   "v": 0.19
   },
   "snow": {
    "date": "2026-12-21",
@@ -226,7 +226,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "SALISBURY",
-   "v": 1.67
+   "v": 2.05
   },
   "snow": {
    "date": "2026-12-19",
@@ -237,8 +237,8 @@
  "ME": {
   "rain": {
    "date": "2026-12-24",
-   "name": "FRENCHVILLE",
-   "v": 0.15
+   "name": "NR ASHLAND",
+   "v": 0.19
   },
   "snow": {
    "date": "2026-12-22",
@@ -296,9 +296,9 @@
  },
  "MT": {
   "rain": {
-   "date": "2026-12-23",
-   "name": "CONDON",
-   "v": 0.13
+   "date": "2026-12-24",
+   "name": "NR SNOWSLIP",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-22",
@@ -310,7 +310,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "WILMINGTON",
-   "v": 5.7
+   "v": 5.81
   },
   "snow": {
    "date": "2026-12-17",
@@ -345,8 +345,8 @@
  "NH": {
   "rain": {
    "date": "2026-12-24",
-   "name": "NR WEST STEWARTSTOWN",
-   "v": 0.42
+   "name": "NR CANAAN",
+   "v": 0.46
   },
   "snow": {
    "date": "2026-12-21",
@@ -357,8 +357,8 @@
  "NJ": {
   "rain": {
    "date": "2026-12-24",
-   "name": "RINGWOOD",
-   "v": 1.43
+   "name": "NR RINGWOOD",
+   "v": 1.84
   },
   "snow": {
    "date": "2026-03-12",
@@ -393,8 +393,8 @@
  "NY": {
   "rain": {
    "date": "2026-12-24",
-   "name": "TANNERSVILLE",
-   "v": 1.38
+   "name": "TUXEDO",
+   "v": 1.4
   },
   "snow": {
    "date": "2026-12-22",
@@ -405,8 +405,8 @@
  "OH": {
   "rain": {
    "date": "2026-12-24",
-   "name": "TIPPECANOE",
-   "v": 0.45
+   "name": "VINCENT",
+   "v": 0.55
   },
   "snow": {
    "date": "2026-12-19",
@@ -466,7 +466,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "NORTH MYRTLE BEACH",
-   "v": 3.23
+   "v": 3.24
   },
   "snow": {
    "date": "2026-12-17",
@@ -526,7 +526,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "SUFFOLK",
-   "v": 3.08
+   "v": 3.52
   },
   "snow": {
    "date": "2026-12-17",
@@ -538,7 +538,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "HARMONYVILLE",
-   "v": 0.21
+   "v": 0.3
   },
   "snow": {
    "date": "2026-12-22",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "NR AMANDA PARK",
-   "v": 1.36
+   "v": 1.74
   },
   "snow": {
    "date": "2026-12-22",
@@ -573,8 +573,8 @@
  "WV": {
   "rain": {
    "date": "2026-12-24",
-   "name": "HOLDEN",
-   "v": 0.63
+   "name": "SUTTON",
+   "v": 0.71
   },
   "snow": {
    "date": "2026-12-19",
