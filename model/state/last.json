@@ -190,7 +190,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "MARION",
-   "v": 3.07
+   "v": 3.08
   },
   "snow": {
    "date": "2026-12-18",
@@ -225,8 +225,8 @@
  "MD": {
   "rain": {
    "date": "2026-12-23",
-   "name": "EDGEMONT",
-   "v": 0.77
+   "name": "CAMP DAVID",
+   "v": 1.2
   },
   "snow": {
    "date": "2026-12-19",
@@ -466,7 +466,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "NR CAESARS HEAD",
-   "v": 3.3
+   "v": 3.36
   },
   "snow": {
    "date": "2026-12-17",
