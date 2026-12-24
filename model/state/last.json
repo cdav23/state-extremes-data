@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "NR PLEASANT VALLEY",
-   "v": 0.83
+   "v": 1.2
   },
   "snow": {
    "date": "2026-12-23",
@@ -50,8 +50,8 @@
  "CA": {
   "rain": {
    "date": "2026-12-24",
-   "name": "NR INDEPENDENCE",
-   "v": 0.08
+   "name": "KIRKWOOD",
+   "v": 0.13
   },
   "snow": {
    "date": "2026-12-21",
@@ -75,7 +75,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "OXFORD",
-   "v": 2.56
+   "v": 3.06
   },
   "snow": {
    "date": "2026-12-17",
@@ -99,7 +99,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "TALLAHASSEE",
-   "v": 2.25
+   "v": 2.31
   },
   "snow": {
    "date": "2026-01-18",
@@ -129,8 +129,8 @@
  "IA": {
   "rain": {
    "date": "2026-12-24",
-   "name": "DES MOINES",
-   "v": 0.08
+   "name": "QUAD CITIES",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-23",
@@ -152,9 +152,9 @@
  },
  "IL": {
   "rain": {
-   "date": "2026-12-23",
-   "name": "MATTOON",
-   "v": 1.77
+   "date": "2026-12-24",
+   "name": "PEORIA",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-17",
@@ -201,8 +201,8 @@
  "LA": {
   "rain": {
    "date": "2026-12-24",
-   "name": "SUN",
-   "v": 0.09
+   "name": "RUSTON",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-01-25",
@@ -214,7 +214,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "NORTH ADAMS",
-   "v": 0.66
+   "v": 0.94
   },
   "snow": {
    "date": "2026-12-21",
@@ -226,7 +226,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "OCEAN CITY",
-   "v": 3.1
+   "v": 3.19
   },
   "snow": {
    "date": "2026-12-19",
@@ -238,7 +238,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "BETHEL",
-   "v": 0.41
+   "v": 0.57
   },
   "snow": {
    "date": "2026-12-22",
@@ -298,7 +298,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "NR SNOWSLIP",
-   "v": 0.07
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-22",
@@ -309,8 +309,8 @@
  "NC": {
   "rain": {
    "date": "2026-12-24",
-   "name": "WILMINGTON",
-   "v": 5.88
+   "name": "CHERRY POINT",
+   "v": 6.82
   },
   "snow": {
    "date": "2026-12-17",
@@ -320,9 +320,9 @@
  },
  "ND": {
   "rain": {
-   "date": "2026-12-23",
-   "name": "NR BEACH",
-   "v": 0.08
+   "date": "2026-12-24",
+   "name": "RANDS",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-06",
@@ -357,8 +357,8 @@
  "NJ": {
   "rain": {
    "date": "2026-12-24",
-   "name": "SHORT HILLS",
-   "v": 3.24
+   "name": "SOMERVILLE",
+   "v": 3.35
   },
   "snow": {
    "date": "2026-03-12",
@@ -454,7 +454,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "WESTERLY",
-   "v": 0.15
+   "v": 0.24
   },
   "snow": {
    "date": "2026-03-03",
@@ -466,7 +466,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "NORTH MYRTLE BEACH",
-   "v": 4.04
+   "v": 4.9
   },
   "snow": {
    "date": "2026-12-17",
@@ -526,7 +526,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "SUFFOLK",
-   "v": 4.62
+   "v": 4.65
   },
   "snow": {
    "date": "2026-12-17",
