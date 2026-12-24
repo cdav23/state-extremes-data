@@ -50,8 +50,8 @@
  "CA": {
   "rain": {
    "date": "2026-12-24",
-   "name": "NR LONE PINE",
-   "v": 0.22
+   "name": "NR MARKLEEVILLE",
+   "v": 0.21
   },
   "snow": {
    "date": "2026-12-21",
@@ -86,8 +86,8 @@
  "DE": {
   "rain": {
    "date": "2026-12-24",
-   "name": "NR DELMAR",
-   "v": 3.01
+   "name": "DAGSBORO",
+   "v": 3.26
   },
   "snow": {
    "date": "2026-03-12",
@@ -345,8 +345,8 @@
  "NH": {
   "rain": {
    "date": "2026-12-24",
-   "name": "NR CANAAN",
-   "v": 0.71
+   "name": "LANCASTER",
+   "v": 0.78
   },
   "snow": {
    "date": "2026-12-21",
@@ -357,7 +357,7 @@
  "NJ": {
   "rain": {
    "date": "2026-12-24",
-   "name": "MILLVILLE",
+   "name": "CHESILHURST",
    "v": 3.23
   },
   "snow": {
@@ -442,7 +442,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "DELANO",
-   "v": 2.58
+   "v": 2.66
   },
   "snow": {
    "date": "2026-12-19",
@@ -454,7 +454,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "WESTERLY",
-   "v": 0.11
+   "v": 0.12
   },
   "snow": {
    "date": "2026-03-03",
@@ -466,7 +466,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "NORTH MYRTLE BEACH",
-   "v": 3.74
+   "v": 3.92
   },
   "snow": {
    "date": "2026-12-17",
