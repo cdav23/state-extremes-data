@@ -50,8 +50,8 @@
  "CA": {
   "rain": {
    "date": "2026-12-24",
-   "name": "KIRKWOOD",
-   "v": 0.18
+   "name": "NR GASQUET",
+   "v": 0.34
   },
   "snow": {
    "date": "2026-12-21",
@@ -75,7 +75,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "OXFORD",
-   "v": 4.38
+   "v": 4.57
   },
   "snow": {
    "date": "2026-12-17",
@@ -286,7 +286,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "PINE BELT",
-   "v": 0.08
+   "v": 0.09
   },
   "snow": {
    "date": "2026-01-24",
@@ -453,8 +453,8 @@
  "RI": {
   "rain": {
    "date": "2026-12-24",
-   "name": "PAWTUCKET",
-   "v": 1.31
+   "name": "PROVIDENCE",
+   "v": 1.35
   },
   "snow": {
    "date": "2026-03-03",
