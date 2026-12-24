@@ -75,7 +75,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "DANBURY",
-   "v": 0.12
+   "v": 0.33
   },
   "snow": {
    "date": "2026-12-17",
@@ -87,7 +87,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "GEORGETOWN",
-   "v": 0.69
+   "v": 0.93
   },
   "snow": {
    "date": "2026-03-12",
@@ -99,7 +99,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "TALLAHASSEE",
-   "v": 1.62
+   "v": 1.63
   },
   "snow": {
    "date": "2026-01-18",
@@ -111,7 +111,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "PEMBROKE",
-   "v": 2.44
+   "v": 2.47
   },
   "snow": {
    "date": "2026-12-17",
@@ -225,8 +225,8 @@
  "MD": {
   "rain": {
    "date": "2026-12-24",
-   "name": "NR BEL AIR SOUTH",
-   "v": 1.19
+   "name": "SALISBURY",
+   "v": 1.52
   },
   "snow": {
    "date": "2026-12-19",
@@ -237,8 +237,8 @@
  "ME": {
   "rain": {
    "date": "2026-12-24",
-   "name": "NR PRESQUE ISLE",
-   "v": 0.11
+   "name": "FRENCHVILLE",
+   "v": 0.14
   },
   "snow": {
    "date": "2026-12-22",
@@ -262,7 +262,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "NR SANDSTONE",
-   "v": 0.05
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-24",
@@ -309,8 +309,8 @@
  "NC": {
   "rain": {
    "date": "2026-12-24",
-   "name": "NR SHALLOTTE",
-   "v": 3.37
+   "name": "WILMINGTON",
+   "v": 5.08
   },
   "snow": {
    "date": "2026-12-17",
@@ -357,8 +357,8 @@
  "NJ": {
   "rain": {
    "date": "2026-12-24",
-   "name": "CLINTON",
-   "v": 0.76
+   "name": "CALIFON",
+   "v": 0.9
   },
   "snow": {
    "date": "2026-03-12",
@@ -393,8 +393,8 @@
  "NY": {
   "rain": {
    "date": "2026-12-24",
-   "name": "OTISVILLE",
-   "v": 0.59
+   "name": "TUXEDO",
+   "v": 0.6
   },
   "snow": {
    "date": "2026-12-22",
@@ -405,8 +405,8 @@
  "OH": {
   "rain": {
    "date": "2026-12-24",
-   "name": "TIPPECANOE",
-   "v": 0.31
+   "name": "SARAHSVILLE",
+   "v": 0.32
   },
   "snow": {
    "date": "2026-12-19",
@@ -466,7 +466,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "NORTH MYRTLE BEACH",
-   "v": 3.21
+   "v": 3.23
   },
   "snow": {
    "date": "2026-12-17",
@@ -490,7 +490,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "SNEEDVILLE",
-   "v": 0.55
+   "v": 0.59
   },
   "snow": {
    "date": "2026-12-17",
@@ -526,7 +526,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "SUFFOLK",
-   "v": 1.53
+   "v": 2.41
   },
   "snow": {
    "date": "2026-12-17",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "NR AMANDA PARK",
-   "v": 0.47
+   "v": 0.9
   },
   "snow": {
    "date": "2026-12-22",
@@ -573,8 +573,8 @@
  "WV": {
   "rain": {
    "date": "2026-12-24",
-   "name": "SHANNONDALE",
-   "v": 0.56
+   "name": "HOLDEN",
+   "v": 0.59
   },
   "snow": {
    "date": "2026-12-19",
