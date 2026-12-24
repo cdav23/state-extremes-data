@@ -66,9 +66,9 @@
    "v": 0.06
   },
   "snow": {
-   "date": "2026-12-23",
-   "name": "NR CUCHARA",
-   "v": 10.1
+   "date": "2026-12-24",
+   "name": "OAK CREEK",
+   "v": 1.0
   }
  },
  "CT": {
@@ -345,8 +345,8 @@
  "NH": {
   "rain": {
    "date": "2026-12-24",
-   "name": "NR NORTH WOODSTOCK",
-   "v": 0.91
+   "name": "LANCASTER",
+   "v": 1.03
   },
   "snow": {
    "date": "2026-12-21",
@@ -357,8 +357,8 @@
  "NJ": {
   "rain": {
    "date": "2026-12-24",
-   "name": "ESSEX FELLS",
-   "v": 3.88
+   "name": "RINGWOOD",
+   "v": 3.96
   },
   "snow": {
    "date": "2026-03-12",
@@ -394,7 +394,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "TANNERSVILLE",
-   "v": 4.36
+   "v": 4.78
   },
   "snow": {
    "date": "2026-12-22",
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "NR KNAPPA",
-   "v": 2.26
+   "v": 2.56
   },
   "snow": {
    "date": "2026-12-22",
@@ -441,8 +441,8 @@
  "PA": {
   "rain": {
    "date": "2026-12-24",
-   "name": "MT POCONO",
-   "v": 2.71
+   "name": "DELANO",
+   "v": 2.79
   },
   "snow": {
    "date": "2026-12-19",
@@ -453,8 +453,8 @@
  "RI": {
   "rain": {
    "date": "2026-12-24",
-   "name": "PAWTUCKET",
-   "v": 0.35
+   "name": "PROVIDENCE",
+   "v": 0.4
   },
   "snow": {
    "date": "2026-03-03",
@@ -501,8 +501,8 @@
  "TX": {
   "rain": {
    "date": "2026-12-24",
-   "name": "NR LULING",
-   "v": 0.09
+   "name": "NR BRECKENRIDGE",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-24",
