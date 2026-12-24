@@ -99,7 +99,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "TRI",
-   "v": 10.67
+   "v": 10.68
   },
   "snow": {
    "date": "2026-01-18",
@@ -110,8 +110,8 @@
  "GA": {
   "rain": {
    "date": "2026-12-23",
-   "name": "NR NEWTON",
-   "v": 8.11
+   "name": "NEWTON",
+   "v": 8.28
   },
   "snow": {
    "date": "2026-12-17",
@@ -122,8 +122,8 @@
  "HI": {
   "rain": {
    "date": "2026-12-23",
-   "name": "NR LAUNIUPOKO",
-   "v": 0.24
+   "name": "NR OLINDA",
+   "v": 0.15
   }
  },
  "IA": {
@@ -225,8 +225,8 @@
  "MD": {
   "rain": {
    "date": "2026-12-23",
-   "name": "CAMP DAVID",
-   "v": 0.76
+   "name": "EDGEMONT",
+   "v": 0.77
   },
   "snow": {
    "date": "2026-12-19",
@@ -310,7 +310,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "SPARTA",
-   "v": 4.05
+   "v": 4.14
   },
   "snow": {
    "date": "2026-12-17",
@@ -574,7 +574,7 @@
   "rain": {
    "date": "2026-12-23",
    "name": "NR MARLINTON",
-   "v": 1.56
+   "v": 1.6
   },
   "snow": {
    "date": "2026-12-19",
