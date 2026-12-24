@@ -27,7 +27,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "BULL SHOALS",
-   "v": 0.07
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-15",
@@ -50,8 +50,8 @@
  "CA": {
   "rain": {
    "date": "2026-12-24",
-   "name": "NR MARKLEEVILLE",
-   "v": 0.21
+   "name": "NR INDEPENDENCE",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-21",
@@ -61,9 +61,9 @@
  },
  "CO": {
   "rain": {
-   "date": "2026-12-23",
-   "name": "NR MEEKER",
-   "v": 0.22
+   "date": "2026-12-24",
+   "name": "NR LYONS",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-23",
@@ -266,8 +266,8 @@
   },
   "snow": {
    "date": "2026-12-24",
-   "name": "NR CHISHOLM",
-   "v": 11.5
+   "name": "NR ELY",
+   "v": 12.3
   }
  },
  "MO": {
@@ -357,8 +357,8 @@
  "NJ": {
   "rain": {
    "date": "2026-12-24",
-   "name": "CHESILHURST",
-   "v": 3.23
+   "name": "SHORT HILLS",
+   "v": 3.24
   },
   "snow": {
    "date": "2026-03-12",
@@ -393,8 +393,8 @@
  "NY": {
   "rain": {
    "date": "2026-12-24",
-   "name": "POINT LOOKOUT",
-   "v": 3.45
+   "name": "TANNERSVILLE",
+   "v": 3.98
   },
   "snow": {
    "date": "2026-12-22",
@@ -454,7 +454,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "WESTERLY",
-   "v": 0.12
+   "v": 0.15
   },
   "snow": {
    "date": "2026-03-03",
@@ -466,7 +466,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "NORTH MYRTLE BEACH",
-   "v": 3.92
+   "v": 4.04
   },
   "snow": {
    "date": "2026-12-17",
@@ -537,8 +537,8 @@
  "VT": {
   "rain": {
    "date": "2026-12-24",
-   "name": "RANDOLPH",
-   "v": 0.7
+   "name": "NR ISLAND POND",
+   "v": 0.76
   },
   "snow": {
    "date": "2026-12-22",
