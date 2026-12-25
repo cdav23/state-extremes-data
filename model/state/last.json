@@ -75,7 +75,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "DANBURY",
-   "v": 5.35
+   "v": 5.52
   },
   "snow": {
    "date": "2026-12-17",
@@ -142,7 +142,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "SANDPOINT",
-   "v": 0.5
+   "v": 0.53
   },
   "snow": {
    "date": "2026-12-21",
@@ -166,7 +166,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "FORT WAYNE",
-   "v": 0.09
+   "v": 0.1
   },
   "snow": {
    "date": "2026-12-16",
@@ -213,8 +213,8 @@
  "MA": {
   "rain": {
    "date": "2026-12-24",
-   "name": "WESTFIELD",
-   "v": 2.94
+   "name": "PLYMOUTH",
+   "v": 3.14
   },
   "snow": {
    "date": "2026-12-21",
@@ -226,7 +226,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "OCEAN CITY",
-   "v": 4.85
+   "v": 4.87
   },
   "snow": {
    "date": "2026-12-24",
@@ -261,7 +261,7 @@
  "MN": {
   "rain": {
    "date": "2026-12-24",
-   "name": "BRAINERD",
+   "name": "DULUTH",
    "v": 0.17
   },
   "snow": {
@@ -310,7 +310,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "WILMINGTON",
-   "v": 10.93
+   "v": 11.21
   },
   "snow": {
    "date": "2026-12-17",
@@ -454,7 +454,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "PROVIDENCE",
-   "v": 3.04
+   "v": 3.21
   },
   "snow": {
    "date": "2026-03-03",
@@ -466,7 +466,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "NORTH MYRTLE BEACH",
-   "v": 5.31
+   "v": 5.46
   },
   "snow": {
    "date": "2026-12-17",
@@ -526,7 +526,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "MELFA",
-   "v": 5.43
+   "v": 5.51
   },
   "snow": {
    "date": "2026-12-17",
@@ -573,8 +573,8 @@
  "WV": {
   "rain": {
    "date": "2026-12-24",
-   "name": "HEDGESVILLE",
-   "v": 1.63
+   "name": "MARTINSBURG",
+   "v": 1.65
   },
   "snow": {
    "date": "2026-12-19",
