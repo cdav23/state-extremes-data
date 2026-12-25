@@ -62,8 +62,8 @@
  "CO": {
   "rain": {
    "date": "2026-12-25",
-   "name": "NR RED FEATHER LAKES",
-   "v": 0.06
+   "name": "NR BONANZA",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-24",
@@ -75,7 +75,7 @@
   "rain": {
    "date": "2026-12-25",
    "name": "NORWICH",
-   "v": 1.72
+   "v": 1.78
   },
   "snow": {
    "date": "2026-12-17",
@@ -130,7 +130,7 @@
   "rain": {
    "date": "2026-12-25",
    "name": "DES MOINES",
-   "v": 0.12
+   "v": 0.18
   },
   "snow": {
    "date": "2026-12-24",
@@ -165,8 +165,8 @@
  "IN": {
   "rain": {
    "date": "2026-12-25",
-   "name": "CLERMONT",
-   "v": 0.05
+   "name": "EDINBURGH",
+   "v": 0.1
   },
   "snow": {
    "date": "2026-12-16",
@@ -188,9 +188,9 @@
  },
  "KY": {
   "rain": {
-   "date": "2026-12-24",
-   "name": "PIKEVILLE",
-   "v": 0.68
+   "date": "2026-12-25",
+   "name": "NR WARSAW",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-18",
@@ -201,8 +201,8 @@
  "LA": {
   "rain": {
    "date": "2026-12-25",
-   "name": "NR SORRENTO",
-   "v": 0.24
+   "name": "RESERVE",
+   "v": 0.15
   },
   "snow": {
    "date": "2026-01-25",
@@ -226,7 +226,7 @@
   "rain": {
    "date": "2026-12-25",
    "name": "ELLICOTT CITY",
-   "v": 0.36
+   "v": 0.4
   },
   "snow": {
    "date": "2026-12-25",
@@ -237,8 +237,8 @@
  "ME": {
   "rain": {
    "date": "2026-12-25",
-   "name": "CALAIS",
-   "v": 2.56
+   "name": "NR WOODLAND",
+   "v": 2.58
   },
   "snow": {
    "date": "2026-12-22",
@@ -254,14 +254,14 @@
   },
   "snow": {
    "date": "2026-12-25",
-   "name": "NR PAINESDALE",
-   "v": 10.7
+   "name": "NR HOUGHTON",
+   "v": 13.9
   }
  },
  "MN": {
   "rain": {
    "date": "2026-12-25",
-   "name": "NR SPRINGFIELD",
+   "name": "NR HOKAH",
    "v": 0.08
   },
   "snow": {
@@ -298,7 +298,7 @@
   "rain": {
    "date": "2026-12-25",
    "name": "ESSEX",
-   "v": 0.35
+   "v": 0.37
   },
   "snow": {
    "date": "2026-12-25",
@@ -369,8 +369,8 @@
  "NM": {
   "rain": {
    "date": "2026-12-25",
-   "name": "NR PINEHILL",
-   "v": 0.05
+   "name": "NR NOGAL",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-24",
@@ -405,8 +405,8 @@
  "OH": {
   "rain": {
    "date": "2026-12-25",
-   "name": "LEESBURG",
-   "v": 0.09
+   "name": "AKRON",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-19",
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-25",
    "name": "NEWPORT MUNICIP",
-   "v": 0.96
+   "v": 0.99
   },
   "snow": {
    "date": "2026-12-25",
@@ -574,7 +574,7 @@
   "rain": {
    "date": "2026-12-25",
    "name": "RANSON",
-   "v": 0.2
+   "v": 0.32
   },
   "snow": {
    "date": "2026-12-25",
