@@ -51,7 +51,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "NR WEOTT",
-   "v": 3.31
+   "v": 3.36
   },
   "snow": {
    "date": "2026-12-21",
@@ -74,8 +74,8 @@
  "CT": {
   "rain": {
    "date": "2026-12-25",
-   "name": "NORWICH",
-   "v": 0.24
+   "name": "FALLS VILLAGE",
+   "v": 0.3
   },
   "snow": {
    "date": "2026-12-17",
@@ -86,8 +86,8 @@
  "DE": {
   "rain": {
    "date": "2026-12-25",
-   "name": "DOVER",
-   "v": 0.09
+   "name": "NR TOWNSEND",
+   "v": 0.1
   },
   "snow": {
    "date": "2026-03-12",
@@ -229,9 +229,9 @@
    "v": 0.2
   },
   "snow": {
-   "date": "2026-12-24",
-   "name": "NR MOUNTAIN LAKE PARK",
-   "v": 2.3
+   "date": "2026-12-25",
+   "name": "SMITHSBURG",
+   "v": 0.5
   }
  },
  "ME": {
@@ -346,7 +346,7 @@
   "rain": {
    "date": "2026-12-25",
    "name": "CONWAY",
-   "v": 0.19
+   "v": 0.21
   },
   "snow": {
    "date": "2026-12-21",
@@ -357,8 +357,8 @@
  "NJ": {
   "rain": {
    "date": "2026-12-25",
-   "name": "RINGWOOD",
-   "v": 0.16
+   "name": "MIDLAND PARK",
+   "v": 0.17
   },
   "snow": {
    "date": "2026-03-12",
@@ -393,8 +393,8 @@
  "NY": {
   "rain": {
    "date": "2026-12-25",
-   "name": "BARD COLLEGE",
-   "v": 0.26
+   "name": "COPAKE FALLS",
+   "v": 0.37
   },
   "snow": {
    "date": "2026-12-22",
@@ -453,8 +453,8 @@
  "RI": {
   "rain": {
    "date": "2026-12-25",
-   "name": "WESTERLY",
-   "v": 0.25
+   "name": "KINGSTON",
+   "v": 0.29
   },
   "snow": {
    "date": "2026-03-03",
@@ -525,8 +525,8 @@
  "VA": {
   "rain": {
    "date": "2026-12-25",
-   "name": "NR CLARKSVILLE",
-   "v": 0.32
+   "name": "CHERITON",
+   "v": 0.24
   },
   "snow": {
    "date": "2026-12-17",
@@ -537,8 +537,8 @@
  "VT": {
   "rain": {
    "date": "2026-12-25",
-   "name": "BENNINGTON MORE STATE",
-   "v": 0.32
+   "name": "NR ISLAND POND",
+   "v": 0.36
   },
   "snow": {
    "date": "2026-12-22",
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2026-12-24",
-   "name": "NR ASHFORD",
-   "v": 2.38
+   "name": "NR AMANDA PARK",
+   "v": 2.5
   },
   "snow": {
    "date": "2026-12-22",
