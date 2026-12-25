@@ -61,9 +61,9 @@
  },
  "CO": {
   "rain": {
-   "date": "2026-12-24",
-   "name": "NR BROOK FOREST",
-   "v": 0.27
+   "date": "2026-12-25",
+   "name": "NR LYONS",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-24",
@@ -111,7 +111,7 @@
   "rain": {
    "date": "2026-12-25",
    "name": "SUNSET VILLAGE",
-   "v": 0.06
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-17",
@@ -142,7 +142,7 @@
   "rain": {
    "date": "2026-12-25",
    "name": "MC CALL",
-   "v": 0.08
+   "v": 0.1
   },
   "snow": {
    "date": "2026-12-21",
@@ -238,7 +238,7 @@
   "rain": {
    "date": "2026-12-25",
    "name": "VANCEBORO",
-   "v": 1.12
+   "v": 1.32
   },
   "snow": {
    "date": "2026-12-22",
@@ -357,8 +357,8 @@
  "NJ": {
   "rain": {
    "date": "2026-12-25",
-   "name": "SUCCASUNNA",
-   "v": 0.36
+   "name": "MIDLAND PARK",
+   "v": 0.42
   },
   "snow": {
    "date": "2026-03-12",
@@ -393,8 +393,8 @@
  "NY": {
   "rain": {
    "date": "2026-12-25",
-   "name": "BARD COLLEGE",
-   "v": 0.61
+   "name": "RED HOOK",
+   "v": 0.62
   },
   "snow": {
    "date": "2026-12-25",
@@ -429,8 +429,8 @@
  "OR": {
   "rain": {
    "date": "2026-12-25",
-   "name": "NR MAPLETON",
-   "v": 0.08
+   "name": "FAIRVIEW",
+   "v": 0.13
   },
   "snow": {
    "date": "2026-12-22",
@@ -525,8 +525,8 @@
  "VA": {
   "rain": {
    "date": "2026-12-25",
-   "name": "TAPPAHANNOCK",
-   "v": 0.37
+   "name": "CHERITON",
+   "v": 0.39
   },
   "snow": {
    "date": "2026-12-17",
@@ -538,7 +538,7 @@
   "rain": {
    "date": "2026-12-25",
    "name": "NR ISLAND POND",
-   "v": 0.72
+   "v": 0.85
   },
   "snow": {
    "date": "2026-12-22",
