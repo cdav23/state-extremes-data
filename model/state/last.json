@@ -87,7 +87,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "BETHANY BEACH",
-   "v": 4.91
+   "v": 5.02
   },
   "snow": {
    "date": "2026-03-12",
@@ -99,7 +99,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "PUNTA GORDA",
-   "v": 3.46
+   "v": 3.52
   },
   "snow": {
    "date": "2026-01-18",
@@ -123,7 +123,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "HONOKAA",
-   "v": 0.55
+   "v": 0.58
   }
  },
  "IA": {
@@ -230,15 +230,15 @@
   },
   "snow": {
    "date": "2026-12-24",
-   "name": "NR ACCIDENT",
-   "v": 1.3
+   "name": "NR DEER PARK",
+   "v": 1.5
   }
  },
  "ME": {
   "rain": {
    "date": "2026-12-24",
    "name": "BETHEL",
-   "v": 3.88
+   "v": 4.09
   },
   "snow": {
    "date": "2026-12-22",
@@ -298,7 +298,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "WEST GLACIER",
-   "v": 0.38
+   "v": 0.43
   },
   "snow": {
    "date": "2026-12-22",
@@ -358,7 +358,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "RINGWOOD",
-   "v": 4.48
+   "v": 4.52
   },
   "snow": {
    "date": "2026-03-12",
@@ -573,8 +573,8 @@
  "WV": {
   "rain": {
    "date": "2026-12-24",
-   "name": "MARTINSBURG",
-   "v": 1.65
+   "name": "HEDGESVILLE",
+   "v": 1.67
   },
   "snow": {
    "date": "2026-12-19",
