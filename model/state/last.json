@@ -39,7 +39,7 @@
   "rain": {
    "date": "2026-12-25",
    "name": "PINETOP-LAKESIDE",
-   "v": 0.11
+   "v": 0.14
   },
   "snow": {
    "date": "2026-12-23",
@@ -75,7 +75,7 @@
   "rain": {
    "date": "2026-12-25",
    "name": "NORWICH",
-   "v": 1.89
+   "v": 1.94
   },
   "snow": {
    "date": "2026-12-17",
@@ -129,8 +129,8 @@
  "IA": {
   "rain": {
    "date": "2026-12-25",
-   "name": "URBANDALE",
-   "v": 0.36
+   "name": "DES MOINES",
+   "v": 0.47
   },
   "snow": {
    "date": "2026-12-24",
@@ -237,8 +237,8 @@
  "ME": {
   "rain": {
    "date": "2026-12-25",
-   "name": "CALAIS",
-   "v": 2.68
+   "name": "NR WOODLAND",
+   "v": 2.7
   },
   "snow": {
    "date": "2026-12-22",
@@ -261,8 +261,8 @@
  "MN": {
   "rain": {
    "date": "2026-12-25",
-   "name": "CANNON FALLS",
-   "v": 0.1
+   "name": "HOUSTON",
+   "v": 0.12
   },
   "snow": {
    "date": "2026-12-25",
@@ -297,8 +297,8 @@
  "MT": {
   "rain": {
    "date": "2026-12-25",
-   "name": "ESSEX",
-   "v": 0.52
+   "name": "CONDON",
+   "v": 0.28
   },
   "snow": {
    "date": "2026-12-25",
@@ -370,7 +370,7 @@
   "rain": {
    "date": "2026-12-25",
    "name": "NR ANZAC VILLAGE",
-   "v": 0.13
+   "v": 0.15
   },
   "snow": {
    "date": "2026-12-24",
@@ -585,8 +585,8 @@
  "WY": {
   "rain": {
    "date": "2026-12-25",
-   "name": "NR ROCK RIVER",
-   "v": 0.09
+   "name": "BONDURANT",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-20",
