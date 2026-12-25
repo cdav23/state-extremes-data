@@ -51,7 +51,7 @@
   "rain": {
    "date": "2026-12-25",
    "name": "NR CARMEL VALLEY VILLAGE",
-   "v": 2.41
+   "v": 2.45
   },
   "snow": {
    "date": "2026-12-25",
@@ -201,8 +201,8 @@
  "LA": {
   "rain": {
    "date": "2026-12-25",
-   "name": "JENNINGS",
-   "v": 0.05
+   "name": "RESERVE",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-01-25",
@@ -254,8 +254,8 @@
   },
   "snow": {
    "date": "2026-12-25",
-   "name": "NR IRONWOOD",
-   "v": 2.0
+   "name": "KINGSLEY",
+   "v": 6.0
   }
  },
  "MN": {
@@ -406,7 +406,7 @@
   "rain": {
    "date": "2026-12-25",
    "name": "LEESBURG",
-   "v": 0.06
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-19",
