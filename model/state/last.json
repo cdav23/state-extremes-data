@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-25",
    "name": "PORTAGE GLACIER CENTER",
-   "v": 0.14
+   "v": 0.21
   },
   "snow": {
    "date": "2026-12-24",
@@ -142,7 +142,7 @@
   "rain": {
    "date": "2026-12-25",
    "name": "MC CALL",
-   "v": 0.2
+   "v": 0.21
   },
   "snow": {
    "date": "2026-12-25",
@@ -214,7 +214,7 @@
   "rain": {
    "date": "2026-12-25",
    "name": "CHATHAM",
-   "v": 2.36
+   "v": 2.37
   },
   "snow": {
    "date": "2026-12-21",
@@ -249,8 +249,8 @@
  "MI": {
   "rain": {
    "date": "2026-12-25",
-   "name": "PELLSTON",
-   "v": 0.1
+   "name": "HOUGHTON LAKE",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-25",
@@ -262,7 +262,7 @@
   "rain": {
    "date": "2026-12-25",
    "name": "ELY",
-   "v": 0.05
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-25",
@@ -382,7 +382,7 @@
   "rain": {
    "date": "2026-12-25",
    "name": "GLENBROOK",
-   "v": 0.2
+   "v": 0.22
   },
   "snow": {
    "date": "2026-12-21",
@@ -441,7 +441,7 @@
  "PA": {
   "rain": {
    "date": "2026-12-25",
-   "name": "BIRCHWOOD LAKES",
+   "name": "WILKES",
    "v": 0.3
   },
   "snow": {
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-25",
    "name": "NR SKOKOMISH",
-   "v": 0.61
+   "v": 0.66
   },
   "snow": {
    "date": "2026-12-22",
@@ -560,9 +560,9 @@
  },
  "WI": {
   "rain": {
-   "date": "2026-12-24",
-   "name": "NR MINONG",
-   "v": 0.15
+   "date": "2026-12-25",
+   "name": "WAUTOMA",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-25",
