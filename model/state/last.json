@@ -74,8 +74,8 @@
  "CT": {
   "rain": {
    "date": "2026-12-25",
-   "name": "CHESTER",
-   "v": 0.09
+   "name": "NORWICH",
+   "v": 0.24
   },
   "snow": {
    "date": "2026-12-17",
@@ -85,9 +85,9 @@
  },
  "DE": {
   "rain": {
-   "date": "2026-12-24",
-   "name": "BETHANY BEACH",
-   "v": 5.06
+   "date": "2026-12-25",
+   "name": "DOVER",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-03-12",
@@ -98,8 +98,8 @@
  "FL": {
   "rain": {
    "date": "2026-12-25",
-   "name": "NR TITUSVILLE",
-   "v": 0.11
+   "name": "MELBOURNE ORLANDO",
+   "v": 0.33
   },
   "snow": {
    "date": "2026-01-18",
@@ -122,8 +122,8 @@
  "HI": {
   "rain": {
    "date": "2026-12-24",
-   "name": "HONOKAA",
-   "v": 0.62
+   "name": "NR WAIMEA",
+   "v": 0.76
   }
  },
  "IA": {
@@ -142,7 +142,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "SANDPOINT",
-   "v": 0.57
+   "v": 0.59
   },
   "snow": {
    "date": "2026-12-21",
@@ -214,7 +214,7 @@
   "rain": {
    "date": "2026-12-25",
    "name": "PLYMOUTH",
-   "v": 0.3
+   "v": 0.65
   },
   "snow": {
    "date": "2026-12-21",
@@ -225,8 +225,8 @@
  "MD": {
   "rain": {
    "date": "2026-12-25",
-   "name": "CEDARVILLE",
-   "v": 0.09
+   "name": "WESTPHALIA",
+   "v": 0.2
   },
   "snow": {
    "date": "2026-12-24",
@@ -237,8 +237,8 @@
  "ME": {
   "rain": {
    "date": "2026-12-25",
-   "name": "GUILFORD",
-   "v": 0.39
+   "name": "BANGOR",
+   "v": 0.69
   },
   "snow": {
    "date": "2026-12-22",
@@ -298,7 +298,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "WEST GLACIER",
-   "v": 0.56
+   "v": 0.61
   },
   "snow": {
    "date": "2026-12-24",
@@ -309,8 +309,8 @@
  "NC": {
   "rain": {
    "date": "2026-12-25",
-   "name": "NR ELIZABETH CITY",
-   "v": 0.12
+   "name": "PINEY ISLAND",
+   "v": 0.15
   },
   "snow": {
    "date": "2026-12-17",
@@ -357,8 +357,8 @@
  "NJ": {
   "rain": {
    "date": "2026-12-25",
-   "name": "MIDLAND PARK",
-   "v": 0.13
+   "name": "RINGWOOD",
+   "v": 0.16
   },
   "snow": {
    "date": "2026-03-12",
@@ -393,8 +393,8 @@
  "NY": {
   "rain": {
    "date": "2026-12-25",
-   "name": "COPAKE FALLS",
-   "v": 0.25
+   "name": "BARD COLLEGE",
+   "v": 0.26
   },
   "snow": {
    "date": "2026-12-22",
@@ -441,8 +441,8 @@
  "PA": {
   "rain": {
    "date": "2026-12-25",
-   "name": "DELANO",
-   "v": 0.07
+   "name": "WILKES",
+   "v": 0.17
   },
   "snow": {
    "date": "2026-12-19",
@@ -453,8 +453,8 @@
  "RI": {
   "rain": {
    "date": "2026-12-25",
-   "name": "CHARLESTOWN",
-   "v": 0.13
+   "name": "WESTERLY",
+   "v": 0.25
   },
   "snow": {
    "date": "2026-03-03",
@@ -525,8 +525,8 @@
  "VA": {
   "rain": {
    "date": "2026-12-25",
-   "name": "SPERRYVILLE",
-   "v": 0.18
+   "name": "NR CLARKSVILLE",
+   "v": 0.32
   },
   "snow": {
    "date": "2026-12-17",
@@ -537,8 +537,8 @@
  "VT": {
   "rain": {
    "date": "2026-12-25",
-   "name": "BARRE",
-   "v": 0.1
+   "name": "BENNINGTON MORE STATE",
+   "v": 0.32
   },
   "snow": {
    "date": "2026-12-22",
@@ -573,13 +573,13 @@
  "WV": {
   "rain": {
    "date": "2026-12-25",
-   "name": "RANSON",
-   "v": 0.08
+   "name": "MARTINSBURG",
+   "v": 0.14
   },
   "snow": {
-   "date": "2026-12-19",
-   "name": "NR ELKINS",
-   "v": 0.5
+   "date": "2026-12-25",
+   "name": "NR WINEBRENNERS CROSS",
+   "v": 0.8
   }
  },
  "WY": {
