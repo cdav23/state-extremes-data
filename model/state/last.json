@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-25",
    "name": "SELDOVIA",
-   "v": 0.08
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-24",
@@ -110,7 +110,7 @@
  "GA": {
   "rain": {
    "date": "2026-12-25",
-   "name": "SUNSET VILLAGE",
+   "name": "PERRY",
    "v": 0.09
   },
   "snow": {
@@ -122,8 +122,8 @@
  "HI": {
   "rain": {
    "date": "2026-12-25",
-   "name": "MOLOKAI",
-   "v": 0.75
+   "name": "NR KUALAPUU",
+   "v": 0.27
   }
  },
  "IA": {
@@ -141,8 +141,8 @@
  "ID": {
   "rain": {
    "date": "2026-12-25",
-   "name": "CAMBRIDGE",
-   "v": 0.15
+   "name": "MC CALL",
+   "v": 0.16
   },
   "snow": {
    "date": "2026-12-21",
@@ -213,8 +213,8 @@
  "MA": {
   "rain": {
    "date": "2026-12-25",
-   "name": "SECONSETT ISLAND",
-   "v": 2.19
+   "name": "CHATHAM",
+   "v": 2.22
   },
   "snow": {
    "date": "2026-12-21",
@@ -250,7 +250,7 @@
   "rain": {
    "date": "2026-12-25",
    "name": "PELLSTON",
-   "v": 0.08
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-24",
@@ -345,8 +345,8 @@
  "NH": {
   "rain": {
    "date": "2026-12-25",
-   "name": "NR CENTER OSSIPEE",
-   "v": 1.16
+   "name": "WHITEFIELD",
+   "v": 1.17
   },
   "snow": {
    "date": "2026-12-21",
@@ -370,7 +370,7 @@
   "rain": {
    "date": "2026-12-25",
    "name": "NR DULCE",
-   "v": 0.05
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-24",
@@ -382,7 +382,7 @@
   "rain": {
    "date": "2026-12-25",
    "name": "RENO",
-   "v": 0.09
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-21",
@@ -429,8 +429,8 @@
  "OR": {
   "rain": {
    "date": "2026-12-25",
-   "name": "FAIRVIEW",
-   "v": 0.18
+   "name": "NR MYRTLE POINT",
+   "v": 0.55
   },
   "snow": {
    "date": "2026-12-22",
@@ -454,7 +454,7 @@
   "rain": {
    "date": "2026-12-25",
    "name": "WESTERLY",
-   "v": 0.91
+   "v": 0.98
   },
   "snow": {
    "date": "2026-03-03",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-25",
    "name": "NR SKOKOMISH",
-   "v": 0.32
+   "v": 0.52
   },
   "snow": {
    "date": "2026-12-22",
