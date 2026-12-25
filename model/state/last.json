@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-25",
    "name": "SELDOVIA",
-   "v": 0.07
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-24",
@@ -54,9 +54,9 @@
    "v": 1.58
   },
   "snow": {
-   "date": "2026-12-21",
-   "name": "HEAVENLY SKI BASE",
-   "v": 18.0
+   "date": "2026-12-25",
+   "name": "NR JUNCTION CITY",
+   "v": 6.0
   }
  },
  "CO": {
@@ -122,8 +122,8 @@
  "HI": {
   "rain": {
    "date": "2026-12-25",
-   "name": "MOLOKAI",
-   "v": 0.25
+   "name": "NR LAUNIUPOKO",
+   "v": 0.14
   }
  },
  "IA": {
@@ -142,7 +142,7 @@
   "rain": {
    "date": "2026-12-25",
    "name": "MC CALL",
-   "v": 0.13
+   "v": 0.14
   },
   "snow": {
    "date": "2026-12-21",
@@ -238,7 +238,7 @@
   "rain": {
    "date": "2026-12-25",
    "name": "MILLINOCKET",
-   "v": 1.7
+   "v": 1.81
   },
   "snow": {
    "date": "2026-12-22",
@@ -250,7 +250,7 @@
   "rain": {
    "date": "2026-12-25",
    "name": "PELLSTON",
-   "v": 0.07
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-24",
@@ -346,7 +346,7 @@
   "rain": {
    "date": "2026-12-25",
    "name": "WHITEFIELD",
-   "v": 1.13
+   "v": 1.14
   },
   "snow": {
    "date": "2026-12-21",
@@ -394,7 +394,7 @@
   "rain": {
    "date": "2026-12-25",
    "name": "BARD COLLEGE",
-   "v": 0.73
+   "v": 0.74
   },
   "snow": {
    "date": "2026-12-25",
@@ -429,8 +429,8 @@
  "OR": {
   "rain": {
    "date": "2026-12-25",
-   "name": "FAIRVIEW",
-   "v": 0.18
+   "name": "NR MYRTLE POINT",
+   "v": 0.22
   },
   "snow": {
    "date": "2026-12-22",
@@ -446,15 +446,15 @@
   },
   "snow": {
    "date": "2026-12-25",
-   "name": "LEWISBURG",
-   "v": 1.6
+   "name": "NR BEAVERTOWN",
+   "v": 2.3
   }
  },
  "RI": {
   "rain": {
    "date": "2026-12-25",
-   "name": "CHARLESTOWN",
-   "v": 0.8
+   "name": "WESTERLY",
+   "v": 0.91
   },
   "snow": {
    "date": "2026-03-03",
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2026-12-25",
-   "name": "NR CONCRETE",
-   "v": 0.2
+   "name": "NR SKOKOMISH",
+   "v": 0.32
   },
   "snow": {
    "date": "2026-12-22",
