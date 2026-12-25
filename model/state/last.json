@@ -128,9 +128,9 @@
  },
  "IA": {
   "rain": {
-   "date": "2026-12-24",
-   "name": "CLINTON",
-   "v": 0.11
+   "date": "2026-12-25",
+   "name": "PALO",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-24",
@@ -142,7 +142,7 @@
   "rain": {
    "date": "2026-12-25",
    "name": "CAMBRIDGE",
-   "v": 0.2
+   "v": 0.21
   },
   "snow": {
    "date": "2026-12-25",
@@ -201,8 +201,8 @@
  "LA": {
   "rain": {
    "date": "2026-12-25",
-   "name": "NR SORRENTO",
-   "v": 0.18
+   "name": "NR FRIERSON",
+   "v": 0.23
   },
   "snow": {
    "date": "2026-01-25",
@@ -238,7 +238,7 @@
   "rain": {
    "date": "2026-12-25",
    "name": "CALAIS",
-   "v": 2.4
+   "v": 2.49
   },
   "snow": {
    "date": "2026-12-22",
@@ -357,8 +357,8 @@
  "NJ": {
   "rain": {
    "date": "2026-12-25",
-   "name": "MOUNT HOPE",
-   "v": 0.45
+   "name": "MILLSTONE",
+   "v": 0.6
   },
   "snow": {
    "date": "2026-03-12",
@@ -490,7 +490,7 @@
   "rain": {
    "date": "2026-12-25",
    "name": "NR MILLINGTON",
-   "v": 0.07
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-17",
