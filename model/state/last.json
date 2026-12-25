@@ -51,7 +51,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "NR TRINITY CENTER",
-   "v": 1.9
+   "v": 2.7
   },
   "snow": {
    "date": "2026-12-21",
@@ -87,7 +87,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "BETHANY BEACH",
-   "v": 4.69
+   "v": 4.78
   },
   "snow": {
    "date": "2026-03-12",
@@ -254,8 +254,8 @@
   },
   "snow": {
    "date": "2026-12-24",
-   "name": "NR EAST GRAND RAPIDS",
-   "v": 9.0
+   "name": "WHITE PINE",
+   "v": 11.1
   }
  },
  "MN": {
@@ -358,7 +358,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "RINGWOOD",
-   "v": 4.44
+   "v": 4.48
   },
   "snow": {
    "date": "2026-03-12",
@@ -573,8 +573,8 @@
  "WV": {
   "rain": {
    "date": "2026-12-24",
-   "name": "MARTINSBURG",
-   "v": 1.56
+   "name": "HEDGESVILLE",
+   "v": 1.59
   },
   "snow": {
    "date": "2026-12-19",
