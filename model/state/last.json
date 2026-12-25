@@ -75,7 +75,7 @@
   "rain": {
    "date": "2026-12-25",
    "name": "NORWICH",
-   "v": 1.59
+   "v": 1.66
   },
   "snow": {
    "date": "2026-12-17",
@@ -111,7 +111,7 @@
   "rain": {
    "date": "2026-12-25",
    "name": "THOMASVILLE",
-   "v": 0.08
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-17",
@@ -141,8 +141,8 @@
  "ID": {
   "rain": {
    "date": "2026-12-25",
-   "name": "MC CALL",
-   "v": 0.24
+   "name": "CAMBRIDGE",
+   "v": 0.2
   },
   "snow": {
    "date": "2026-12-25",
@@ -201,8 +201,8 @@
  "LA": {
   "rain": {
    "date": "2026-12-25",
-   "name": "MINDEN",
-   "v": 0.17
+   "name": "NR SORRENTO",
+   "v": 0.18
   },
   "snow": {
    "date": "2026-01-25",
@@ -346,7 +346,7 @@
   "rain": {
    "date": "2026-12-25",
    "name": "NR CENTER OSSIPEE",
-   "v": 2.3
+   "v": 2.77
   },
   "snow": {
    "date": "2026-12-21",
@@ -398,8 +398,8 @@
   },
   "snow": {
    "date": "2026-12-25",
-   "name": "CLARENCE",
-   "v": 10.0
+   "name": "NR AKRON",
+   "v": 12.0
   }
  },
  "OH": {
@@ -429,13 +429,13 @@
  "OR": {
   "rain": {
    "date": "2026-12-25",
-   "name": "NR MYRTLE POINT",
-   "v": 0.63
+   "name": "NEWPORT MUNICIP",
+   "v": 0.87
   },
   "snow": {
-   "date": "2026-12-22",
-   "name": "NR MOUNT HOOD",
-   "v": 19.0
+   "date": "2026-12-25",
+   "name": "NR CHILOQUIN",
+   "v": 10.0
   }
  },
  "PA": {
@@ -573,8 +573,8 @@
  "WV": {
   "rain": {
    "date": "2026-12-25",
-   "name": "BETHANY",
-   "v": 0.2
+   "name": "CAMERON",
+   "v": 0.16
   },
   "snow": {
    "date": "2026-12-25",
