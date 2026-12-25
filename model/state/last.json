@@ -141,8 +141,8 @@
  "ID": {
   "rain": {
    "date": "2026-12-25",
-   "name": "MC CALL",
-   "v": 0.28
+   "name": "NR COUNCIL",
+   "v": 0.34
   },
   "snow": {
    "date": "2026-12-25",
@@ -274,7 +274,7 @@
   "rain": {
    "date": "2026-12-25",
    "name": "PLATTE CITY",
-   "v": 0.06
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-24",
@@ -382,7 +382,7 @@
   "rain": {
    "date": "2026-12-25",
    "name": "GLENBROOK",
-   "v": 0.31
+   "v": 0.32
   },
   "snow": {
    "date": "2026-12-25",
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2026-12-25",
-   "name": "NR SWEDE HEAVEN",
-   "v": 0.78
+   "name": "TROUT LAKE",
+   "v": 1.4
   },
   "snow": {
    "date": "2026-12-25",
