@@ -99,7 +99,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "PUNTA GORDA",
-   "v": 3.19
+   "v": 3.46
   },
   "snow": {
    "date": "2026-01-18",
@@ -201,8 +201,8 @@
  "LA": {
   "rain": {
    "date": "2026-12-24",
-   "name": "GEORGETOWN",
-   "v": 0.09
+   "name": "NR DELHI",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-01-25",
@@ -214,7 +214,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "WESTFIELD",
-   "v": 2.76
+   "v": 2.94
   },
   "snow": {
    "date": "2026-12-21",
@@ -226,19 +226,19 @@
   "rain": {
    "date": "2026-12-24",
    "name": "OCEAN CITY",
-   "v": 4.75
+   "v": 4.85
   },
   "snow": {
-   "date": "2026-12-19",
-   "name": "NR GRANTSVILLE",
-   "v": 1.0
+   "date": "2026-12-24",
+   "name": "NR ACCIDENT",
+   "v": 1.3
   }
  },
  "ME": {
   "rain": {
    "date": "2026-12-24",
    "name": "BETHEL",
-   "v": 3.69
+   "v": 3.88
   },
   "snow": {
    "date": "2026-12-22",
@@ -310,7 +310,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "WILMINGTON",
-   "v": 10.92
+   "v": 10.93
   },
   "snow": {
    "date": "2026-12-17",
@@ -454,7 +454,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "PROVIDENCE",
-   "v": 2.71
+   "v": 3.0
   },
   "snow": {
    "date": "2026-03-03",
@@ -466,7 +466,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "NORTH MYRTLE BEACH",
-   "v": 5.28
+   "v": 5.31
   },
   "snow": {
    "date": "2026-12-17",
@@ -526,7 +526,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "MELFA",
-   "v": 5.42
+   "v": 5.43
   },
   "snow": {
    "date": "2026-12-17",
@@ -573,8 +573,8 @@
  "WV": {
   "rain": {
    "date": "2026-12-24",
-   "name": "HEDGESVILLE",
-   "v": 1.59
+   "name": "MARTINSBURG",
+   "v": 1.61
   },
   "snow": {
    "date": "2026-12-19",
