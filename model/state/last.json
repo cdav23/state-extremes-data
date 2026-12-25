@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "NR SAXMAN",
-   "v": 1.05
+   "v": 1.07
   },
   "snow": {
    "date": "2026-12-24",
@@ -51,7 +51,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "NR WEOTT",
-   "v": 3.18
+   "v": 3.31
   },
   "snow": {
    "date": "2026-12-21",
@@ -73,9 +73,9 @@
  },
  "CT": {
   "rain": {
-   "date": "2026-12-24",
-   "name": "DANBURY",
-   "v": 5.53
+   "date": "2026-12-25",
+   "name": "CHESTER",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-17",
@@ -99,7 +99,7 @@
   "rain": {
    "date": "2026-12-25",
    "name": "NR TITUSVILLE",
-   "v": 0.09
+   "v": 0.11
   },
   "snow": {
    "date": "2026-01-18",
@@ -213,8 +213,8 @@
  "MA": {
   "rain": {
    "date": "2026-12-25",
-   "name": "SECONSETT ISLAND",
-   "v": 0.12
+   "name": "PLYMOUTH",
+   "v": 0.3
   },
   "snow": {
    "date": "2026-12-21",
@@ -225,8 +225,8 @@
  "MD": {
   "rain": {
    "date": "2026-12-25",
-   "name": "BOWIE",
-   "v": 0.08
+   "name": "CEDARVILLE",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-24",
@@ -237,8 +237,8 @@
  "ME": {
   "rain": {
    "date": "2026-12-25",
-   "name": "RUMFORD",
-   "v": 0.09
+   "name": "GUILFORD",
+   "v": 0.39
   },
   "snow": {
    "date": "2026-12-22",
@@ -309,8 +309,8 @@
  "NC": {
   "rain": {
    "date": "2026-12-25",
-   "name": "CAROLINA BEACH",
-   "v": 0.08
+   "name": "NR ELIZABETH CITY",
+   "v": 0.12
   },
   "snow": {
    "date": "2026-12-17",
@@ -345,8 +345,8 @@
  "NH": {
   "rain": {
    "date": "2026-12-25",
-   "name": "LACONIA",
-   "v": 0.09
+   "name": "CONWAY",
+   "v": 0.19
   },
   "snow": {
    "date": "2026-12-21",
@@ -357,8 +357,8 @@
  "NJ": {
   "rain": {
    "date": "2026-12-25",
-   "name": "GREAT NOTCH",
-   "v": 0.09
+   "name": "MIDLAND PARK",
+   "v": 0.13
   },
   "snow": {
    "date": "2026-03-12",
@@ -392,9 +392,9 @@
  },
  "NY": {
   "rain": {
-   "date": "2026-12-24",
-   "name": "TANNERSVILLE",
-   "v": 6.49
+   "date": "2026-12-25",
+   "name": "COPAKE FALLS",
+   "v": 0.25
   },
   "snow": {
    "date": "2026-12-22",
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "NR KNAPPA",
-   "v": 3.39
+   "v": 3.48
   },
   "snow": {
    "date": "2026-12-22",
@@ -441,8 +441,8 @@
  "PA": {
   "rain": {
    "date": "2026-12-25",
-   "name": "ARCHBALD",
-   "v": 0.06
+   "name": "DELANO",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-19",
@@ -452,9 +452,9 @@
  },
  "RI": {
   "rain": {
-   "date": "2026-12-24",
-   "name": "PROVIDENCE",
-   "v": 3.77
+   "date": "2026-12-25",
+   "name": "CHARLESTOWN",
+   "v": 0.13
   },
   "snow": {
    "date": "2026-03-03",
@@ -537,8 +537,8 @@
  "VT": {
   "rain": {
    "date": "2026-12-25",
-   "name": "NR WATERBURY",
-   "v": 0.06
+   "name": "BARRE",
+   "v": 0.1
   },
   "snow": {
    "date": "2026-12-22",
