@@ -146,8 +146,8 @@
   },
   "snow": {
    "date": "2026-12-25",
-   "name": "ELK RIVER",
-   "v": 7.0
+   "name": "NR PRIEST RIVER",
+   "v": 10.5
   }
  },
  "IL": {
@@ -177,7 +177,7 @@
  "KS": {
   "rain": {
    "date": "2026-12-25",
-   "name": "FLORENCE",
+   "name": "NR CEDAR POINT",
    "v": 0.12
   },
   "snow": {
@@ -202,7 +202,7 @@
   "rain": {
    "date": "2026-12-25",
    "name": "RESERVE",
-   "v": 0.17
+   "v": 0.18
   },
   "snow": {
    "date": "2026-01-25",
@@ -358,7 +358,7 @@
   "rain": {
    "date": "2026-12-25",
    "name": "MILLSTONE",
-   "v": 1.32
+   "v": 1.52
   },
   "snow": {
    "date": "2026-03-12",
@@ -526,7 +526,7 @@
   "rain": {
    "date": "2026-12-25",
    "name": "STAFFORD",
-   "v": 0.54
+   "v": 0.55
   },
   "snow": {
    "date": "2026-12-25",
@@ -554,8 +554,8 @@
   },
   "snow": {
    "date": "2026-12-25",
-   "name": "METALINE FALLS",
-   "v": 5.2
+   "name": "NR LUCERNE",
+   "v": 15.2
   }
  },
  "WI": {
