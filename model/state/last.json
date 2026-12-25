@@ -111,7 +111,7 @@
   "rain": {
    "date": "2026-12-25",
    "name": "SUNSET VILLAGE",
-   "v": 0.08
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-17",
@@ -123,7 +123,7 @@
   "rain": {
    "date": "2026-12-25",
    "name": "MOLOKAI",
-   "v": 0.16
+   "v": 0.25
   }
  },
  "IA": {
@@ -453,8 +453,8 @@
  "RI": {
   "rain": {
    "date": "2026-12-25",
-   "name": "WESTERLY",
-   "v": 0.79
+   "name": "CHARLESTOWN",
+   "v": 0.8
   },
   "snow": {
    "date": "2026-03-03",
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2026-12-25",
-   "name": "NR SKOKOMISH",
-   "v": 0.19
+   "name": "NR CONCRETE",
+   "v": 0.2
   },
   "snow": {
    "date": "2026-12-22",
