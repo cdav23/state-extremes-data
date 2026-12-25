@@ -141,8 +141,8 @@
  "ID": {
   "rain": {
    "date": "2026-12-25",
-   "name": "MC CALL",
-   "v": 0.18
+   "name": "NR LOWMAN",
+   "v": 0.2
   },
   "snow": {
    "date": "2026-12-25",
@@ -200,9 +200,9 @@
  },
  "LA": {
   "rain": {
-   "date": "2026-12-24",
-   "name": "NR DELHI",
-   "v": 0.06
+   "date": "2026-12-25",
+   "name": "JENNINGS",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-01-25",
@@ -237,8 +237,8 @@
  "ME": {
   "rain": {
    "date": "2026-12-25",
-   "name": "VANCEBORO",
-   "v": 2.09
+   "name": "CALAIS",
+   "v": 2.18
   },
   "snow": {
    "date": "2026-12-22",
@@ -267,7 +267,7 @@
   "snow": {
    "date": "2026-12-25",
    "name": "NR ELY",
-   "v": 16.5
+   "v": 17.1
   }
  },
  "MO": {
@@ -322,7 +322,7 @@
   "rain": {
    "date": "2026-12-25",
    "name": "NR BEACH",
-   "v": 0.06
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-06",
@@ -398,8 +398,8 @@
   },
   "snow": {
    "date": "2026-12-25",
-   "name": "NR WILLIAMSVILLE",
-   "v": 5.5
+   "name": "NR SNYDER",
+   "v": 8.9
   }
  },
  "OH": {
@@ -566,8 +566,8 @@
   },
   "snow": {
    "date": "2026-12-25",
-   "name": "NR MAPLE",
-   "v": 19.9
+   "name": "NR WASHBURN",
+   "v": 23.8
   }
  },
  "WV": {
