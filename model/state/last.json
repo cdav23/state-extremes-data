@@ -63,7 +63,7 @@
   "rain": {
    "date": "2026-12-25",
    "name": "NR TABERNASH",
-   "v": 0.2
+   "v": 0.23
   },
   "snow": {
    "date": "2026-12-24",
@@ -110,8 +110,8 @@
  "GA": {
   "rain": {
    "date": "2026-12-25",
-   "name": "VALDOSTA",
-   "v": 0.09
+   "name": "TIFTON",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-17",
@@ -261,7 +261,7 @@
  "MN": {
   "rain": {
    "date": "2026-12-25",
-   "name": "HOUSTON",
+   "name": "CANNON FALLS",
    "v": 0.1
   },
   "snow": {
@@ -273,8 +273,8 @@
  "MO": {
   "rain": {
    "date": "2026-12-25",
-   "name": "CAINSVILLE",
-   "v": 0.08
+   "name": "PLATTE CITY",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-24",
@@ -513,8 +513,8 @@
  "UT": {
   "rain": {
    "date": "2026-12-25",
-   "name": "NR OAKLEY",
-   "v": 0.06
+   "name": "NR WOODLAND HILLS",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-23",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-25",
    "name": "NR SWEDE HEAVEN",
-   "v": 0.75
+   "v": 0.78
   },
   "snow": {
    "date": "2026-12-25",
