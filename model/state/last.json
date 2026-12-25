@@ -97,9 +97,9 @@
  },
  "FL": {
   "rain": {
-   "date": "2026-12-24",
-   "name": "PUNTA GORDA",
-   "v": 3.61
+   "date": "2026-12-25",
+   "name": "NR TITUSVILLE",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-01-18",
@@ -123,7 +123,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "HONOKAA",
-   "v": 0.59
+   "v": 0.62
   }
  },
  "IA": {
@@ -142,7 +142,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "SANDPOINT",
-   "v": 0.54
+   "v": 0.57
   },
   "snow": {
    "date": "2026-12-21",
@@ -212,9 +212,9 @@
  },
  "MA": {
   "rain": {
-   "date": "2026-12-24",
-   "name": "TAUNTON",
-   "v": 3.5
+   "date": "2026-12-25",
+   "name": "SECONSETT ISLAND",
+   "v": 0.12
   },
   "snow": {
    "date": "2026-12-21",
@@ -224,9 +224,9 @@
  },
  "MD": {
   "rain": {
-   "date": "2026-12-24",
-   "name": "OCEAN CITY",
-   "v": 5.02
+   "date": "2026-12-25",
+   "name": "BOWIE",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-24",
@@ -236,9 +236,9 @@
  },
  "ME": {
   "rain": {
-   "date": "2026-12-24",
-   "name": "BETHEL",
-   "v": 4.28
+   "date": "2026-12-25",
+   "name": "RUMFORD",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-22",
@@ -298,19 +298,19 @@
   "rain": {
    "date": "2026-12-24",
    "name": "WEST GLACIER",
-   "v": 0.51
+   "v": 0.56
   },
   "snow": {
    "date": "2026-12-24",
-   "name": "NR HERON",
-   "v": 4.2
+   "name": "NR YAAK",
+   "v": 4.5
   }
  },
  "NC": {
   "rain": {
-   "date": "2026-12-24",
-   "name": "WILMINGTON",
-   "v": 11.46
+   "date": "2026-12-25",
+   "name": "CAROLINA BEACH",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-17",
@@ -344,9 +344,9 @@
  },
  "NH": {
   "rain": {
-   "date": "2026-12-24",
-   "name": "NR NORTH WOODSTOCK",
-   "v": 4.42
+   "date": "2026-12-25",
+   "name": "LACONIA",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-21",
@@ -356,9 +356,9 @@
  },
  "NJ": {
   "rain": {
-   "date": "2026-12-24",
-   "name": "RINGWOOD",
-   "v": 4.64
+   "date": "2026-12-25",
+   "name": "GREAT NOTCH",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-03-12",
@@ -440,9 +440,9 @@
  },
  "PA": {
   "rain": {
-   "date": "2026-12-24",
-   "name": "DELANO",
-   "v": 4.38
+   "date": "2026-12-25",
+   "name": "ARCHBALD",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-19",
@@ -524,9 +524,9 @@
  },
  "VA": {
   "rain": {
-   "date": "2026-12-24",
-   "name": "MELFA",
-   "v": 5.55
+   "date": "2026-12-25",
+   "name": "SPERRYVILLE",
+   "v": 0.18
   },
   "snow": {
    "date": "2026-12-17",
@@ -536,9 +536,9 @@
  },
  "VT": {
   "rain": {
-   "date": "2026-12-24",
-   "name": "NR UNDERHILL CENTER",
-   "v": 5.2
+   "date": "2026-12-25",
+   "name": "NR WATERBURY",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-22",
@@ -562,7 +562,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "NR MINONG",
-   "v": 0.14
+   "v": 0.15
   },
   "snow": {
    "date": "2026-12-24",
@@ -572,9 +572,9 @@
  },
  "WV": {
   "rain": {
-   "date": "2026-12-24",
-   "name": "MARTINSBURG",
-   "v": 1.72
+   "date": "2026-12-25",
+   "name": "RANSON",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-19",
