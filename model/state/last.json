@@ -109,9 +109,9 @@
  },
  "GA": {
   "rain": {
-   "date": "2026-12-24",
-   "name": "PEMBROKE",
-   "v": 3.65
+   "date": "2026-12-25",
+   "name": "SUNSET VILLAGE",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-17",
@@ -141,8 +141,8 @@
  "ID": {
   "rain": {
    "date": "2026-12-25",
-   "name": "MC CALL",
-   "v": 0.05
+   "name": "NR STITES",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-21",
@@ -357,8 +357,8 @@
  "NJ": {
   "rain": {
    "date": "2026-12-25",
-   "name": "CALIFON",
-   "v": 0.25
+   "name": "MOUNT HOPE",
+   "v": 0.35
   },
   "snow": {
    "date": "2026-03-12",
@@ -393,8 +393,8 @@
  "NY": {
   "rain": {
    "date": "2026-12-25",
-   "name": "BARD COLLEGE",
-   "v": 0.5
+   "name": "RED HOOK",
+   "v": 0.55
   },
   "snow": {
    "date": "2026-12-25",
@@ -428,9 +428,9 @@
  },
  "OR": {
   "rain": {
-   "date": "2026-12-24",
-   "name": "NR KNAPPA",
-   "v": 3.53
+   "date": "2026-12-25",
+   "name": "NR ASHLAND",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-22",
@@ -454,7 +454,7 @@
   "rain": {
    "date": "2026-12-25",
    "name": "WESTERLY",
-   "v": 0.39
+   "v": 0.55
   },
   "snow": {
    "date": "2026-03-03",
@@ -537,8 +537,8 @@
  "VT": {
   "rain": {
    "date": "2026-12-25",
-   "name": "BENNINGTON MORE STATE",
-   "v": 0.55
+   "name": "NR ISLAND POND",
+   "v": 0.72
   },
   "snow": {
    "date": "2026-12-22",
