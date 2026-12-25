@@ -141,8 +141,8 @@
  "ID": {
   "rain": {
    "date": "2026-12-25",
-   "name": "NR STITES",
-   "v": 0.06
+   "name": "MC CALL",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-21",
@@ -214,7 +214,7 @@
   "rain": {
    "date": "2026-12-25",
    "name": "PLYMOUTH",
-   "v": 1.3
+   "v": 1.5
   },
   "snow": {
    "date": "2026-12-21",
@@ -248,9 +248,9 @@
  },
  "MI": {
   "rain": {
-   "date": "2026-12-24",
-   "name": "HICKORY CORNERS",
-   "v": 5.6
+   "date": "2026-12-25",
+   "name": "PELLSTON",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-24",
@@ -346,7 +346,7 @@
   "rain": {
    "date": "2026-12-25",
    "name": "WHITEFIELD",
-   "v": 0.84
+   "v": 0.98
   },
   "snow": {
    "date": "2026-12-21",
@@ -393,13 +393,13 @@
  "NY": {
   "rain": {
    "date": "2026-12-25",
-   "name": "RED HOOK",
-   "v": 0.55
+   "name": "BARD COLLEGE",
+   "v": 0.61
   },
   "snow": {
    "date": "2026-12-25",
-   "name": "NR FAIRMOUNT",
-   "v": 2.5
+   "name": "NR LOCKE",
+   "v": 3.5
   }
  },
  "OH": {
@@ -454,7 +454,7 @@
   "rain": {
    "date": "2026-12-25",
    "name": "WESTERLY",
-   "v": 0.55
+   "v": 0.65
   },
   "snow": {
    "date": "2026-03-03",
@@ -525,8 +525,8 @@
  "VA": {
   "rain": {
    "date": "2026-12-25",
-   "name": "CHERITON",
-   "v": 0.36
+   "name": "TAPPAHANNOCK",
+   "v": 0.37
   },
   "snow": {
    "date": "2026-12-17",
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2026-12-25",
-   "name": "MONROE",
-   "v": 0.06
+   "name": "NR SKOKOMISH",
+   "v": 0.14
   },
   "snow": {
    "date": "2026-12-22",
