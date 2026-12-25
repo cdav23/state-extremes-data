@@ -55,8 +55,8 @@
   },
   "snow": {
    "date": "2026-12-25",
-   "name": "NR JUNCTION CITY",
-   "v": 6.0
+   "name": "NR WEED",
+   "v": 11.0
   }
  },
  "CO": {
@@ -110,8 +110,8 @@
  "GA": {
   "rain": {
    "date": "2026-12-25",
-   "name": "SUNSET VILLAGE",
-   "v": 0.09
+   "name": "THOMASVILLE",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-17",
@@ -142,7 +142,7 @@
   "rain": {
    "date": "2026-12-25",
    "name": "MC CALL",
-   "v": 0.22
+   "v": 0.24
   },
   "snow": {
    "date": "2026-12-25",
@@ -370,7 +370,7 @@
   "rain": {
    "date": "2026-12-25",
    "name": "NR DULCE",
-   "v": 0.08
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-24",
@@ -488,9 +488,9 @@
  },
  "TN": {
   "rain": {
-   "date": "2026-12-24",
-   "name": "SNEEDVILLE",
-   "v": 0.6
+   "date": "2026-12-25",
+   "name": "NR MILLINGTON",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-17",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-25",
    "name": "NR SKOKOMISH",
-   "v": 0.66
+   "v": 0.72
   },
   "snow": {
    "date": "2026-12-22",
@@ -562,7 +562,7 @@
   "rain": {
    "date": "2026-12-25",
    "name": "STURGEON BAY",
-   "v": 0.05
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-25",
