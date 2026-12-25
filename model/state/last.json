@@ -87,7 +87,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "BETHANY BEACH",
-   "v": 5.02
+   "v": 5.06
   },
   "snow": {
    "date": "2026-03-12",
@@ -123,7 +123,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "HONOKAA",
-   "v": 0.58
+   "v": 0.59
   }
  },
  "IA": {
@@ -142,7 +142,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "SANDPOINT",
-   "v": 0.53
+   "v": 0.54
   },
   "snow": {
    "date": "2026-12-21",
@@ -154,7 +154,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "CHICAGO",
-   "v": 0.11
+   "v": 0.12
   },
   "snow": {
    "date": "2026-12-17",
@@ -230,8 +230,8 @@
   },
   "snow": {
    "date": "2026-12-24",
-   "name": "NR DEER PARK",
-   "v": 1.5
+   "name": "NR MOUNTAIN LAKE PARK",
+   "v": 2.3
   }
  },
  "ME": {
@@ -298,7 +298,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "WEST GLACIER",
-   "v": 0.43
+   "v": 0.51
   },
   "snow": {
    "date": "2026-12-22",
@@ -358,7 +358,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "RINGWOOD",
-   "v": 4.52
+   "v": 4.56
   },
   "snow": {
    "date": "2026-03-12",
@@ -454,7 +454,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "PROVIDENCE",
-   "v": 3.62
+   "v": 3.68
   },
   "snow": {
    "date": "2026-03-03",
@@ -573,8 +573,8 @@
  "WV": {
   "rain": {
    "date": "2026-12-24",
-   "name": "MARTINSBURG",
-   "v": 1.68
+   "name": "HEDGESVILLE",
+   "v": 1.71
   },
   "snow": {
    "date": "2026-12-19",
