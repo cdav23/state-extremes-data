@@ -122,8 +122,8 @@
  "HI": {
   "rain": {
    "date": "2026-12-25",
-   "name": "NR WAIMEA",
-   "v": 0.22
+   "name": "MOLOKAI",
+   "v": 0.75
   }
  },
  "IA": {
@@ -301,9 +301,9 @@
    "v": 0.2
   },
   "snow": {
-   "date": "2026-12-24",
-   "name": "NR YAAK",
-   "v": 4.5
+   "date": "2026-12-25",
+   "name": "NR BLACKTAIL - RAILROA",
+   "v": 7.0
   }
  },
  "NC": {
@@ -429,8 +429,8 @@
  "OR": {
   "rain": {
    "date": "2026-12-25",
-   "name": "NR MYRTLE POINT",
-   "v": 0.22
+   "name": "FAIRVIEW",
+   "v": 0.18
   },
   "snow": {
    "date": "2026-12-22",
@@ -526,7 +526,7 @@
   "rain": {
    "date": "2026-12-25",
    "name": "CHERITON",
-   "v": 0.49
+   "v": 0.5
   },
   "snow": {
    "date": "2026-12-17",
