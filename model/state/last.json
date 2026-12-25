@@ -51,7 +51,7 @@
   "rain": {
    "date": "2026-12-25",
    "name": "LARKFIELD-WIKIUP",
-   "v": 0.43
+   "v": 0.79
   },
   "snow": {
    "date": "2026-12-21",
@@ -75,7 +75,7 @@
   "rain": {
    "date": "2026-12-25",
    "name": "NORWICH",
-   "v": 0.66
+   "v": 0.83
   },
   "snow": {
    "date": "2026-12-17",
@@ -87,7 +87,7 @@
   "rain": {
    "date": "2026-12-25",
    "name": "DOVER",
-   "v": 0.3
+   "v": 0.35
   },
   "snow": {
    "date": "2026-03-12",
@@ -123,7 +123,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "NR WAIMEA",
-   "v": 0.94
+   "v": 1.02
   }
  },
  "IA": {
@@ -213,8 +213,8 @@
  "MA": {
   "rain": {
    "date": "2026-12-25",
-   "name": "PLYMOUTH",
-   "v": 1.5
+   "name": "SECONSETT ISLAND",
+   "v": 1.56
   },
   "snow": {
    "date": "2026-12-21",
@@ -226,7 +226,7 @@
   "rain": {
    "date": "2026-12-25",
    "name": "LEONARDTOWN",
-   "v": 0.33
+   "v": 0.34
   },
   "snow": {
    "date": "2026-12-25",
@@ -298,7 +298,7 @@
   "rain": {
    "date": "2026-12-25",
    "name": "ESSEX",
-   "v": 0.08
+   "v": 0.14
   },
   "snow": {
    "date": "2026-12-24",
@@ -310,7 +310,7 @@
   "rain": {
    "date": "2026-12-25",
    "name": "NR ROBBINSVILLE",
-   "v": 0.23
+   "v": 0.24
   },
   "snow": {
    "date": "2026-12-17",
@@ -357,8 +357,8 @@
  "NJ": {
   "rain": {
    "date": "2026-12-25",
-   "name": "MOUNT HOPE",
-   "v": 0.35
+   "name": "SUCCASUNNA",
+   "v": 0.36
   },
   "snow": {
    "date": "2026-03-12",
@@ -429,8 +429,8 @@
  "OR": {
   "rain": {
    "date": "2026-12-25",
-   "name": "NR ASHLAND",
-   "v": 0.06
+   "name": "NR MAPLETON",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-22",
