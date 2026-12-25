@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "NR SAXMAN",
-   "v": 1.07
+   "v": 1.11
   },
   "snow": {
    "date": "2026-12-24",
@@ -74,8 +74,8 @@
  "CT": {
   "rain": {
    "date": "2026-12-25",
-   "name": "FALLS VILLAGE",
-   "v": 0.3
+   "name": "NORWICH",
+   "v": 0.46
   },
   "snow": {
    "date": "2026-12-17",
@@ -237,8 +237,8 @@
  "ME": {
   "rain": {
    "date": "2026-12-25",
-   "name": "BANGOR",
-   "v": 0.8
+   "name": "VANCEBORO",
+   "v": 0.96
   },
   "snow": {
    "date": "2026-12-22",
@@ -309,8 +309,8 @@
  "NC": {
   "rain": {
    "date": "2026-12-25",
-   "name": "CAROLINA BEACH",
-   "v": 0.17
+   "name": "NR ROBBINSVILLE",
+   "v": 0.22
   },
   "snow": {
    "date": "2026-12-17",
@@ -357,8 +357,8 @@
  "NJ": {
   "rain": {
    "date": "2026-12-25",
-   "name": "MIDLAND PARK",
-   "v": 0.17
+   "name": "NR CRANDON LAKES",
+   "v": 0.22
   },
   "snow": {
    "date": "2026-03-12",
@@ -381,8 +381,8 @@
  "NV": {
   "rain": {
    "date": "2026-12-24",
-   "name": "NR BAKER",
-   "v": 0.11
+   "name": "MOUNTAIN CITY",
+   "v": 0.13
   },
   "snow": {
    "date": "2026-12-21",
@@ -393,8 +393,8 @@
  "NY": {
   "rain": {
    "date": "2026-12-25",
-   "name": "BARD COLLEGE",
-   "v": 0.4
+   "name": "RED HOOK",
+   "v": 0.45
   },
   "snow": {
    "date": "2026-12-25",
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "NR KNAPPA",
-   "v": 3.48
+   "v": 3.53
   },
   "snow": {
    "date": "2026-12-22",
@@ -445,16 +445,16 @@
    "v": 0.23
   },
   "snow": {
-   "date": "2026-12-19",
-   "name": "NR DUNLO",
-   "v": 4.4
+   "date": "2026-12-25",
+   "name": "LEWISBURG",
+   "v": 1.6
   }
  },
  "RI": {
   "rain": {
    "date": "2026-12-25",
    "name": "WESTERLY",
-   "v": 0.3
+   "v": 0.39
   },
   "snow": {
    "date": "2026-03-03",
@@ -500,9 +500,9 @@
  },
  "TX": {
   "rain": {
-   "date": "2026-12-24",
-   "name": "PLAINS",
-   "v": 0.14
+   "date": "2026-12-25",
+   "name": "SHAVANO PARK",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-24",
@@ -525,7 +525,7 @@
  "VA": {
   "rain": {
    "date": "2026-12-25",
-   "name": "KINGSTOWNE",
+   "name": "BOWLING GREEN",
    "v": 0.32
   },
   "snow": {
@@ -538,7 +538,7 @@
   "rain": {
    "date": "2026-12-25",
    "name": "NR ISLAND POND",
-   "v": 0.36
+   "v": 0.55
   },
   "snow": {
    "date": "2026-12-22",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "NR AMANDA PARK",
-   "v": 2.5
+   "v": 2.78
   },
   "snow": {
    "date": "2026-12-22",
