@@ -2,8 +2,8 @@
  "AK": {
   "rain": {
    "date": "2026-12-25",
-   "name": "HYDABURG",
-   "v": 0.08
+   "name": "NR SAXMAN",
+   "v": 0.1
   },
   "snow": {
    "date": "2026-12-24",
@@ -145,9 +145,9 @@
    "v": 0.18
   },
   "snow": {
-   "date": "2026-12-21",
-   "name": "NR NAPLES",
-   "v": 8.5
+   "date": "2026-12-25",
+   "name": "NR LOST TRAIL PASS",
+   "v": 2.0
   }
  },
  "IL": {
@@ -237,8 +237,8 @@
  "ME": {
   "rain": {
    "date": "2026-12-25",
-   "name": "CALAIS",
-   "v": 2.08
+   "name": "VANCEBORO",
+   "v": 2.09
   },
   "snow": {
    "date": "2026-12-22",
@@ -253,9 +253,9 @@
    "v": 0.09
   },
   "snow": {
-   "date": "2026-12-24",
-   "name": "WHITE PINE",
-   "v": 11.1
+   "date": "2026-12-25",
+   "name": "NR IRONWOOD",
+   "v": 2.0
   }
  },
  "MN": {
@@ -382,7 +382,7 @@
   "rain": {
    "date": "2026-12-25",
    "name": "MOGUL",
-   "v": 0.07
+   "v": 0.11
   },
   "snow": {
    "date": "2026-12-21",
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-25",
    "name": "NR MYRTLE POINT",
-   "v": 0.57
+   "v": 0.63
   },
   "snow": {
    "date": "2026-12-22",
@@ -526,7 +526,7 @@
   "rain": {
    "date": "2026-12-25",
    "name": "CHERITON",
-   "v": 0.5
+   "v": 0.51
   },
   "snow": {
    "date": "2026-12-25",
