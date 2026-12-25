@@ -39,7 +39,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "NR BYLAS",
-   "v": 0.28
+   "v": 0.29
   },
   "snow": {
    "date": "2026-12-23",
@@ -74,8 +74,8 @@
  "CT": {
   "rain": {
    "date": "2026-12-24",
-   "name": "OXFORD",
-   "v": 5.05
+   "name": "DANBURY",
+   "v": 5.07
   },
   "snow": {
    "date": "2026-12-17",
@@ -226,7 +226,7 @@
   "rain": {
    "date": "2026-12-24",
    "name": "OCEAN CITY",
-   "v": 4.61
+   "v": 4.65
   },
   "snow": {
    "date": "2026-12-19",
@@ -321,8 +321,8 @@
  "ND": {
   "rain": {
    "date": "2026-12-24",
-   "name": "RANDS",
-   "v": 0.08
+   "name": "NR BEACH",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-06",
@@ -345,8 +345,8 @@
  "NH": {
   "rain": {
    "date": "2026-12-24",
-   "name": "NR CENTER SANDWICH",
-   "v": 3.09
+   "name": "NR NORTH WOODSTOCK",
+   "v": 3.29
   },
   "snow": {
    "date": "2026-12-21",
