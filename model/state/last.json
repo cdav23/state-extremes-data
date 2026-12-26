@@ -129,8 +129,8 @@
  "IA": {
   "rain": {
    "date": "2026-12-26",
-   "name": "DAYTON",
-   "v": 0.23
+   "name": "WINDSOR HEIGHTS",
+   "v": 0.2
   },
   "snow": {
    "date": "2026-12-24",
@@ -298,7 +298,7 @@
   "rain": {
    "date": "2026-12-26",
    "name": "ST. MARY",
-   "v": 0.09
+   "v": 0.1
   },
   "snow": {
    "date": "2026-12-25",
