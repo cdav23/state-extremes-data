@@ -51,7 +51,7 @@
   "rain": {
    "date": "2026-12-26",
    "name": "NR GUERNEVILLE",
-   "v": 2.34
+   "v": 2.76
   },
   "snow": {
    "date": "2026-12-25",
@@ -166,7 +166,7 @@
   "rain": {
    "date": "2026-12-26",
    "name": "NOBLESVILLE",
-   "v": 0.05
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-16",
@@ -392,9 +392,9 @@
  },
  "NY": {
   "rain": {
-   "date": "2026-12-25",
-   "name": "BARD COLLEGE",
-   "v": 0.76
+   "date": "2026-12-26",
+   "name": "NR OAKFIELD",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-26",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-26",
    "name": "NR RIVERPOINT",
-   "v": 0.74
+   "v": 0.83
   },
   "snow": {
    "date": "2026-12-25",
@@ -573,7 +573,7 @@
  "WV": {
   "rain": {
    "date": "2026-12-26",
-   "name": "NR ROMNEY",
+   "name": "DAVIS",
    "v": 0.06
   },
   "snow": {
