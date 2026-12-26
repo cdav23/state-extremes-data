@@ -2,8 +2,8 @@
  "AK": {
   "rain": {
    "date": "2026-12-26",
-   "name": "NR METLAKATLA",
-   "v": 0.09
+   "name": "KETCHIKAN",
+   "v": 0.25
   },
   "snow": {
    "date": "2026-12-24",
@@ -51,7 +51,7 @@
   "rain": {
    "date": "2026-12-26",
    "name": "NR WEOTT",
-   "v": 0.54
+   "v": 0.81
   },
   "snow": {
    "date": "2026-12-25",
@@ -130,7 +130,7 @@
   "rain": {
    "date": "2026-12-26",
    "name": "NR PELLA",
-   "v": 0.07
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-24",
@@ -260,9 +260,9 @@
  },
  "MN": {
   "rain": {
-   "date": "2026-12-25",
-   "name": "ARLINGTON",
-   "v": 0.13
+   "date": "2026-12-26",
+   "name": "FRONTENAC",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-25",
@@ -429,8 +429,8 @@
  "OR": {
   "rain": {
    "date": "2026-12-26",
-   "name": "NR NESIKA BEACH",
-   "v": 0.24
+   "name": "GOLD BEACH",
+   "v": 0.32
   },
   "snow": {
    "date": "2026-12-25",
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2026-12-26",
-   "name": "RIVERPOINT",
-   "v": 0.07
+   "name": "NR RIVERPOINT",
+   "v": 0.11
   },
   "snow": {
    "date": "2026-12-25",
@@ -586,7 +586,7 @@
   "rain": {
    "date": "2026-12-26",
    "name": "NR LANDER",
-   "v": 0.09
+   "v": 0.1
   },
   "snow": {
    "date": "2026-12-20",
