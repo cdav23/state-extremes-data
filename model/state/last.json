@@ -110,8 +110,8 @@
  "GA": {
   "rain": {
    "date": "2026-12-26",
-   "name": "TIFTON",
-   "v": 0.09
+   "name": "VALDOSTA",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-17",
@@ -261,8 +261,8 @@
  "MN": {
   "rain": {
    "date": "2026-12-26",
-   "name": "HILL CITY",
-   "v": 0.07
+   "name": "AUSTIN",
+   "v": 0.1
   },
   "snow": {
    "date": "2026-12-25",
@@ -382,7 +382,7 @@
   "rain": {
    "date": "2026-12-26",
    "name": "GLENBROOK",
-   "v": 0.32
+   "v": 0.37
   },
   "snow": {
    "date": "2026-12-25",
@@ -429,7 +429,7 @@
  "OR": {
   "rain": {
    "date": "2026-12-26",
-   "name": "GOLD BEACH",
+   "name": "NR LOOKINGGLASS",
    "v": 1.4
   },
   "snow": {
