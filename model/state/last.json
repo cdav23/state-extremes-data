@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-25",
    "name": "PORTAGE GLACIER CENTER",
-   "v": 0.68
+   "v": 0.76
   },
   "snow": {
    "date": "2026-12-24",
@@ -73,9 +73,9 @@
  },
  "CT": {
   "rain": {
-   "date": "2026-12-25",
+   "date": "2026-12-26",
    "name": "NORWICH",
-   "v": 2.18
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-17",
@@ -344,9 +344,9 @@
  },
  "NH": {
   "rain": {
-   "date": "2026-12-25",
-   "name": "WHITEFIELD",
-   "v": 1.24
+   "date": "2026-12-26",
+   "name": "BERLIN",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-21",
