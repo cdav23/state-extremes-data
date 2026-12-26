@@ -50,8 +50,8 @@
  "CA": {
   "rain": {
    "date": "2026-12-26",
-   "name": "NR GUERNEVILLE",
-   "v": 3.47
+   "name": "PLATINA",
+   "v": 3.64
   },
   "snow": {
    "date": "2026-12-26",
@@ -98,8 +98,8 @@
  "FL": {
   "rain": {
    "date": "2026-12-26",
-   "name": "ROEVILLE",
-   "v": 0.09
+   "name": "PLANT CITY",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-01-18",
@@ -261,8 +261,8 @@
  "MN": {
   "rain": {
    "date": "2026-12-26",
-   "name": "GRASSTON",
-   "v": 0.06
+   "name": "HILL CITY",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-25",
@@ -561,7 +561,7 @@
  "WI": {
   "rain": {
    "date": "2026-12-26",
-   "name": "OSCEOLA",
+   "name": "NR LAKE NEBAGAMON",
    "v": 0.05
   },
   "snow": {
