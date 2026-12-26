@@ -50,13 +50,13 @@
  "CA": {
   "rain": {
    "date": "2026-12-26",
-   "name": "NR GEYSERVILLE",
-   "v": 2.9
+   "name": "NR GUERNEVILLE",
+   "v": 3.47
   },
   "snow": {
-   "date": "2026-12-25",
+   "date": "2026-12-26",
    "name": "NR WEED",
-   "v": 11.0
+   "v": 5.0
   }
  },
  "CO": {
@@ -111,7 +111,7 @@
   "rain": {
    "date": "2026-12-26",
    "name": "TIFTON",
-   "v": 0.08
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-17",
@@ -261,8 +261,8 @@
  "MN": {
   "rain": {
    "date": "2026-12-26",
-   "name": "FRONTENAC",
-   "v": 0.06
+   "name": "CAMBRIDGE",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-25",
