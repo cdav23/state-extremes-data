@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-25",
    "name": "PORTAGE GLACIER CENTER",
-   "v": 0.77
+   "v": 0.78
   },
   "snow": {
    "date": "2026-12-24",
@@ -50,8 +50,8 @@
  "CA": {
   "rain": {
    "date": "2026-12-26",
-   "name": "NR TALMAGE",
-   "v": 0.07
+   "name": "NR WEOTT",
+   "v": 0.14
   },
   "snow": {
    "date": "2026-12-25",
@@ -63,7 +63,7 @@
   "rain": {
    "date": "2026-12-26",
    "name": "NR LYONS",
-   "v": 0.05
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-24",
@@ -128,9 +128,9 @@
  },
  "IA": {
   "rain": {
-   "date": "2026-12-25",
-   "name": "DES MOINES",
-   "v": 0.47
+   "date": "2026-12-26",
+   "name": "NR PELLA",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-24",
@@ -250,7 +250,7 @@
   "rain": {
    "date": "2026-12-26",
    "name": "NR HESPERIA",
-   "v": 0.8
+   "v": 1.8
   },
   "snow": {
    "date": "2026-12-25",
@@ -380,9 +380,9 @@
  },
  "NV": {
   "rain": {
-   "date": "2026-12-25",
-   "name": "GLENBROOK",
-   "v": 0.35
+   "date": "2026-12-26",
+   "name": "RENO",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-25",
@@ -501,7 +501,7 @@
  "TX": {
   "rain": {
    "date": "2026-12-26",
-   "name": "SHAVANO PARK",
+   "name": "LAREDO",
    "v": 0.08
   },
   "snow": {
