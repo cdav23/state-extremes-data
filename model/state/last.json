@@ -110,8 +110,8 @@
  "GA": {
   "rain": {
    "date": "2026-12-26",
-   "name": "TIFTON",
-   "v": 0.06
+   "name": "THOMASVILLE",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-17",
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2026-12-26",
-   "name": "RIVERPOINT",
-   "v": 0.53
+   "name": "NR RIVERPOINT",
+   "v": 0.66
   },
   "snow": {
    "date": "2026-12-25",
