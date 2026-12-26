@@ -85,9 +85,9 @@
  },
  "DE": {
   "rain": {
-   "date": "2026-12-25",
-   "name": "HENLOPEN ACRES",
-   "v": 0.43
+   "date": "2026-12-26",
+   "name": "HOCKESSIN",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-03-12",
@@ -224,9 +224,9 @@
  },
  "MD": {
   "rain": {
-   "date": "2026-12-25",
-   "name": "ELLICOTT CITY",
-   "v": 0.4
+   "date": "2026-12-26",
+   "name": "EDGEMONT",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-25",
@@ -261,8 +261,8 @@
  "MN": {
   "rain": {
    "date": "2026-12-26",
-   "name": "CAMBRIDGE",
-   "v": 0.05
+   "name": "GRASSTON",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-25",
@@ -345,8 +345,8 @@
  "NH": {
   "rain": {
    "date": "2026-12-26",
-   "name": "NR LOUDON",
-   "v": 0.09
+   "name": "MILTON",
+   "v": 0.12
   },
   "snow": {
    "date": "2026-12-21",
@@ -537,8 +537,8 @@
  "VT": {
   "rain": {
    "date": "2026-12-26",
-   "name": "NR CHIMNEY HILL",
-   "v": 0.05
+   "name": "WOLCOTT",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-22",
@@ -560,9 +560,9 @@
  },
  "WI": {
   "rain": {
-   "date": "2026-12-25",
-   "name": "NR LAKE NEBAGAMON",
-   "v": 0.07
+   "date": "2026-12-26",
+   "name": "OSCEOLA",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-25",
@@ -573,8 +573,8 @@
  "WV": {
   "rain": {
    "date": "2026-12-26",
-   "name": "DAVIS",
-   "v": 0.14
+   "name": "NR ROMNEY",
+   "v": 0.23
   },
   "snow": {
    "date": "2026-12-25",
