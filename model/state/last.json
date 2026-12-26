@@ -176,9 +176,9 @@
  },
  "KS": {
   "rain": {
-   "date": "2026-12-25",
-   "name": "NR CEDAR POINT",
-   "v": 0.12
+   "date": "2026-12-26",
+   "name": "NR GODDARD",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-24",
@@ -382,7 +382,7 @@
   "rain": {
    "date": "2026-12-26",
    "name": "GLENBROOK",
-   "v": 0.09
+   "v": 0.32
   },
   "snow": {
    "date": "2026-12-25",
@@ -481,9 +481,9 @@
    "v": 0.11
   },
   "snow": {
-   "date": "2026-12-22",
-   "name": "NR CHEYENNE CROSSING",
-   "v": 0.8
+   "date": "2026-12-26",
+   "name": "NR EDGEMONT",
+   "v": 1.0
   }
  },
  "TN": {
@@ -573,8 +573,8 @@
  "WV": {
   "rain": {
    "date": "2026-12-26",
-   "name": "DAVIS",
-   "v": 0.06
+   "name": "THOMAS",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-25",
