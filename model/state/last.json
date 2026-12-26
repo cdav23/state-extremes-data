@@ -141,7 +141,7 @@
  "ID": {
   "rain": {
    "date": "2026-12-26",
-   "name": "NR ISLAND PARK",
+   "name": "BONNERS FERRY",
    "v": 0.06
   },
   "snow": {
@@ -309,8 +309,8 @@
  "NC": {
   "rain": {
    "date": "2026-12-26",
-   "name": "CEDAR ROCK",
-   "v": 0.08
+   "name": "NR ANDREWS",
+   "v": 0.16
   },
   "snow": {
    "date": "2026-12-17",
@@ -346,7 +346,7 @@
   "rain": {
    "date": "2026-12-26",
    "name": "NR LOUDON",
-   "v": 0.07
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-21",
@@ -501,8 +501,8 @@
  "TX": {
   "rain": {
    "date": "2026-12-26",
-   "name": "LAREDO",
-   "v": 0.09
+   "name": "NR AUSTWELL",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-24",
@@ -585,8 +585,8 @@
  "WY": {
   "rain": {
    "date": "2026-12-26",
-   "name": "DOUGLAS",
-   "v": 0.06
+   "name": "NR ALTA",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-26",
