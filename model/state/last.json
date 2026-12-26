@@ -130,7 +130,7 @@
   "rain": {
    "date": "2026-12-26",
    "name": "NR PELLA",
-   "v": 0.08
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-24",
@@ -512,9 +512,9 @@
  },
  "UT": {
   "rain": {
-   "date": "2026-12-25",
-   "name": "NR WOODLAND HILLS",
-   "v": 0.09
+   "date": "2026-12-26",
+   "name": "NR FREMONT",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-23",
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2026-12-26",
-   "name": "NR BUCKLEY",
-   "v": 0.2
+   "name": "RIVERPOINT",
+   "v": 0.43
   },
   "snow": {
    "date": "2026-12-25",
