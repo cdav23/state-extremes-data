@@ -129,8 +129,8 @@
  "IA": {
   "rain": {
    "date": "2026-12-26",
-   "name": "REDFIELD",
-   "v": 0.14
+   "name": "WINDSOR HEIGHTS",
+   "v": 0.15
   },
   "snow": {
    "date": "2026-12-24",
@@ -261,8 +261,8 @@
  "MN": {
   "rain": {
    "date": "2026-12-26",
-   "name": "NR INGER",
-   "v": 0.22
+   "name": "EAST GULL LAKE",
+   "v": 0.18
   },
   "snow": {
    "date": "2026-12-25",
@@ -346,7 +346,7 @@
   "rain": {
    "date": "2026-12-26",
    "name": "MILTON",
-   "v": 0.16
+   "v": 0.17
   },
   "snow": {
    "date": "2026-12-21",
@@ -441,7 +441,7 @@
  "PA": {
   "rain": {
    "date": "2026-12-26",
-   "name": "NEW PARIS",
+   "name": "EAGLE CREEK",
    "v": 0.08
   },
   "snow": {
@@ -573,8 +573,8 @@
  "WV": {
   "rain": {
    "date": "2026-12-26",
-   "name": "NR BAYARD",
-   "v": 0.2
+   "name": "NR PAW PAW",
+   "v": 0.24
   },
   "snow": {
    "date": "2026-12-25",
@@ -585,8 +585,8 @@
  "WY": {
   "rain": {
    "date": "2026-12-26",
-   "name": "NR ALTA",
-   "v": 0.09
+   "name": "CASPER",
+   "v": 0.2
   },
   "snow": {
    "date": "2026-12-26",
