@@ -262,7 +262,7 @@
   "rain": {
    "date": "2026-12-26",
    "name": "LANESBORO",
-   "v": 0.33
+   "v": 0.37
   },
   "snow": {
    "date": "2026-12-25",
@@ -537,8 +537,8 @@
  "VT": {
   "rain": {
    "date": "2026-12-26",
-   "name": "WOLCOTT",
-   "v": 0.08
+   "name": "NR CHIMNEY HILL",
+   "v": 0.16
   },
   "snow": {
    "date": "2026-12-22",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-26",
    "name": "QUILCENE",
-   "v": 1.32
+   "v": 1.36
   },
   "snow": {
    "date": "2026-12-25",
