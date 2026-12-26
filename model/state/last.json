@@ -2,8 +2,8 @@
  "AK": {
   "rain": {
    "date": "2026-12-25",
-   "name": "NR SAXMAN",
-   "v": 0.48
+   "name": "PORTAGE GLACIER CENTER",
+   "v": 0.54
   },
   "snow": {
    "date": "2026-12-24",
@@ -274,7 +274,7 @@
   "rain": {
    "date": "2026-12-25",
    "name": "PLATTE CITY",
-   "v": 0.12
+   "v": 0.13
   },
   "snow": {
    "date": "2026-12-24",
@@ -308,9 +308,9 @@
  },
  "NC": {
   "rain": {
-   "date": "2026-12-25",
-   "name": "NR ROBBINSVILLE",
-   "v": 0.24
+   "date": "2026-12-26",
+   "name": "CEDAR ROCK",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-17",
@@ -586,7 +586,7 @@
   "rain": {
    "date": "2026-12-25",
    "name": "NR ALTA",
-   "v": 0.11
+   "v": 0.12
   },
   "snow": {
    "date": "2026-12-20",
