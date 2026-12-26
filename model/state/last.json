@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-25",
    "name": "NR SAXMAN",
-   "v": 0.37
+   "v": 0.4
   },
   "snow": {
    "date": "2026-12-24",
@@ -286,7 +286,7 @@
   "rain": {
    "date": "2026-12-25",
    "name": "NR COLLINS",
-   "v": 0.13
+   "v": 0.14
   },
   "snow": {
    "date": "2026-01-24",
@@ -465,7 +465,7 @@
  "SC": {
   "rain": {
    "date": "2026-12-25",
-   "name": "HILTON HEAD ISLAND",
+   "name": "EDISTO BEACH",
    "v": 0.05
   },
   "snow": {
