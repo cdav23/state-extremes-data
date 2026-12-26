@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-26",
    "name": "NR RIVERPOINT",
-   "v": 0.9
+   "v": 0.95
   },
   "snow": {
    "date": "2026-12-25",
@@ -561,8 +561,8 @@
  "WI": {
   "rain": {
    "date": "2026-12-26",
-   "name": "NR LAKE NEBAGAMON",
-   "v": 0.05
+   "name": "NR IRON RIVER",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-25",
@@ -573,8 +573,8 @@
  "WV": {
   "rain": {
    "date": "2026-12-26",
-   "name": "NR ROMNEY",
-   "v": 0.23
+   "name": "DAVIS",
+   "v": 0.18
   },
   "snow": {
    "date": "2026-12-25",
