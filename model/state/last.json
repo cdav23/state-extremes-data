@@ -50,8 +50,8 @@
  "CA": {
   "rain": {
    "date": "2026-12-26",
-   "name": "NR WEOTT",
-   "v": 2.3
+   "name": "NR TRINITY CENTER",
+   "v": 5.2
   },
   "snow": {
    "date": "2026-12-25",
@@ -98,8 +98,8 @@
  "FL": {
   "rain": {
    "date": "2026-12-26",
-   "name": "LAKEWOOD RANCH",
-   "v": 0.09
+   "name": "PLANT CITY",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-01-18",
@@ -585,8 +585,8 @@
  "WY": {
   "rain": {
    "date": "2026-12-26",
-   "name": "NR LANDER",
-   "v": 0.1
+   "name": "DOUGLAS",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-20",
