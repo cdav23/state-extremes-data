@@ -50,8 +50,8 @@
  "CA": {
   "rain": {
    "date": "2026-12-26",
-   "name": "NR WEOTT",
-   "v": 0.14
+   "name": "DILLON BEACH",
+   "v": 0.16
   },
   "snow": {
    "date": "2026-12-25",
@@ -428,9 +428,9 @@
  },
  "OR": {
   "rain": {
-   "date": "2026-12-25",
-   "name": "NEWPORT MUNICIP",
-   "v": 1.0
+   "date": "2026-12-26",
+   "name": "NR NESIKA BEACH",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-25",
@@ -477,8 +477,8 @@
  "SD": {
   "rain": {
    "date": "2026-12-26",
-   "name": "PINE RIDGE",
-   "v": 0.05
+   "name": "NR OGLALA",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-22",
@@ -526,7 +526,7 @@
   "rain": {
    "date": "2026-12-26",
    "name": "WILLIAMSBURG",
-   "v": 0.06
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-25",
