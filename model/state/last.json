@@ -261,8 +261,8 @@
  "MN": {
   "rain": {
    "date": "2026-12-26",
-   "name": "EAST GULL LAKE",
-   "v": 0.18
+   "name": "LANESBORO",
+   "v": 0.33
   },
   "snow": {
    "date": "2026-12-25",
@@ -274,7 +274,7 @@
   "rain": {
    "date": "2026-12-26",
    "name": "GALENA",
-   "v": 0.05
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-24",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-26",
    "name": "QUILCENE",
-   "v": 1.21
+   "v": 1.32
   },
   "snow": {
    "date": "2026-12-25",
@@ -561,8 +561,8 @@
  "WI": {
   "rain": {
    "date": "2026-12-26",
-   "name": "NR CLAM LAKE",
-   "v": 0.15
+   "name": "GLIDDEN",
+   "v": 0.19
   },
   "snow": {
    "date": "2026-12-25",
