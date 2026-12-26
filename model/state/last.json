@@ -97,9 +97,9 @@
  },
  "FL": {
   "rain": {
-   "date": "2026-12-25",
-   "name": "VERO BEACH",
-   "v": 0.51
+   "date": "2026-12-26",
+   "name": "LAKEWOOD RANCH",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-01-18",
@@ -202,7 +202,7 @@
   "rain": {
    "date": "2026-12-26",
    "name": "CENTRAL",
-   "v": 0.06
+   "v": 0.08
   },
   "snow": {
    "date": "2026-01-25",
