@@ -274,7 +274,7 @@
   "rain": {
    "date": "2026-12-25",
    "name": "PLATTE CITY",
-   "v": 0.1
+   "v": 0.11
   },
   "snow": {
    "date": "2026-12-24",
@@ -525,8 +525,8 @@
  "VA": {
   "rain": {
    "date": "2026-12-25",
-   "name": "STAFFORD",
-   "v": 0.61
+   "name": "WILLIAMSBURG",
+   "v": 0.63
   },
   "snow": {
    "date": "2026-12-25",
