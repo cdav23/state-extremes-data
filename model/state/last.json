@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-26",
    "name": "KETCHIKAN",
-   "v": 0.52
+   "v": 0.56
   },
   "snow": {
    "date": "2026-12-24",
@@ -51,7 +51,7 @@
   "rain": {
    "date": "2026-12-26",
    "name": "PLATINA",
-   "v": 3.64
+   "v": 3.76
   },
   "snow": {
    "date": "2026-12-26",
@@ -382,7 +382,7 @@
   "rain": {
    "date": "2026-12-26",
    "name": "RENO",
-   "v": 0.81
+   "v": 0.9
   },
   "snow": {
    "date": "2026-12-25",
@@ -429,8 +429,8 @@
  "OR": {
   "rain": {
    "date": "2026-12-26",
-   "name": "NR LOOKINGGLASS",
-   "v": 1.4
+   "name": "GOLD BEACH",
+   "v": 1.41
   },
   "snow": {
    "date": "2026-12-25",
@@ -441,7 +441,7 @@
  "PA": {
   "rain": {
    "date": "2026-12-26",
-   "name": "MOUNT JEWETT",
+   "name": "NR LOGANTON",
    "v": 0.07
   },
   "snow": {
@@ -513,8 +513,8 @@
  "UT": {
   "rain": {
    "date": "2026-12-26",
-   "name": "NR FREMONT",
-   "v": 0.05
+   "name": "NR HOBBLE CREEK",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-23",
@@ -561,7 +561,7 @@
  "WI": {
   "rain": {
    "date": "2026-12-26",
-   "name": "NR IRON RIVER",
+   "name": "LA CROSSE",
    "v": 0.08
   },
   "snow": {
@@ -591,7 +591,7 @@
   "snow": {
    "date": "2026-12-26",
    "name": "NR DWTN GILLETTE",
-   "v": 1.5
+   "v": 2.0
   }
  }
 }
