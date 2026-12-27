@@ -297,8 +297,8 @@
  "MT": {
   "rain": {
    "date": "2026-12-27",
-   "name": "NR SNOWSLIP",
-   "v": 0.21
+   "name": "ESSEX",
+   "v": 0.43
   },
   "snow": {
    "date": "2026-12-25",
@@ -381,8 +381,8 @@
  "NV": {
   "rain": {
    "date": "2026-12-27",
-   "name": "INCLINE VILLAGE",
-   "v": 0.13
+   "name": "NR WASHOE VALLEY",
+   "v": 0.17
   },
   "snow": {
    "date": "2026-12-25",
@@ -465,8 +465,8 @@
  "SC": {
   "rain": {
    "date": "2026-12-27",
-   "name": "GREENVILLE",
-   "v": 0.48
+   "name": "ANDERSON",
+   "v": 0.59
   },
   "snow": {
    "date": "2026-12-17",
@@ -512,9 +512,9 @@
  },
  "UT": {
   "rain": {
-   "date": "2026-12-26",
-   "name": "NR HOBBLE CREEK",
-   "v": 0.09
+   "date": "2026-12-27",
+   "name": "NR MAPLETON",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-23",
@@ -525,8 +525,8 @@
  "VA": {
   "rain": {
    "date": "2026-12-27",
-   "name": "LYNCHBURG",
-   "v": 0.07
+   "name": "NR STANLEY",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-25",
@@ -586,7 +586,7 @@
   "rain": {
    "date": "2026-12-27",
    "name": "NR ALTA",
-   "v": 0.49
+   "v": 0.52
   },
   "snow": {
    "date": "2026-12-26",
