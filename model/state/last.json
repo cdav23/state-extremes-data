@@ -26,8 +26,8 @@
  "AR": {
   "rain": {
    "date": "2026-12-27",
-   "name": "NEWPORT",
-   "v": 0.06
+   "name": "NR PAYNEWAY",
+   "v": 0.11
   },
   "snow": {
    "date": "2026-12-15",
@@ -97,9 +97,9 @@
  },
  "FL": {
   "rain": {
-   "date": "2026-12-26",
-   "name": "PLANT CITY",
-   "v": 0.08
+   "date": "2026-12-27",
+   "name": "ROEVILLE",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-01-18",
@@ -122,8 +122,8 @@
  "HI": {
   "rain": {
    "date": "2026-12-26",
-   "name": "NR WAILUA HOMESTEADS",
-   "v": 0.18
+   "name": "NR WAINIHA",
+   "v": 0.91
   }
  },
  "IA": {
@@ -190,7 +190,7 @@
   "rain": {
    "date": "2026-12-27",
    "name": "PADUCAH",
-   "v": 0.05
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-18",
@@ -201,8 +201,8 @@
  "LA": {
   "rain": {
    "date": "2026-12-27",
-   "name": "ZACHARY",
-   "v": 0.08
+   "name": "NR ARNAUDVILLE",
+   "v": 0.4
   },
   "snow": {
    "date": "2026-01-25",
@@ -273,8 +273,8 @@
  "MO": {
   "rain": {
    "date": "2026-12-27",
-   "name": "COMMERCE",
-   "v": 0.11
+   "name": "NR BUNKER",
+   "v": 0.23
   },
   "snow": {
    "date": "2026-12-24",
@@ -284,9 +284,9 @@
  },
  "MS": {
   "rain": {
-   "date": "2026-12-26",
-   "name": "NR BELZONI",
-   "v": 1.0
+   "date": "2026-12-27",
+   "name": "GREENVILLE",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-01-24",
@@ -382,7 +382,7 @@
   "rain": {
    "date": "2026-12-26",
    "name": "RENO",
-   "v": 1.53
+   "v": 1.62
   },
   "snow": {
    "date": "2026-12-25",
@@ -464,9 +464,9 @@
  },
  "SC": {
   "rain": {
-   "date": "2026-12-25",
+   "date": "2026-12-27",
    "name": "EDISTO BEACH",
-   "v": 0.05
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-17",
@@ -489,8 +489,8 @@
  "TN": {
   "rain": {
    "date": "2026-12-27",
-   "name": "GREENFIELD",
-   "v": 0.06
+   "name": "NR BARTLETT",
+   "v": 0.12
   },
   "snow": {
    "date": "2026-12-17",
