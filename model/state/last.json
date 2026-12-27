@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-27",
    "name": "NR SAXMAN",
-   "v": 0.69
+   "v": 0.78
   },
   "snow": {
    "date": "2026-12-24",
@@ -37,9 +37,9 @@
  },
  "AZ": {
   "rain": {
-   "date": "2026-12-26",
+   "date": "2026-12-27",
    "name": "PINETOP-LAKESIDE",
-   "v": 0.08
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-23",
@@ -50,8 +50,8 @@
  "CA": {
   "rain": {
    "date": "2026-12-27",
-   "name": "NR STRAWBERRY",
-   "v": 1.0
+   "name": "NR SHAVER LAKE",
+   "v": 1.19
   },
   "snow": {
    "date": "2026-12-27",
@@ -99,7 +99,7 @@
   "rain": {
    "date": "2026-12-27",
    "name": "ROEVILLE",
-   "v": 1.47
+   "v": 1.55
   },
   "snow": {
    "date": "2026-01-18",
@@ -130,7 +130,7 @@
   "rain": {
    "date": "2026-12-27",
    "name": "WINDSOR HEIGHTS",
-   "v": 0.14
+   "v": 0.18
   },
   "snow": {
    "date": "2026-12-24",
@@ -142,7 +142,7 @@
   "rain": {
    "date": "2026-12-27",
    "name": "BONNERS FERRY",
-   "v": 0.45
+   "v": 0.48
   },
   "snow": {
    "date": "2026-12-27",
@@ -225,7 +225,7 @@
  "MD": {
   "rain": {
    "date": "2026-12-27",
-   "name": "RANDALLSTOWN",
+   "name": "PIKESVILLE",
    "v": 0.08
   },
   "snow": {
@@ -262,7 +262,7 @@
   "rain": {
    "date": "2026-12-27",
    "name": "NR GRAND MARAIS",
-   "v": 0.22
+   "v": 0.27
   },
   "snow": {
    "date": "2026-12-25",
@@ -310,7 +310,7 @@
   "rain": {
    "date": "2026-12-27",
    "name": "NR ROBBINSVILLE",
-   "v": 1.3
+   "v": 1.34
   },
   "snow": {
    "date": "2026-12-27",
@@ -382,12 +382,12 @@
   "rain": {
    "date": "2026-12-27",
    "name": "RENO",
-   "v": 0.99
+   "v": 1.08
   },
   "snow": {
-   "date": "2026-12-25",
+   "date": "2026-12-27",
    "name": "MT. ROSE SKI BASE",
-   "v": 5.0
+   "v": 26.0
   }
  },
  "NY": {
@@ -466,7 +466,7 @@
   "rain": {
    "date": "2026-12-27",
    "name": "BLACKVILLE",
-   "v": 1.01
+   "v": 1.09
   },
   "snow": {
    "date": "2026-12-17",
@@ -586,7 +586,7 @@
   "rain": {
    "date": "2026-12-27",
    "name": "NR ALTA",
-   "v": 0.52
+   "v": 0.54
   },
   "snow": {
    "date": "2026-12-26",
