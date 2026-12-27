@@ -110,8 +110,8 @@
  "GA": {
   "rain": {
    "date": "2026-12-27",
-   "name": "COLUMBUS",
-   "v": 0.3
+   "name": "WARM SPRINGS",
+   "v": 0.45
   },
   "snow": {
    "date": "2026-12-17",
@@ -123,7 +123,7 @@
   "rain": {
    "date": "2026-12-27",
    "name": "NR WAILUA HOMESTEADS",
-   "v": 0.34
+   "v": 0.36
   }
  },
  "IA": {
@@ -190,7 +190,7 @@
   "rain": {
    "date": "2026-12-27",
    "name": "PADUCAH",
-   "v": 0.82
+   "v": 0.86
   },
   "snow": {
    "date": "2026-12-18",
@@ -237,8 +237,8 @@
  "ME": {
   "rain": {
    "date": "2026-12-27",
-   "name": "NR ROCKLAND",
-   "v": 0.06
+   "name": "NR MILLINOCKET",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-22",
@@ -416,9 +416,9 @@
  },
  "OK": {
   "rain": {
-   "date": "2026-12-26",
-   "name": "EMPIRE CITY",
-   "v": 0.06
+   "date": "2026-12-27",
+   "name": "SEWARD",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-23",
