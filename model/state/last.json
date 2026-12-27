@@ -26,8 +26,8 @@
  "AR": {
   "rain": {
    "date": "2026-12-26",
-   "name": "NR DIERKS",
-   "v": 0.4
+   "name": "OGDEN",
+   "v": 0.45
   },
   "snow": {
    "date": "2026-12-15",
@@ -121,9 +121,9 @@
  },
  "HI": {
   "rain": {
-   "date": "2026-12-25",
-   "name": "MOLOKAI",
-   "v": 1.31
+   "date": "2026-12-26",
+   "name": "NR WAINIHA",
+   "v": 0.12
   }
  },
  "IA": {
