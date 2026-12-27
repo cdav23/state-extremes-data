@@ -123,14 +123,14 @@
   "rain": {
    "date": "2026-12-27",
    "name": "HAIKU-PAUWELA",
-   "v": 0.64
+   "v": 0.83
   }
  },
  "IA": {
   "rain": {
    "date": "2026-12-27",
-   "name": "PALO",
-   "v": 0.06
+   "name": "MARQUETTE",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-24",
@@ -141,8 +141,8 @@
  "ID": {
   "rain": {
    "date": "2026-12-27",
-   "name": "NR ISLAND PARK",
-   "v": 0.33
+   "name": "BONNERS FERRY",
+   "v": 0.37
   },
   "snow": {
    "date": "2026-12-27",
@@ -526,7 +526,7 @@
   "rain": {
    "date": "2026-12-27",
    "name": "NR STANLEY",
-   "v": 0.08
+   "v": 0.11
   },
   "snow": {
    "date": "2026-12-25",
