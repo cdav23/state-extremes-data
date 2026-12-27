@@ -2,8 +2,8 @@
  "AK": {
   "rain": {
    "date": "2026-12-26",
-   "name": "NR SAXMAN",
-   "v": 0.62
+   "name": "NR PLEASANT VALLEY",
+   "v": 0.76
   },
   "snow": {
    "date": "2026-12-24",
@@ -51,7 +51,7 @@
   "rain": {
    "date": "2026-12-26",
    "name": "STIRLING CITY",
-   "v": 4.11
+   "v": 4.14
   },
   "snow": {
    "date": "2026-12-26",
@@ -123,7 +123,7 @@
   "rain": {
    "date": "2026-12-26",
    "name": "NR WAILUA HOMESTEADS",
-   "v": 0.06
+   "v": 0.07
   }
  },
  "IA": {
@@ -141,8 +141,8 @@
  "ID": {
   "rain": {
    "date": "2026-12-26",
-   "name": "NR PLACERVILLE",
-   "v": 0.26
+   "name": "SANDPOINT",
+   "v": 0.29
   },
   "snow": {
    "date": "2026-12-26",
@@ -236,9 +236,9 @@
  },
  "ME": {
   "rain": {
-   "date": "2026-12-25",
-   "name": "NR WOODLAND",
-   "v": 2.7
+   "date": "2026-12-26",
+   "name": "NR MILLINOCKET",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-22",
@@ -429,8 +429,8 @@
  "OR": {
   "rain": {
    "date": "2026-12-26",
-   "name": "NR NESIKA BEACH",
-   "v": 1.66
+   "name": "NR BROOKINGS",
+   "v": 1.72
   },
   "snow": {
    "date": "2026-12-25",
