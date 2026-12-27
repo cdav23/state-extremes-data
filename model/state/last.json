@@ -2,8 +2,8 @@
  "AK": {
   "rain": {
    "date": "2026-12-27",
-   "name": "SAXMAN",
-   "v": 0.13
+   "name": "NR SAXMAN",
+   "v": 0.16
   },
   "snow": {
    "date": "2026-12-24",
@@ -26,8 +26,8 @@
  "AR": {
   "rain": {
    "date": "2026-12-27",
-   "name": "MANILA",
-   "v": 0.44
+   "name": "DELL",
+   "v": 0.45
   },
   "snow": {
    "date": "2026-12-15",
@@ -249,8 +249,8 @@
  "MI": {
   "rain": {
    "date": "2026-12-27",
-   "name": "PORT HOPE",
-   "v": 0.09
+   "name": "HARTFORD",
+   "v": 0.8
   },
   "snow": {
    "date": "2026-12-25",
@@ -490,7 +490,7 @@
   "rain": {
    "date": "2026-12-27",
    "name": "FOWLKES",
-   "v": 0.5
+   "v": 0.66
   },
   "snow": {
    "date": "2026-12-17",
