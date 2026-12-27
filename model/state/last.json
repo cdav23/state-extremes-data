@@ -99,7 +99,7 @@
   "rain": {
    "date": "2026-12-27",
    "name": "PENSACOLA",
-   "v": 1.18
+   "v": 1.19
   },
   "snow": {
    "date": "2026-01-18",
@@ -110,8 +110,8 @@
  "GA": {
   "rain": {
    "date": "2026-12-27",
-   "name": "ROME",
-   "v": 0.18
+   "name": "CHEROKEE",
+   "v": 0.23
   },
   "snow": {
    "date": "2026-12-17",
@@ -141,8 +141,8 @@
  "ID": {
   "rain": {
    "date": "2026-12-27",
-   "name": "BONNERS FERRY",
-   "v": 0.24
+   "name": "NR ISLAND PARK",
+   "v": 0.26
   },
   "snow": {
    "date": "2026-12-27",
@@ -154,7 +154,7 @@
   "rain": {
    "date": "2026-12-27",
    "name": "HARRISBURG",
-   "v": 0.67
+   "v": 0.68
   },
   "snow": {
    "date": "2026-12-17",
@@ -297,7 +297,7 @@
  "MT": {
   "rain": {
    "date": "2026-12-27",
-   "name": "ST. REGIS",
+   "name": "BOZEMAN",
    "v": 0.1
   },
   "snow": {
@@ -406,7 +406,7 @@
   "rain": {
    "date": "2026-12-27",
    "name": "LEESBURG",
-   "v": 0.05
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-19",
@@ -586,7 +586,7 @@
   "rain": {
    "date": "2026-12-27",
    "name": "NR ALTA",
-   "v": 0.22
+   "v": 0.24
   },
   "snow": {
    "date": "2026-12-26",
