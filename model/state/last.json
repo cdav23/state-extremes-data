@@ -261,8 +261,8 @@
  "MN": {
   "rain": {
    "date": "2026-12-27",
-   "name": "NR GRAND MARAIS",
-   "v": 0.16
+   "name": "DAKOTA",
+   "v": 0.21
   },
   "snow": {
    "date": "2026-12-25",
@@ -286,7 +286,7 @@
   "rain": {
    "date": "2026-12-27",
    "name": "NR ISOLA",
-   "v": 18.73
+   "v": 20.12
   },
   "snow": {
    "date": "2026-01-24",
@@ -494,8 +494,8 @@
   },
   "snow": {
    "date": "2026-12-27",
-   "name": "NR FAUST",
-   "v": 2.0
+   "name": "NEWFOUND GAP",
+   "v": 3.2
   }
  },
  "TX": {
@@ -536,9 +536,9 @@
  },
  "VT": {
   "rain": {
-   "date": "2026-12-26",
-   "name": "NR CHIMNEY HILL",
-   "v": 0.16
+   "date": "2026-12-27",
+   "name": "UNDERHILL CENTER",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-22",
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2026-12-27",
-   "name": "NR HOODSPORT",
-   "v": 0.54
+   "name": "NR SKYKOMISH",
+   "v": 0.66
   },
   "snow": {
    "date": "2026-12-27",
