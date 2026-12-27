@@ -190,7 +190,7 @@
   "rain": {
    "date": "2026-12-27",
    "name": "PADUCAH",
-   "v": 0.86
+   "v": 0.88
   },
   "snow": {
    "date": "2026-12-18",
@@ -297,8 +297,8 @@
  "MT": {
   "rain": {
    "date": "2026-12-27",
-   "name": "NR SNOWSLIP",
-   "v": 0.2
+   "name": "BOZEMAN",
+   "v": 0.1
   },
   "snow": {
    "date": "2026-12-25",
@@ -501,8 +501,8 @@
  "TX": {
   "rain": {
    "date": "2026-12-27",
-   "name": "LAREDO",
-   "v": 0.08
+   "name": "LONGVIEW",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-24",
@@ -524,9 +524,9 @@
  },
  "VA": {
   "rain": {
-   "date": "2026-12-26",
-   "name": "STAFFORD",
-   "v": 0.08
+   "date": "2026-12-27",
+   "name": "DANVILLE",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-25",
