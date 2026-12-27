@@ -2,8 +2,8 @@
  "AK": {
   "rain": {
    "date": "2026-12-27",
-   "name": "NR LORING",
-   "v": 0.78
+   "name": "METLAKATLA",
+   "v": 0.79
   },
   "snow": {
    "date": "2026-12-24",
@@ -99,7 +99,7 @@
   "rain": {
    "date": "2026-12-27",
    "name": "ROEVILLE",
-   "v": 1.55
+   "v": 1.59
   },
   "snow": {
    "date": "2026-01-18",
@@ -142,7 +142,7 @@
   "rain": {
    "date": "2026-12-27",
    "name": "BONNERS FERRY",
-   "v": 0.48
+   "v": 0.5
   },
   "snow": {
    "date": "2026-12-27",
@@ -573,8 +573,8 @@
  "WV": {
   "rain": {
    "date": "2026-12-27",
-   "name": "IAEGER",
-   "v": 0.12
+   "name": "BECKLEY",
+   "v": 0.15
   },
   "snow": {
    "date": "2026-12-25",
