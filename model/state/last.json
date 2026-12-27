@@ -14,8 +14,8 @@
  "AL": {
   "rain": {
    "date": "2026-12-27",
-   "name": "MUSCLE SHOALS",
-   "v": 0.12
+   "name": "NR WATERLOO",
+   "v": 0.1
   },
   "snow": {
    "date": "2026-03-16",
@@ -26,8 +26,8 @@
  "AR": {
   "rain": {
    "date": "2026-12-27",
-   "name": "NR SMITHVILLE",
-   "v": 0.15
+   "name": "EGYPT",
+   "v": 0.17
   },
   "snow": {
    "date": "2026-12-15",
@@ -49,9 +49,9 @@
  },
  "CA": {
   "rain": {
-   "date": "2026-12-26",
-   "name": "STIRLING CITY",
-   "v": 4.14
+   "date": "2026-12-27",
+   "name": "MORRO BAY",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-26",
@@ -154,7 +154,7 @@
   "rain": {
    "date": "2026-12-27",
    "name": "HARRISBURG",
-   "v": 0.26
+   "v": 0.44
   },
   "snow": {
    "date": "2026-12-17",
@@ -166,7 +166,7 @@
   "rain": {
    "date": "2026-12-27",
    "name": "EVANSVILLE",
-   "v": 0.07
+   "v": 0.1
   },
   "snow": {
    "date": "2026-12-16",
@@ -190,7 +190,7 @@
   "rain": {
    "date": "2026-12-27",
    "name": "PADUCAH",
-   "v": 0.25
+   "v": 0.4
   },
   "snow": {
    "date": "2026-12-18",
@@ -273,8 +273,8 @@
  "MO": {
   "rain": {
    "date": "2026-12-27",
-   "name": "NR BUNKER",
-   "v": 0.23
+   "name": "WYATT",
+   "v": 0.32
   },
   "snow": {
    "date": "2026-12-24",
@@ -296,9 +296,9 @@
  },
  "MT": {
   "rain": {
-   "date": "2026-12-26",
-   "name": "TROY",
-   "v": 0.24
+   "date": "2026-12-27",
+   "name": "NR BABB",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-25",
@@ -548,9 +548,9 @@
  },
  "WA": {
   "rain": {
-   "date": "2026-12-26",
-   "name": "NR RIVERPOINT",
-   "v": 1.68
+   "date": "2026-12-27",
+   "name": "RYDERWOOD",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-26",
@@ -584,9 +584,9 @@
  },
  "WY": {
   "rain": {
-   "date": "2026-12-26",
-   "name": "CASPER",
-   "v": 0.21
+   "date": "2026-12-27",
+   "name": "NR MAMMOTH",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-26",
