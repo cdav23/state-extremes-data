@@ -261,8 +261,8 @@
  "MN": {
   "rain": {
    "date": "2026-12-27",
-   "name": "NR BABBITT",
-   "v": 0.05
+   "name": "LANESBORO",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-25",
@@ -286,7 +286,7 @@
   "rain": {
    "date": "2026-12-27",
    "name": "NR ISOLA",
-   "v": 15.94
+   "v": 17.34
   },
   "snow": {
    "date": "2026-01-24",
@@ -381,8 +381,8 @@
  "NV": {
   "rain": {
    "date": "2026-12-27",
-   "name": "NR WASHOE VALLEY",
-   "v": 0.07
+   "name": "INCLINE VILLAGE",
+   "v": 0.13
   },
   "snow": {
    "date": "2026-12-25",
@@ -441,7 +441,7 @@
  "PA": {
   "rain": {
    "date": "2026-12-27",
-   "name": "PENN LAKE PARK",
+   "name": "NR SOUTH RENOVO",
    "v": 0.06
   },
   "snow": {
@@ -554,8 +554,8 @@
   },
   "snow": {
    "date": "2026-12-27",
-   "name": "NR TWISP",
-   "v": 7.5
+   "name": "NR MOLSON",
+   "v": 10.4
   }
  },
  "WI": {
