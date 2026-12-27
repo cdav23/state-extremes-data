@@ -14,8 +14,8 @@
  "AL": {
   "rain": {
    "date": "2026-12-27",
-   "name": "MUSCLE SHOALS",
-   "v": 0.48
+   "name": "MOBILE",
+   "v": 0.76
   },
   "snow": {
    "date": "2026-03-16",
@@ -26,8 +26,8 @@
  "AR": {
   "rain": {
    "date": "2026-12-27",
-   "name": "DELL",
-   "v": 0.39
+   "name": "MANILA",
+   "v": 0.44
   },
   "snow": {
    "date": "2026-12-15",
@@ -122,8 +122,8 @@
  "HI": {
   "rain": {
    "date": "2026-12-27",
-   "name": "NR WAINIHA",
-   "v": 0.06
+   "name": "NR WAILUA HOMESTEADS",
+   "v": 0.07
   }
  },
  "IA": {
@@ -154,7 +154,7 @@
   "rain": {
    "date": "2026-12-27",
    "name": "HARRISBURG",
-   "v": 0.6
+   "v": 0.62
   },
   "snow": {
    "date": "2026-12-17",
@@ -165,8 +165,8 @@
  "IN": {
   "rain": {
    "date": "2026-12-27",
-   "name": "BLOOMINGTON",
-   "v": 0.29
+   "name": "WINSLOW",
+   "v": 0.35
   },
   "snow": {
    "date": "2026-12-16",
@@ -190,7 +190,7 @@
   "rain": {
    "date": "2026-12-27",
    "name": "PADUCAH",
-   "v": 0.66
+   "v": 0.73
   },
   "snow": {
    "date": "2026-12-18",
@@ -236,7 +236,7 @@
  },
  "ME": {
   "rain": {
-   "date": "2026-12-26",
+   "date": "2026-12-27",
    "name": "NR MILLINOCKET",
    "v": 0.05
   },
@@ -250,7 +250,7 @@
   "rain": {
    "date": "2026-12-27",
    "name": "PORT HOPE",
-   "v": 0.07
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-25",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-27",
    "name": "RYDERWOOD",
-   "v": 0.32
+   "v": 0.42
   },
   "snow": {
    "date": "2026-12-26",
@@ -586,7 +586,7 @@
   "rain": {
    "date": "2026-12-27",
    "name": "NR ALTA",
-   "v": 0.07
+   "v": 0.14
   },
   "snow": {
    "date": "2026-12-26",
