@@ -26,8 +26,8 @@
  "AR": {
   "rain": {
    "date": "2026-12-26",
-   "name": "NR DE QUEEN",
-   "v": 0.22
+   "name": "NR DIERKS",
+   "v": 0.4
   },
   "snow": {
    "date": "2026-12-15",
@@ -142,7 +142,7 @@
   "rain": {
    "date": "2026-12-26",
    "name": "BONNERS FERRY",
-   "v": 0.16
+   "v": 0.19
   },
   "snow": {
    "date": "2026-12-26",
@@ -177,8 +177,8 @@
  "KS": {
   "rain": {
    "date": "2026-12-26",
-   "name": "NR MOUNDRIDGE",
-   "v": 0.05
+   "name": "PAXICO",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-24",
@@ -310,7 +310,7 @@
   "rain": {
    "date": "2026-12-26",
    "name": "NR ANDREWS",
-   "v": 0.16
+   "v": 0.24
   },
   "snow": {
    "date": "2026-12-17",
@@ -418,7 +418,7 @@
   "rain": {
    "date": "2026-12-26",
    "name": "EMPIRE CITY",
-   "v": 0.05
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-23",
@@ -501,8 +501,8 @@
  "TX": {
   "rain": {
    "date": "2026-12-26",
-   "name": "NR AUSTWELL",
-   "v": 0.05
+   "name": "ALDINE",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-24",
