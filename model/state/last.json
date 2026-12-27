@@ -26,8 +26,8 @@
  "AR": {
   "rain": {
    "date": "2026-12-26",
-   "name": "GILBERT",
-   "v": 0.49
+   "name": "EL DORADO",
+   "v": 0.56
   },
   "snow": {
    "date": "2026-12-15",
@@ -273,8 +273,8 @@
  "MO": {
   "rain": {
    "date": "2026-12-26",
-   "name": "LEBANON",
-   "v": 0.12
+   "name": "FISK",
+   "v": 0.19
   },
   "snow": {
    "date": "2026-12-24",
