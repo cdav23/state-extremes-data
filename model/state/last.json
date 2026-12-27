@@ -142,7 +142,7 @@
   "rain": {
    "date": "2026-12-27",
    "name": "NR ISLAND PARK",
-   "v": 0.32
+   "v": 0.33
   },
   "snow": {
    "date": "2026-12-27",
@@ -153,8 +153,8 @@
  "IL": {
   "rain": {
    "date": "2026-12-27",
-   "name": "CARMI",
-   "v": 0.72
+   "name": "HARRISBURG",
+   "v": 0.73
   },
   "snow": {
    "date": "2026-12-17",
@@ -309,8 +309,8 @@
  "NC": {
   "rain": {
    "date": "2026-12-27",
-   "name": "NR ROBBINSVILLE",
-   "v": 0.99
+   "name": "NR LAKE SANTEETLAH",
+   "v": 0.32
   },
   "snow": {
    "date": "2026-12-27",
@@ -346,7 +346,7 @@
   "rain": {
    "date": "2026-12-27",
    "name": "NR LOUDON",
-   "v": 0.14
+   "v": 0.15
   },
   "snow": {
    "date": "2026-12-21",
@@ -381,8 +381,8 @@
  "NV": {
   "rain": {
    "date": "2026-12-27",
-   "name": "RENO",
-   "v": 0.09
+   "name": "NR WASHOE VALLEY",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-25",
@@ -406,7 +406,7 @@
   "rain": {
    "date": "2026-12-27",
    "name": "LEESBURG",
-   "v": 0.08
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-19",
@@ -465,8 +465,8 @@
  "SC": {
   "rain": {
    "date": "2026-12-27",
-   "name": "CLEMSON",
-   "v": 0.3
+   "name": "CALHOUN FALLS",
+   "v": 0.39
   },
   "snow": {
    "date": "2026-12-17",
@@ -586,7 +586,7 @@
   "rain": {
    "date": "2026-12-27",
    "name": "NR ALTA",
-   "v": 0.43
+   "v": 0.49
   },
   "snow": {
    "date": "2026-12-26",
