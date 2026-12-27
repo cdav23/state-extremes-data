@@ -286,7 +286,7 @@
   "rain": {
    "date": "2026-12-27",
    "name": "NR ISOLA",
-   "v": 22.91
+   "v": 24.25
   },
   "snow": {
    "date": "2026-01-24",
@@ -573,13 +573,13 @@
  "WV": {
   "rain": {
    "date": "2026-12-27",
-   "name": "BECKLEY",
-   "v": 0.15
+   "name": "NR OAKVALE",
+   "v": 0.2
   },
   "snow": {
-   "date": "2026-12-25",
-   "name": "NR STREBY",
-   "v": 51.0
+   "date": "2026-12-27",
+   "name": "NR JUMPING BRANCH",
+   "v": 1.0
   }
  },
  "WY": {
