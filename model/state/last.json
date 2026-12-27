@@ -110,8 +110,8 @@
  "GA": {
   "rain": {
    "date": "2026-12-27",
-   "name": "VININGS",
-   "v": 0.68
+   "name": "KINGSTON",
+   "v": 1.24
   },
   "snow": {
    "date": "2026-12-27",
@@ -128,9 +128,9 @@
  },
  "IA": {
   "rain": {
-   "date": "2026-12-26",
-   "name": "WINDSOR HEIGHTS",
-   "v": 0.23
+   "date": "2026-12-27",
+   "name": "PALO",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-24",
@@ -190,7 +190,7 @@
   "rain": {
    "date": "2026-12-27",
    "name": "PADUCAH",
-   "v": 0.88
+   "v": 0.89
   },
   "snow": {
    "date": "2026-12-18",
@@ -286,7 +286,7 @@
   "rain": {
    "date": "2026-12-27",
    "name": "NR ISOLA",
-   "v": 13.06
+   "v": 14.5
   },
   "snow": {
    "date": "2026-01-24",
@@ -314,8 +314,8 @@
   },
   "snow": {
    "date": "2026-12-27",
-   "name": "NR DILLSBORO",
-   "v": 1.0
+   "name": "NR LUADA",
+   "v": 2.0
   }
  },
  "ND": {
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-27",
    "name": "NR BARNESDALE",
-   "v": 0.35
+   "v": 0.36
   },
   "snow": {
    "date": "2026-12-25",
@@ -465,8 +465,8 @@
  "SC": {
   "rain": {
    "date": "2026-12-27",
-   "name": "ANDERSON",
-   "v": 0.06
+   "name": "CLEMSON",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-17",
@@ -502,7 +502,7 @@
   "rain": {
    "date": "2026-12-27",
    "name": "LONGVIEW",
-   "v": 0.05
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-24",
@@ -525,8 +525,8 @@
  "VA": {
   "rain": {
    "date": "2026-12-27",
-   "name": "DANVILLE",
-   "v": 0.05
+   "name": "LYNCHBURG",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-25",
@@ -554,8 +554,8 @@
   },
   "snow": {
    "date": "2026-12-27",
-   "name": "NR WAUCONDA",
-   "v": 6.1
+   "name": "NR TWISP",
+   "v": 7.5
   }
  },
  "WI": {
