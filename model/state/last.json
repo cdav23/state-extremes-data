@@ -54,9 +54,9 @@
    "v": 1.0
   },
   "snow": {
-   "date": "2026-12-26",
-   "name": "NR WEED",
-   "v": 5.0
+   "date": "2026-12-27",
+   "name": "NR SODA SPRINGS",
+   "v": 21.1
   }
  },
  "CO": {
@@ -286,7 +286,7 @@
   "rain": {
    "date": "2026-12-27",
    "name": "NR ISOLA",
-   "v": 14.5
+   "v": 15.94
   },
   "snow": {
    "date": "2026-01-24",
@@ -314,7 +314,7 @@
   },
   "snow": {
    "date": "2026-12-27",
-   "name": "ALMOND",
+   "name": "HIGHLANDS",
    "v": 3.0
   }
  },
