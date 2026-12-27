@@ -15,7 +15,7 @@
   "rain": {
    "date": "2026-12-27",
    "name": "MUSCLE SHOALS",
-   "v": 0.29
+   "v": 0.4
   },
   "snow": {
    "date": "2026-03-16",
@@ -50,8 +50,8 @@
  "CA": {
   "rain": {
    "date": "2026-12-27",
-   "name": "NR SHAVER LAKE",
-   "v": 0.09
+   "name": "MORRO BAY",
+   "v": 0.19
   },
   "snow": {
    "date": "2026-12-26",
@@ -141,8 +141,8 @@
  "ID": {
   "rain": {
    "date": "2026-12-27",
-   "name": "NR ROBIE CREEK",
-   "v": 0.19
+   "name": "NR MOUNTAIN HOME",
+   "v": 0.2
   },
   "snow": {
    "date": "2026-12-26",
@@ -154,7 +154,7 @@
   "rain": {
    "date": "2026-12-27",
    "name": "HARRISBURG",
-   "v": 0.44
+   "v": 0.54
   },
   "snow": {
    "date": "2026-12-17",
@@ -190,7 +190,7 @@
   "rain": {
    "date": "2026-12-27",
    "name": "PADUCAH",
-   "v": 0.4
+   "v": 0.54
   },
   "snow": {
    "date": "2026-12-18",
@@ -248,9 +248,9 @@
  },
  "MI": {
   "rain": {
-   "date": "2026-12-26",
-   "name": "NR HESPERIA",
-   "v": 2.9
+   "date": "2026-12-27",
+   "name": "PORT HOPE",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-25",
@@ -273,8 +273,8 @@
  "MO": {
   "rain": {
    "date": "2026-12-27",
-   "name": "SIKESTON",
-   "v": 0.36
+   "name": "WYATT",
+   "v": 0.4
   },
   "snow": {
    "date": "2026-12-24",
@@ -297,8 +297,8 @@
  "MT": {
   "rain": {
    "date": "2026-12-27",
-   "name": "NR BABB",
-   "v": 0.08
+   "name": "NR CONNER",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-25",
@@ -368,8 +368,8 @@
  },
  "NM": {
   "rain": {
-   "date": "2026-12-26",
-   "name": "NR ANZAC VILLAGE",
+   "date": "2026-12-27",
+   "name": "NR DULCE",
    "v": 0.06
   },
   "snow": {
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2026-12-27",
-   "name": "NR PE ELL",
-   "v": 0.11
+   "name": "RYDERWOOD",
+   "v": 0.19
   },
   "snow": {
    "date": "2026-12-26",
