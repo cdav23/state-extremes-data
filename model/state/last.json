@@ -122,8 +122,8 @@
  "HI": {
   "rain": {
    "date": "2026-12-27",
-   "name": "PUNALUU",
-   "v": 0.13
+   "name": "NR WAILUA HOMESTEADS",
+   "v": 0.2
   }
  },
  "IA": {
@@ -166,7 +166,7 @@
   "rain": {
    "date": "2026-12-27",
    "name": "WINSLOW",
-   "v": 0.35
+   "v": 0.43
   },
   "snow": {
    "date": "2026-12-16",
@@ -190,7 +190,7 @@
   "rain": {
    "date": "2026-12-27",
    "name": "PADUCAH",
-   "v": 0.73
+   "v": 0.75
   },
   "snow": {
    "date": "2026-12-18",
@@ -297,7 +297,7 @@
  "MT": {
   "rain": {
    "date": "2026-12-27",
-   "name": "NR CONNER",
+   "name": "BOZEMAN",
    "v": 0.07
   },
   "snow": {
