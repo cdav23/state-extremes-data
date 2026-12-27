@@ -55,8 +55,8 @@
   },
   "snow": {
    "date": "2026-12-27",
-   "name": "NR SODA SPRINGS",
-   "v": 21.1
+   "name": "NR TWIN BRIDGES",
+   "v": 26.0
   }
  },
  "CO": {
@@ -110,8 +110,8 @@
  "GA": {
   "rain": {
    "date": "2026-12-27",
-   "name": "KINGSTON",
-   "v": 1.24
+   "name": "WASHINGTON",
+   "v": 1.4
   },
   "snow": {
    "date": "2026-12-27",
@@ -153,7 +153,7 @@
  "IL": {
   "rain": {
    "date": "2026-12-27",
-   "name": "NR SIMPSON",
+   "name": "CARMI",
    "v": 0.72
   },
   "snow": {
@@ -465,8 +465,8 @@
  "SC": {
   "rain": {
    "date": "2026-12-27",
-   "name": "EDISTO BEACH",
-   "v": 0.28
+   "name": "CLEMSON",
+   "v": 0.3
   },
   "snow": {
    "date": "2026-12-17",
@@ -526,7 +526,7 @@
   "rain": {
    "date": "2026-12-27",
    "name": "LYNCHBURG",
-   "v": 0.06
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-25",
