@@ -111,7 +111,7 @@
   "rain": {
    "date": "2026-12-27",
    "name": "WASHINGTON",
-   "v": 1.97
+   "v": 1.98
   },
   "snow": {
    "date": "2026-12-27",
@@ -286,7 +286,7 @@
   "rain": {
    "date": "2026-12-27",
    "name": "NR ISOLA",
-   "v": 21.51
+   "v": 22.91
   },
   "snow": {
    "date": "2026-01-24",
@@ -314,8 +314,8 @@
   },
   "snow": {
    "date": "2026-12-27",
-   "name": "NR FAUST",
-   "v": 4.0
+   "name": "NR BANNER ELK",
+   "v": 4.3
   }
  },
  "ND": {
@@ -573,7 +573,7 @@
  "WV": {
   "rain": {
    "date": "2026-12-27",
-   "name": "IAEGER",
+   "name": "NR OAKVALE",
    "v": 0.08
   },
   "snow": {
