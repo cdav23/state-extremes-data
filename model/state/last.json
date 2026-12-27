@@ -129,8 +129,8 @@
  "IA": {
   "rain": {
    "date": "2026-12-27",
-   "name": "AMES",
-   "v": 0.05
+   "name": "WINDSOR HEIGHTS",
+   "v": 0.14
   },
   "snow": {
    "date": "2026-12-24",
@@ -286,7 +286,7 @@
   "rain": {
    "date": "2026-12-27",
    "name": "NR ISOLA",
-   "v": 20.12
+   "v": 21.51
   },
   "snow": {
    "date": "2026-01-24",
@@ -537,8 +537,8 @@
  "VT": {
   "rain": {
    "date": "2026-12-27",
-   "name": "UNDERHILL CENTER",
-   "v": 0.09
+   "name": "NR ARLINGTON",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-22",
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2026-12-27",
-   "name": "NR HOODSPORT",
-   "v": 0.71
+   "name": "NR LEAVENWORTH",
+   "v": 1.17
   },
   "snow": {
    "date": "2026-12-27",
