@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-27",
    "name": "NR SAXMAN",
-   "v": 0.31
+   "v": 0.55
   },
   "snow": {
    "date": "2026-12-24",
@@ -51,7 +51,7 @@
   "rain": {
    "date": "2026-12-27",
    "name": "NR CARTAGO",
-   "v": 0.32
+   "v": 0.33
   },
   "snow": {
    "date": "2026-12-26",
@@ -110,8 +110,8 @@
  "GA": {
   "rain": {
    "date": "2026-12-27",
-   "name": "WARM SPRINGS",
-   "v": 0.45
+   "name": "VININGS",
+   "v": 0.52
   },
   "snow": {
    "date": "2026-12-17",
@@ -153,8 +153,8 @@
  "IL": {
   "rain": {
    "date": "2026-12-27",
-   "name": "HARRISBURG",
-   "v": 0.69
+   "name": "NR SIMPSON",
+   "v": 0.72
   },
   "snow": {
    "date": "2026-12-17",
@@ -493,9 +493,9 @@
    "v": 0.89
   },
   "snow": {
-   "date": "2026-12-17",
-   "name": "WARTBURG",
-   "v": 1.3
+   "date": "2026-12-27",
+   "name": "NR SIGNAL MOUNTAIN",
+   "v": 1.0
   }
  },
  "TX": {
