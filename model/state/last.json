@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-26",
    "name": "NR PLEASANT VALLEY",
-   "v": 0.78
+   "v": 0.79
   },
   "snow": {
    "date": "2026-12-24",
@@ -26,8 +26,8 @@
  "AR": {
   "rain": {
    "date": "2026-12-27",
-   "name": "NR PAYNEWAY",
-   "v": 0.11
+   "name": "EGYPT",
+   "v": 0.13
   },
   "snow": {
    "date": "2026-12-15",
@@ -140,9 +140,9 @@
  },
  "ID": {
   "rain": {
-   "date": "2026-12-26",
-   "name": "SANDPOINT",
-   "v": 0.38
+   "date": "2026-12-27",
+   "name": "NR PLACERVILLE",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-26",
@@ -153,8 +153,8 @@
  "IL": {
   "rain": {
    "date": "2026-12-27",
-   "name": "THEBES",
-   "v": 0.11
+   "name": "HARRISBURG",
+   "v": 0.26
   },
   "snow": {
    "date": "2026-12-17",
@@ -164,9 +164,9 @@
  },
  "IN": {
   "rain": {
-   "date": "2026-12-26",
-   "name": "NOBLESVILLE",
-   "v": 0.09
+   "date": "2026-12-27",
+   "name": "EVANSVILLE",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-16",
@@ -190,7 +190,7 @@
   "rain": {
    "date": "2026-12-27",
    "name": "PADUCAH",
-   "v": 0.09
+   "v": 0.25
   },
   "snow": {
    "date": "2026-12-18",
@@ -201,8 +201,8 @@
  "LA": {
   "rain": {
    "date": "2026-12-27",
-   "name": "NR ARNAUDVILLE",
-   "v": 0.4
+   "name": "SHENANDOAH",
+   "v": 0.57
   },
   "snow": {
    "date": "2026-01-25",
@@ -285,8 +285,8 @@
  "MS": {
   "rain": {
    "date": "2026-12-27",
-   "name": "GREENVILLE",
-   "v": 0.08
+   "name": "BELMONT",
+   "v": 0.23
   },
   "snow": {
    "date": "2026-01-24",
@@ -308,9 +308,9 @@
  },
  "NC": {
   "rain": {
-   "date": "2026-12-26",
+   "date": "2026-12-27",
    "name": "NR ANDREWS",
-   "v": 0.24
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-17",
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-26",
    "name": "NR BROOKINGS",
-   "v": 1.87
+   "v": 2.04
   },
   "snow": {
    "date": "2026-12-25",
@@ -489,8 +489,8 @@
  "TN": {
   "rain": {
    "date": "2026-12-27",
-   "name": "NR BARTLETT",
-   "v": 0.12
+   "name": "SOMERVILLE",
+   "v": 0.13
   },
   "snow": {
    "date": "2026-12-17",
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2026-12-26",
-   "name": "NR RIVERPOINT",
-   "v": 1.66
+   "name": "QUILCENE",
+   "v": 1.67
   },
   "snow": {
    "date": "2026-12-26",
