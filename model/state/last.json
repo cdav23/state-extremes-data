@@ -14,8 +14,8 @@
  "AL": {
   "rain": {
    "date": "2026-12-27",
-   "name": "MOBILE",
-   "v": 0.76
+   "name": "THOMASVILLE",
+   "v": 1.31
   },
   "snow": {
    "date": "2026-03-16",
@@ -122,8 +122,8 @@
  "HI": {
   "rain": {
    "date": "2026-12-27",
-   "name": "NR WAILUA HOMESTEADS",
-   "v": 0.07
+   "name": "PUNALUU",
+   "v": 0.13
   }
  },
  "IA": {
@@ -274,7 +274,7 @@
   "rain": {
    "date": "2026-12-27",
    "name": "SIKESTON",
-   "v": 0.54
+   "v": 0.58
   },
   "snow": {
    "date": "2026-12-24",
@@ -286,7 +286,7 @@
   "rain": {
    "date": "2026-12-27",
    "name": "NR ISOLA",
-   "v": 6.5
+   "v": 7.8
   },
   "snow": {
    "date": "2026-01-24",
