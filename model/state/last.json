@@ -13,9 +13,9 @@
  },
  "AL": {
   "rain": {
-   "date": "2026-12-24",
-   "name": "COLUMBIA",
-   "v": 0.28
+   "date": "2026-12-27",
+   "name": "MUSCLE SHOALS",
+   "v": 0.12
   },
   "snow": {
    "date": "2026-03-16",
@@ -26,8 +26,8 @@
  "AR": {
   "rain": {
    "date": "2026-12-27",
-   "name": "EGYPT",
-   "v": 0.13
+   "name": "NR SMITHVILLE",
+   "v": 0.15
   },
   "snow": {
    "date": "2026-12-15",
@@ -123,7 +123,7 @@
   "rain": {
    "date": "2026-12-26",
    "name": "NR WAINIHA",
-   "v": 0.91
+   "v": 1.22
   }
  },
  "IA": {
@@ -141,8 +141,8 @@
  "ID": {
   "rain": {
    "date": "2026-12-27",
-   "name": "NR PLACERVILLE",
-   "v": 0.08
+   "name": "NR ROBIE CREEK",
+   "v": 0.12
   },
   "snow": {
    "date": "2026-12-26",
@@ -201,8 +201,8 @@
  "LA": {
   "rain": {
    "date": "2026-12-27",
-   "name": "SHENANDOAH",
-   "v": 0.57
+   "name": "WESTMINSTER",
+   "v": 0.66
   },
   "snow": {
    "date": "2026-01-25",
@@ -285,8 +285,8 @@
  "MS": {
   "rain": {
    "date": "2026-12-27",
-   "name": "BELMONT",
-   "v": 0.23
+   "name": "NR ISOLA",
+   "v": 2.61
   },
   "snow": {
    "date": "2026-01-24",
@@ -382,7 +382,7 @@
   "rain": {
    "date": "2026-12-26",
    "name": "RENO",
-   "v": 1.62
+   "v": 1.71
   },
   "snow": {
    "date": "2026-12-25",
@@ -489,8 +489,8 @@
  "TN": {
   "rain": {
    "date": "2026-12-27",
-   "name": "SOMERVILLE",
-   "v": 0.13
+   "name": "OBION",
+   "v": 0.22
   },
   "snow": {
    "date": "2026-12-17",
@@ -500,9 +500,9 @@
  },
  "TX": {
   "rain": {
-   "date": "2026-12-26",
-   "name": "STOWELL",
-   "v": 0.16
+   "date": "2026-12-27",
+   "name": "SHAVANO PARK",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-24",
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2026-12-26",
-   "name": "QUILCENE",
-   "v": 1.67
+   "name": "NR RIVERPOINT",
+   "v": 1.68
   },
   "snow": {
    "date": "2026-12-26",
