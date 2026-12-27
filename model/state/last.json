@@ -111,7 +111,7 @@
   "rain": {
    "date": "2026-12-27",
    "name": "WASHINGTON",
-   "v": 1.4
+   "v": 1.76
   },
   "snow": {
    "date": "2026-12-27",
@@ -153,8 +153,8 @@
  "IL": {
   "rain": {
    "date": "2026-12-27",
-   "name": "NR SIMPSON",
-   "v": 0.73
+   "name": "CARMI",
+   "v": 0.74
   },
   "snow": {
    "date": "2026-12-17",
@@ -261,8 +261,8 @@
  "MN": {
   "rain": {
    "date": "2026-12-27",
-   "name": "LANESBORO",
-   "v": 0.08
+   "name": "NR GRAND MARAIS",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-25",
@@ -465,8 +465,8 @@
  "SC": {
   "rain": {
    "date": "2026-12-27",
-   "name": "CALHOUN FALLS",
-   "v": 0.39
+   "name": "GREENVILLE",
+   "v": 0.48
   },
   "snow": {
    "date": "2026-12-17",
@@ -502,7 +502,7 @@
   "rain": {
    "date": "2026-12-27",
    "name": "LONGVIEW",
-   "v": 0.06
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-24",
