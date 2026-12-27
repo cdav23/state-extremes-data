@@ -26,8 +26,8 @@
  "AR": {
   "rain": {
    "date": "2026-12-26",
-   "name": "EL DORADO",
-   "v": 0.56
+   "name": "GILBERT",
+   "v": 0.62
   },
   "snow": {
    "date": "2026-12-15",
@@ -130,7 +130,7 @@
   "rain": {
    "date": "2026-12-26",
    "name": "WINDSOR HEIGHTS",
-   "v": 0.22
+   "v": 0.23
   },
   "snow": {
    "date": "2026-12-24",
@@ -152,9 +152,9 @@
  },
  "IL": {
   "rain": {
-   "date": "2026-12-24",
-   "name": "CHICAGO",
-   "v": 0.12
+   "date": "2026-12-26",
+   "name": "CHESTER",
+   "v": 0.1
   },
   "snow": {
    "date": "2026-12-17",
@@ -178,7 +178,7 @@
   "rain": {
    "date": "2026-12-26",
    "name": "PAXICO",
-   "v": 0.1
+   "v": 0.12
   },
   "snow": {
    "date": "2026-12-24",
@@ -201,8 +201,8 @@
  "LA": {
   "rain": {
    "date": "2026-12-26",
-   "name": "CENTRAL",
-   "v": 0.1
+   "name": "SPRINGHILL",
+   "v": 0.36
   },
   "snow": {
    "date": "2026-01-25",
@@ -298,7 +298,7 @@
   "rain": {
    "date": "2026-12-26",
    "name": "NR BABB",
-   "v": 0.2
+   "v": 0.35
   },
   "snow": {
    "date": "2026-12-25",
@@ -345,8 +345,8 @@
  "NH": {
   "rain": {
    "date": "2026-12-26",
-   "name": "MILTON",
-   "v": 0.23
+   "name": "NR LOUDON",
+   "v": 0.13
   },
   "snow": {
    "date": "2026-12-21",
@@ -501,8 +501,8 @@
  "TX": {
   "rain": {
    "date": "2026-12-26",
-   "name": "BAYTOWN",
-   "v": 0.08
+   "name": "STOWELL",
+   "v": 0.16
   },
   "snow": {
    "date": "2026-12-24",
