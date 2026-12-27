@@ -2,8 +2,8 @@
  "AK": {
   "rain": {
    "date": "2026-12-26",
-   "name": "KETCHIKAN",
-   "v": 0.56
+   "name": "NR SAXMAN",
+   "v": 0.58
   },
   "snow": {
    "date": "2026-12-24",
@@ -382,7 +382,7 @@
   "rain": {
    "date": "2026-12-26",
    "name": "RENO",
-   "v": 1.08
+   "v": 1.17
   },
   "snow": {
    "date": "2026-12-25",
@@ -429,7 +429,7 @@
  "OR": {
   "rain": {
    "date": "2026-12-26",
-   "name": "NR BROOKINGS",
+   "name": "GOLD BEACH",
    "v": 1.52
   },
   "snow": {
