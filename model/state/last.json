@@ -111,7 +111,7 @@
   "rain": {
    "date": "2026-12-27",
    "name": "WASHINGTON",
-   "v": 1.93
+   "v": 1.97
   },
   "snow": {
    "date": "2026-12-27",
@@ -405,8 +405,8 @@
  "OH": {
   "rain": {
    "date": "2026-12-27",
-   "name": "DEFIANCE",
-   "v": 0.07
+   "name": "TOLEDO",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-19",
@@ -465,8 +465,8 @@
  "SC": {
   "rain": {
    "date": "2026-12-27",
-   "name": "NR PRINCETON",
-   "v": 0.73
+   "name": "COLUMBIA OWENS",
+   "v": 0.78
   },
   "snow": {
    "date": "2026-12-17",
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2026-12-27",
-   "name": "NR SKYKOMISH",
-   "v": 0.66
+   "name": "NR HOODSPORT",
+   "v": 0.71
   },
   "snow": {
    "date": "2026-12-27",
