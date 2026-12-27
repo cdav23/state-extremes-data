@@ -110,8 +110,8 @@
  "GA": {
   "rain": {
    "date": "2026-12-27",
-   "name": "VININGS",
-   "v": 0.25
+   "name": "COLUMBUS",
+   "v": 0.3
   },
   "snow": {
    "date": "2026-12-17",
@@ -274,7 +274,7 @@
   "rain": {
    "date": "2026-12-27",
    "name": "SIKESTON",
-   "v": 0.61
+   "v": 0.62
   },
   "snow": {
    "date": "2026-12-24",
@@ -286,7 +286,7 @@
   "rain": {
    "date": "2026-12-27",
    "name": "NR ISOLA",
-   "v": 10.38
+   "v": 11.69
   },
   "snow": {
    "date": "2026-01-24",
@@ -309,8 +309,8 @@
  "NC": {
   "rain": {
    "date": "2026-12-27",
-   "name": "NR LAKE SANTEETLAH",
-   "v": 0.32
+   "name": "NR ROBBINSVILLE",
+   "v": 0.99
   },
   "snow": {
    "date": "2026-12-17",
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-27",
    "name": "NR BARNESDALE",
-   "v": 0.33
+   "v": 0.35
   },
   "snow": {
    "date": "2026-12-25",
