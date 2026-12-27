@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-27",
    "name": "NR SAXMAN",
-   "v": 0.62
+   "v": 0.63
   },
   "snow": {
    "date": "2026-12-24",
@@ -261,8 +261,8 @@
  "MN": {
   "rain": {
    "date": "2026-12-27",
-   "name": "NR GRAND MARAIS",
-   "v": 0.09
+   "name": "LANESBORO",
+   "v": 0.12
   },
   "snow": {
    "date": "2026-12-25",
@@ -286,7 +286,7 @@
   "rain": {
    "date": "2026-12-27",
    "name": "NR ISOLA",
-   "v": 17.34
+   "v": 18.73
   },
   "snow": {
    "date": "2026-01-24",
@@ -309,8 +309,8 @@
  "NC": {
   "rain": {
    "date": "2026-12-27",
-   "name": "NR LAKE SANTEETLAH",
-   "v": 0.32
+   "name": "NR ROBBINSVILLE",
+   "v": 1.3
   },
   "snow": {
    "date": "2026-12-27",
@@ -346,7 +346,7 @@
   "rain": {
    "date": "2026-12-27",
    "name": "NR PITTSFIELD",
-   "v": 0.18
+   "v": 0.23
   },
   "snow": {
    "date": "2026-12-21",
@@ -369,8 +369,8 @@
  "NM": {
   "rain": {
    "date": "2026-12-27",
-   "name": "NR DULCE",
-   "v": 0.06
+   "name": "CEDRO",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-24",
@@ -381,8 +381,8 @@
  "NV": {
   "rain": {
    "date": "2026-12-27",
-   "name": "NR WASHOE VALLEY",
-   "v": 0.17
+   "name": "RENO",
+   "v": 0.81
   },
   "snow": {
    "date": "2026-12-25",
@@ -441,8 +441,8 @@
  "PA": {
   "rain": {
    "date": "2026-12-27",
-   "name": "NR SOUTH RENOVO",
-   "v": 0.06
+   "name": "NR WELLSBORO",
+   "v": 0.11
   },
   "snow": {
    "date": "2026-12-25",
@@ -465,8 +465,8 @@
  "SC": {
   "rain": {
    "date": "2026-12-27",
-   "name": "ANDERSON",
-   "v": 0.59
+   "name": "CALHOUN FALLS",
+   "v": 0.6
   },
   "snow": {
    "date": "2026-12-17",
@@ -525,8 +525,8 @@
  "VA": {
   "rain": {
    "date": "2026-12-27",
-   "name": "NR STANLEY",
-   "v": 0.11
+   "name": "NR ELKTON",
+   "v": 0.13
   },
   "snow": {
    "date": "2026-12-25",
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2026-12-27",
-   "name": "RYDERWOOD",
-   "v": 0.52
+   "name": "NR HOODSPORT",
+   "v": 0.54
   },
   "snow": {
    "date": "2026-12-27",
@@ -560,9 +560,9 @@
  },
  "WI": {
   "rain": {
-   "date": "2026-12-26",
-   "name": "GLIDDEN",
-   "v": 0.19
+   "date": "2026-12-27",
+   "name": "NR PARK FALLS",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-25",
