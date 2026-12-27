@@ -273,8 +273,8 @@
  "MO": {
   "rain": {
    "date": "2026-12-27",
-   "name": "SIKESTON",
-   "v": 0.46
+   "name": "WYATT",
+   "v": 0.47
   },
   "snow": {
    "date": "2026-12-24",
@@ -309,7 +309,7 @@
  "NC": {
   "rain": {
    "date": "2026-12-27",
-   "name": "NR ANDREWS",
+   "name": "HIGHLANDS",
    "v": 0.08
   },
   "snow": {
@@ -429,8 +429,8 @@
  "OR": {
   "rain": {
    "date": "2026-12-27",
-   "name": "NR BARNESDALE",
-   "v": 0.25
+   "name": "NR WESTPORT",
+   "v": 0.3
   },
   "snow": {
    "date": "2026-12-25",
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2026-12-27",
-   "name": "NR PE ELL",
-   "v": 0.2
+   "name": "RYDERWOOD",
+   "v": 0.32
   },
   "snow": {
    "date": "2026-12-26",
