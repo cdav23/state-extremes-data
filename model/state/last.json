@@ -153,8 +153,8 @@
  "IL": {
   "rain": {
    "date": "2026-12-26",
-   "name": "CHESTER",
-   "v": 0.1
+   "name": "SPARTA",
+   "v": 0.12
   },
   "snow": {
    "date": "2026-12-17",
@@ -274,7 +274,7 @@
   "rain": {
    "date": "2026-12-26",
    "name": "FISK",
-   "v": 0.19
+   "v": 0.23
   },
   "snow": {
    "date": "2026-12-24",
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2026-12-26",
-   "name": "QUILCENE",
-   "v": 1.5
+   "name": "NR RIVERPOINT",
+   "v": 1.55
   },
   "snow": {
    "date": "2026-12-26",
