@@ -141,8 +141,8 @@
  "ID": {
   "rain": {
    "date": "2026-12-28",
-   "name": "NR PARKER",
-   "v": 0.09
+   "name": "NR INKOM",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-27",
@@ -237,8 +237,8 @@
  "ME": {
   "rain": {
    "date": "2026-12-28",
-   "name": "SANFORD",
-   "v": 0.86
+   "name": "NR NORTH BERWICK",
+   "v": 1.11
   },
   "snow": {
    "date": "2026-12-22",
@@ -453,8 +453,8 @@
  "RI": {
   "rain": {
    "date": "2026-12-28",
-   "name": "KINGSTON",
-   "v": 2.94
+   "name": "CHARLESTOWN",
+   "v": 3.05
   },
   "snow": {
    "date": "2026-03-03",
@@ -561,7 +561,7 @@
  "WI": {
   "rain": {
    "date": "2026-12-28",
-   "name": "HAYWARD",
+   "name": "NR CLAM LAKE",
    "v": 0.05
   },
   "snow": {
