@@ -74,8 +74,8 @@
  "CT": {
   "rain": {
    "date": "2026-12-28",
-   "name": "MIDDLETOWN",
-   "v": 0.15
+   "name": "OXFORD",
+   "v": 0.17
   },
   "snow": {
    "date": "2026-12-17",
@@ -87,7 +87,7 @@
   "rain": {
    "date": "2026-12-28",
    "name": "GEORGETOWN",
-   "v": 2.08
+   "v": 2.23
   },
   "snow": {
    "date": "2026-03-12",
@@ -213,8 +213,8 @@
  "MA": {
   "rain": {
    "date": "2026-12-28",
-   "name": "SECONSETT ISLAND",
-   "v": 0.41
+   "name": "PLYMOUTH",
+   "v": 0.57
   },
   "snow": {
    "date": "2026-12-21",
@@ -225,13 +225,13 @@
  "MD": {
   "rain": {
    "date": "2026-12-28",
-   "name": "WESTPHALIA",
-   "v": 1.88
+   "name": "SALISBURY",
+   "v": 1.9
   },
   "snow": {
    "date": "2026-12-28",
-   "name": "NR MOUNTAIN LAKE PARK",
-   "v": 8.5
+   "name": "NR WARNOCKS",
+   "v": 15.0
   }
  },
  "ME": {
@@ -333,8 +333,8 @@
  "NE": {
   "rain": {
    "date": "2026-12-28",
-   "name": "FREMONT ARP",
-   "v": 0.05
+   "name": "TEKAMAH",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-23",
@@ -346,7 +346,7 @@
   "rain": {
    "date": "2026-12-28",
    "name": "NASHUA",
-   "v": 0.15
+   "v": 0.26
   },
   "snow": {
    "date": "2026-12-21",
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-28",
    "name": "CORVALLIS",
-   "v": 0.08
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-25",
@@ -442,7 +442,7 @@
   "rain": {
    "date": "2026-12-28",
    "name": "SHAMOKIN",
-   "v": 0.58
+   "v": 0.64
   },
   "snow": {
    "date": "2026-12-28",
@@ -578,8 +578,8 @@
   },
   "snow": {
    "date": "2026-12-28",
-   "name": "NR CHERRY GROVE",
-   "v": 16.0
+   "name": "NR FRANKLIN",
+   "v": 19.0
   }
  },
  "WY": {
