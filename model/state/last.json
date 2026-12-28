@@ -2,8 +2,8 @@
  "AK": {
   "rain": {
    "date": "2026-12-28",
-   "name": "METLAKATLA",
-   "v": 0.66
+   "name": "NR HOLLIS",
+   "v": 0.71
   },
   "snow": {
    "date": "2026-12-28",
@@ -74,8 +74,8 @@
  "CT": {
   "rain": {
    "date": "2026-12-28",
-   "name": "BRIDGEPORT",
-   "v": 0.69
+   "name": "STAMFORD",
+   "v": 0.78
   },
   "snow": {
    "date": "2026-12-17",
@@ -87,7 +87,7 @@
   "rain": {
    "date": "2026-12-28",
    "name": "BRIDGEVILLE",
-   "v": 2.74
+   "v": 2.89
   },
   "snow": {
    "date": "2026-03-12",
@@ -226,7 +226,7 @@
   "rain": {
    "date": "2026-12-28",
    "name": "WESTPHALIA",
-   "v": 2.48
+   "v": 2.52
   },
   "snow": {
    "date": "2026-12-28",
@@ -333,7 +333,7 @@
  "NE": {
   "rain": {
    "date": "2026-12-28",
-   "name": "LINCOLN",
+   "name": "DENTON",
    "v": 0.14
   },
   "snow": {
@@ -358,7 +358,7 @@
   "rain": {
    "date": "2026-12-28",
    "name": "WOODBINE",
-   "v": 1.62
+   "v": 1.92
   },
   "snow": {
    "date": "2026-03-12",
@@ -393,8 +393,8 @@
  "NY": {
   "rain": {
    "date": "2026-12-28",
-   "name": "WESTHAMPTON BEACH",
-   "v": 1.12
+   "name": "BROOKHAVEN",
+   "v": 1.21
   },
   "snow": {
    "date": "2026-12-28",
@@ -404,9 +404,9 @@
  },
  "OH": {
   "rain": {
-   "date": "2026-12-27",
-   "name": "CANDLEWOOD LAKE",
-   "v": 0.24
+   "date": "2026-12-28",
+   "name": "NR LOGAN",
+   "v": 0.12
   },
   "snow": {
    "date": "2026-12-19",
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-28",
    "name": "GOLD BEACH",
-   "v": 0.24
+   "v": 0.4
   },
   "snow": {
    "date": "2026-12-25",
@@ -446,8 +446,8 @@
   },
   "snow": {
    "date": "2026-12-28",
-   "name": "ADDISON",
-   "v": 4.8
+   "name": "NR CENTRAL CITY",
+   "v": 6.5
   }
  },
  "RI": {
@@ -501,8 +501,8 @@
  "TX": {
   "rain": {
    "date": "2026-12-28",
-   "name": "LAREDO",
-   "v": 0.09
+   "name": "NR AUSTWELL",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-24",
@@ -574,7 +574,7 @@
   "rain": {
    "date": "2026-12-28",
    "name": "SHANNONDALE",
-   "v": 1.16
+   "v": 1.4
   },
   "snow": {
    "date": "2026-12-28",
