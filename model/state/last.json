@@ -74,7 +74,7 @@
  "CT": {
   "rain": {
    "date": "2026-12-28",
-   "name": "OXFORD",
+   "name": "MIDDLETOWN",
    "v": 0.15
   },
   "snow": {
@@ -87,7 +87,7 @@
   "rain": {
    "date": "2026-12-28",
    "name": "GEORGETOWN",
-   "v": 1.84
+   "v": 2.08
   },
   "snow": {
    "date": "2026-03-12",
@@ -188,9 +188,9 @@
  },
  "KY": {
   "rain": {
-   "date": "2026-12-27",
-   "name": "PADUCAH",
-   "v": 0.89
+   "date": "2026-12-28",
+   "name": "CUMBERLAND",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-18",
@@ -332,9 +332,9 @@
  },
  "NE": {
   "rain": {
-   "date": "2026-12-26",
-   "name": "CHADRON",
-   "v": 0.09
+   "date": "2026-12-28",
+   "name": "FREMONT ARP",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-23",
@@ -346,7 +346,7 @@
   "rain": {
    "date": "2026-12-28",
    "name": "NASHUA",
-   "v": 0.13
+   "v": 0.15
   },
   "snow": {
    "date": "2026-12-21",
@@ -453,8 +453,8 @@
  "RI": {
   "rain": {
    "date": "2026-12-28",
-   "name": "WESTERLY",
-   "v": 0.1
+   "name": "KINGSTON",
+   "v": 0.21
   },
   "snow": {
    "date": "2026-03-03",
@@ -502,7 +502,7 @@
   "rain": {
    "date": "2026-12-28",
    "name": "LAREDO",
-   "v": 0.07
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-24",
@@ -525,13 +525,13 @@
  "VA": {
   "rain": {
    "date": "2026-12-28",
-   "name": "WARFIELD",
-   "v": 2.82
+   "name": "NR CLARKSVILLE",
+   "v": 2.88
   },
   "snow": {
    "date": "2026-12-28",
-   "name": "NR COPPER VALLEY",
-   "v": 19.2
+   "name": "NR SHERANDO",
+   "v": 20.0
   }
  },
  "VT": {
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-28",
    "name": "NR GREENWATER",
-   "v": 0.1
+   "v": 0.12
   },
   "snow": {
    "date": "2026-12-27",
