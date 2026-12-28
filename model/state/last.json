@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-27",
    "name": "NR HOLLIS",
-   "v": 1.71
+   "v": 1.9
   },
   "snow": {
    "date": "2026-12-24",
@@ -51,7 +51,7 @@
   "rain": {
    "date": "2026-12-27",
    "name": "NR TRINITY CENTER",
-   "v": 2.0
+   "v": 2.16
   },
   "snow": {
    "date": "2026-12-27",
@@ -224,9 +224,9 @@
  },
  "MD": {
   "rain": {
-   "date": "2026-12-27",
-   "name": "LEONARDTOWN",
-   "v": 0.17
+   "date": "2026-12-28",
+   "name": "WESTPHALIA",
+   "v": 0.12
   },
   "snow": {
    "date": "2026-12-25",
@@ -308,9 +308,9 @@
  },
  "NC": {
   "rain": {
-   "date": "2026-12-27",
-   "name": "NR SNEADS FERRY",
-   "v": 1.73
+   "date": "2026-12-28",
+   "name": "ELIZABETH CITY",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-27",
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-27",
    "name": "NR GATES",
-   "v": 0.4
+   "v": 0.41
   },
   "snow": {
    "date": "2026-12-25",
@@ -524,14 +524,14 @@
  },
  "VA": {
   "rain": {
-   "date": "2026-12-27",
-   "name": "NR CANA",
-   "v": 1.58
+   "date": "2026-12-28",
+   "name": "SCOTTSVILLE",
+   "v": 0.25
   },
   "snow": {
-   "date": "2026-12-27",
-   "name": "MONTEREY",
-   "v": 10.0
+   "date": "2026-12-28",
+   "name": "NR PULASKI",
+   "v": 9.0
   }
  },
  "VT": {
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2026-12-27",
-   "name": "NR HOODSPORT",
-   "v": 1.51
+   "name": "NR LEAVENWORTH",
+   "v": 1.17
   },
   "snow": {
    "date": "2026-12-27",
@@ -572,9 +572,9 @@
  },
  "WV": {
   "rain": {
-   "date": "2026-12-27",
-   "name": "BECKLEY",
-   "v": 0.38
+   "date": "2026-12-28",
+   "name": "NR CLAY",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-27",
