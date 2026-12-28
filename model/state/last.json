@@ -2,8 +2,8 @@
  "AK": {
   "rain": {
    "date": "2026-12-27",
-   "name": "METLAKATLA",
-   "v": 1.45
+   "name": "NR HOLLIS",
+   "v": 1.71
   },
   "snow": {
    "date": "2026-12-24",
@@ -225,8 +225,8 @@
  "MD": {
   "rain": {
    "date": "2026-12-27",
-   "name": "PATUXENT RIVER",
-   "v": 0.11
+   "name": "LEONARDTOWN",
+   "v": 0.17
   },
   "snow": {
    "date": "2026-12-25",
@@ -382,7 +382,7 @@
   "rain": {
    "date": "2026-12-27",
    "name": "RENO",
-   "v": 1.44
+   "v": 1.53
   },
   "snow": {
    "date": "2026-12-27",
@@ -405,7 +405,7 @@
  "OH": {
   "rain": {
    "date": "2026-12-27",
-   "name": "NR MASSIEVILLE",
+   "name": "CANDLEWOOD LAKE",
    "v": 0.24
   },
   "snow": {
@@ -525,12 +525,12 @@
  "VA": {
   "rain": {
    "date": "2026-12-27",
-   "name": "CANA",
-   "v": 1.51
+   "name": "NR CANA",
+   "v": 1.58
   },
   "snow": {
    "date": "2026-12-27",
-   "name": "NR WOODLAWN",
+   "name": "NR SHERANDO",
    "v": 4.0
   }
  },
@@ -586,7 +586,7 @@
   "rain": {
    "date": "2026-12-27",
    "name": "NR ALTA",
-   "v": 0.58
+   "v": 0.59
   },
   "snow": {
    "date": "2026-12-26",
