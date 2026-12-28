@@ -26,7 +26,7 @@
  "AR": {
   "rain": {
    "date": "2026-12-28",
-   "name": "MAMMOTH SPRING",
+   "name": "MARIANNA",
    "v": 0.06
   },
   "snow": {
@@ -238,7 +238,7 @@
   "rain": {
    "date": "2026-12-28",
    "name": "SANFORD",
-   "v": 0.58
+   "v": 0.86
   },
   "snow": {
    "date": "2026-12-22",
@@ -346,7 +346,7 @@
   "rain": {
    "date": "2026-12-28",
    "name": "JAFFREY",
-   "v": 1.17
+   "v": 1.38
   },
   "snow": {
    "date": "2026-12-21",
@@ -442,7 +442,7 @@
   "rain": {
    "date": "2026-12-28",
    "name": "SHAMOKIN",
-   "v": 1.84
+   "v": 2.05
   },
   "snow": {
    "date": "2026-12-28",
