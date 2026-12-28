@@ -2,7 +2,7 @@
  "AK": {
   "rain": {
    "date": "2026-12-28",
-   "name": "HOONAH SEAPLANE",
+   "name": "NR GUSTAVUS",
    "v": 0.14
   },
   "snow": {
@@ -51,7 +51,7 @@
   "rain": {
    "date": "2026-12-28",
    "name": "NR TRINITY CENTER",
-   "v": 0.2
+   "v": 0.24
   },
   "snow": {
    "date": "2026-12-27",
@@ -87,7 +87,7 @@
   "rain": {
    "date": "2026-12-28",
    "name": "GEORGETOWN",
-   "v": 0.73
+   "v": 1.01
   },
   "snow": {
    "date": "2026-03-12",
@@ -98,8 +98,8 @@
  "FL": {
   "rain": {
    "date": "2026-12-28",
-   "name": "ROEVILLE",
-   "v": 0.07
+   "name": "LAKELAND",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-01-18",
@@ -230,8 +230,8 @@
   },
   "snow": {
    "date": "2026-12-28",
-   "name": "NR LOCH LYNN HEIGHTS",
-   "v": 3.0
+   "name": "NR MOUNTAIN LAKE PARK",
+   "v": 8.5
   }
  },
  "ME": {
@@ -357,8 +357,8 @@
  "NJ": {
   "rain": {
    "date": "2026-12-28",
-   "name": "MILLSTONE",
-   "v": 0.47
+   "name": "MILLVILLE",
+   "v": 0.16
   },
   "snow": {
    "date": "2026-03-12",
@@ -452,9 +452,9 @@
  },
  "RI": {
   "rain": {
-   "date": "2026-12-25",
-   "name": "WESTERLY",
-   "v": 0.99
+   "date": "2026-12-28",
+   "name": "KINGSTON",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-03-03",
@@ -489,8 +489,8 @@
  "TN": {
   "rain": {
    "date": "2026-12-28",
-   "name": "ROAN MOUNTAIN",
-   "v": 0.06
+   "name": "NR VALLEY FORGE",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-27",
@@ -502,7 +502,7 @@
   "rain": {
    "date": "2026-12-28",
    "name": "LAREDO",
-   "v": 0.06
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-24",
@@ -526,7 +526,7 @@
   "rain": {
    "date": "2026-12-28",
    "name": "WARFIELD",
-   "v": 2.32
+   "v": 2.34
   },
   "snow": {
    "date": "2026-12-28",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-28",
    "name": "NR GREENWATER",
-   "v": 0.06
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-27",
