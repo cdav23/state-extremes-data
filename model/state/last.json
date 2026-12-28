@@ -214,7 +214,7 @@
   "rain": {
    "date": "2026-12-28",
    "name": "PLYMOUTH",
-   "v": 0.92
+   "v": 1.0
   },
   "snow": {
    "date": "2026-12-21",
@@ -345,8 +345,8 @@
  "NH": {
   "rain": {
    "date": "2026-12-28",
-   "name": "NASHUA",
-   "v": 0.48
+   "name": "NR GREENVILLE",
+   "v": 0.55
   },
   "snow": {
    "date": "2026-12-21",
@@ -393,8 +393,8 @@
  "NY": {
   "rain": {
    "date": "2026-12-28",
-   "name": "BROOKHAVEN",
-   "v": 1.33
+   "name": "SAG HARBOR",
+   "v": 1.44
   },
   "snow": {
    "date": "2026-12-28",
@@ -453,8 +453,8 @@
  "RI": {
   "rain": {
    "date": "2026-12-28",
-   "name": "WESTERLY",
-   "v": 1.23
+   "name": "CHARLESTOWN",
+   "v": 1.26
   },
   "snow": {
    "date": "2026-03-03",
@@ -526,7 +526,7 @@
   "rain": {
    "date": "2026-12-28",
    "name": "NR CLARKSVILLE",
-   "v": 4.32
+   "v": 4.68
   },
   "snow": {
    "date": "2026-12-28",
@@ -538,7 +538,7 @@
   "rain": {
    "date": "2026-12-28",
    "name": "NR CHIMNEY HILL",
-   "v": 0.18
+   "v": 0.24
   },
   "snow": {
    "date": "2026-12-22",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-28",
    "name": "NR GREENWATER",
-   "v": 0.21
+   "v": 0.23
   },
   "snow": {
    "date": "2026-12-27",
