@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-27",
    "name": "NR HOLLIS",
-   "v": 2.02
+   "v": 2.11
   },
   "snow": {
    "date": "2026-12-24",
@@ -86,8 +86,8 @@
  "DE": {
   "rain": {
    "date": "2026-12-28",
-   "name": "GEORGETOWN",
-   "v": 0.06
+   "name": "DOVER",
+   "v": 0.11
   },
   "snow": {
    "date": "2026-03-12",
@@ -97,9 +97,9 @@
  },
  "FL": {
   "rain": {
-   "date": "2026-12-27",
-   "name": "ROEVILLE",
-   "v": 1.68
+   "date": "2026-12-28",
+   "name": "LAKELAND",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-01-18",
@@ -225,8 +225,8 @@
  "MD": {
   "rain": {
    "date": "2026-12-28",
-   "name": "COTTAGE CITY",
-   "v": 0.24
+   "name": "WESTPHALIA",
+   "v": 0.44
   },
   "snow": {
    "date": "2026-12-28",
@@ -309,8 +309,8 @@
  "NC": {
   "rain": {
    "date": "2026-12-28",
-   "name": "ENGELHARD",
-   "v": 1.37
+   "name": "ELIZABETH CITY",
+   "v": 1.98
   },
   "snow": {
    "date": "2026-12-27",
@@ -394,7 +394,7 @@
   "rain": {
    "date": "2026-12-28",
    "name": "JAMESTOWN",
-   "v": 0.15
+   "v": 0.17
   },
   "snow": {
    "date": "2026-12-26",
@@ -441,8 +441,8 @@
  "PA": {
   "rain": {
    "date": "2026-12-28",
-   "name": "YOUNGSVILLE",
-   "v": 0.09
+   "name": "NR SINNAMAHONING",
+   "v": 0.12
   },
   "snow": {
    "date": "2026-12-25",
@@ -525,8 +525,8 @@
  "VA": {
   "rain": {
    "date": "2026-12-28",
-   "name": "SUFFOLK",
-   "v": 0.93
+   "name": "NR VIRGINIA BEACH",
+   "v": 1.27
   },
   "snow": {
    "date": "2026-12-28",
@@ -573,8 +573,8 @@
  "WV": {
   "rain": {
    "date": "2026-12-28",
-   "name": "NR ADDISON",
-   "v": 0.2
+   "name": "ELKINS",
+   "v": 0.29
   },
   "snow": {
    "date": "2026-12-28",
