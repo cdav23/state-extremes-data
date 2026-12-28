@@ -2,8 +2,8 @@
  "AK": {
   "rain": {
    "date": "2026-12-28",
-   "name": "TENAKEE SPRINGS",
-   "v": 0.95
+   "name": "NR JUNEAU",
+   "v": 1.0
   },
   "snow": {
    "date": "2026-12-28",
@@ -129,8 +129,8 @@
  "IA": {
   "rain": {
    "date": "2026-12-28",
-   "name": "MARQUETTE",
-   "v": 0.09
+   "name": "RED OAK",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-24",
@@ -214,7 +214,7 @@
   "rain": {
    "date": "2026-12-28",
    "name": "MILTON",
-   "v": 3.02
+   "v": 3.3
   },
   "snow": {
    "date": "2026-12-21",
@@ -453,8 +453,8 @@
  "RI": {
   "rain": {
    "date": "2026-12-28",
-   "name": "CHARLESTOWN",
-   "v": 3.05
+   "name": "KINGSTON",
+   "v": 3.07
   },
   "snow": {
    "date": "2026-03-03",
@@ -490,7 +490,7 @@
   "rain": {
    "date": "2026-12-28",
    "name": "NR MOUNTAIN CITY",
-   "v": 0.38
+   "v": 0.4
   },
   "snow": {
    "date": "2026-12-28",
