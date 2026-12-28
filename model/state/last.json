@@ -441,7 +441,7 @@
  "PA": {
   "rain": {
    "date": "2026-12-27",
-   "name": "NR WELLSBORO",
+   "name": "LANCASTER",
    "v": 0.11
   },
   "snow": {
@@ -526,11 +526,11 @@
   "rain": {
    "date": "2026-12-27",
    "name": "DANVILLE",
-   "v": 0.45
+   "v": 0.7
   },
   "snow": {
-   "date": "2026-12-25",
-   "name": "NR MILLVILLE",
+   "date": "2026-12-27",
+   "name": "NR CHRISTIANSBURG",
    "v": 1.0
   }
  },
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2026-12-27",
-   "name": "NR LEAVENWORTH",
-   "v": 1.17
+   "name": "NR HOODSPORT",
+   "v": 1.22
   },
   "snow": {
    "date": "2026-12-27",
