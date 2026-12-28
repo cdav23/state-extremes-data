@@ -286,7 +286,7 @@
   "rain": {
    "date": "2026-12-27",
    "name": "NR ISOLA",
-   "v": 28.2
+   "v": 29.51
   },
   "snow": {
    "date": "2026-01-24",
@@ -309,8 +309,8 @@
  "NC": {
   "rain": {
    "date": "2026-12-27",
-   "name": "NR CEDAR ROCK",
-   "v": 1.69
+   "name": "NR SNEADS FERRY",
+   "v": 1.7
   },
   "snow": {
    "date": "2026-12-27",
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-27",
    "name": "NR GATES",
-   "v": 0.39
+   "v": 0.4
   },
   "snow": {
    "date": "2026-12-25",
