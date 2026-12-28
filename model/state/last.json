@@ -237,8 +237,8 @@
  "ME": {
   "rain": {
    "date": "2026-12-28",
-   "name": "SANFORD",
-   "v": 0.14
+   "name": "NR NORTH BERWICK",
+   "v": 0.19
   },
   "snow": {
    "date": "2026-12-22",
@@ -453,8 +453,8 @@
  "RI": {
   "rain": {
    "date": "2026-12-28",
-   "name": "KINGSTON",
-   "v": 0.46
+   "name": "CHARLESTOWN",
+   "v": 0.62
   },
   "snow": {
    "date": "2026-03-03",
@@ -525,13 +525,13 @@
  "VA": {
   "rain": {
    "date": "2026-12-28",
-   "name": "WARFIELD",
-   "v": 3.78
+   "name": "NR CLARKSVILLE",
+   "v": 3.96
   },
   "snow": {
    "date": "2026-12-28",
-   "name": "MUSTOE",
-   "v": 21.5
+   "name": "NR HIGHTOWN",
+   "v": 27.0
   }
  },
  "VT": {
