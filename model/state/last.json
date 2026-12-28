@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-27",
    "name": "METLAKATLA",
-   "v": 0.99
+   "v": 1.14
   },
   "snow": {
    "date": "2026-12-24",
@@ -50,8 +50,8 @@
  "CA": {
   "rain": {
    "date": "2026-12-27",
-   "name": "NR TRUCKEE",
-   "v": 1.36
+   "name": "NR TRINITY CENTER",
+   "v": 1.44
   },
   "snow": {
    "date": "2026-12-27",
@@ -99,7 +99,7 @@
   "rain": {
    "date": "2026-12-27",
    "name": "ROEVILLE",
-   "v": 1.61
+   "v": 1.64
   },
   "snow": {
    "date": "2026-01-18",
@@ -314,8 +314,8 @@
   },
   "snow": {
    "date": "2026-12-27",
-   "name": "NR BANNER ELK",
-   "v": 4.3
+   "name": "NR FLATWOOD",
+   "v": 5.0
   }
  },
  "ND": {
@@ -382,7 +382,7 @@
   "rain": {
    "date": "2026-12-27",
    "name": "RENO",
-   "v": 1.17
+   "v": 1.26
   },
   "snow": {
    "date": "2026-12-27",
@@ -574,12 +574,12 @@
   "rain": {
    "date": "2026-12-27",
    "name": "BECKLEY",
-   "v": 0.26
+   "v": 0.28
   },
   "snow": {
    "date": "2026-12-27",
-   "name": "NR STANAFORD",
-   "v": 1.6
+   "name": "LEWISBURG",
+   "v": 2.8
   }
  },
  "WY": {
