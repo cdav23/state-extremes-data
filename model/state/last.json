@@ -286,7 +286,7 @@
   "rain": {
    "date": "2026-12-27",
    "name": "NR ISOLA",
-   "v": 29.51
+   "v": 30.82
   },
   "snow": {
    "date": "2026-01-24",
@@ -310,7 +310,7 @@
   "rain": {
    "date": "2026-12-27",
    "name": "NR SNEADS FERRY",
-   "v": 1.7
+   "v": 1.73
   },
   "snow": {
    "date": "2026-12-27",
@@ -530,8 +530,8 @@
   },
   "snow": {
    "date": "2026-12-27",
-   "name": "NR SHERANDO",
-   "v": 4.0
+   "name": "MONTEREY",
+   "v": 10.0
   }
  },
  "VT": {
