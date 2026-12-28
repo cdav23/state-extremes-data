@@ -50,8 +50,8 @@
  "CA": {
   "rain": {
    "date": "2026-12-28",
-   "name": "COFFEE CREEK",
-   "v": 0.32
+   "name": "FORTUNA",
+   "v": 0.34
   },
   "snow": {
    "date": "2026-12-27",
@@ -86,8 +86,8 @@
  "DE": {
   "rain": {
    "date": "2026-12-28",
-   "name": "GEORGETOWN",
-   "v": 2.67
+   "name": "BRIDGEVILLE",
+   "v": 2.74
   },
   "snow": {
    "date": "2026-03-12",
@@ -314,8 +314,8 @@
   },
   "snow": {
    "date": "2026-12-28",
-   "name": "NR TROUT",
-   "v": 4.3
+   "name": "NR MINNEAPOLIS",
+   "v": 7.0
   }
  },
  "ND": {
@@ -334,7 +334,7 @@
   "rain": {
    "date": "2026-12-28",
    "name": "LINCOLN",
-   "v": 0.12
+   "v": 0.13
   },
   "snow": {
    "date": "2026-12-23",
@@ -393,8 +393,8 @@
  "NY": {
   "rain": {
    "date": "2026-12-28",
-   "name": "WESTHAMPTON BEACH",
-   "v": 0.81
+   "name": "BROOKHAVEN",
+   "v": 0.85
   },
   "snow": {
    "date": "2026-12-28",
@@ -494,14 +494,14 @@
   },
   "snow": {
    "date": "2026-12-28",
-   "name": "NEWFOUND GAP",
-   "v": 4.9
+   "name": "NR NEWFOUND GAP",
+   "v": 5.0
   }
  },
  "TX": {
   "rain": {
    "date": "2026-12-28",
-   "name": "NR SUNSET",
+   "name": "LAREDO",
    "v": 0.09
   },
   "snow": {
@@ -536,9 +536,9 @@
  },
  "VT": {
   "rain": {
-   "date": "2026-12-27",
-   "name": "NR ARLINGTON",
-   "v": 0.05
+   "date": "2026-12-28",
+   "name": "SPRINGFIELD",
+   "v": 0.12
   },
   "snow": {
    "date": "2026-12-22",
@@ -573,7 +573,7 @@
  "WV": {
   "rain": {
    "date": "2026-12-28",
-   "name": "SHANNONDALE",
+   "name": "RANSON",
    "v": 1.0
   },
   "snow": {
