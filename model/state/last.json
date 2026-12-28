@@ -2,8 +2,8 @@
  "AK": {
   "rain": {
    "date": "2026-12-27",
-   "name": "METLAKATLA",
-   "v": 0.79
+   "name": "NR LORING",
+   "v": 0.89
   },
   "snow": {
    "date": "2026-12-24",
@@ -39,7 +39,7 @@
   "rain": {
    "date": "2026-12-27",
    "name": "PINETOP-LAKESIDE",
-   "v": 0.07
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-23",
@@ -50,8 +50,8 @@
  "CA": {
   "rain": {
    "date": "2026-12-27",
-   "name": "NR SHAVER LAKE",
-   "v": 1.19
+   "name": "NR TRUCKEE",
+   "v": 1.28
   },
   "snow": {
    "date": "2026-12-27",
@@ -405,8 +405,8 @@
  "OH": {
   "rain": {
    "date": "2026-12-27",
-   "name": "TOLEDO",
-   "v": 0.15
+   "name": "NR MASSIEVILLE",
+   "v": 0.16
   },
   "snow": {
    "date": "2026-12-19",
@@ -501,8 +501,8 @@
  "TX": {
   "rain": {
    "date": "2026-12-27",
-   "name": "SAN ANTONIO",
-   "v": 0.08
+   "name": "LONGVIEW",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-24",
@@ -525,13 +525,13 @@
  "VA": {
   "rain": {
    "date": "2026-12-27",
-   "name": "DANVILLE",
-   "v": 0.7
+   "name": "CANA",
+   "v": 0.73
   },
   "snow": {
    "date": "2026-12-27",
-   "name": "NR CHRISTIANSBURG",
-   "v": 1.0
+   "name": "NR WOODLAWN",
+   "v": 4.0
   }
  },
  "VT": {
@@ -578,8 +578,8 @@
   },
   "snow": {
    "date": "2026-12-27",
-   "name": "NR JUMPING BRANCH",
-   "v": 1.0
+   "name": "NR STANAFORD",
+   "v": 1.6
   }
  },
  "WY": {
