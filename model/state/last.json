@@ -74,8 +74,8 @@
  "CT": {
   "rain": {
    "date": "2026-12-28",
-   "name": "GROTON",
-   "v": 1.34
+   "name": "CHESTER",
+   "v": 1.36
   },
   "snow": {
    "date": "2026-12-17",
@@ -86,8 +86,8 @@
  "DE": {
   "rain": {
    "date": "2026-12-28",
-   "name": "FREDERICA",
-   "v": 3.34
+   "name": "VIOLA",
+   "v": 3.7
   },
   "snow": {
    "date": "2026-03-12",
@@ -226,7 +226,7 @@
   "rain": {
    "date": "2026-12-28",
    "name": "WESTPHALIA",
-   "v": 2.64
+   "v": 2.8
   },
   "snow": {
    "date": "2026-12-28",
@@ -237,8 +237,8 @@
  "ME": {
   "rain": {
    "date": "2026-12-28",
-   "name": "NR NORTH BERWICK",
-   "v": 0.38
+   "name": "SANFORD",
+   "v": 0.41
   },
   "snow": {
    "date": "2026-12-22",
@@ -358,7 +358,7 @@
   "rain": {
    "date": "2026-12-28",
    "name": "WOODBINE",
-   "v": 2.21
+   "v": 2.22
   },
   "snow": {
    "date": "2026-03-12",
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-28",
    "name": "GOLD BEACH",
-   "v": 1.13
+   "v": 1.19
   },
   "snow": {
    "date": "2026-12-25",
@@ -442,7 +442,7 @@
   "rain": {
    "date": "2026-12-28",
    "name": "SHAMOKIN",
-   "v": 1.47
+   "v": 1.63
   },
   "snow": {
    "date": "2026-12-28",
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2026-12-28",
-   "name": "FORKS",
-   "v": 0.29
+   "name": "NR AMANDA PARK",
+   "v": 0.33
   },
   "snow": {
    "date": "2026-12-27",
@@ -573,8 +573,8 @@
  "WV": {
   "rain": {
    "date": "2026-12-28",
-   "name": "WHITMER",
-   "v": 1.7
+   "name": "SHANNONDALE",
+   "v": 1.72
   },
   "snow": {
    "date": "2026-12-28",
@@ -586,7 +586,7 @@
   "rain": {
    "date": "2026-12-28",
    "name": "NR HULETT",
-   "v": 0.09
+   "v": 0.1
   },
   "snow": {
    "date": "2026-12-26",
