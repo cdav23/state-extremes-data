@@ -286,7 +286,7 @@
   "rain": {
    "date": "2026-12-27",
    "name": "NR ISOLA",
-   "v": 30.82
+   "v": 32.13
   },
   "snow": {
    "date": "2026-01-24",
@@ -309,8 +309,8 @@
  "NC": {
   "rain": {
    "date": "2026-12-28",
-   "name": "ELIZABETH CITY",
-   "v": 0.05
+   "name": "NR FAIRFIELD",
+   "v": 1.18
   },
   "snow": {
    "date": "2026-12-27",
@@ -392,9 +392,9 @@
  },
  "NY": {
   "rain": {
-   "date": "2026-12-26",
-   "name": "NR OAKFIELD",
-   "v": 0.07
+   "date": "2026-12-28",
+   "name": "JAMESTOWN",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-26",
@@ -525,8 +525,8 @@
  "VA": {
   "rain": {
    "date": "2026-12-28",
-   "name": "SCOTTSVILLE",
-   "v": 0.25
+   "name": "WARFIELD",
+   "v": 0.42
   },
   "snow": {
    "date": "2026-12-28",
@@ -573,13 +573,13 @@
  "WV": {
   "rain": {
    "date": "2026-12-28",
-   "name": "NR CLAY",
-   "v": 0.08
+   "name": "ELKINS",
+   "v": 0.1
   },
   "snow": {
-   "date": "2026-12-27",
-   "name": "NR SUGAR GROVE",
-   "v": 4.5
+   "date": "2026-12-28",
+   "name": "NR FRANKLIN",
+   "v": 9.0
   }
  },
  "WY": {
