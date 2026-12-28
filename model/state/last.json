@@ -2,8 +2,8 @@
  "AK": {
   "rain": {
    "date": "2026-12-28",
-   "name": "NR GUSTAVUS",
-   "v": 0.14
+   "name": "HOONAH SEAPLANE",
+   "v": 0.19
   },
   "snow": {
    "date": "2026-12-27",
@@ -74,8 +74,8 @@
  "CT": {
   "rain": {
    "date": "2026-12-28",
-   "name": "GROTON",
-   "v": 0.11
+   "name": "CHESTER",
+   "v": 0.14
   },
   "snow": {
    "date": "2026-12-17",
@@ -87,7 +87,7 @@
   "rain": {
    "date": "2026-12-28",
    "name": "GEORGETOWN",
-   "v": 1.01
+   "v": 1.38
   },
   "snow": {
    "date": "2026-03-12",
@@ -213,8 +213,8 @@
  "MA": {
   "rain": {
    "date": "2026-12-28",
-   "name": "CHATHAM",
-   "v": 0.21
+   "name": "SECONSETT ISLAND",
+   "v": 0.33
   },
   "snow": {
    "date": "2026-12-21",
@@ -226,7 +226,7 @@
   "rain": {
    "date": "2026-12-28",
    "name": "WESTPHALIA",
-   "v": 1.08
+   "v": 1.44
   },
   "snow": {
    "date": "2026-12-28",
@@ -344,9 +344,9 @@
  },
  "NH": {
   "rain": {
-   "date": "2026-12-27",
-   "name": "NR LOUDON",
-   "v": 0.15
+   "date": "2026-12-28",
+   "name": "NASHUA",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-21",
@@ -357,8 +357,8 @@
  "NJ": {
   "rain": {
    "date": "2026-12-28",
-   "name": "MILLVILLE",
-   "v": 0.16
+   "name": "WOODBINE",
+   "v": 0.42
   },
   "snow": {
    "date": "2026-03-12",
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-28",
    "name": "CORVALLIS",
-   "v": 0.05
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-25",
@@ -442,7 +442,7 @@
   "rain": {
    "date": "2026-12-28",
    "name": "SHAMOKIN",
-   "v": 0.46
+   "v": 0.53
   },
   "snow": {
    "date": "2026-12-25",
@@ -526,12 +526,12 @@
   "rain": {
    "date": "2026-12-28",
    "name": "WARFIELD",
-   "v": 2.34
+   "v": 2.56
   },
   "snow": {
    "date": "2026-12-28",
-   "name": "NR HOT SPRINGS",
-   "v": 16.0
+   "name": "FLOYD",
+   "v": 16.5
   }
  },
  "VT": {
@@ -574,7 +574,7 @@
   "rain": {
    "date": "2026-12-28",
    "name": "ELKINS",
-   "v": 0.57
+   "v": 0.63
   },
   "snow": {
    "date": "2026-12-28",
