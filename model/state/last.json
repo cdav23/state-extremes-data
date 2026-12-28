@@ -74,8 +74,8 @@
  "CT": {
   "rain": {
    "date": "2026-12-28",
-   "name": "STAMFORD",
-   "v": 0.78
+   "name": "BRIDGEPORT",
+   "v": 0.88
   },
   "snow": {
    "date": "2026-12-17",
@@ -111,7 +111,7 @@
   "rain": {
    "date": "2026-12-28",
    "name": "VALDOSTA",
-   "v": 0.07
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-27",
@@ -123,7 +123,7 @@
   "rain": {
    "date": "2026-12-28",
    "name": "NR WAILUA HOMESTEADS",
-   "v": 0.09
+   "v": 0.12
   }
  },
  "IA": {
@@ -214,7 +214,7 @@
   "rain": {
    "date": "2026-12-28",
    "name": "PLYMOUTH",
-   "v": 0.76
+   "v": 0.92
   },
   "snow": {
    "date": "2026-12-21",
@@ -238,7 +238,7 @@
   "rain": {
    "date": "2026-12-28",
    "name": "SANFORD",
-   "v": 0.27
+   "v": 0.3
   },
   "snow": {
    "date": "2026-12-22",
@@ -346,7 +346,7 @@
   "rain": {
    "date": "2026-12-28",
    "name": "NASHUA",
-   "v": 0.46
+   "v": 0.48
   },
   "snow": {
    "date": "2026-12-21",
@@ -393,8 +393,8 @@
  "NY": {
   "rain": {
    "date": "2026-12-28",
-   "name": "BROOKHAVEN",
-   "v": 1.21
+   "name": "WESTHAMPTON BEACH",
+   "v": 1.29
   },
   "snow": {
    "date": "2026-12-28",
@@ -416,9 +416,9 @@
  },
  "OK": {
   "rain": {
-   "date": "2026-12-27",
+   "date": "2026-12-28",
    "name": "SEWARD",
-   "v": 0.08
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-23",
@@ -442,7 +442,7 @@
   "rain": {
    "date": "2026-12-28",
    "name": "SHAMOKIN",
-   "v": 1.17
+   "v": 1.34
   },
   "snow": {
    "date": "2026-12-28",
@@ -453,8 +453,8 @@
  "RI": {
   "rain": {
    "date": "2026-12-28",
-   "name": "KINGSTON",
-   "v": 0.77
+   "name": "WESTERLY",
+   "v": 1.23
   },
   "snow": {
    "date": "2026-03-03",
@@ -526,7 +526,7 @@
   "rain": {
    "date": "2026-12-28",
    "name": "NR CLARKSVILLE",
-   "v": 3.96
+   "v": 4.32
   },
   "snow": {
    "date": "2026-12-28",
@@ -537,8 +537,8 @@
  "VT": {
   "rain": {
    "date": "2026-12-28",
-   "name": "NORTH SPRINGFIELD",
-   "v": 0.15
+   "name": "NR CHIMNEY HILL",
+   "v": 0.18
   },
   "snow": {
    "date": "2026-12-22",
