@@ -2,12 +2,12 @@
  "AK": {
   "rain": {
    "date": "2026-12-28",
-   "name": "NR JUNEAU",
-   "v": 0.94
+   "name": "TENAKEE SPRINGS",
+   "v": 0.95
   },
   "snow": {
    "date": "2026-12-28",
-   "name": "NR HAINES",
+   "name": "HAINES",
    "v": 16.0
   }
  },
@@ -51,7 +51,7 @@
   "rain": {
    "date": "2026-12-28",
    "name": "NR TRINITY CENTER",
-   "v": 3.3
+   "v": 4.1
   },
   "snow": {
    "date": "2026-12-27",
@@ -87,7 +87,7 @@
   "rain": {
    "date": "2026-12-28",
    "name": "VIOLA",
-   "v": 3.98
+   "v": 4.02
   },
   "snow": {
    "date": "2026-03-12",
@@ -142,7 +142,7 @@
   "rain": {
    "date": "2026-12-28",
    "name": "NR INKOM",
-   "v": 0.08
+   "v": 0.1
   },
   "snow": {
    "date": "2026-12-27",
@@ -152,9 +152,9 @@
  },
  "IL": {
   "rain": {
-   "date": "2026-12-27",
-   "name": "CARMI",
-   "v": 0.74
+   "date": "2026-12-28",
+   "name": "LONDON MILLS",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-17",
@@ -237,8 +237,8 @@
  "ME": {
   "rain": {
    "date": "2026-12-28",
-   "name": "SANFORD",
-   "v": 1.11
+   "name": "KENNEBUNK",
+   "v": 1.16
   },
   "snow": {
    "date": "2026-12-22",
@@ -310,7 +310,7 @@
   "rain": {
    "date": "2026-12-28",
    "name": "NR ROBBINSVILLE",
-   "v": 2.32
+   "v": 2.47
   },
   "snow": {
    "date": "2026-12-28",
@@ -345,8 +345,8 @@
  "NH": {
   "rain": {
    "date": "2026-12-28",
-   "name": "JAFFREY",
-   "v": 1.52
+   "name": "PEASE",
+   "v": 1.98
   },
   "snow": {
    "date": "2026-12-21",
@@ -358,7 +358,7 @@
   "rain": {
    "date": "2026-12-28",
    "name": "WOODBINE",
-   "v": 2.22
+   "v": 2.23
   },
   "snow": {
    "date": "2026-03-12",
@@ -398,8 +398,8 @@
   },
   "snow": {
    "date": "2026-12-28",
-   "name": "NR VESTAL CENTER",
-   "v": 3.0
+   "name": "NR HUNTER",
+   "v": 3.5
   }
  },
  "OH": {
@@ -585,8 +585,8 @@
  "WY": {
   "rain": {
    "date": "2026-12-28",
-   "name": "NR HULETT",
-   "v": 0.1
+   "name": "NR ALTA",
+   "v": 0.12
   },
   "snow": {
    "date": "2026-12-28",
