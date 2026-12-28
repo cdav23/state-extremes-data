@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-28",
    "name": "NR HOLLIS",
-   "v": 0.71
+   "v": 0.72
   },
   "snow": {
    "date": "2026-12-28",
@@ -74,8 +74,8 @@
  "CT": {
   "rain": {
    "date": "2026-12-28",
-   "name": "BRIDGEPORT",
-   "v": 0.88
+   "name": "OXFORD",
+   "v": 0.96
   },
   "snow": {
    "date": "2026-12-17",
@@ -86,8 +86,8 @@
  "DE": {
   "rain": {
    "date": "2026-12-28",
-   "name": "BRIDGEVILLE",
-   "v": 2.89
+   "name": "FREDERICA",
+   "v": 2.96
   },
   "snow": {
    "date": "2026-03-12",
@@ -142,7 +142,7 @@
   "rain": {
    "date": "2026-12-28",
    "name": "CAREY",
-   "v": 0.06
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-27",
@@ -226,7 +226,7 @@
   "rain": {
    "date": "2026-12-28",
    "name": "WESTPHALIA",
-   "v": 2.52
+   "v": 2.56
   },
   "snow": {
    "date": "2026-12-28",
@@ -260,9 +260,9 @@
  },
  "MN": {
   "rain": {
-   "date": "2026-12-27",
-   "name": "NR GRAND MARAIS",
-   "v": 0.29
+   "date": "2026-12-28",
+   "name": "ARLINGTON",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-25",
@@ -358,7 +358,7 @@
   "rain": {
    "date": "2026-12-28",
    "name": "WOODBINE",
-   "v": 1.92
+   "v": 2.2
   },
   "snow": {
    "date": "2026-03-12",
@@ -393,8 +393,8 @@
  "NY": {
   "rain": {
    "date": "2026-12-28",
-   "name": "WESTHAMPTON BEACH",
-   "v": 1.29
+   "name": "BROOKHAVEN",
+   "v": 1.33
   },
   "snow": {
    "date": "2026-12-28",
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-28",
    "name": "GOLD BEACH",
-   "v": 0.6
+   "v": 0.77
   },
   "snow": {
    "date": "2026-12-25",
@@ -481,8 +481,8 @@
    "v": 0.08
   },
   "snow": {
-   "date": "2026-12-26",
-   "name": "NR EDGEMONT",
+   "date": "2026-12-28",
+   "name": "LEAD",
    "v": 1.0
   }
  },
@@ -574,7 +574,7 @@
   "rain": {
    "date": "2026-12-28",
    "name": "SHANNONDALE",
-   "v": 1.4
+   "v": 1.6
   },
   "snow": {
    "date": "2026-12-28",
