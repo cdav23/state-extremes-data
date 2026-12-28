@@ -2,8 +2,8 @@
  "AK": {
   "rain": {
    "date": "2026-12-28",
-   "name": "TENAKEE SPRINGS",
-   "v": 0.86
+   "name": "NR JUNEAU",
+   "v": 0.94
   },
   "snow": {
    "date": "2026-12-28",
@@ -87,7 +87,7 @@
   "rain": {
    "date": "2026-12-28",
    "name": "VIOLA",
-   "v": 3.7
+   "v": 3.85
   },
   "snow": {
    "date": "2026-03-12",
@@ -214,7 +214,7 @@
   "rain": {
    "date": "2026-12-28",
    "name": "MILTON",
-   "v": 2.12
+   "v": 2.45
   },
   "snow": {
    "date": "2026-12-21",
@@ -297,7 +297,7 @@
  "MT": {
   "rain": {
    "date": "2026-12-28",
-   "name": "ESSEX",
+   "name": "NR VICTOR",
    "v": 0.06
   },
   "snow": {
@@ -310,7 +310,7 @@
   "rain": {
    "date": "2026-12-28",
    "name": "NR ROBBINSVILLE",
-   "v": 2.28
+   "v": 2.32
   },
   "snow": {
    "date": "2026-12-28",
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-28",
    "name": "GOLD BEACH",
-   "v": 1.34
+   "v": 1.41
   },
   "snow": {
    "date": "2026-12-25",
@@ -453,8 +453,8 @@
  "RI": {
   "rain": {
    "date": "2026-12-28",
-   "name": "WESTERLY",
-   "v": 2.13
+   "name": "KINGSTON",
+   "v": 2.49
   },
   "snow": {
    "date": "2026-03-03",
@@ -490,7 +490,7 @@
   "rain": {
    "date": "2026-12-28",
    "name": "NR MOUNTAIN CITY",
-   "v": 0.32
+   "v": 0.36
   },
   "snow": {
    "date": "2026-12-28",
@@ -512,9 +512,9 @@
  },
  "UT": {
   "rain": {
-   "date": "2026-12-27",
-   "name": "NR MAPLETON",
-   "v": 0.05
+   "date": "2026-12-28",
+   "name": "NR OAKLEY",
+   "v": 1.5
   },
   "snow": {
    "date": "2026-12-23",
