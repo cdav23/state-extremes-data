@@ -2,8 +2,8 @@
  "AK": {
   "rain": {
    "date": "2026-12-27",
-   "name": "METLAKATLA",
-   "v": 1.14
+   "name": "NR HOLLIS",
+   "v": 1.23
   },
   "snow": {
    "date": "2026-12-24",
@@ -310,7 +310,7 @@
   "rain": {
    "date": "2026-12-27",
    "name": "NR CEDAR ROCK",
-   "v": 1.49
+   "v": 1.63
   },
   "snow": {
    "date": "2026-12-27",
@@ -405,8 +405,8 @@
  "OH": {
   "rain": {
    "date": "2026-12-27",
-   "name": "TOLEDO",
-   "v": 0.18
+   "name": "NR MASSIEVILLE",
+   "v": 0.2
   },
   "snow": {
    "date": "2026-12-19",
@@ -526,7 +526,7 @@
   "rain": {
    "date": "2026-12-27",
    "name": "NR CANA",
-   "v": 1.24
+   "v": 1.43
   },
   "snow": {
    "date": "2026-12-27",
@@ -578,15 +578,15 @@
   },
   "snow": {
    "date": "2026-12-27",
-   "name": "NR WAYSIDE",
-   "v": 3.0
+   "name": "NR MARLINTON",
+   "v": 3.8
   }
  },
  "WY": {
   "rain": {
    "date": "2026-12-27",
    "name": "NR ALTA",
-   "v": 0.55
+   "v": 0.58
   },
   "snow": {
    "date": "2026-12-26",
