@@ -2,7 +2,7 @@
  "AK": {
   "rain": {
    "date": "2026-12-27",
-   "name": "NR HOLLIS",
+   "name": "METLAKATLA",
    "v": 1.45
   },
   "snow": {
@@ -51,7 +51,7 @@
   "rain": {
    "date": "2026-12-27",
    "name": "NR TRINITY CENTER",
-   "v": 1.68
+   "v": 2.0
   },
   "snow": {
    "date": "2026-12-27",
@@ -99,7 +99,7 @@
   "rain": {
    "date": "2026-12-27",
    "name": "ROEVILLE",
-   "v": 1.66
+   "v": 1.68
   },
   "snow": {
    "date": "2026-01-18",
@@ -382,7 +382,7 @@
   "rain": {
    "date": "2026-12-27",
    "name": "RENO",
-   "v": 1.35
+   "v": 1.44
   },
   "snow": {
    "date": "2026-12-27",
@@ -578,8 +578,8 @@
   },
   "snow": {
    "date": "2026-12-27",
-   "name": "NR MARLINTON",
-   "v": 3.8
+   "name": "NR SUGAR GROVE",
+   "v": 4.5
   }
  },
  "WY": {
