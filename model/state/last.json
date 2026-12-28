@@ -225,8 +225,8 @@
  "MD": {
   "rain": {
    "date": "2026-12-28",
-   "name": "SALISBURY",
-   "v": 1.9
+   "name": "WESTPHALIA",
+   "v": 2.16
   },
   "snow": {
    "date": "2026-12-28",
@@ -310,7 +310,7 @@
   "rain": {
    "date": "2026-12-28",
    "name": "ELIZABETH CITY",
-   "v": 2.0
+   "v": 2.01
   },
   "snow": {
    "date": "2026-12-28",
@@ -333,8 +333,8 @@
  "NE": {
   "rain": {
    "date": "2026-12-28",
-   "name": "TEKAMAH",
-   "v": 0.07
+   "name": "FREMONT ARP",
+   "v": 0.1
   },
   "snow": {
    "date": "2026-12-23",
@@ -358,7 +358,7 @@
   "rain": {
    "date": "2026-12-28",
    "name": "WOODBINE",
-   "v": 0.81
+   "v": 1.03
   },
   "snow": {
    "date": "2026-03-12",
@@ -446,7 +446,7 @@
   },
   "snow": {
    "date": "2026-12-28",
-   "name": "ADDISON",
+   "name": "NR DUNLO",
    "v": 4.8
   }
  },
@@ -525,13 +525,13 @@
  "VA": {
   "rain": {
    "date": "2026-12-28",
-   "name": "NR CLARKSVILLE",
-   "v": 2.88
+   "name": "WARFIELD",
+   "v": 3.13
   },
   "snow": {
    "date": "2026-12-28",
-   "name": "NR SHERANDO",
-   "v": 20.0
+   "name": "MUSTOE",
+   "v": 21.5
   }
  },
  "VT": {
@@ -573,8 +573,8 @@
  "WV": {
   "rain": {
    "date": "2026-12-28",
-   "name": "ELKINS",
-   "v": 0.67
+   "name": "SHANNONDALE",
+   "v": 0.8
   },
   "snow": {
    "date": "2026-12-28",
