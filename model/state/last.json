@@ -2,8 +2,8 @@
  "AK": {
   "rain": {
    "date": "2026-12-27",
-   "name": "NR HOLLIS",
-   "v": 1.23
+   "name": "METLAKATLA",
+   "v": 1.29
   },
   "snow": {
    "date": "2026-12-24",
@@ -51,7 +51,7 @@
   "rain": {
    "date": "2026-12-27",
    "name": "NR TRINITY CENTER",
-   "v": 1.44
+   "v": 1.68
   },
   "snow": {
    "date": "2026-12-27",
@@ -99,7 +99,7 @@
   "rain": {
    "date": "2026-12-27",
    "name": "ROEVILLE",
-   "v": 1.64
+   "v": 1.66
   },
   "snow": {
    "date": "2026-01-18",
@@ -382,7 +382,7 @@
   "rain": {
    "date": "2026-12-27",
    "name": "RENO",
-   "v": 1.26
+   "v": 1.35
   },
   "snow": {
    "date": "2026-12-27",
@@ -441,8 +441,8 @@
  "PA": {
   "rain": {
    "date": "2026-12-27",
-   "name": "LANCASTER",
-   "v": 0.11
+   "name": "BARRVILLE",
+   "v": 0.14
   },
   "snow": {
    "date": "2026-12-25",
