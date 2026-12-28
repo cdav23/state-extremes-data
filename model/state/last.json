@@ -2,8 +2,8 @@
  "AK": {
   "rain": {
    "date": "2026-12-28",
-   "name": "JUNEAU",
-   "v": 0.77
+   "name": "NR JUNEAU",
+   "v": 0.78
   },
   "snow": {
    "date": "2026-12-28",
@@ -25,9 +25,9 @@
  },
  "AR": {
   "rain": {
-   "date": "2026-12-27",
-   "name": "MANILA",
-   "v": 0.48
+   "date": "2026-12-28",
+   "name": "MAMMOTH SPRING",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-15",
@@ -51,7 +51,7 @@
   "rain": {
    "date": "2026-12-28",
    "name": "NR WEOTT",
-   "v": 1.66
+   "v": 1.89
   },
   "snow": {
    "date": "2026-12-27",
@@ -75,7 +75,7 @@
   "rain": {
    "date": "2026-12-28",
    "name": "CHESTER",
-   "v": 1.36
+   "v": 1.48
   },
   "snow": {
    "date": "2026-12-17",
@@ -189,7 +189,7 @@
  "KY": {
   "rain": {
    "date": "2026-12-28",
-   "name": "CUMBERLAND",
+   "name": "JENKINS",
    "v": 0.05
   },
   "snow": {
@@ -213,8 +213,8 @@
  "MA": {
   "rain": {
    "date": "2026-12-28",
-   "name": "TAUNTON",
-   "v": 1.68
+   "name": "MILTON",
+   "v": 2.12
   },
   "snow": {
    "date": "2026-12-21",
@@ -272,9 +272,9 @@
  },
  "MO": {
   "rain": {
-   "date": "2026-12-27",
-   "name": "SIKESTON",
-   "v": 0.62
+   "date": "2026-12-28",
+   "name": "MAITLAND",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-24",
@@ -345,8 +345,8 @@
  "NH": {
   "rain": {
    "date": "2026-12-28",
-   "name": "JAFFREY",
-   "v": 0.66
+   "name": "NR GREENVILLE",
+   "v": 0.77
   },
   "snow": {
    "date": "2026-12-21",
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-28",
    "name": "GOLD BEACH",
-   "v": 1.19
+   "v": 1.28
   },
   "snow": {
    "date": "2026-12-25",
@@ -442,7 +442,7 @@
   "rain": {
    "date": "2026-12-28",
    "name": "SHAMOKIN",
-   "v": 1.63
+   "v": 1.65
   },
   "snow": {
    "date": "2026-12-28",
@@ -453,8 +453,8 @@
  "RI": {
   "rain": {
    "date": "2026-12-28",
-   "name": "WESTERLY",
-   "v": 1.86
+   "name": "CHARLESTOWN",
+   "v": 2.11
   },
   "snow": {
    "date": "2026-03-03",
@@ -490,7 +490,7 @@
   "rain": {
    "date": "2026-12-28",
    "name": "NR MOUNTAIN CITY",
-   "v": 0.28
+   "v": 0.32
   },
   "snow": {
    "date": "2026-12-28",
@@ -526,7 +526,7 @@
   "rain": {
    "date": "2026-12-28",
    "name": "NR CLARKSVILLE",
-   "v": 5.04
+   "v": 5.4
   },
   "snow": {
    "date": "2026-12-28",
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2026-12-28",
-   "name": "NR AMANDA PARK",
-   "v": 0.33
+   "name": "FORKS",
+   "v": 0.35
   },
   "snow": {
    "date": "2026-12-27",
@@ -589,9 +589,9 @@
    "v": 0.1
   },
   "snow": {
-   "date": "2026-12-26",
-   "name": "NR DWTN GILLETTE",
-   "v": 2.0
+   "date": "2026-12-28",
+   "name": "NR UPTON",
+   "v": 0.7
   }
  }
 }
