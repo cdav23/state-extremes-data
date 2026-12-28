@@ -51,7 +51,7 @@
   "rain": {
    "date": "2026-12-27",
    "name": "NR TRUCKEE",
-   "v": 1.28
+   "v": 1.36
   },
   "snow": {
    "date": "2026-12-27",
@@ -309,8 +309,8 @@
  "NC": {
   "rain": {
    "date": "2026-12-27",
-   "name": "NR ROBBINSVILLE",
-   "v": 1.34
+   "name": "NR CEDAR ROCK",
+   "v": 1.49
   },
   "snow": {
    "date": "2026-12-27",
@@ -525,8 +525,8 @@
  "VA": {
   "rain": {
    "date": "2026-12-27",
-   "name": "DANVILLE",
-   "v": 0.91
+   "name": "NR CANA",
+   "v": 1.24
   },
   "snow": {
    "date": "2026-12-27",
@@ -574,7 +574,7 @@
   "rain": {
    "date": "2026-12-27",
    "name": "BECKLEY",
-   "v": 0.24
+   "v": 0.26
   },
   "snow": {
    "date": "2026-12-27",
