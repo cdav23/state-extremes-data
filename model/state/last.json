@@ -50,8 +50,8 @@
  "CA": {
   "rain": {
    "date": "2026-12-28",
-   "name": "FORTUNA",
-   "v": 0.34
+   "name": "NR WEOTT",
+   "v": 0.73
   },
   "snow": {
    "date": "2026-12-27",
@@ -74,8 +74,8 @@
  "CT": {
   "rain": {
    "date": "2026-12-28",
-   "name": "OXFORD",
-   "v": 0.43
+   "name": "STAMFORD",
+   "v": 0.53
   },
   "snow": {
    "date": "2026-12-17",
@@ -200,9 +200,9 @@
  },
  "LA": {
   "rain": {
-   "date": "2026-12-27",
-   "name": "WESTMINSTER",
-   "v": 0.67
+   "date": "2026-12-28",
+   "name": "NR SORRENTO",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-01-25",
@@ -226,7 +226,7 @@
   "rain": {
    "date": "2026-12-28",
    "name": "WESTPHALIA",
-   "v": 2.32
+   "v": 2.48
   },
   "snow": {
    "date": "2026-12-28",
@@ -358,7 +358,7 @@
   "rain": {
    "date": "2026-12-28",
    "name": "WOODBINE",
-   "v": 1.28
+   "v": 1.62
   },
   "snow": {
    "date": "2026-03-12",
@@ -429,8 +429,8 @@
  "OR": {
   "rain": {
    "date": "2026-12-28",
-   "name": "NR PROSPECT",
-   "v": 0.05
+   "name": "GOLD BEACH",
+   "v": 0.24
   },
   "snow": {
    "date": "2026-12-25",
@@ -453,7 +453,7 @@
  "RI": {
   "rain": {
    "date": "2026-12-28",
-   "name": "WESTERLY",
+   "name": "KINGSTON",
    "v": 0.46
   },
   "snow": {
@@ -465,8 +465,8 @@
  "SC": {
   "rain": {
    "date": "2026-12-28",
-   "name": "EDISTO BEACH",
-   "v": 0.08
+   "name": "MYRTLE BEACH",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-17",
@@ -490,7 +490,7 @@
   "rain": {
    "date": "2026-12-28",
    "name": "NR MOUNTAIN CITY",
-   "v": 0.15
+   "v": 0.18
   },
   "snow": {
    "date": "2026-12-28",
@@ -525,8 +525,8 @@
  "VA": {
   "rain": {
    "date": "2026-12-28",
-   "name": "NR CLARKSVILLE",
-   "v": 3.6
+   "name": "WARFIELD",
+   "v": 3.78
   },
   "snow": {
    "date": "2026-12-28",
@@ -573,8 +573,8 @@
  "WV": {
   "rain": {
    "date": "2026-12-28",
-   "name": "RANSON",
-   "v": 1.0
+   "name": "SHANNONDALE",
+   "v": 1.16
   },
   "snow": {
    "date": "2026-12-28",
