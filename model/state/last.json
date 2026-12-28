@@ -2,8 +2,8 @@
  "AK": {
   "rain": {
    "date": "2026-12-27",
-   "name": "METLAKATLA",
-   "v": 1.29
+   "name": "NR HOLLIS",
+   "v": 1.45
   },
   "snow": {
    "date": "2026-12-24",
@@ -225,7 +225,7 @@
  "MD": {
   "rain": {
    "date": "2026-12-27",
-   "name": "PIKESVILLE",
+   "name": "FORESTVILLE",
    "v": 0.08
   },
   "snow": {
@@ -310,7 +310,7 @@
   "rain": {
    "date": "2026-12-27",
    "name": "NR CEDAR ROCK",
-   "v": 1.63
+   "v": 1.69
   },
   "snow": {
    "date": "2026-12-27",
@@ -406,7 +406,7 @@
   "rain": {
    "date": "2026-12-27",
    "name": "NR MASSIEVILLE",
-   "v": 0.2
+   "v": 0.24
   },
   "snow": {
    "date": "2026-12-19",
@@ -442,7 +442,7 @@
   "rain": {
    "date": "2026-12-27",
    "name": "BARRVILLE",
-   "v": 0.14
+   "v": 0.16
   },
   "snow": {
    "date": "2026-12-25",
@@ -525,8 +525,8 @@
  "VA": {
   "rain": {
    "date": "2026-12-27",
-   "name": "NR CANA",
-   "v": 1.43
+   "name": "CANA",
+   "v": 1.51
   },
   "snow": {
    "date": "2026-12-27",
