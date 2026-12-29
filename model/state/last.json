@@ -50,8 +50,8 @@
  "CA": {
   "rain": {
    "date": "2026-12-29",
-   "name": "FISH CAMP",
-   "v": 0.24
+   "name": "NR TRINITY CENTER",
+   "v": 0.7
   },
   "snow": {
    "date": "2026-12-27",
@@ -75,7 +75,7 @@
   "rain": {
    "date": "2026-12-29",
    "name": "NORWICH",
-   "v": 0.3
+   "v": 0.32
   },
   "snow": {
    "date": "2026-12-17",
@@ -109,8 +109,8 @@
  },
  "GA": {
   "rain": {
-   "date": "2026-12-28",
-   "name": "HAPEVILLE",
+   "date": "2026-12-29",
+   "name": "TIFTON",
    "v": 0.05
   },
   "snow": {
@@ -214,7 +214,7 @@
   "rain": {
    "date": "2026-12-29",
    "name": "NR NEWBURYPORT",
-   "v": 0.73
+   "v": 0.82
   },
   "snow": {
    "date": "2026-12-21",
@@ -346,7 +346,7 @@
   "rain": {
    "date": "2026-12-29",
    "name": "PORTSMOUTH",
-   "v": 0.8
+   "v": 0.84
   },
   "snow": {
    "date": "2026-12-21",
@@ -399,7 +399,7 @@
   "snow": {
    "date": "2026-12-29",
    "name": "NR NORTH ELBA",
-   "v": 9.1
+   "v": 15.4
   }
  },
  "OH": {
@@ -429,8 +429,8 @@
  "OR": {
   "rain": {
    "date": "2026-12-29",
-   "name": "NR GATES",
-   "v": 0.06
+   "name": "NORTH BEND",
+   "v": 0.12
   },
   "snow": {
    "date": "2026-12-25",
@@ -525,8 +525,8 @@
  "VA": {
   "rain": {
    "date": "2026-12-29",
-   "name": "SNOWVILLE",
-   "v": 0.06
+   "name": "LINCOLNIA",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-28",
@@ -537,8 +537,8 @@
  "VT": {
   "rain": {
    "date": "2026-12-29",
-   "name": "NR NORWICH",
-   "v": 0.19
+   "name": "RUTLAND STATE",
+   "v": 0.22
   },
   "snow": {
    "date": "2026-12-28",
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2026-12-29",
-   "name": "NAPAVINE",
-   "v": 0.06
+   "name": "TACOMA NARROWS",
+   "v": 0.11
   },
   "snow": {
    "date": "2026-12-27",
@@ -574,7 +574,7 @@
   "rain": {
    "date": "2026-12-29",
    "name": "MOOREFIELD",
-   "v": 0.16
+   "v": 0.2
   },
   "snow": {
    "date": "2026-12-28",
