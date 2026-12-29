@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-28",
    "name": "NR JUNEAU",
-   "v": 1.14
+   "v": 1.16
   },
   "snow": {
    "date": "2026-12-28",
@@ -73,9 +73,9 @@
  },
  "CT": {
   "rain": {
-   "date": "2026-12-28",
-   "name": "WILLIMANTIC",
-   "v": 3.12
+   "date": "2026-12-29",
+   "name": "FALLS VILLAGE",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-17",
@@ -122,7 +122,7 @@
  "HI": {
   "rain": {
    "date": "2026-12-28",
-   "name": "NR WAILUA HOMESTEADS",
+   "name": "NR WAINIHA",
    "v": 0.53
   }
  },
@@ -212,9 +212,9 @@
  },
  "MA": {
   "rain": {
-   "date": "2026-12-28",
-   "name": "MILTON",
-   "v": 4.7
+   "date": "2026-12-29",
+   "name": "DEVENS",
+   "v": 0.23
   },
   "snow": {
    "date": "2026-12-21",
@@ -236,9 +236,9 @@
  },
  "ME": {
   "rain": {
-   "date": "2026-12-28",
-   "name": "KENNEBUNK",
-   "v": 2.57
+   "date": "2026-12-29",
+   "name": "NR NORTH BERWICK",
+   "v": 0.33
   },
   "snow": {
    "date": "2026-12-22",
@@ -345,8 +345,8 @@
  "NH": {
   "rain": {
    "date": "2026-12-29",
-   "name": "NR COLEBROOK",
-   "v": 0.07
+   "name": "NR EPPING",
+   "v": 0.17
   },
   "snow": {
    "date": "2026-12-21",
@@ -356,9 +356,9 @@
  },
  "NJ": {
   "rain": {
-   "date": "2026-12-28",
-   "name": "WOODBINE",
-   "v": 2.3
+   "date": "2026-12-29",
+   "name": "MIDLAND PARK",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-03-12",
@@ -392,14 +392,14 @@
  },
  "NY": {
   "rain": {
-   "date": "2026-12-28",
-   "name": "STONY BROOK",
-   "v": 2.78
+   "date": "2026-12-29",
+   "name": "NR WITHERBEE",
+   "v": 0.28
   },
   "snow": {
-   "date": "2026-12-28",
-   "name": "GILBOA",
-   "v": 6.0
+   "date": "2026-12-29",
+   "name": "NR NORTH ELBA",
+   "v": 9.1
   }
  },
  "OH": {
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-28",
    "name": "GOLD BEACH",
-   "v": 1.56
+   "v": 1.66
   },
   "snow": {
    "date": "2026-12-25",
@@ -452,9 +452,9 @@
  },
  "RI": {
   "rain": {
-   "date": "2026-12-28",
-   "name": "CHARLESTOWN",
-   "v": 3.2
+   "date": "2026-12-29",
+   "name": "PAWTUCKET",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-03-03",
@@ -524,9 +524,9 @@
  },
  "VA": {
   "rain": {
-   "date": "2026-12-28",
-   "name": "NR CLARKSVILLE",
-   "v": 8.28
+   "date": "2026-12-29",
+   "name": "STAFFORD",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-28",
@@ -536,9 +536,9 @@
  },
  "VT": {
   "rain": {
-   "date": "2026-12-28",
-   "name": "DANBY",
-   "v": 1.26
+   "date": "2026-12-29",
+   "name": "NORTH HARTLAND",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-28",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-28",
    "name": "NR HOODSPORT",
-   "v": 1.18
+   "v": 1.19
   },
   "snow": {
    "date": "2026-12-27",
