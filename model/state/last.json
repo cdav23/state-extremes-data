@@ -26,8 +26,8 @@
  "AR": {
   "rain": {
    "date": "2026-12-29",
-   "name": "MAMMOTH SPRING",
-   "v": 0.05
+   "name": "MARIANNA",
+   "v": 0.15
   },
   "snow": {
    "date": "2026-12-15",
@@ -297,8 +297,8 @@
  "MT": {
   "rain": {
    "date": "2026-12-29",
-   "name": "NR POLEBRIDGE",
-   "v": 0.08
+   "name": "NR HAMILTON",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-27",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-29",
    "name": "NR HOODSPORT",
-   "v": 0.7
+   "v": 0.73
   },
   "snow": {
    "date": "2026-12-27",
