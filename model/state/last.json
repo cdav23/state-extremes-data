@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-29",
    "name": "NR PLEASANT VALLEY",
-   "v": 1.9
+   "v": 2.1
   },
   "snow": {
    "date": "2026-12-28",
@@ -51,7 +51,7 @@
   "rain": {
    "date": "2026-12-29",
    "name": "NR TRINITY CENTER",
-   "v": 6.2
+   "v": 7.4
   },
   "snow": {
    "date": "2026-12-29",
@@ -129,8 +129,8 @@
  "IA": {
   "rain": {
    "date": "2026-12-29",
-   "name": "FORT DODGE",
-   "v": 0.06
+   "name": "MARQUETTE",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-24",
@@ -141,8 +141,8 @@
  "ID": {
   "rain": {
    "date": "2026-12-29",
-   "name": "NR SMITHS FERRY",
-   "v": 0.12
+   "name": "PLACERVILLE",
+   "v": 0.17
   },
   "snow": {
    "date": "2026-12-27",
@@ -225,8 +225,8 @@
  "MD": {
   "rain": {
    "date": "2026-12-29",
-   "name": "GRANTSVILLE",
-   "v": 0.09
+   "name": "ELLICOTT CITY",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-28",
@@ -297,8 +297,8 @@
  "MT": {
   "rain": {
    "date": "2026-12-29",
-   "name": "NR VICTOR",
-   "v": 0.21
+   "name": "NR SNOWSLIP",
+   "v": 0.65
   },
   "snow": {
    "date": "2026-12-27",
@@ -345,8 +345,8 @@
  "NH": {
   "rain": {
    "date": "2026-12-29",
-   "name": "NR GREENVILLE",
-   "v": 0.93
+   "name": "NR CENTER OSSIPEE",
+   "v": 0.97
   },
   "snow": {
    "date": "2026-12-21",
@@ -394,7 +394,7 @@
   "rain": {
    "date": "2026-12-29",
    "name": "WILMINGTON",
-   "v": 1.33
+   "v": 1.35
   },
   "snow": {
    "date": "2026-12-29",
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-29",
    "name": "GOLD BEACH",
-   "v": 0.95
+   "v": 1.05
   },
   "snow": {
    "date": "2026-12-25",
@@ -525,8 +525,8 @@
  "VA": {
   "rain": {
    "date": "2026-12-29",
-   "name": "BAYWOOD",
-   "v": 0.21
+   "name": "SNOWVILLE",
+   "v": 0.28
   },
   "snow": {
    "date": "2026-12-29",
