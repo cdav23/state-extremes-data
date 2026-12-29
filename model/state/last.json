@@ -87,7 +87,7 @@
   "rain": {
    "date": "2026-12-29",
    "name": "WILMINGTON",
-   "v": 0.06
+   "v": 0.07
   },
   "snow": {
    "date": "2026-03-12",
@@ -214,7 +214,7 @@
   "rain": {
    "date": "2026-12-29",
    "name": "DEDHAM",
-   "v": 1.92
+   "v": 2.26
   },
   "snow": {
    "date": "2026-12-21",
@@ -525,7 +525,7 @@
  "VA": {
   "rain": {
    "date": "2026-12-29",
-   "name": "STAUNTON",
+   "name": "BAYWOOD",
    "v": 0.14
   },
   "snow": {
@@ -573,7 +573,7 @@
  "WV": {
   "rain": {
    "date": "2026-12-29",
-   "name": "MOOREFIELD",
+   "name": "DAVIS",
    "v": 0.6
   },
   "snow": {
