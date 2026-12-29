@@ -346,7 +346,7 @@
   "rain": {
    "date": "2026-12-29",
    "name": "NR GREENVILLE",
-   "v": 0.91
+   "v": 0.93
   },
   "snow": {
    "date": "2026-12-21",
@@ -398,8 +398,8 @@
   },
   "snow": {
    "date": "2026-12-29",
-   "name": "NR KEENE",
-   "v": 22.0
+   "name": "NR KEENE VALLEY",
+   "v": 24.0
   }
  },
  "OH": {
@@ -442,7 +442,7 @@
   "rain": {
    "date": "2026-12-29",
    "name": "UNION DALE",
-   "v": 0.12
+   "v": 0.14
   },
   "snow": {
    "date": "2026-12-29",
@@ -542,8 +542,8 @@
   },
   "snow": {
    "date": "2026-12-29",
-   "name": "NR BARNARD",
-   "v": 8.0
+   "name": "NR GRANVILLE",
+   "v": 9.3
   }
  },
  "WA": {
@@ -578,8 +578,8 @@
   },
   "snow": {
    "date": "2026-12-29",
-   "name": "NR LEWISBURG AIRPORT",
-   "v": 15.0
+   "name": "NR SNOWSHOE",
+   "v": 24.5
   }
  },
  "WY": {
