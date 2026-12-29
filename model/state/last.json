@@ -122,8 +122,8 @@
  "HI": {
   "rain": {
    "date": "2026-12-29",
-   "name": "URBAN HONOLULU",
-   "v": 0.12
+   "name": "NR HANA",
+   "v": 0.18
   }
  },
  "IA": {
@@ -370,7 +370,7 @@
   "rain": {
    "date": "2026-12-29",
    "name": "NR DULCE",
-   "v": 0.06
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-24",
@@ -381,8 +381,8 @@
  "NV": {
   "rain": {
    "date": "2026-12-29",
-   "name": "RENO",
-   "v": 0.09
+   "name": "NR OWYHEE",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-27",
@@ -525,8 +525,8 @@
  "VA": {
   "rain": {
    "date": "2026-12-29",
-   "name": "SNOWVILLE",
-   "v": 0.09
+   "name": "NR HOT SPRINGS",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-28",
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2026-12-29",
-   "name": "NR GREENWATER",
-   "v": 0.2
+   "name": "NR HOODSPORT",
+   "v": 0.22
   },
   "snow": {
    "date": "2026-12-27",
