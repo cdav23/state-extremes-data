@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-28",
    "name": "NR JUNEAU",
-   "v": 1.13
+   "v": 1.14
   },
   "snow": {
    "date": "2026-12-28",
@@ -26,8 +26,8 @@
  "AR": {
   "rain": {
    "date": "2026-12-28",
-   "name": "MAMMOTH SPRING",
-   "v": 0.09
+   "name": "MARIANNA",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-15",
@@ -214,7 +214,7 @@
   "rain": {
    "date": "2026-12-28",
    "name": "MILTON",
-   "v": 4.67
+   "v": 4.7
   },
   "snow": {
    "date": "2026-12-21",
@@ -398,7 +398,7 @@
   },
   "snow": {
    "date": "2026-12-28",
-   "name": "NR FLEISCHMANNS",
+   "name": "GILBOA",
    "v": 6.0
   }
  },
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-28",
    "name": "GOLD BEACH",
-   "v": 1.49
+   "v": 1.54
   },
   "snow": {
    "date": "2026-12-25",
