@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-28",
    "name": "NR PLEASANT VALLEY",
-   "v": 1.32
+   "v": 1.43
   },
   "snow": {
    "date": "2026-12-28",
@@ -49,9 +49,9 @@
  },
  "CA": {
   "rain": {
-   "date": "2026-12-28",
-   "name": "NR TRINITY CENTER",
-   "v": 10.2
+   "date": "2026-12-29",
+   "name": "THOUSAND OAKS",
+   "v": 0.21
   },
   "snow": {
    "date": "2026-12-27",
@@ -75,7 +75,7 @@
   "rain": {
    "date": "2026-12-29",
    "name": "NORWICH",
-   "v": 0.26
+   "v": 0.3
   },
   "snow": {
    "date": "2026-12-17",
@@ -123,7 +123,7 @@
   "rain": {
    "date": "2026-12-28",
    "name": "NR WAILUA HOMESTEADS",
-   "v": 0.56
+   "v": 0.57
   }
  },
  "IA": {
@@ -213,8 +213,8 @@
  "MA": {
   "rain": {
    "date": "2026-12-29",
-   "name": "DEVENS",
-   "v": 0.59
+   "name": "NR NEWBURYPORT",
+   "v": 0.73
   },
   "snow": {
    "date": "2026-12-21",
@@ -345,8 +345,8 @@
  "NH": {
   "rain": {
    "date": "2026-12-29",
-   "name": "PEASE",
-   "v": 0.6
+   "name": "PORTSMOUTH",
+   "v": 0.8
   },
   "snow": {
    "date": "2026-12-21",
@@ -357,8 +357,8 @@
  "NJ": {
   "rain": {
    "date": "2026-12-29",
-   "name": "PARK RIDGE",
-   "v": 0.07
+   "name": "UPPER GREENWOOD LAKE",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-03-12",
@@ -453,8 +453,8 @@
  "RI": {
   "rain": {
    "date": "2026-12-29",
-   "name": "PAWTUCKET",
-   "v": 0.07
+   "name": "WESTERLY",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-03-03",
@@ -526,7 +526,7 @@
   "rain": {
    "date": "2026-12-29",
    "name": "SNOWVILLE",
-   "v": 0.05
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-28",
@@ -548,9 +548,9 @@
  },
  "WA": {
   "rain": {
-   "date": "2026-12-28",
-   "name": "NR HOODSPORT",
-   "v": 1.22
+   "date": "2026-12-29",
+   "name": "RYDERWOOD",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-27",
