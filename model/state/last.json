@@ -213,8 +213,8 @@
  "MA": {
   "rain": {
    "date": "2026-12-29",
-   "name": "DEDHAM",
-   "v": 0.55
+   "name": "DEVENS",
+   "v": 0.59
   },
   "snow": {
    "date": "2026-12-21",
@@ -237,8 +237,8 @@
  "ME": {
   "rain": {
    "date": "2026-12-29",
-   "name": "CARIBOU",
-   "v": 0.72
+   "name": "CALAIS",
+   "v": 0.94
   },
   "snow": {
    "date": "2026-12-22",
@@ -273,8 +273,8 @@
  "MO": {
   "rain": {
    "date": "2026-12-29",
-   "name": "LEBANON",
-   "v": 0.05
+   "name": "NR LICKING",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-24",
@@ -357,7 +357,7 @@
  "NJ": {
   "rain": {
    "date": "2026-12-29",
-   "name": "MIDLAND PARK",
+   "name": "PARK RIDGE",
    "v": 0.07
   },
   "snow": {
@@ -393,8 +393,8 @@
  "NY": {
   "rain": {
    "date": "2026-12-29",
-   "name": "NR WITHERBEE",
-   "v": 0.44
+   "name": "WILMINGTON",
+   "v": 0.77
   },
   "snow": {
    "date": "2026-12-29",
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-28",
    "name": "GOLD BEACH",
-   "v": 1.85
+   "v": 1.94
   },
   "snow": {
    "date": "2026-12-25",
@@ -500,9 +500,9 @@
  },
  "TX": {
   "rain": {
-   "date": "2026-12-28",
-   "name": "NR SUNSET",
-   "v": 0.2
+   "date": "2026-12-29",
+   "name": "SHAVANO PARK",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-24",
@@ -538,7 +538,7 @@
   "rain": {
    "date": "2026-12-29",
    "name": "NR NORWICH",
-   "v": 0.16
+   "v": 0.19
   },
   "snow": {
    "date": "2026-12-28",
