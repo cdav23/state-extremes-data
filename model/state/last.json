@@ -54,9 +54,9 @@
    "v": 2.6
   },
   "snow": {
-   "date": "2026-12-27",
-   "name": "NR TWIN BRIDGES",
-   "v": 26.0
+   "date": "2026-12-29",
+   "name": "NR CHESTER",
+   "v": 2.0
   }
  },
  "CO": {
@@ -87,7 +87,7 @@
   "rain": {
    "date": "2026-12-29",
    "name": "WILMINGTON",
-   "v": 0.05
+   "v": 0.06
   },
   "snow": {
    "date": "2026-03-12",
@@ -123,14 +123,14 @@
   "rain": {
    "date": "2026-12-29",
    "name": "NR HANA",
-   "v": 0.58
+   "v": 0.6
   }
  },
  "IA": {
   "rain": {
-   "date": "2026-12-28",
-   "name": "JEFFERSON",
-   "v": 0.13
+   "date": "2026-12-29",
+   "name": "FORT DODGE",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-24",
@@ -285,8 +285,8 @@
  "MS": {
   "rain": {
    "date": "2026-12-29",
-   "name": "NR PADEN",
-   "v": 0.05
+   "name": "NR CHALYBEATE",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-01-24",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-29",
    "name": "NR HOODSPORT",
-   "v": 0.56
+   "v": 0.68
   },
   "snow": {
    "date": "2026-12-27",
