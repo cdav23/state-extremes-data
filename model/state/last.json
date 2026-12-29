@@ -51,12 +51,12 @@
   "rain": {
    "date": "2026-12-29",
    "name": "NR TRINITY CENTER",
-   "v": 2.6
+   "v": 2.9
   },
   "snow": {
    "date": "2026-12-29",
-   "name": "NR CHESTER",
-   "v": 2.0
+   "name": "NR STRAWBERRY",
+   "v": 12.0
   }
  },
  "CO": {
@@ -200,9 +200,9 @@
  },
  "LA": {
   "rain": {
-   "date": "2026-12-28",
+   "date": "2026-12-29",
    "name": "NR SORRENTO",
-   "v": 0.08
+   "v": 0.05
   },
   "snow": {
    "date": "2026-01-25",
@@ -298,7 +298,7 @@
   "rain": {
    "date": "2026-12-29",
    "name": "ESSEX",
-   "v": 0.05
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-27",
@@ -501,8 +501,8 @@
  "TX": {
   "rain": {
    "date": "2026-12-29",
-   "name": "LAREDO",
-   "v": 0.09
+   "name": "NR AUSTWELL",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-24",
@@ -525,8 +525,8 @@
  "VA": {
   "rain": {
    "date": "2026-12-29",
-   "name": "LINCOLNIA",
-   "v": 0.08
+   "name": "STAUNTON",
+   "v": 0.12
   },
   "snow": {
    "date": "2026-12-29",
@@ -542,8 +542,8 @@
   },
   "snow": {
    "date": "2026-12-29",
-   "name": "NR GRANVILLE",
-   "v": 9.3
+   "name": "NR GIFFORD WOODS STATE",
+   "v": 11.0
   }
  },
  "WA": {
@@ -574,7 +574,7 @@
   "rain": {
    "date": "2026-12-29",
    "name": "MOOREFIELD",
-   "v": 0.4
+   "v": 0.48
   },
   "snow": {
    "date": "2026-12-29",
