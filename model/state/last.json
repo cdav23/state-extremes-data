@@ -237,8 +237,8 @@
  "ME": {
   "rain": {
    "date": "2026-12-28",
-   "name": "KENNEBUNK",
-   "v": 2.21
+   "name": "NR NORTH BERWICK",
+   "v": 2.29
   },
   "snow": {
    "date": "2026-12-22",
@@ -274,7 +274,7 @@
   "rain": {
    "date": "2026-12-28",
    "name": "MAITLAND",
-   "v": 0.15
+   "v": 0.16
   },
   "snow": {
    "date": "2026-12-24",
@@ -454,7 +454,7 @@
   "rain": {
    "date": "2026-12-28",
    "name": "CHARLESTOWN",
-   "v": 3.18
+   "v": 3.2
   },
   "snow": {
    "date": "2026-03-03",
@@ -526,7 +526,7 @@
   "rain": {
    "date": "2026-12-28",
    "name": "NR CLARKSVILLE",
-   "v": 7.2
+   "v": 7.56
   },
   "snow": {
    "date": "2026-12-28",
