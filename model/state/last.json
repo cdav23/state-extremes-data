@@ -51,7 +51,7 @@
   "rain": {
    "date": "2026-12-29",
    "name": "NR TRINITY CENTER",
-   "v": 3.6
+   "v": 4.4
   },
   "snow": {
    "date": "2026-12-29",
@@ -110,8 +110,8 @@
  "GA": {
   "rain": {
    "date": "2026-12-29",
-   "name": "TIFTON",
-   "v": 0.09
+   "name": "VALDOSTA",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-28",
@@ -123,14 +123,14 @@
   "rain": {
    "date": "2026-12-29",
    "name": "NR HANA",
-   "v": 0.64
+   "v": 0.67
   }
  },
  "IA": {
   "rain": {
    "date": "2026-12-29",
-   "name": "PALO",
-   "v": 0.09
+   "name": "FORT DODGE",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-24",
@@ -381,8 +381,8 @@
  "NV": {
   "rain": {
    "date": "2026-12-29",
-   "name": "NR OWYHEE",
-   "v": 0.07
+   "name": "GLENBROOK",
+   "v": 0.16
   },
   "snow": {
    "date": "2026-12-27",
@@ -394,7 +394,7 @@
   "rain": {
    "date": "2026-12-29",
    "name": "WILMINGTON",
-   "v": 1.32
+   "v": 1.33
   },
   "snow": {
    "date": "2026-12-29",
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-29",
    "name": "GOLD BEACH",
-   "v": 0.62
+   "v": 0.71
   },
   "snow": {
    "date": "2026-12-25",
@@ -525,8 +525,8 @@
  "VA": {
   "rain": {
    "date": "2026-12-29",
-   "name": "BAYWOOD",
-   "v": 0.14
+   "name": "SNOWVILLE",
+   "v": 0.24
   },
   "snow": {
    "date": "2026-12-29",
@@ -573,8 +573,8 @@
  "WV": {
   "rain": {
    "date": "2026-12-29",
-   "name": "DAVIS",
-   "v": 0.6
+   "name": "MOOREFIELD",
+   "v": 0.72
   },
   "snow": {
    "date": "2026-12-29",
