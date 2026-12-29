@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-29",
    "name": "NR PLEASANT VALLEY",
-   "v": 2.1
+   "v": 2.12
   },
   "snow": {
    "date": "2026-12-28",
@@ -51,7 +51,7 @@
   "rain": {
    "date": "2026-12-29",
    "name": "NR TRINITY CENTER",
-   "v": 7.4
+   "v": 8.59
   },
   "snow": {
    "date": "2026-12-29",
@@ -123,14 +123,14 @@
   "rain": {
    "date": "2026-12-29",
    "name": "NR HANA",
-   "v": 0.71
+   "v": 0.73
   }
  },
  "IA": {
   "rain": {
    "date": "2026-12-29",
    "name": "MARQUETTE",
-   "v": 0.07
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-24",
@@ -261,8 +261,8 @@
  "MN": {
   "rain": {
    "date": "2026-12-29",
-   "name": "NR GRAND MARAIS",
-   "v": 0.07
+   "name": "NR HARMONY",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-25",
@@ -309,8 +309,8 @@
  "NC": {
   "rain": {
    "date": "2026-12-29",
-   "name": "BOONE",
-   "v": 0.21
+   "name": "NR ANDREWS",
+   "v": 0.23
   },
   "snow": {
    "date": "2026-12-29",
@@ -346,7 +346,7 @@
   "rain": {
    "date": "2026-12-29",
    "name": "NR CENTER OSSIPEE",
-   "v": 0.97
+   "v": 1.2
   },
   "snow": {
    "date": "2026-12-21",
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-29",
    "name": "GOLD BEACH",
-   "v": 1.05
+   "v": 1.06
   },
   "snow": {
    "date": "2026-12-25",
@@ -489,8 +489,8 @@
  "TN": {
   "rain": {
    "date": "2026-12-29",
-   "name": "SEVIERVILLE",
-   "v": 0.08
+   "name": "NR VALLEY FORGE",
+   "v": 0.15
   },
   "snow": {
    "date": "2026-12-28",
@@ -560,9 +560,9 @@
  },
  "WI": {
   "rain": {
-   "date": "2026-12-28",
-   "name": "GLIDDEN",
-   "v": 0.07
+   "date": "2026-12-29",
+   "name": "NR ASHLAND",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-25",
@@ -574,7 +574,7 @@
   "rain": {
    "date": "2026-12-29",
    "name": "MOOREFIELD",
-   "v": 0.92
+   "v": 0.96
   },
   "snow": {
    "date": "2026-12-29",
@@ -586,7 +586,7 @@
   "rain": {
    "date": "2026-12-29",
    "name": "NR ALTA",
-   "v": 0.17
+   "v": 0.19
   },
   "snow": {
    "date": "2026-12-28",
