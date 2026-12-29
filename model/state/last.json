@@ -51,7 +51,7 @@
   "rain": {
    "date": "2026-12-29",
    "name": "NR TRINITY CENTER",
-   "v": 0.7
+   "v": 1.4
   },
   "snow": {
    "date": "2026-12-27",
@@ -111,7 +111,7 @@
   "rain": {
    "date": "2026-12-29",
    "name": "TIFTON",
-   "v": 0.05
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-28",
@@ -214,7 +214,7 @@
   "rain": {
    "date": "2026-12-29",
    "name": "NR NEWBURYPORT",
-   "v": 0.82
+   "v": 0.83
   },
   "snow": {
    "date": "2026-12-21",
@@ -346,7 +346,7 @@
   "rain": {
    "date": "2026-12-29",
    "name": "PORTSMOUTH",
-   "v": 0.84
+   "v": 0.85
   },
   "snow": {
    "date": "2026-12-21",
@@ -429,8 +429,8 @@
  "OR": {
   "rain": {
    "date": "2026-12-29",
-   "name": "GOLD BEACH",
-   "v": 0.16
+   "name": "NR BARVIEW",
+   "v": 0.17
   },
   "snow": {
    "date": "2026-12-25",
@@ -453,8 +453,8 @@
  "RI": {
   "rain": {
    "date": "2026-12-29",
-   "name": "WESTERLY",
-   "v": 0.06
+   "name": "PAWTUCKET",
+   "v": 0.15
   },
   "snow": {
    "date": "2026-03-03",
@@ -525,7 +525,7 @@
  "VA": {
   "rain": {
    "date": "2026-12-29",
-   "name": "LINCOLNIA",
+   "name": "SNOWVILLE",
    "v": 0.08
   },
   "snow": {
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-29",
    "name": "TACOMA NARROWS",
-   "v": 0.11
+   "v": 0.14
   },
   "snow": {
    "date": "2026-12-27",
@@ -574,7 +574,7 @@
   "rain": {
    "date": "2026-12-29",
    "name": "MOOREFIELD",
-   "v": 0.2
+   "v": 0.24
   },
   "snow": {
    "date": "2026-12-28",
