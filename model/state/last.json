@@ -26,8 +26,8 @@
  "AR": {
   "rain": {
    "date": "2026-12-29",
-   "name": "ST. FRANCIS",
-   "v": 0.07
+   "name": "MARIANNA",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-15",
@@ -122,8 +122,8 @@
  "HI": {
   "rain": {
    "date": "2026-12-29",
-   "name": "HAIKU-PAUWELA",
-   "v": 0.42
+   "name": "NR HANA",
+   "v": 0.56
   }
  },
  "IA": {
@@ -274,7 +274,7 @@
   "rain": {
    "date": "2026-12-29",
    "name": "VAN BUREN",
-   "v": 0.25
+   "v": 0.26
   },
   "snow": {
    "date": "2026-12-24",
@@ -542,15 +542,15 @@
   },
   "snow": {
    "date": "2026-12-29",
-   "name": "NR EAST BARRE",
-   "v": 7.7
+   "name": "NR BARNARD",
+   "v": 8.0
   }
  },
  "WA": {
   "rain": {
    "date": "2026-12-29",
-   "name": "NR NEILTON",
-   "v": 0.36
+   "name": "NR HOODSPORT",
+   "v": 0.46
   },
   "snow": {
    "date": "2026-12-27",
