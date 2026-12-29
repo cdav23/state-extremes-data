@@ -27,7 +27,7 @@
   "rain": {
    "date": "2026-12-28",
    "name": "MAMMOTH SPRING",
-   "v": 0.08
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-15",
@@ -537,8 +537,8 @@
  "VT": {
   "rain": {
    "date": "2026-12-28",
-   "name": "DANBY",
-   "v": 0.95
+   "name": "UNDERHILL CENTER",
+   "v": 0.97
   },
   "snow": {
    "date": "2026-12-28",
