@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-29",
    "name": "SAXMAN",
-   "v": 0.25
+   "v": 0.28
   },
   "snow": {
    "date": "2026-12-28",
@@ -122,8 +122,8 @@
  "HI": {
   "rain": {
    "date": "2026-12-29",
-   "name": "MOLOKAI",
-   "v": 0.09
+   "name": "HAIKU-PAUWELA",
+   "v": 0.11
   }
  },
  "IA": {
@@ -224,9 +224,9 @@
  },
  "MD": {
   "rain": {
-   "date": "2026-12-28",
-   "name": "WESTPHALIA",
-   "v": 3.16
+   "date": "2026-12-29",
+   "name": "FREDERICK",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-28",
@@ -394,12 +394,12 @@
   "rain": {
    "date": "2026-12-29",
    "name": "WILMINGTON",
-   "v": 1.22
+   "v": 1.26
   },
   "snow": {
    "date": "2026-12-29",
-   "name": "LAKE PLACID",
-   "v": 20.5
+   "name": "NR KEENE",
+   "v": 22.0
   }
  },
  "OH": {
@@ -429,8 +429,8 @@
  "OR": {
   "rain": {
    "date": "2026-12-29",
-   "name": "NR BROOKINGS",
-   "v": 0.21
+   "name": "GOLD BEACH",
+   "v": 0.24
   },
   "snow": {
    "date": "2026-12-25",
@@ -441,8 +441,8 @@
  "PA": {
   "rain": {
    "date": "2026-12-29",
-   "name": "NR LOGANTON",
-   "v": 0.05
+   "name": "UNION DALE",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-29",
@@ -541,16 +541,16 @@
    "v": 0.31
   },
   "snow": {
-   "date": "2026-12-28",
-   "name": "NR BARNARD",
+   "date": "2026-12-29",
+   "name": "MILTON",
    "v": 3.0
   }
  },
  "WA": {
   "rain": {
    "date": "2026-12-29",
-   "name": "NR AMANDA PARK",
-   "v": 0.16
+   "name": "NR GREENWATER",
+   "v": 0.2
   },
   "snow": {
    "date": "2026-12-27",
