@@ -51,7 +51,7 @@
   "rain": {
    "date": "2026-12-29",
    "name": "NR TRINITY CENTER",
-   "v": 8.59
+   "v": 10.16
   },
   "snow": {
    "date": "2026-12-29",
@@ -142,7 +142,7 @@
   "rain": {
    "date": "2026-12-29",
    "name": "PLACERVILLE",
-   "v": 0.24
+   "v": 0.27
   },
   "snow": {
    "date": "2026-12-27",
@@ -201,8 +201,8 @@
  "LA": {
   "rain": {
    "date": "2026-12-29",
-   "name": "NR SORRENTO",
-   "v": 0.09
+   "name": "MOSS BLUFF",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-01-25",
@@ -214,7 +214,7 @@
   "rain": {
    "date": "2026-12-29",
    "name": "DEDHAM",
-   "v": 2.4
+   "v": 2.41
   },
   "snow": {
    "date": "2026-12-21",
@@ -225,8 +225,8 @@
  "MD": {
   "rain": {
    "date": "2026-12-29",
-   "name": "ELLICOTT CITY",
-   "v": 0.08
+   "name": "GRANTSVILLE",
+   "v": 0.11
   },
   "snow": {
    "date": "2026-12-28",
@@ -320,9 +320,9 @@
  },
  "ND": {
   "rain": {
-   "date": "2026-12-27",
+   "date": "2026-12-29",
    "name": "NR BEACH",
-   "v": 0.07
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-06",
@@ -490,7 +490,7 @@
   "rain": {
    "date": "2026-12-29",
    "name": "NR VALLEY FORGE",
-   "v": 0.15
+   "v": 0.18
   },
   "snow": {
    "date": "2026-12-28",
@@ -502,7 +502,7 @@
   "rain": {
    "date": "2026-12-29",
    "name": "SAN ANTONIO",
-   "v": 0.08
+   "v": 0.2
   },
   "snow": {
    "date": "2026-12-24",
@@ -537,8 +537,8 @@
  "VT": {
   "rain": {
    "date": "2026-12-29",
-   "name": "NR NORWICH",
-   "v": 0.52
+   "name": "HARMONYVILLE",
+   "v": 0.62
   },
   "snow": {
    "date": "2026-12-29",
