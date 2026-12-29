@@ -386,7 +386,7 @@
   },
   "snow": {
    "date": "2026-12-29",
-   "name": "NR INCLINE VILLAGE",
+   "name": "MT. ROSE SKI BASE",
    "v": 1.0
   }
  },
@@ -404,9 +404,9 @@
  },
  "OH": {
   "rain": {
-   "date": "2026-12-28",
-   "name": "NR LOGAN",
-   "v": 0.12
+   "date": "2026-12-29",
+   "name": "LEESBURG",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-19",
@@ -584,9 +584,9 @@
  },
  "WY": {
   "rain": {
-   "date": "2026-12-28",
-   "name": "NR CODY",
-   "v": 0.19
+   "date": "2026-12-29",
+   "name": "NR ALTA",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-28",
