@@ -51,7 +51,7 @@
   "rain": {
    "date": "2026-12-29",
    "name": "NR TRINITY CENTER",
-   "v": 2.4
+   "v": 2.6
   },
   "snow": {
    "date": "2026-12-27",
@@ -74,8 +74,8 @@
  "CT": {
   "rain": {
    "date": "2026-12-29",
-   "name": "WILLIMANTIC",
-   "v": 0.32
+   "name": "NORWICH",
+   "v": 0.33
   },
   "snow": {
    "date": "2026-12-17",
@@ -296,8 +296,8 @@
  },
  "MT": {
   "rain": {
-   "date": "2026-12-28",
-   "name": "NR EVARO",
+   "date": "2026-12-29",
+   "name": "ESSEX",
    "v": 0.05
   },
   "snow": {
@@ -309,13 +309,13 @@
  "NC": {
   "rain": {
    "date": "2026-12-29",
-   "name": "NR ANDREWS",
-   "v": 0.08
+   "name": "NR ROBBINSVILLE",
+   "v": 0.16
   },
   "snow": {
-   "date": "2026-12-28",
-   "name": "ROARING GAP",
-   "v": 7.0
+   "date": "2026-12-29",
+   "name": "NR GLADE VALLEY",
+   "v": 6.5
   }
  },
  "ND": {
@@ -529,9 +529,9 @@
    "v": 0.08
   },
   "snow": {
-   "date": "2026-12-28",
-   "name": "NR HIGHTOWN",
-   "v": 27.0
+   "date": "2026-12-29",
+   "name": "NR CHRISTIANSBURG",
+   "v": 18.0
   }
  },
  "VT": {
@@ -574,12 +574,12 @@
   "rain": {
    "date": "2026-12-29",
    "name": "FAIRLEA",
-   "v": 0.26
+   "v": 0.27
   },
   "snow": {
-   "date": "2026-12-28",
-   "name": "NR CHERRY GROVE",
-   "v": 25.0
+   "date": "2026-12-29",
+   "name": "NR LEWISBURG AIRPORT",
+   "v": 15.0
   }
  },
  "WY": {
