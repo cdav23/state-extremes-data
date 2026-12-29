@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-29",
    "name": "SAXMAN",
-   "v": 0.2
+   "v": 0.25
   },
   "snow": {
    "date": "2026-12-28",
@@ -121,9 +121,9 @@
  },
  "HI": {
   "rain": {
-   "date": "2026-12-28",
-   "name": "NR WAILUA HOMESTEADS",
-   "v": 0.57
+   "date": "2026-12-29",
+   "name": "MILILANI MAUKA",
+   "v": 0.05
   }
  },
  "IA": {
@@ -238,7 +238,7 @@
   "rain": {
    "date": "2026-12-29",
    "name": "CALAIS",
-   "v": 1.29
+   "v": 1.45
   },
   "snow": {
    "date": "2026-12-22",
@@ -274,7 +274,7 @@
   "rain": {
    "date": "2026-12-29",
    "name": "VAN BUREN",
-   "v": 0.21
+   "v": 0.25
   },
   "snow": {
    "date": "2026-12-24",
@@ -394,12 +394,12 @@
   "rain": {
    "date": "2026-12-29",
    "name": "WILMINGTON",
-   "v": 1.11
+   "v": 1.22
   },
   "snow": {
    "date": "2026-12-29",
-   "name": "NR NORTH ELBA",
-   "v": 15.4
+   "name": "LAKE PLACID",
+   "v": 20.5
   }
  },
  "OH": {
@@ -440,9 +440,9 @@
  },
  "PA": {
   "rain": {
-   "date": "2026-12-28",
-   "name": "SHAMOKIN",
-   "v": 2.87
+   "date": "2026-12-29",
+   "name": "NR LOGANTON",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-29",
@@ -502,7 +502,7 @@
   "rain": {
    "date": "2026-12-29",
    "name": "LAREDO",
-   "v": 0.05
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-24",
@@ -549,7 +549,7 @@
  "WA": {
   "rain": {
    "date": "2026-12-29",
-   "name": "TACOMA NARROWS",
+   "name": "NR NEILTON",
    "v": 0.14
   },
   "snow": {
