@@ -2,8 +2,8 @@
  "AK": {
   "rain": {
    "date": "2026-12-28",
-   "name": "NR JUNEAU",
-   "v": 1.16
+   "name": "NR PLEASANT VALLEY",
+   "v": 1.24
   },
   "snow": {
    "date": "2026-12-28",
@@ -51,7 +51,7 @@
   "rain": {
    "date": "2026-12-28",
    "name": "NR TRINITY CENTER",
-   "v": 9.7
+   "v": 10.2
   },
   "snow": {
    "date": "2026-12-27",
@@ -74,8 +74,8 @@
  "CT": {
   "rain": {
    "date": "2026-12-29",
-   "name": "GROTON",
-   "v": 0.14
+   "name": "SOUTH COVENTRY",
+   "v": 0.19
   },
   "snow": {
    "date": "2026-12-17",
@@ -122,8 +122,8 @@
  "HI": {
   "rain": {
    "date": "2026-12-28",
-   "name": "NR WAINIHA",
-   "v": 0.53
+   "name": "NR WAILUA HOMESTEADS",
+   "v": 0.56
   }
  },
  "IA": {
@@ -213,8 +213,8 @@
  "MA": {
   "rain": {
    "date": "2026-12-29",
-   "name": "NR NEWBURYPORT",
-   "v": 0.37
+   "name": "DEDHAM",
+   "v": 0.55
   },
   "snow": {
    "date": "2026-12-21",
@@ -238,7 +238,7 @@
   "rain": {
    "date": "2026-12-29",
    "name": "CALAIS",
-   "v": 0.42
+   "v": 0.69
   },
   "snow": {
    "date": "2026-12-22",
@@ -272,9 +272,9 @@
  },
  "MO": {
   "rain": {
-   "date": "2026-12-28",
-   "name": "FORT LEONARD WOO",
-   "v": 0.23
+   "date": "2026-12-29",
+   "name": "LEBANON",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-24",
@@ -345,8 +345,8 @@
  "NH": {
   "rain": {
    "date": "2026-12-29",
-   "name": "PEASE",
-   "v": 0.33
+   "name": "NR EPPING",
+   "v": 0.41
   },
   "snow": {
    "date": "2026-12-21",
@@ -358,7 +358,7 @@
   "rain": {
    "date": "2026-12-29",
    "name": "MIDLAND PARK",
-   "v": 0.06
+   "v": 0.07
   },
   "snow": {
    "date": "2026-03-12",
@@ -394,7 +394,7 @@
   "rain": {
    "date": "2026-12-29",
    "name": "NR WITHERBEE",
-   "v": 0.28
+   "v": 0.44
   },
   "snow": {
    "date": "2026-12-29",
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-28",
    "name": "GOLD BEACH",
-   "v": 1.72
+   "v": 1.85
   },
   "snow": {
    "date": "2026-12-25",
@@ -445,9 +445,9 @@
    "v": 2.87
   },
   "snow": {
-   "date": "2026-12-28",
-   "name": "NR CENTRAL CITY",
-   "v": 6.5
+   "date": "2026-12-29",
+   "name": "DUSHORE",
+   "v": 11.6
   }
  },
  "RI": {
@@ -537,8 +537,8 @@
  "VT": {
   "rain": {
    "date": "2026-12-29",
-   "name": "BURLINGTON",
-   "v": 0.1
+   "name": "NR NORWICH",
+   "v": 0.16
   },
   "snow": {
    "date": "2026-12-28",
@@ -585,8 +585,8 @@
  "WY": {
   "rain": {
    "date": "2026-12-28",
-   "name": "NR ALTA",
-   "v": 0.13
+   "name": "NR CODY",
+   "v": 0.19
   },
   "snow": {
    "date": "2026-12-28",
