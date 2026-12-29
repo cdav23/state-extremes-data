@@ -238,7 +238,7 @@
   "rain": {
    "date": "2026-12-29",
    "name": "CALAIS",
-   "v": 1.82
+   "v": 1.96
   },
   "snow": {
    "date": "2026-12-29",
@@ -502,7 +502,7 @@
   "rain": {
    "date": "2026-12-29",
    "name": "LAREDO",
-   "v": 0.07
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-24",
@@ -525,8 +525,8 @@
  "VA": {
   "rain": {
    "date": "2026-12-29",
-   "name": "WILLIAMSBURG",
-   "v": 0.09
+   "name": "LINCOLNIA",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-28",
@@ -538,12 +538,12 @@
   "rain": {
    "date": "2026-12-29",
    "name": "NR NORWICH",
-   "v": 0.41
+   "v": 0.47
   },
   "snow": {
    "date": "2026-12-29",
-   "name": "MILTON",
-   "v": 3.0
+   "name": "NR EAST BARRE",
+   "v": 7.7
   }
  },
  "WA": {
