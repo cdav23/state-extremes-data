@@ -188,8 +188,8 @@
  },
  "KY": {
   "rain": {
-   "date": "2026-12-28",
-   "name": "JENKINS",
+   "date": "2026-12-29",
+   "name": "LIVERMORE",
    "v": 0.05
   },
   "snow": {
@@ -394,7 +394,7 @@
   "rain": {
    "date": "2026-12-29",
    "name": "WILMINGTON",
-   "v": 1.31
+   "v": 1.32
   },
   "snow": {
    "date": "2026-12-29",
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-29",
    "name": "GOLD BEACH",
-   "v": 0.5
+   "v": 0.62
   },
   "snow": {
    "date": "2026-12-25",
