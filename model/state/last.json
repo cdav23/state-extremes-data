@@ -111,7 +111,7 @@
   "rain": {
    "date": "2026-12-29",
    "name": "TIFTON",
-   "v": 0.07
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-28",
@@ -122,8 +122,8 @@
  "HI": {
   "rain": {
    "date": "2026-12-29",
-   "name": "NR KAPALUA",
-   "v": 0.28
+   "name": "HAIKU-PAUWELA",
+   "v": 0.36
   }
  },
  "IA": {
@@ -394,7 +394,7 @@
   "rain": {
    "date": "2026-12-29",
    "name": "WILMINGTON",
-   "v": 1.26
+   "v": 1.29
   },
   "snow": {
    "date": "2026-12-29",
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-29",
    "name": "GOLD BEACH",
-   "v": 0.24
+   "v": 0.34
   },
   "snow": {
    "date": "2026-12-25",
@@ -442,7 +442,7 @@
   "rain": {
    "date": "2026-12-29",
    "name": "UNION DALE",
-   "v": 0.06
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-29",
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2026-12-29",
-   "name": "NR HOODSPORT",
-   "v": 0.22
+   "name": "NR GREENWATER",
+   "v": 0.24
   },
   "snow": {
    "date": "2026-12-27",
