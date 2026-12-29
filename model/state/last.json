@@ -51,7 +51,7 @@
   "rain": {
    "date": "2026-12-28",
    "name": "NR TRINITY CENTER",
-   "v": 9.2
+   "v": 9.7
   },
   "snow": {
    "date": "2026-12-27",
@@ -123,7 +123,7 @@
   "rain": {
    "date": "2026-12-28",
    "name": "NR WAILUA HOMESTEADS",
-   "v": 0.51
+   "v": 0.53
   }
  },
  "IA": {
@@ -273,8 +273,8 @@
  "MO": {
   "rain": {
    "date": "2026-12-28",
-   "name": "MAITLAND",
-   "v": 0.18
+   "name": "FORT LEONARD WOO",
+   "v": 0.23
   },
   "snow": {
    "date": "2026-12-24",
@@ -308,9 +308,9 @@
  },
  "NC": {
   "rain": {
-   "date": "2026-12-28",
-   "name": "NR ROBBINSVILLE",
-   "v": 2.59
+   "date": "2026-12-29",
+   "name": "NR ANDREWS",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-28",
@@ -344,9 +344,9 @@
  },
  "NH": {
   "rain": {
-   "date": "2026-12-28",
-   "name": "PEASE",
-   "v": 3.38
+   "date": "2026-12-29",
+   "name": "NR COLEBROOK",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-21",
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-28",
    "name": "GOLD BEACH",
-   "v": 1.54
+   "v": 1.56
   },
   "snow": {
    "date": "2026-12-25",
@@ -572,9 +572,9 @@
  },
  "WV": {
   "rain": {
-   "date": "2026-12-28",
-   "name": "HEDGESVILLE",
-   "v": 1.8
+   "date": "2026-12-29",
+   "name": "NR ALDERSON",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-28",
