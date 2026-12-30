@@ -1,9 +1,9 @@
 {
  "AK": {
   "rain": {
-   "date": "2026-12-29",
-   "name": "NR PLEASANT VALLEY",
-   "v": 2.81
+   "date": "2026-12-30",
+   "name": "METLAKATLA",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-28",
@@ -50,8 +50,8 @@
  "CA": {
   "rain": {
    "date": "2026-12-30",
-   "name": "CORRALITOS",
-   "v": 2.48
+   "name": "NR FORT HUNTER LIGGETT",
+   "v": 3.58
   },
   "snow": {
    "date": "2026-12-29",
@@ -74,8 +74,8 @@
  "CT": {
   "rain": {
    "date": "2026-12-30",
-   "name": "DANBURY",
-   "v": 0.06
+   "name": "BRIDGEPORT",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-17",
@@ -86,8 +86,8 @@
  "DE": {
   "rain": {
    "date": "2026-12-30",
-   "name": "HOCKESSIN",
-   "v": 0.09
+   "name": "TOWNSEND",
+   "v": 0.1
   },
   "snow": {
    "date": "2026-03-12",
@@ -200,9 +200,9 @@
  },
  "LA": {
   "rain": {
-   "date": "2026-12-29",
-   "name": "NR DELHI",
-   "v": 0.06
+   "date": "2026-12-30",
+   "name": "NR SORRENTO",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-01-25",
@@ -358,12 +358,12 @@
   "rain": {
    "date": "2026-12-30",
    "name": "MILLSTONE",
-   "v": 0.32
+   "v": 0.39
   },
   "snow": {
    "date": "2026-12-30",
-   "name": "SPARTA",
-   "v": 0.8
+   "name": "WANTAGE TWP",
+   "v": 1.1
   }
  },
  "NM": {
@@ -381,8 +381,8 @@
  "NV": {
   "rain": {
    "date": "2026-12-30",
-   "name": "CARSON CITY",
-   "v": 0.18
+   "name": "GLENBROOK",
+   "v": 0.37
   },
   "snow": {
    "date": "2026-12-29",
@@ -394,7 +394,7 @@
   "rain": {
    "date": "2026-12-30",
    "name": "LAKE PLACID",
-   "v": 0.26
+   "v": 0.3
   },
   "snow": {
    "date": "2026-12-29",
@@ -526,7 +526,7 @@
   "rain": {
    "date": "2026-12-30",
    "name": "WILLIAMSBURG",
-   "v": 0.07
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-29",
@@ -537,8 +537,8 @@
  "VT": {
   "rain": {
    "date": "2026-12-30",
-   "name": "BURLINGTON",
-   "v": 0.2
+   "name": "MORRISVILLE",
+   "v": 0.21
   },
   "snow": {
    "date": "2026-12-29",
