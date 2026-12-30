@@ -213,8 +213,8 @@
  "MA": {
   "rain": {
    "date": "2026-12-30",
-   "name": "NORTH ADAMS",
-   "v": 0.1
+   "name": "DEDHAM",
+   "v": 0.13
   },
   "snow": {
    "date": "2026-12-21",
@@ -358,7 +358,7 @@
   "rain": {
    "date": "2026-12-30",
    "name": "MILLSTONE",
-   "v": 0.7
+   "v": 0.81
   },
   "snow": {
    "date": "2026-12-30",
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2026-12-30",
-   "name": "NR OKANOGAN",
-   "v": 0.37
+   "name": "NR GREENWATER",
+   "v": 0.38
   },
   "snow": {
    "date": "2026-12-27",
