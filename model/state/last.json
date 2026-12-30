@@ -2,8 +2,8 @@
  "AK": {
   "rain": {
    "date": "2026-12-30",
-   "name": "NR HOLLIS",
-   "v": 0.21
+   "name": "NR PLEASANT VALLEY",
+   "v": 0.27
   },
   "snow": {
    "date": "2026-12-28",
@@ -142,12 +142,12 @@
   "rain": {
    "date": "2026-12-30",
    "name": "MC CALL",
-   "v": 0.49
+   "v": 0.5
   },
   "snow": {
    "date": "2026-12-30",
-   "name": "NR HAILEY",
-   "v": 6.0
+   "name": "NR FEATHERVILLE",
+   "v": 8.0
   }
  },
  "IL": {
@@ -309,8 +309,8 @@
  "NC": {
   "rain": {
    "date": "2026-12-30",
-   "name": "BOONE",
-   "v": 0.06
+   "name": "NR FRANKLIN",
+   "v": 0.16
   },
   "snow": {
    "date": "2026-12-30",
@@ -382,7 +382,7 @@
   "rain": {
    "date": "2026-12-30",
    "name": "GLENBROOK",
-   "v": 0.54
+   "v": 0.65
   },
   "snow": {
    "date": "2026-12-29",
@@ -416,9 +416,9 @@
  },
  "OK": {
   "rain": {
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "name": "SEWARD",
-   "v": 0.06
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-23",
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-30",
    "name": "GOLD BEACH",
-   "v": 0.41
+   "v": 0.62
   },
   "snow": {
    "date": "2026-12-25",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-30",
    "name": "NR OKANOGAN",
-   "v": 0.35
+   "v": 0.37
   },
   "snow": {
    "date": "2026-12-27",
