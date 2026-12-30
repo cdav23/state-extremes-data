@@ -55,8 +55,8 @@
   },
   "snow": {
    "date": "2026-12-30",
-   "name": "KIRKWOOD SKI AREA",
-   "v": 20.0
+   "name": "NR TWIN BRIDGES",
+   "v": 32.0
   }
  },
  "CO": {
@@ -526,7 +526,7 @@
   "rain": {
    "date": "2026-12-30",
    "name": "STAFFORD",
-   "v": 0.13
+   "v": 0.14
   },
   "snow": {
    "date": "2026-12-30",
@@ -538,7 +538,7 @@
   "rain": {
    "date": "2026-12-30",
    "name": "BARRE",
-   "v": 0.23
+   "v": 0.24
   },
   "snow": {
    "date": "2026-12-30",
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2026-12-30",
-   "name": "NR GREENWATER",
-   "v": 0.38
+   "name": "CHEWELAH",
+   "v": 0.4
   },
   "snow": {
    "date": "2026-12-27",
