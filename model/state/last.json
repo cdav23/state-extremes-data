@@ -27,7 +27,7 @@
   "rain": {
    "date": "2026-12-30",
    "name": "MAMMOTH SPRING",
-   "v": 0.1
+   "v": 0.11
   },
   "snow": {
    "date": "2026-12-15",
@@ -51,7 +51,7 @@
   "rain": {
    "date": "2026-12-30",
    "name": "NR FORT HUNTER LIGGETT",
-   "v": 7.02
+   "v": 7.26
   },
   "snow": {
    "date": "2026-12-30",
@@ -238,7 +238,7 @@
   "rain": {
    "date": "2026-12-30",
    "name": "NR WOODLAND",
-   "v": 0.36
+   "v": 0.37
   },
   "snow": {
    "date": "2026-12-30",
@@ -274,7 +274,7 @@
   "rain": {
    "date": "2026-12-30",
    "name": "ST. THOMAS",
-   "v": 0.07
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-24",
@@ -286,7 +286,7 @@
   "rain": {
    "date": "2026-12-30",
    "name": "NR REDWOOD",
-   "v": 0.05
+   "v": 0.08
   },
   "snow": {
    "date": "2026-01-24",
@@ -298,7 +298,7 @@
   "rain": {
    "date": "2026-12-30",
    "name": "NR POTOMAC",
-   "v": 0.17
+   "v": 0.19
   },
   "snow": {
    "date": "2026-12-27",
@@ -309,8 +309,8 @@
  "NC": {
   "rain": {
    "date": "2026-12-30",
-   "name": "NR FRANKLIN",
-   "v": 0.24
+   "name": "NR BURNSVILLE",
+   "v": 0.3
   },
   "snow": {
    "date": "2026-12-30",
@@ -382,7 +382,7 @@
   "rain": {
    "date": "2026-12-30",
    "name": "RENO",
-   "v": 1.82
+   "v": 1.88
   },
   "snow": {
    "date": "2026-12-30",
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2026-12-30",
-   "name": "CHEWELAH",
-   "v": 0.6
+   "name": "NR HOODSPORT",
+   "v": 0.7
   },
   "snow": {
    "date": "2026-12-27",
@@ -586,7 +586,7 @@
   "rain": {
    "date": "2026-12-30",
    "name": "NR KELLY",
-   "v": 0.16
+   "v": 0.18
   },
   "snow": {
    "date": "2026-12-28",
