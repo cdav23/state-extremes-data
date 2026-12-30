@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-29",
    "name": "NR PLEASANT VALLEY",
-   "v": 2.57
+   "v": 2.81
   },
   "snow": {
    "date": "2026-12-28",
@@ -50,8 +50,8 @@
  "CA": {
   "rain": {
    "date": "2026-12-30",
-   "name": "NR FORT HUNTER LIGGETT",
-   "v": 1.18
+   "name": "NR MORGAN HILL",
+   "v": 1.3
   },
   "snow": {
    "date": "2026-12-29",
@@ -99,7 +99,7 @@
   "rain": {
    "date": "2026-12-30",
    "name": "LAKEWOOD RANCH",
-   "v": 0.06
+   "v": 0.09
   },
   "snow": {
    "date": "2026-01-18",
@@ -141,8 +141,8 @@
  "ID": {
   "rain": {
    "date": "2026-12-30",
-   "name": "NR PLACERVILLE",
-   "v": 0.08
+   "name": "CAMBRIDGE",
+   "v": 0.2
   },
   "snow": {
    "date": "2026-12-27",
@@ -358,7 +358,7 @@
   "rain": {
    "date": "2026-12-30",
    "name": "MILLSTONE",
-   "v": 0.19
+   "v": 0.25
   },
   "snow": {
    "date": "2026-03-12",
@@ -368,9 +368,9 @@
  },
  "NM": {
   "rain": {
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "name": "NR DULCE",
-   "v": 0.09
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-24",
@@ -380,9 +380,9 @@
  },
  "NV": {
   "rain": {
-   "date": "2026-12-29",
-   "name": "GLENBROOK",
-   "v": 0.58
+   "date": "2026-12-30",
+   "name": "NR WASHOE VALLEY",
+   "v": 0.13
   },
   "snow": {
    "date": "2026-12-29",
@@ -394,7 +394,7 @@
   "rain": {
    "date": "2026-12-30",
    "name": "WILMINGTON",
-   "v": 0.13
+   "v": 0.16
   },
   "snow": {
    "date": "2026-12-29",
@@ -428,9 +428,9 @@
  },
  "OR": {
   "rain": {
-   "date": "2026-12-29",
-   "name": "GOLD BEACH",
-   "v": 1.45
+   "date": "2026-12-30",
+   "name": "NR MONUMENT",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-25",
@@ -441,7 +441,7 @@
  "PA": {
   "rain": {
    "date": "2026-12-30",
-   "name": "LANCASTER",
+   "name": "READING",
    "v": 0.17
   },
   "snow": {
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2026-12-30",
-   "name": "MONROE",
-   "v": 0.07
+   "name": "GRAND COULEE",
+   "v": 0.11
   },
   "snow": {
    "date": "2026-12-27",
