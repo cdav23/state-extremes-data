@@ -146,7 +146,7 @@
   },
   "snow": {
    "date": "2026-12-30",
-   "name": "NR HAILEY",
+   "name": "NR FEATHERVILLE",
    "v": 8.0
   }
  },
@@ -358,7 +358,7 @@
   "rain": {
    "date": "2026-12-30",
    "name": "MILLSTONE",
-   "v": 0.87
+   "v": 0.95
   },
   "snow": {
    "date": "2026-12-30",
@@ -512,9 +512,9 @@
  },
  "UT": {
   "rain": {
-   "date": "2026-12-28",
-   "name": "NR TABIONA",
-   "v": 8.5
+   "date": "2026-12-30",
+   "name": "NR HOWELL",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-23",
