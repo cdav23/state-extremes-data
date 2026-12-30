@@ -141,8 +141,8 @@
  "ID": {
   "rain": {
    "date": "2026-12-30",
-   "name": "SUN VALLEY",
-   "v": 0.84
+   "name": "HAILEY",
+   "v": 0.9
   },
   "snow": {
    "date": "2026-12-30",
@@ -309,7 +309,7 @@
  "NC": {
   "rain": {
    "date": "2026-12-30",
-   "name": "NR BREVARD",
+   "name": "NR FRANKLIN",
    "v": 0.24
   },
   "snow": {
