@@ -140,9 +140,9 @@
  },
  "ID": {
   "rain": {
-   "date": "2026-12-29",
-   "name": "PLACERVILLE",
-   "v": 0.28
+   "date": "2026-12-30",
+   "name": "CAMBRIDGE",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-27",
@@ -308,9 +308,9 @@
  },
  "NC": {
   "rain": {
-   "date": "2026-12-29",
-   "name": "NR ANDREWS",
-   "v": 0.23
+   "date": "2026-12-30",
+   "name": "WASHINGTON",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-29",
@@ -358,7 +358,7 @@
   "rain": {
    "date": "2026-12-30",
    "name": "MILLSTONE",
-   "v": 0.13
+   "v": 0.19
   },
   "snow": {
    "date": "2026-03-12",
@@ -394,7 +394,7 @@
   "rain": {
    "date": "2026-12-30",
    "name": "WILMINGTON",
-   "v": 0.08
+   "v": 0.13
   },
   "snow": {
    "date": "2026-12-29",
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-29",
    "name": "GOLD BEACH",
-   "v": 1.4
+   "v": 1.45
   },
   "snow": {
    "date": "2026-12-25",
@@ -500,9 +500,9 @@
  },
  "TX": {
   "rain": {
-   "date": "2026-12-29",
-   "name": "SAN ANTONIO",
-   "v": 0.2
+   "date": "2026-12-30",
+   "name": "SHAVANO PARK",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-24",
