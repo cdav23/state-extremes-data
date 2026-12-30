@@ -110,8 +110,8 @@
  "GA": {
   "rain": {
    "date": "2026-12-30",
-   "name": "NR NEWTON",
-   "v": 0.07
+   "name": "TIFTON",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-28",
@@ -122,7 +122,7 @@
  "HI": {
   "rain": {
    "date": "2026-12-30",
-   "name": "MILILANI MAUKA",
+   "name": "AHUIMANU",
    "v": 0.09
   }
  },
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-30",
    "name": "GOLD BEACH",
-   "v": 1.0
+   "v": 1.04
   },
   "snow": {
    "date": "2026-12-25",
@@ -525,8 +525,8 @@
  "VA": {
   "rain": {
    "date": "2026-12-30",
-   "name": "STAFFORD",
-   "v": 0.16
+   "name": "NR LURAY",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-30",
@@ -584,9 +584,9 @@
  },
  "WY": {
   "rain": {
-   "date": "2026-12-29",
-   "name": "NR ALTA",
-   "v": 0.19
+   "date": "2026-12-30",
+   "name": "NR KELLY",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-28",
