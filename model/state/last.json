@@ -26,7 +26,7 @@
  "AR": {
   "rain": {
    "date": "2026-12-30",
-   "name": "MARIANNA",
+   "name": "BULL SHOALS",
    "v": 0.05
   },
   "snow": {
@@ -297,8 +297,8 @@
  "MT": {
   "rain": {
    "date": "2026-12-30",
-   "name": "WEST YELLOWSTONE",
-   "v": 0.05
+   "name": "LIBBY",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-27",
@@ -357,8 +357,8 @@
  "NJ": {
   "rain": {
    "date": "2026-12-30",
-   "name": "MILLSTONE",
-   "v": 0.95
+   "name": "VAUXHALL",
+   "v": 0.24
   },
   "snow": {
    "date": "2026-12-30",
@@ -514,7 +514,7 @@
   "rain": {
    "date": "2026-12-30",
    "name": "NR HOWELL",
-   "v": 0.06
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-23",
@@ -525,8 +525,8 @@
  "VA": {
   "rain": {
    "date": "2026-12-30",
-   "name": "NR LURAY",
-   "v": 0.09
+   "name": "WILLIAMSBURG",
+   "v": 0.15
   },
   "snow": {
    "date": "2026-12-30",
