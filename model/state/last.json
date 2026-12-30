@@ -2,8 +2,8 @@
  "AK": {
   "rain": {
    "date": "2026-12-30",
-   "name": "WHALE PASS",
-   "v": 0.1
+   "name": "NR PLEASANT VALLEY",
+   "v": 0.19
   },
   "snow": {
    "date": "2026-12-28",
@@ -51,7 +51,7 @@
   "rain": {
    "date": "2026-12-30",
    "name": "NR FORT HUNTER LIGGETT",
-   "v": 5.2
+   "v": 5.99
   },
   "snow": {
    "date": "2026-12-29",
@@ -123,7 +123,7 @@
   "rain": {
    "date": "2026-12-30",
    "name": "NR WAILUA HOMESTEADS",
-   "v": 0.06
+   "v": 0.08
   }
  },
  "IA": {
@@ -382,7 +382,7 @@
   "rain": {
    "date": "2026-12-30",
    "name": "GLENBROOK",
-   "v": 0.51
+   "v": 0.54
   },
   "snow": {
    "date": "2026-12-29",
@@ -406,7 +406,7 @@
   "rain": {
    "date": "2026-12-30",
    "name": "LEESBURG",
-   "v": 0.05
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-19",
@@ -446,8 +446,8 @@
   },
   "snow": {
    "date": "2026-12-30",
-   "name": "NR OHIOPYLE",
-   "v": 1.0
+   "name": "NR TELFORD",
+   "v": 1.5
   }
  },
  "RI": {
@@ -529,9 +529,9 @@
    "v": 0.1
   },
   "snow": {
-   "date": "2026-12-29",
-   "name": "NR CHRISTIANSBURG",
-   "v": 18.0
+   "date": "2026-12-30",
+   "name": "NR COVINGTON CITY",
+   "v": 15.0
   }
  },
  "VT": {
@@ -542,8 +542,8 @@
   },
   "snow": {
    "date": "2026-12-30",
-   "name": "WINOOSKI",
-   "v": 6.0
+   "name": "NORTHFIELD",
+   "v": 8.0
   }
  },
  "WA": {
