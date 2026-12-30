@@ -213,8 +213,8 @@
  "MA": {
   "rain": {
    "date": "2026-12-30",
-   "name": "NORTH ADAMS",
-   "v": 0.1
+   "name": "PETERSHAM",
+   "v": 0.11
   },
   "snow": {
    "date": "2026-12-21",
@@ -284,9 +284,9 @@
  },
  "MS": {
   "rain": {
-   "date": "2026-12-29",
-   "name": "NR CHALYBEATE",
-   "v": 0.09
+   "date": "2026-12-30",
+   "name": "NR REDWOOD",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-01-24",
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2026-12-30",
-   "name": "NR DAVENPORT",
-   "v": 0.43
+   "name": "CHEWELAH",
+   "v": 0.5
   },
   "snow": {
    "date": "2026-12-27",
@@ -586,7 +586,7 @@
   "rain": {
    "date": "2026-12-30",
    "name": "NR KELLY",
-   "v": 0.07
+   "v": 0.11
   },
   "snow": {
    "date": "2026-12-28",
