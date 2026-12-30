@@ -49,9 +49,9 @@
  },
  "CA": {
   "rain": {
-   "date": "2026-12-29",
-   "name": "NR TRINITY CENTER",
-   "v": 24.67
+   "date": "2026-12-30",
+   "name": "NR FORT HUNTER LIGGETT",
+   "v": 1.18
   },
   "snow": {
    "date": "2026-12-29",
@@ -123,7 +123,7 @@
   "rain": {
    "date": "2026-12-29",
    "name": "NR WAIMEA",
-   "v": 1.66
+   "v": 1.68
   }
  },
  "IA": {
@@ -141,8 +141,8 @@
  "ID": {
   "rain": {
    "date": "2026-12-30",
-   "name": "CAMBRIDGE",
-   "v": 0.06
+   "name": "NR PLACERVILLE",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-27",
@@ -442,7 +442,7 @@
   "rain": {
    "date": "2026-12-30",
    "name": "LANCASTER",
-   "v": 0.16
+   "v": 0.17
   },
   "snow": {
    "date": "2026-12-29",
@@ -538,7 +538,7 @@
   "rain": {
    "date": "2026-12-30",
    "name": "BURLINGTON",
-   "v": 0.09
+   "v": 0.14
   },
   "snow": {
    "date": "2026-12-29",
@@ -548,9 +548,9 @@
  },
  "WA": {
   "rain": {
-   "date": "2026-12-29",
-   "name": "NR HOODSPORT",
-   "v": 1.57
+   "date": "2026-12-30",
+   "name": "MONROE",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-27",
@@ -574,7 +574,7 @@
   "rain": {
    "date": "2026-12-30",
    "name": "GARY",
-   "v": 0.06
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-29",
