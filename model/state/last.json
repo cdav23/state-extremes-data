@@ -392,9 +392,9 @@
  },
  "NY": {
   "rain": {
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "name": "WILMINGTON",
-   "v": 1.37
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-29",
@@ -441,8 +441,8 @@
  "PA": {
   "rain": {
    "date": "2026-12-30",
-   "name": "LANCASTER",
-   "v": 0.13
+   "name": "READING",
+   "v": 0.14
   },
   "snow": {
    "date": "2026-12-29",
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2026-12-29",
-   "name": "QUILCENE",
-   "v": 1.51
+   "name": "NR HOODSPORT",
+   "v": 1.57
   },
   "snow": {
    "date": "2026-12-27",
