@@ -51,7 +51,7 @@
   "rain": {
    "date": "2026-12-30",
    "name": "NR FORT HUNTER LIGGETT",
-   "v": 3.58
+   "v": 4.49
   },
   "snow": {
    "date": "2026-12-29",
@@ -382,7 +382,7 @@
   "rain": {
    "date": "2026-12-30",
    "name": "GLENBROOK",
-   "v": 0.37
+   "v": 0.44
   },
   "snow": {
    "date": "2026-12-29",
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-30",
    "name": "GOLD BEACH",
-   "v": 0.16
+   "v": 0.17
   },
   "snow": {
    "date": "2026-12-25",
@@ -541,9 +541,9 @@
    "v": 0.17
   },
   "snow": {
-   "date": "2026-12-29",
-   "name": "NR GIFFORD WOODS STATE",
-   "v": 11.0
+   "date": "2026-12-30",
+   "name": "WINOOSKI",
+   "v": 6.0
   }
  },
  "WA": {
@@ -573,8 +573,8 @@
  "WV": {
   "rain": {
    "date": "2026-12-30",
-   "name": "GARY",
-   "v": 0.08
+   "name": "NR INWOOD",
+   "v": 0.12
   },
   "snow": {
    "date": "2026-12-30",
