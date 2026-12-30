@@ -62,8 +62,8 @@
  "CO": {
   "rain": {
    "date": "2026-12-30",
-   "name": "NR LYONS",
-   "v": 0.08
+   "name": "LOGHILL VILLAGE",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-26",
@@ -99,7 +99,7 @@
   "rain": {
    "date": "2026-12-30",
    "name": "NR KEY LARGO",
-   "v": 0.15
+   "v": 0.16
   },
   "snow": {
    "date": "2026-01-18",
@@ -514,7 +514,7 @@
   "rain": {
    "date": "2026-12-30",
    "name": "NR TABIONA",
-   "v": 2.4
+   "v": 2.5
   },
   "snow": {
    "date": "2026-12-23",
