@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-30",
    "name": "NR HOLLIS",
-   "v": 0.46
+   "v": 0.47
   },
   "snow": {
    "date": "2026-12-28",
@@ -51,7 +51,7 @@
   "rain": {
    "date": "2026-12-30",
    "name": "NR FORT HUNTER LIGGETT",
-   "v": 6.27
+   "v": 6.47
   },
   "snow": {
    "date": "2026-12-30",
@@ -99,7 +99,7 @@
   "rain": {
    "date": "2026-12-30",
    "name": "NR KEY LARGO",
-   "v": 0.07
+   "v": 0.11
   },
   "snow": {
    "date": "2026-01-18",
@@ -129,8 +129,8 @@
  "IA": {
   "rain": {
    "date": "2026-12-30",
-   "name": "PALO",
-   "v": 0.06
+   "name": "WINDSOR HEIGHTS",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-24",
@@ -176,9 +176,9 @@
  },
  "KS": {
   "rain": {
-   "date": "2026-12-28",
+   "date": "2026-12-30",
    "name": "TORONTO",
-   "v": 0.08
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-24",
@@ -238,7 +238,7 @@
   "rain": {
    "date": "2026-12-30",
    "name": "NR WOODLAND",
-   "v": 0.19
+   "v": 0.23
   },
   "snow": {
    "date": "2026-12-30",
@@ -310,7 +310,7 @@
   "rain": {
    "date": "2026-12-30",
    "name": "NR LANSING",
-   "v": 0.24
+   "v": 0.32
   },
   "snow": {
    "date": "2026-12-30",
@@ -382,7 +382,7 @@
   "rain": {
    "date": "2026-12-30",
    "name": "RENO",
-   "v": 1.41
+   "v": 1.56
   },
   "snow": {
    "date": "2026-12-30",
@@ -489,8 +489,8 @@
  "TN": {
   "rain": {
    "date": "2026-12-30",
-   "name": "UNICOI",
-   "v": 0.07
+   "name": "NR MOUNTAIN CITY",
+   "v": 0.11
   },
   "snow": {
    "date": "2026-12-28",
@@ -538,7 +538,7 @@
   "rain": {
    "date": "2026-12-30",
    "name": "BARRE",
-   "v": 0.25
+   "v": 0.26
   },
   "snow": {
    "date": "2026-12-30",
@@ -573,7 +573,7 @@
  "WV": {
   "rain": {
    "date": "2026-12-30",
-   "name": "NR PETERSBURG",
+   "name": "NR PAW PAW",
    "v": 0.16
   },
   "snow": {
