@@ -98,8 +98,8 @@
  "FL": {
   "rain": {
    "date": "2026-12-29",
-   "name": "LAKEWOOD RANCH",
-   "v": 0.06
+   "name": "INGLIS",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-01-18",
@@ -164,9 +164,9 @@
  },
  "IN": {
   "rain": {
-   "date": "2026-12-27",
-   "name": "WINSLOW",
-   "v": 0.44
+   "date": "2026-12-29",
+   "name": "FORT WAYNE",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-16",
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-29",
    "name": "GOLD BEACH",
-   "v": 1.33
+   "v": 1.4
   },
   "snow": {
    "date": "2026-12-25",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-29",
    "name": "NR NEILTON",
-   "v": 1.2
+   "v": 1.33
   },
   "snow": {
    "date": "2026-12-27",
