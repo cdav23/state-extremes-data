@@ -110,8 +110,8 @@
  "GA": {
   "rain": {
    "date": "2026-12-30",
-   "name": "TIFTON",
-   "v": 0.09
+   "name": "NR NEWTON",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-28",
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-30",
    "name": "NR BARVIEW",
-   "v": 1.11
+   "v": 1.17
   },
   "snow": {
    "date": "2026-12-25",
@@ -573,8 +573,8 @@
  "WV": {
   "rain": {
    "date": "2026-12-30",
-   "name": "DAVIS",
-   "v": 0.22
+   "name": "NR PETERSBURG",
+   "v": 0.16
   },
   "snow": {
    "date": "2026-12-30",
