@@ -141,8 +141,8 @@
  "ID": {
   "rain": {
    "date": "2026-12-30",
-   "name": "LOST RIVER",
-   "v": 1.21
+   "name": "NR LOST RIVER",
+   "v": 1.22
   },
   "snow": {
    "date": "2026-12-30",
@@ -586,7 +586,7 @@
   "rain": {
    "date": "2026-12-30",
    "name": "NR KELLY",
-   "v": 0.4
+   "v": 0.47
   },
   "snow": {
    "date": "2026-12-28",
