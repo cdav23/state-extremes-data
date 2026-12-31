@@ -51,7 +51,7 @@
   "rain": {
    "date": "2026-12-30",
    "name": "NR FORT HUNTER LIGGETT",
-   "v": 7.34
+   "v": 7.38
   },
   "snow": {
    "date": "2026-12-30",
@@ -142,7 +142,7 @@
   "rain": {
    "date": "2026-12-30",
    "name": "HAILEY",
-   "v": 0.92
+   "v": 0.93
   },
   "snow": {
    "date": "2026-12-30",
@@ -242,8 +242,8 @@
   },
   "snow": {
    "date": "2026-12-30",
-   "name": "NR FORT KENT",
-   "v": 10.0
+   "name": "NR COOPER",
+   "v": 13.0
   }
  },
  "MI": {
