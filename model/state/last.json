@@ -51,7 +51,7 @@
   "rain": {
    "date": "2026-12-31",
    "name": "LONG BEACH",
-   "v": 7.76
+   "v": 7.77
   },
   "snow": {
    "date": "2026-12-31",
@@ -129,8 +129,8 @@
  "IA": {
   "rain": {
    "date": "2026-12-31",
-   "name": "CHARLES CITY",
-   "v": 0.05
+   "name": "NEW PROVIDENCE",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-24",
@@ -261,8 +261,8 @@
  "MN": {
   "rain": {
    "date": "2026-12-31",
-   "name": "ELBA",
-   "v": 0.08
+   "name": "NR GRAND MARAIS",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-25",
@@ -274,7 +274,7 @@
   "rain": {
    "date": "2026-12-31",
    "name": "ST. THOMAS",
-   "v": 0.08
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-24",
@@ -286,7 +286,7 @@
   "rain": {
    "date": "2026-12-31",
    "name": "BATESVILLE",
-   "v": 0.06
+   "v": 0.09
   },
   "snow": {
    "date": "2026-01-24",
@@ -309,7 +309,7 @@
  "NC": {
   "rain": {
    "date": "2026-12-31",
-   "name": "NR BURNSVILLE",
+   "name": "BOONE",
    "v": 0.24
   },
   "snow": {
@@ -382,7 +382,7 @@
   "rain": {
    "date": "2026-12-31",
    "name": "GLENBROOK",
-   "v": 1.57
+   "v": 1.61
   },
   "snow": {
    "date": "2026-12-31",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-31",
    "name": "NR IONE",
-   "v": 0.46
+   "v": 0.52
   },
   "snow": {
    "date": "2026-12-27",
