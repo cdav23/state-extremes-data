@@ -301,9 +301,9 @@
    "v": 0.19
   },
   "snow": {
-   "date": "2026-12-27",
-   "name": "NR CHARLOS HEIGHTS",
-   "v": 2.5
+   "date": "2026-12-31",
+   "name": "NR EAST PORTAL",
+   "v": 6.0
   }
  },
  "NC": {
@@ -382,7 +382,7 @@
   "rain": {
    "date": "2026-12-31",
    "name": "MOUNT CHARLESTON",
-   "v": 0.33
+   "v": 0.39
   },
   "snow": {
    "date": "2026-12-30",
