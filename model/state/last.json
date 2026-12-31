@@ -27,7 +27,7 @@
   "rain": {
    "date": "2026-12-30",
    "name": "MAMMOTH SPRING",
-   "v": 0.14
+   "v": 0.15
   },
   "snow": {
    "date": "2026-12-15",
@@ -50,8 +50,8 @@
  "CA": {
   "rain": {
    "date": "2026-12-30",
-   "name": "NR CARTAGO",
-   "v": 8.25
+   "name": "NR FORT HUNTER LIGGETT",
+   "v": 7.46
   },
   "snow": {
    "date": "2026-12-30",
@@ -141,7 +141,7 @@
  "ID": {
   "rain": {
    "date": "2026-12-30",
-   "name": "LOST RIVER",
+   "name": "NR LOST RIVER",
    "v": 1.03
   },
   "snow": {
@@ -309,8 +309,8 @@
  "NC": {
   "rain": {
    "date": "2026-12-30",
-   "name": "NR BURNSVILLE",
-   "v": 0.3
+   "name": "NR LANSING",
+   "v": 0.37
   },
   "snow": {
    "date": "2026-12-30",
@@ -586,7 +586,7 @@
   "rain": {
    "date": "2026-12-30",
    "name": "NR KELLY",
-   "v": 0.22
+   "v": 0.25
   },
   "snow": {
    "date": "2026-12-28",
