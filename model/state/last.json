@@ -51,7 +51,7 @@
   "rain": {
    "date": "2026-12-31",
    "name": "NR FILLMORE",
-   "v": 2.44
+   "v": 2.49
   },
   "snow": {
    "date": "2026-12-30",
@@ -121,9 +121,9 @@
  },
  "HI": {
   "rain": {
-   "date": "2026-12-30",
-   "name": "KAAAWA",
-   "v": 0.17
+   "date": "2026-12-31",
+   "name": "NR WAILUA HOMESTEADS",
+   "v": 0.05
   }
  },
  "IA": {
@@ -145,9 +145,9 @@
    "v": 0.33
   },
   "snow": {
-   "date": "2026-12-30",
-   "name": "BELLEVUE",
-   "v": 10.0
+   "date": "2026-12-31",
+   "name": "POCATELLO AIRPORT",
+   "v": 2.8
   }
  },
  "IL": {
@@ -382,7 +382,7 @@
   "rain": {
    "date": "2026-12-31",
    "name": "MOUNT CHARLESTON",
-   "v": 0.24
+   "v": 0.33
   },
   "snow": {
    "date": "2026-12-30",
@@ -429,8 +429,8 @@
  "OR": {
   "rain": {
    "date": "2026-12-31",
-   "name": "NORTH BEND",
-   "v": 0.35
+   "name": "TURNER",
+   "v": 0.38
   },
   "snow": {
    "date": "2026-12-25",
@@ -514,7 +514,7 @@
   "rain": {
    "date": "2026-12-31",
    "name": "NR ALTAMONT",
-   "v": 0.11
+   "v": 0.15
   },
   "snow": {
    "date": "2026-12-23",
