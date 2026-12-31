@@ -50,13 +50,13 @@
  "CA": {
   "rain": {
    "date": "2026-12-31",
-   "name": "CAMARILLO",
-   "v": 4.02
+   "name": "FILLMORE",
+   "v": 4.34
   },
   "snow": {
    "date": "2026-12-31",
-   "name": "NR NORTHSTAR SKI BASE",
-   "v": 17.0
+   "name": "NR SODA SPRINGS",
+   "v": 19.5
   }
  },
  "CO": {
@@ -98,8 +98,8 @@
  "FL": {
   "rain": {
    "date": "2026-12-31",
-   "name": "ROEVILLE",
-   "v": 0.06
+   "name": "WEST PALM BEACH",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-01-18",
@@ -111,7 +111,7 @@
   "rain": {
    "date": "2026-12-31",
    "name": "TIFTON",
-   "v": 0.07
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-28",
@@ -286,7 +286,7 @@
   "rain": {
    "date": "2026-12-31",
    "name": "NR COLLINS",
-   "v": 0.07
+   "v": 0.09
   },
   "snow": {
    "date": "2026-01-24",
