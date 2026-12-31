@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-30",
    "name": "NR PLEASANT VALLEY",
-   "v": 1.57
+   "v": 2.51
   },
   "snow": {
    "date": "2026-12-28",
@@ -99,7 +99,7 @@
   "rain": {
    "date": "2026-12-30",
    "name": "POMPANO BEACH",
-   "v": 0.23
+   "v": 0.27
   },
   "snow": {
    "date": "2026-01-18",
@@ -146,15 +146,15 @@
   },
   "snow": {
    "date": "2026-12-30",
-   "name": "NR FEATHERVILLE",
-   "v": 8.0
+   "name": "MACKAY",
+   "v": 8.5
   }
  },
  "IL": {
   "rain": {
-   "date": "2026-12-28",
-   "name": "LONDON MILLS",
-   "v": 0.06
+   "date": "2026-12-30",
+   "name": "STERLING ROCKFAL",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-17",
@@ -322,7 +322,7 @@
   "rain": {
    "date": "2026-12-30",
    "name": "DEVILS LAKE",
-   "v": 0.05
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-06",
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-30",
    "name": "NORTH BEND",
-   "v": 1.37
+   "v": 1.38
   },
   "snow": {
    "date": "2026-12-25",
@@ -476,9 +476,9 @@
  },
  "SD": {
   "rain": {
-   "date": "2026-12-27",
-   "name": "PINE RIDGE",
-   "v": 0.08
+   "date": "2026-12-30",
+   "name": "BROOKINGS",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-28",
@@ -526,7 +526,7 @@
   "rain": {
    "date": "2026-12-30",
    "name": "WILLIAMSBURG",
-   "v": 0.2
+   "v": 0.21
   },
   "snow": {
    "date": "2026-12-30",
