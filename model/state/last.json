@@ -50,8 +50,8 @@
  "CA": {
   "rain": {
    "date": "2026-12-31",
-   "name": "NR FILLMORE",
-   "v": 2.49
+   "name": "FILLMORE",
+   "v": 2.63
   },
   "snow": {
    "date": "2026-12-30",
@@ -122,7 +122,7 @@
  "HI": {
   "rain": {
    "date": "2026-12-31",
-   "name": "NR WAILUA HOMESTEADS",
+   "name": "HAIKU-PAUWELA",
    "v": 0.05
   }
  },
