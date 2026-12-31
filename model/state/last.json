@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-31",
    "name": "PORTAGE GLACIER CENTER",
-   "v": 0.12
+   "v": 0.16
   },
   "snow": {
    "date": "2026-12-30",
@@ -142,7 +142,7 @@
   "rain": {
    "date": "2026-12-31",
    "name": "NR AMMON",
-   "v": 0.3
+   "v": 0.33
   },
   "snow": {
    "date": "2026-12-30",
@@ -238,7 +238,7 @@
   "rain": {
    "date": "2026-12-31",
    "name": "NR EAGLE LAKE",
-   "v": 0.06
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-31",
@@ -297,8 +297,8 @@
  "MT": {
   "rain": {
    "date": "2026-12-31",
-   "name": "NR WHITE HAVEN",
-   "v": 0.1
+   "name": "NR SNOWSLIP",
+   "v": 0.14
   },
   "snow": {
    "date": "2026-12-27",
@@ -368,9 +368,9 @@
  },
  "NM": {
   "rain": {
-   "date": "2026-12-30",
+   "date": "2026-12-31",
    "name": "NR DULCE",
-   "v": 0.05
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-24",
@@ -382,7 +382,7 @@
   "rain": {
    "date": "2026-12-31",
    "name": "MOUNT CHARLESTON",
-   "v": 0.16
+   "v": 0.24
   },
   "snow": {
    "date": "2026-12-30",
@@ -429,8 +429,8 @@
  "OR": {
   "rain": {
    "date": "2026-12-31",
-   "name": "TURNER",
-   "v": 0.26
+   "name": "NORTH BEND",
+   "v": 0.33
   },
   "snow": {
    "date": "2026-12-25",
@@ -513,8 +513,8 @@
  "UT": {
   "rain": {
    "date": "2026-12-31",
-   "name": "INTERLAKEN",
-   "v": 0.07
+   "name": "NR SNOWVILLE",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-23",
@@ -526,7 +526,7 @@
   "rain": {
    "date": "2026-12-31",
    "name": "WILLIAMSBURG",
-   "v": 0.05
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-30",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-31",
    "name": "QUILLAYUTE STATE",
-   "v": 0.18
+   "v": 0.19
   },
   "snow": {
    "date": "2026-12-27",
