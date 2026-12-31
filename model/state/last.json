@@ -61,9 +61,9 @@
  },
  "CO": {
   "rain": {
-   "date": "2026-12-30",
-   "name": "LOGHILL VILLAGE",
-   "v": 0.1
+   "date": "2026-12-31",
+   "name": "NR LYONS",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-26",
@@ -128,9 +128,9 @@
  },
  "IA": {
   "rain": {
-   "date": "2026-12-30",
-   "name": "WINDSOR HEIGHTS",
-   "v": 0.09
+   "date": "2026-12-31",
+   "name": "PALO",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-24",
@@ -146,8 +146,8 @@
   },
   "snow": {
    "date": "2026-12-31",
-   "name": "POCATELLO AIRPORT",
-   "v": 2.8
+   "name": "NR SODA SPRINGS",
+   "v": 8.0
   }
  },
  "IL": {
@@ -502,7 +502,7 @@
   "rain": {
    "date": "2026-12-31",
    "name": "LAREDO",
-   "v": 0.05
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-24",
@@ -573,8 +573,8 @@
  "WV": {
   "rain": {
    "date": "2026-12-31",
-   "name": "ADRIAN",
-   "v": 0.12
+   "name": "FLATWOODS",
+   "v": 0.13
   },
   "snow": {
    "date": "2026-12-30",
