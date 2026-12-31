@@ -51,7 +51,7 @@
   "rain": {
    "date": "2026-12-30",
    "name": "NR FORT HUNTER LIGGETT",
-   "v": 7.46
+   "v": 7.54
   },
   "snow": {
    "date": "2026-12-30",
@@ -141,8 +141,8 @@
  "ID": {
   "rain": {
    "date": "2026-12-30",
-   "name": "NR LOST RIVER",
-   "v": 1.03
+   "name": "LOST RIVER",
+   "v": 1.1
   },
   "snow": {
    "date": "2026-12-30",
