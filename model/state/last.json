@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-30",
    "name": "NR PLEASANT VALLEY",
-   "v": 3.13
+   "v": 3.28
   },
   "snow": {
    "date": "2026-12-30",
@@ -51,7 +51,7 @@
   "rain": {
    "date": "2026-12-30",
    "name": "NR FORT HUNTER LIGGETT",
-   "v": 7.54
+   "v": 8.05
   },
   "snow": {
    "date": "2026-12-30",
@@ -142,7 +142,7 @@
   "rain": {
    "date": "2026-12-30",
    "name": "LOST RIVER",
-   "v": 1.1
+   "v": 1.18
   },
   "snow": {
    "date": "2026-12-30",
@@ -297,8 +297,8 @@
  "MT": {
   "rain": {
    "date": "2026-12-30",
-   "name": "NR POTOMAC",
-   "v": 0.19
+   "name": "NR SUPERIOR",
+   "v": 0.2
   },
   "snow": {
    "date": "2026-12-27",
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-30",
    "name": "NORTH BEND",
-   "v": 1.57
+   "v": 1.74
   },
   "snow": {
    "date": "2026-12-25",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-30",
    "name": "NR HOODSPORT",
-   "v": 0.92
+   "v": 1.0
   },
   "snow": {
    "date": "2026-12-27",
