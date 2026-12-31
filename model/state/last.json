@@ -51,7 +51,7 @@
   "rain": {
    "date": "2026-12-31",
    "name": "FILLMORE",
-   "v": 3.08
+   "v": 3.49
   },
   "snow": {
    "date": "2026-12-30",
@@ -122,8 +122,8 @@
  "HI": {
   "rain": {
    "date": "2026-12-31",
-   "name": "NR WAILUA HOMESTEADS",
-   "v": 0.09
+   "name": "HAIKU-PAUWELA",
+   "v": 0.12
   }
  },
  "IA": {
@@ -272,9 +272,9 @@
  },
  "MO": {
   "rain": {
-   "date": "2026-12-30",
+   "date": "2026-12-31",
    "name": "ST. THOMAS",
-   "v": 0.09
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-24",
@@ -525,8 +525,8 @@
  "VA": {
   "rain": {
    "date": "2026-12-31",
-   "name": "WILLIAMSBURG",
-   "v": 0.09
+   "name": "STAFFORD",
+   "v": 0.1
   },
   "snow": {
    "date": "2026-12-30",
