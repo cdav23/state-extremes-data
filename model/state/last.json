@@ -50,8 +50,8 @@
  "CA": {
   "rain": {
    "date": "2026-12-31",
-   "name": "NR LAKE NACIMIENTO",
-   "v": 0.89
+   "name": "NR SANTA PAULA",
+   "v": 0.91
   },
   "snow": {
    "date": "2026-12-30",
@@ -142,7 +142,7 @@
   "rain": {
    "date": "2026-12-31",
    "name": "IDAHO FALLS",
-   "v": 0.17
+   "v": 0.19
   },
   "snow": {
    "date": "2026-12-30",
@@ -236,9 +236,9 @@
  },
  "ME": {
   "rain": {
-   "date": "2026-12-30",
-   "name": "NR WOODLAND",
-   "v": 0.38
+   "date": "2026-12-31",
+   "name": "NR EAGLE LAKE",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-31",
@@ -248,9 +248,9 @@
  },
  "MI": {
   "rain": {
-   "date": "2026-12-30",
+   "date": "2026-12-31",
    "name": "PORT HOPE",
-   "v": 0.09
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-25",
@@ -309,8 +309,8 @@
  "NC": {
   "rain": {
    "date": "2026-12-31",
-   "name": "HAYESVILLE",
-   "v": 0.08
+   "name": "BOONE",
+   "v": 0.12
   },
   "snow": {
    "date": "2026-12-30",
@@ -381,8 +381,8 @@
  "NV": {
   "rain": {
    "date": "2026-12-31",
-   "name": "RENO",
-   "v": 0.09
+   "name": "NR CARLIN",
+   "v": 0.12
   },
   "snow": {
    "date": "2026-12-30",
@@ -429,8 +429,8 @@
  "OR": {
   "rain": {
    "date": "2026-12-31",
-   "name": "AUMSVILLE",
-   "v": 0.07
+   "name": "EUGENE",
+   "v": 0.17
   },
   "snow": {
    "date": "2026-12-25",
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2026-12-31",
-   "name": "FORKS",
-   "v": 0.07
+   "name": "QUILLAYUTE STATE",
+   "v": 0.15
   },
   "snow": {
    "date": "2026-12-27",
@@ -572,9 +572,9 @@
  },
  "WV": {
   "rain": {
-   "date": "2026-12-30",
-   "name": "NR PAW PAW",
-   "v": 0.24
+   "date": "2026-12-31",
+   "name": "DAVIS",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-30",
