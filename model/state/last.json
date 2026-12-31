@@ -50,8 +50,8 @@
  "CA": {
   "rain": {
    "date": "2026-12-30",
-   "name": "NR FORT HUNTER LIGGETT",
-   "v": 7.38
+   "name": "NR CARTAGO",
+   "v": 8.25
   },
   "snow": {
    "date": "2026-12-30",
@@ -586,7 +586,7 @@
   "rain": {
    "date": "2026-12-30",
    "name": "NR KELLY",
-   "v": 0.2
+   "v": 0.22
   },
   "snow": {
    "date": "2026-12-28",
