@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-31",
    "name": "PORTAGE GLACIER CENTER",
-   "v": 0.41
+   "v": 0.45
   },
   "snow": {
    "date": "2026-12-30",
@@ -54,9 +54,9 @@
    "v": 3.79
   },
   "snow": {
-   "date": "2026-12-30",
-   "name": "NR TWIN BRIDGES",
-   "v": 32.0
+   "date": "2026-12-31",
+   "name": "NR NORTHSTAR SKI BASE",
+   "v": 17.0
   }
  },
  "CO": {
@@ -111,7 +111,7 @@
   "rain": {
    "date": "2026-12-31",
    "name": "TIFTON",
-   "v": 0.06
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-28",
@@ -249,8 +249,8 @@
  "MI": {
   "rain": {
    "date": "2026-12-31",
-   "name": "PORT HOPE",
-   "v": 0.08
+   "name": "HOUGHTON LAKE",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-25",
@@ -385,9 +385,9 @@
    "v": 0.58
   },
   "snow": {
-   "date": "2026-12-30",
-   "name": "NR INCLINE VILLAGE",
-   "v": 15.0
+   "date": "2026-12-31",
+   "name": "DIAMOND PEAK SKI BASE",
+   "v": 30.0
   }
  },
  "NY": {
@@ -526,7 +526,7 @@
   "rain": {
    "date": "2026-12-31",
    "name": "STAFFORD",
-   "v": 0.12
+   "v": 0.13
   },
   "snow": {
    "date": "2026-12-30",
@@ -573,8 +573,8 @@
  "WV": {
   "rain": {
    "date": "2026-12-31",
-   "name": "DAVIS",
-   "v": 0.14
+   "name": "FLATWOODS",
+   "v": 0.1
   },
   "snow": {
    "date": "2026-12-30",
