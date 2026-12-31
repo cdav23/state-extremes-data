@@ -142,7 +142,7 @@
   "rain": {
    "date": "2026-12-31",
    "name": "POCATELLO",
-   "v": 0.41
+   "v": 0.43
   },
   "snow": {
    "date": "2026-12-31",
@@ -250,7 +250,7 @@
   "rain": {
    "date": "2026-12-31",
    "name": "SAULT STE MARIE",
-   "v": 0.11
+   "v": 0.12
   },
   "snow": {
    "date": "2026-12-25",
@@ -429,8 +429,8 @@
  "OR": {
   "rain": {
    "date": "2026-12-31",
-   "name": "O'BRIEN",
-   "v": 0.78
+   "name": "NR NESIKA BEACH",
+   "v": 0.85
   },
   "snow": {
    "date": "2026-12-31",
@@ -525,7 +525,7 @@
  "VA": {
   "rain": {
    "date": "2026-12-31",
-   "name": "NR WYTHEVILLE",
+   "name": "BAYWOOD",
    "v": 0.1
   },
   "snow": {
