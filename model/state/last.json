@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-31",
    "name": "PORTAGE GLACIER CENTER",
-   "v": 0.66
+   "v": 0.71
   },
   "snow": {
    "date": "2026-12-30",
@@ -51,7 +51,7 @@
   "rain": {
    "date": "2026-12-31",
    "name": "CAMARILLO",
-   "v": 5.24
+   "v": 5.47
   },
   "snow": {
    "date": "2026-12-31",
@@ -224,9 +224,9 @@
  },
  "MD": {
   "rain": {
-   "date": "2026-12-30",
-   "name": "BALTIMORE",
-   "v": 0.2
+   "date": "2026-12-31",
+   "name": "GRANTSVILLE",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-30",
@@ -249,7 +249,7 @@
  "MI": {
   "rain": {
    "date": "2026-12-31",
-   "name": "SAULT STE MARIE",
+   "name": "HOUGHTON LAKE",
    "v": 0.06
   },
   "snow": {
