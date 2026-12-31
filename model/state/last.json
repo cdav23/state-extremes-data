@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-30",
    "name": "NR PLEASANT VALLEY",
-   "v": 2.51
+   "v": 2.84
   },
   "snow": {
    "date": "2026-12-30",
@@ -27,7 +27,7 @@
   "rain": {
    "date": "2026-12-30",
    "name": "MAMMOTH SPRING",
-   "v": 0.12
+   "v": 0.13
   },
   "snow": {
    "date": "2026-12-15",
@@ -501,8 +501,8 @@
  "TX": {
   "rain": {
    "date": "2026-12-30",
-   "name": "SAN ANTONIO",
-   "v": 0.24
+   "name": "WICHITA FALLS",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-24",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-30",
    "name": "NR HOODSPORT",
-   "v": 0.77
+   "v": 0.83
   },
   "snow": {
    "date": "2026-12-27",
