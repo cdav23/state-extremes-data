@@ -51,7 +51,7 @@
   "rain": {
    "date": "2026-12-31",
    "name": "LONG BEACH",
-   "v": 7.46
+   "v": 7.76
   },
   "snow": {
    "date": "2026-12-31",
@@ -286,7 +286,7 @@
   "rain": {
    "date": "2026-12-31",
    "name": "BATESVILLE",
-   "v": 0.05
+   "v": 0.06
   },
   "snow": {
    "date": "2026-01-24",
@@ -298,7 +298,7 @@
   "rain": {
    "date": "2026-12-31",
    "name": "ESSEX",
-   "v": 0.59
+   "v": 0.6
   },
   "snow": {
    "date": "2026-12-31",
@@ -309,7 +309,7 @@
  "NC": {
   "rain": {
    "date": "2026-12-31",
-   "name": "NR ANDREWS",
+   "name": "NR BURNSVILLE",
    "v": 0.24
   },
   "snow": {
@@ -382,7 +382,7 @@
   "rain": {
    "date": "2026-12-31",
    "name": "GLENBROOK",
-   "v": 1.49
+   "v": 1.57
   },
   "snow": {
    "date": "2026-12-31",
@@ -429,8 +429,8 @@
  "OR": {
   "rain": {
    "date": "2026-12-31",
-   "name": "NR NESIKA BEACH",
-   "v": 0.85
+   "name": "O'BRIEN",
+   "v": 0.88
   },
   "snow": {
    "date": "2026-12-31",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2026-12-31",
    "name": "NR IONE",
-   "v": 0.32
+   "v": 0.46
   },
   "snow": {
    "date": "2026-12-27",
