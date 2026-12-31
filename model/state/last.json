@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-31",
    "name": "PORTAGE GLACIER CENTER",
-   "v": 0.22
+   "v": 0.3
   },
   "snow": {
    "date": "2026-12-30",
@@ -27,7 +27,7 @@
   "rain": {
    "date": "2026-12-31",
    "name": "MARIANNA",
-   "v": 0.06
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-15",
@@ -122,8 +122,8 @@
  "HI": {
   "rain": {
    "date": "2026-12-31",
-   "name": "HAIKU-PAUWELA",
-   "v": 0.07
+   "name": "NR WAILUA HOMESTEADS",
+   "v": 0.09
   }
  },
  "IA": {
@@ -298,7 +298,7 @@
   "rain": {
    "date": "2026-12-31",
    "name": "WEST YELLOWSTONE",
-   "v": 0.19
+   "v": 0.21
   },
   "snow": {
    "date": "2026-12-31",
@@ -416,9 +416,9 @@
  },
  "OK": {
   "rain": {
-   "date": "2026-12-30",
+   "date": "2026-12-31",
    "name": "SEWARD",
-   "v": 0.09
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-23",
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-31",
    "name": "NR NESIKA BEACH",
-   "v": 0.48
+   "v": 0.57
   },
   "snow": {
    "date": "2026-12-25",
@@ -526,7 +526,7 @@
   "rain": {
    "date": "2026-12-31",
    "name": "WILLIAMSBURG",
-   "v": 0.08
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-30",
@@ -586,7 +586,7 @@
   "rain": {
    "date": "2026-12-31",
    "name": "NR MAMMOTH",
-   "v": 0.38
+   "v": 0.43
   },
   "snow": {
    "date": "2026-12-28",
