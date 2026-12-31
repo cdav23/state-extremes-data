@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-31",
    "name": "PORTAGE GLACIER CENTER",
-   "v": 0.3
+   "v": 0.41
   },
   "snow": {
    "date": "2026-12-30",
@@ -298,12 +298,12 @@
   "rain": {
    "date": "2026-12-31",
    "name": "WEST YELLOWSTONE",
-   "v": 0.21
+   "v": 0.22
   },
   "snow": {
    "date": "2026-12-31",
-   "name": "NR EAST PORTAL",
-   "v": 6.0
+   "name": "NR LAKEVIEW",
+   "v": 12.0
   }
  },
  "NC": {
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-31",
    "name": "NR NESIKA BEACH",
-   "v": 0.57
+   "v": 0.6
   },
   "snow": {
    "date": "2026-12-25",
@@ -526,7 +526,7 @@
   "rain": {
    "date": "2026-12-31",
    "name": "STAFFORD",
-   "v": 0.1
+   "v": 0.12
   },
   "snow": {
    "date": "2026-12-30",
