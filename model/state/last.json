@@ -51,7 +51,7 @@
   "rain": {
    "date": "2026-12-31",
    "name": "LONG BEACH",
-   "v": 3.79
+   "v": 3.96
   },
   "snow": {
    "date": "2026-12-31",
@@ -309,8 +309,8 @@
  "NC": {
   "rain": {
    "date": "2026-12-31",
-   "name": "BOONE",
-   "v": 0.12
+   "name": "NR ANDREWS",
+   "v": 0.24
   },
   "snow": {
    "date": "2026-12-30",
@@ -382,7 +382,7 @@
   "rain": {
    "date": "2026-12-31",
    "name": "MOUNT CHARLESTON",
-   "v": 0.58
+   "v": 0.68
   },
   "snow": {
    "date": "2026-12-31",
@@ -573,8 +573,8 @@
  "WV": {
   "rain": {
    "date": "2026-12-31",
-   "name": "FLATWOODS",
-   "v": 0.1
+   "name": "ADRIAN",
+   "v": 0.12
   },
   "snow": {
    "date": "2026-12-30",
