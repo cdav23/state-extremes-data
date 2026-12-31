@@ -433,16 +433,16 @@
    "v": 0.74
   },
   "snow": {
-   "date": "2026-12-25",
-   "name": "NR CHILOQUIN",
-   "v": 10.0
+   "date": "2026-12-31",
+   "name": "SELMA",
+   "v": 3.0
   }
  },
  "PA": {
   "rain": {
    "date": "2026-12-31",
    "name": "NR WELLSBORO",
-   "v": 0.07
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-30",
@@ -573,8 +573,8 @@
  "WV": {
   "rain": {
    "date": "2026-12-31",
-   "name": "PARSONS",
-   "v": 0.31
+   "name": "DAVIS",
+   "v": 1.27
   },
   "snow": {
    "date": "2026-12-30",
