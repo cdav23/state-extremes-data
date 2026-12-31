@@ -55,8 +55,8 @@
   },
   "snow": {
    "date": "2026-12-31",
-   "name": "NR SODA SPRINGS",
-   "v": 19.5
+   "name": "NR TUOLUMNE MEADOWS",
+   "v": 50.0
   }
  },
  "CO": {
@@ -142,7 +142,7 @@
   "rain": {
    "date": "2026-12-31",
    "name": "POCATELLO",
-   "v": 0.39
+   "v": 0.4
   },
   "snow": {
    "date": "2026-12-31",
@@ -250,7 +250,7 @@
   "rain": {
    "date": "2026-12-31",
    "name": "SAULT STE MARIE",
-   "v": 0.1
+   "v": 0.11
   },
   "snow": {
    "date": "2026-12-25",
@@ -260,9 +260,9 @@
  },
  "MN": {
   "rain": {
-   "date": "2026-12-29",
-   "name": "NR HARMONY",
-   "v": 0.06
+   "date": "2026-12-31",
+   "name": "NR GRAND MARAIS",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-25",
@@ -382,7 +382,7 @@
   "rain": {
    "date": "2026-12-31",
    "name": "GLENBROOK",
-   "v": 1.37
+   "v": 1.49
   },
   "snow": {
    "date": "2026-12-31",
@@ -429,8 +429,8 @@
  "OR": {
   "rain": {
    "date": "2026-12-31",
-   "name": "NR BARVIEW",
-   "v": 0.74
+   "name": "NR NESIKA BEACH",
+   "v": 0.75
   },
   "snow": {
    "date": "2026-12-31",
@@ -501,8 +501,8 @@
  "TX": {
   "rain": {
    "date": "2026-12-31",
-   "name": "LAREDO",
-   "v": 0.07
+   "name": "MINEOLA",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-24",
@@ -537,8 +537,8 @@
  "VT": {
   "rain": {
    "date": "2026-12-31",
-   "name": "DANBY",
-   "v": 0.08
+   "name": "NR CHIMNEY HILL",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-31",
