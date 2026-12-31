@@ -3,7 +3,7 @@
   "rain": {
    "date": "2026-12-30",
    "name": "NR PLEASANT VALLEY",
-   "v": 3.36
+   "v": 3.63
   },
   "snow": {
    "date": "2026-12-30",
@@ -51,7 +51,7 @@
   "rain": {
    "date": "2026-12-30",
    "name": "NR FORT HUNTER LIGGETT",
-   "v": 8.33
+   "v": 8.45
   },
   "snow": {
    "date": "2026-12-30",
@@ -97,9 +97,9 @@
  },
  "FL": {
   "rain": {
-   "date": "2026-12-30",
-   "name": "POMPANO BEACH",
-   "v": 0.28
+   "date": "2026-12-31",
+   "name": "WEST PALM BEACH",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-01-18",
@@ -296,9 +296,9 @@
  },
  "MT": {
   "rain": {
-   "date": "2026-12-30",
-   "name": "NR SUPERIOR",
-   "v": 0.24
+   "date": "2026-12-31",
+   "name": "ST. REGIS",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-27",
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2026-12-30",
    "name": "NR BARVIEW",
-   "v": 1.78
+   "v": 1.86
   },
   "snow": {
    "date": "2026-12-25",
@@ -541,16 +541,16 @@
    "v": 0.27
   },
   "snow": {
-   "date": "2026-12-30",
-   "name": "NORTHFIELD",
-   "v": 8.0
+   "date": "2026-12-31",
+   "name": "BENNINGTON",
+   "v": 4.5
   }
  },
  "WA": {
   "rain": {
    "date": "2026-12-30",
    "name": "NR HOODSPORT",
-   "v": 1.04
+   "v": 1.08
   },
   "snow": {
    "date": "2026-12-27",
