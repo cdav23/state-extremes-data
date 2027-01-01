@@ -2,8 +2,8 @@
  "AK": {
   "rain": {
    "date": "2027-01-01",
-   "name": "NR LOWELL POINT",
-   "v": 0.22
+   "name": "PORTAGE GLACIER CENTER",
+   "v": 0.23
   },
   "snow": {
    "date": "2026-12-30",
@@ -51,7 +51,7 @@
   "rain": {
    "date": "2027-01-01",
    "name": "LOMPOC",
-   "v": 2.04
+   "v": 2.19
   },
   "snow": {
    "date": "2026-12-31",
@@ -298,7 +298,7 @@
   "rain": {
    "date": "2027-01-01",
    "name": "WEST YELLOWSTONE",
-   "v": 0.08
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-31",
@@ -429,8 +429,8 @@
  "OR": {
   "rain": {
    "date": "2027-01-01",
-   "name": "NR NESIKA BEACH",
-   "v": 0.28
+   "name": "NR MAPLETON",
+   "v": 0.1
   },
   "snow": {
    "date": "2026-12-31",
@@ -526,7 +526,7 @@
   "rain": {
    "date": "2027-01-01",
    "name": "WILLIAMSBURG",
-   "v": 0.08
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-30",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2027-01-01",
    "name": "NR HOODSPORT",
-   "v": 0.21
+   "v": 0.28
   },
   "snow": {
    "date": "2026-12-27",
