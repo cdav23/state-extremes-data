@@ -129,8 +129,8 @@
  "IA": {
   "rain": {
    "date": "2026-12-31",
-   "name": "NEW PROVIDENCE",
-   "v": 0.09
+   "name": "CHARLES CITY",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-24",
@@ -285,8 +285,8 @@
  "MS": {
   "rain": {
    "date": "2026-12-31",
-   "name": "BATESVILLE",
-   "v": 0.09
+   "name": "NR BUDE",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-01-24",
@@ -406,7 +406,7 @@
   "rain": {
    "date": "2026-12-31",
    "name": "LEESBURG",
-   "v": 0.08
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-19",
