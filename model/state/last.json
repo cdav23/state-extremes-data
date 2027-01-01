@@ -309,7 +309,7 @@
  "NC": {
   "rain": {
    "date": "2027-01-01",
-   "name": "SPARTA",
+   "name": "NR LOWGAP",
    "v": 0.2
   },
   "snow": {
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2027-01-01",
    "name": "NR HOODSPORT",
-   "v": 0.56
+   "v": 0.64
   },
   "snow": {
    "date": "2026-12-27",
