@@ -3,7 +3,7 @@
   "rain": {
    "date": "2027-01-01",
    "name": "PORTAGE GLACIER CENTER",
-   "v": 0.7
+   "v": 0.83
   },
   "snow": {
    "date": "2026-12-30",
@@ -262,7 +262,7 @@
   "rain": {
    "date": "2027-01-01",
    "name": "WORTHINGTON",
-   "v": 0.06
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-25",
@@ -298,7 +298,7 @@
   "rain": {
    "date": "2027-01-01",
    "name": "KALISPELL",
-   "v": 0.15
+   "v": 0.16
   },
   "snow": {
    "date": "2026-12-31",
