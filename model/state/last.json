@@ -27,7 +27,7 @@
   "rain": {
    "date": "2027-01-01",
    "name": "MAMMOTH SPRING",
-   "v": 0.06
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-15",
@@ -50,8 +50,8 @@
  "CA": {
   "rain": {
    "date": "2027-01-01",
-   "name": "HAWTHORNE",
-   "v": 1.14
+   "name": "NR MONROVIA",
+   "v": 1.29
   },
   "snow": {
    "date": "2026-12-31",
@@ -99,7 +99,7 @@
   "rain": {
    "date": "2027-01-01",
    "name": "LAKEWOOD RANCH",
-   "v": 0.05
+   "v": 0.07
   },
   "snow": {
    "date": "2026-01-18",
@@ -381,8 +381,8 @@
  "NV": {
   "rain": {
    "date": "2027-01-01",
-   "name": "NR RACHEL",
-   "v": 0.15
+   "name": "MOUNT CHARLESTON",
+   "v": 0.24
   },
   "snow": {
    "date": "2026-12-31",
@@ -526,7 +526,7 @@
   "rain": {
    "date": "2027-01-01",
    "name": "WILLIAMSBURG",
-   "v": 0.05
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-30",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2027-01-01",
    "name": "NR NEILTON",
-   "v": 0.09
+   "v": 0.11
   },
   "snow": {
    "date": "2026-12-27",
