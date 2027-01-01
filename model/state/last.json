@@ -3,7 +3,7 @@
   "rain": {
    "date": "2027-01-01",
    "name": "PORTAGE GLACIER CENTER",
-   "v": 0.4
+   "v": 0.52
   },
   "snow": {
    "date": "2026-12-30",
@@ -260,9 +260,9 @@
  },
  "MN": {
   "rain": {
-   "date": "2026-12-31",
-   "name": "NR GRAND MARAIS",
-   "v": 0.07
+   "date": "2027-01-01",
+   "name": "WORTHINGTON",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-25",
@@ -586,7 +586,7 @@
   "rain": {
    "date": "2027-01-01",
    "name": "ALPINE",
-   "v": 0.24
+   "v": 0.26
   },
   "snow": {
    "date": "2026-12-28",
