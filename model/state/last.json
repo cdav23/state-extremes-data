@@ -417,7 +417,7 @@
  "OK": {
   "rain": {
    "date": "2027-01-01",
-   "name": "SEWARD",
+   "name": "NR PINK",
    "v": 0.09
   },
   "snow": {
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2027-01-01",
-   "name": "NR HOODSPORT",
-   "v": 0.35
+   "name": "FORKS",
+   "v": 0.38
   },
   "snow": {
    "date": "2026-12-27",
@@ -573,8 +573,8 @@
  "WV": {
   "rain": {
    "date": "2027-01-01",
-   "name": "NR FRANKLIN",
-   "v": 0.12
+   "name": "NR ATHENS",
+   "v": 0.23
   },
   "snow": {
    "date": "2026-12-30",
