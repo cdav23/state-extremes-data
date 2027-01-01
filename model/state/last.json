@@ -2,8 +2,8 @@
  "AK": {
   "rain": {
    "date": "2027-01-01",
-   "name": "PORTAGE GLACIER CENTER",
-   "v": 0.35
+   "name": "NR LOWELL POINT",
+   "v": 0.37
   },
   "snow": {
    "date": "2026-12-30",
@@ -27,7 +27,7 @@
   "rain": {
    "date": "2027-01-01",
    "name": "BULL SHOALS",
-   "v": 0.08
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-15",
