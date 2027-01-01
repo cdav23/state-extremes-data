@@ -2,8 +2,8 @@
  "AK": {
   "rain": {
    "date": "2027-01-01",
-   "name": "NR LOWELL POINT",
-   "v": 0.37
+   "name": "PORTAGE GLACIER CENTER",
+   "v": 0.4
   },
   "snow": {
    "date": "2026-12-30",
@@ -382,7 +382,7 @@
   "rain": {
    "date": "2027-01-01",
    "name": "ELY",
-   "v": 0.33
+   "v": 0.35
   },
   "snow": {
    "date": "2026-12-31",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2027-01-01",
    "name": "NR HOODSPORT",
-   "v": 0.34
+   "v": 0.35
   },
   "snow": {
    "date": "2026-12-27",
