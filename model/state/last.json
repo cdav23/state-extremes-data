@@ -3,7 +3,7 @@
   "rain": {
    "date": "2027-01-01",
    "name": "NR LOWELL POINT",
-   "v": 0.17
+   "v": 0.22
   },
   "snow": {
    "date": "2026-12-30",
@@ -26,8 +26,8 @@
  "AR": {
   "rain": {
    "date": "2027-01-01",
-   "name": "MAMMOTH SPRING",
-   "v": 0.09
+   "name": "BULL SHOALS",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-15",
@@ -51,7 +51,7 @@
   "rain": {
    "date": "2027-01-01",
    "name": "LOMPOC",
-   "v": 1.58
+   "v": 2.04
   },
   "snow": {
    "date": "2026-12-31",
@@ -297,8 +297,8 @@
  "MT": {
   "rain": {
    "date": "2027-01-01",
-   "name": "KALISPELL",
-   "v": 0.1
+   "name": "WEST YELLOWSTONE",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-31",
@@ -381,8 +381,8 @@
  "NV": {
   "rain": {
    "date": "2027-01-01",
-   "name": "MOUNT CHARLESTON",
-   "v": 0.31
+   "name": "NR PAHRUMP",
+   "v": 0.32
   },
   "snow": {
    "date": "2026-12-31",
@@ -502,7 +502,7 @@
   "rain": {
    "date": "2027-01-01",
    "name": "LAREDO",
-   "v": 0.05
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-24",
@@ -526,7 +526,7 @@
   "rain": {
    "date": "2027-01-01",
    "name": "WILLIAMSBURG",
-   "v": 0.07
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-30",
