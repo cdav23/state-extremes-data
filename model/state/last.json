@@ -1,9 +1,9 @@
 {
  "AK": {
   "rain": {
-   "date": "2026-12-31",
-   "name": "NR PRIMROSE",
-   "v": 2.93
+   "date": "2027-01-01",
+   "name": "NR LOWELL POINT",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-30",
@@ -25,9 +25,9 @@
  },
  "AR": {
   "rain": {
-   "date": "2026-12-31",
-   "name": "BULL SHOALS",
-   "v": 0.08
+   "date": "2027-01-01",
+   "name": "MAMMOTH SPRING",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-15",
@@ -109,8 +109,8 @@
  },
  "GA": {
   "rain": {
-   "date": "2026-12-31",
-   "name": "VALDOSTA",
+   "date": "2027-01-01",
+   "name": "TIFTON",
    "v": 0.05
   },
   "snow": {
@@ -381,8 +381,8 @@
  "NV": {
   "rain": {
    "date": "2027-01-01",
-   "name": "RENO",
-   "v": 0.09
+   "name": "NR RACHEL",
+   "v": 0.1
   },
   "snow": {
    "date": "2026-12-31",
@@ -429,8 +429,8 @@
  "OR": {
   "rain": {
    "date": "2027-01-01",
-   "name": "NORTH BEND",
-   "v": 0.07
+   "name": "NR HEBO",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-31",
@@ -501,8 +501,8 @@
  "TX": {
   "rain": {
    "date": "2027-01-01",
-   "name": "SHAVANO PARK",
-   "v": 0.08
+   "name": "LAREDO",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-24",
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2027-01-01",
-   "name": "REPUBLIC",
-   "v": 0.08
+   "name": "NR NEILTON",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-27",
