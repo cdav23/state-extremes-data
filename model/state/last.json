@@ -3,7 +3,7 @@
   "rain": {
    "date": "2027-01-01",
    "name": "PORTAGE GLACIER CENTER",
-   "v": 0.52
+   "v": 0.61
   },
   "snow": {
    "date": "2026-12-30",
@@ -123,7 +123,7 @@
   "rain": {
    "date": "2027-01-01",
    "name": "NR WAILUA HOMESTEADS",
-   "v": 0.37
+   "v": 0.48
   }
  },
  "IA": {
@@ -537,8 +537,8 @@
  "VT": {
   "rain": {
    "date": "2027-01-01",
-   "name": "NR CHIMNEY HILL",
-   "v": 0.09
+   "name": "DANBY",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-31",
