@@ -50,8 +50,8 @@
  "CA": {
   "rain": {
    "date": "2027-01-01",
-   "name": "LYTLE CREEK",
-   "v": 2.59
+   "name": "NR MEINERS OAKS",
+   "v": 2.67
   },
   "snow": {
    "date": "2026-12-31",
@@ -501,8 +501,8 @@
  "TX": {
   "rain": {
    "date": "2027-01-01",
-   "name": "LAREDO",
-   "v": 0.06
+   "name": "NR THORNTONVILLE",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-24",
@@ -513,8 +513,8 @@
  "UT": {
   "rain": {
    "date": "2027-01-01",
-   "name": "NR TABIONA",
-   "v": 2.0
+   "name": "LOGAN",
+   "v": 0.7
   },
   "snow": {
    "date": "2026-12-31",
