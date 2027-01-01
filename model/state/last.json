@@ -49,9 +49,9 @@
  },
  "CA": {
   "rain": {
-   "date": "2026-12-31",
-   "name": "LONG BEACH",
-   "v": 7.99
+   "date": "2027-01-01",
+   "name": "LAKE ARROWHEAD",
+   "v": 0.42
   },
   "snow": {
    "date": "2026-12-31",
@@ -123,7 +123,7 @@
   "rain": {
    "date": "2026-12-31",
    "name": "HILO",
-   "v": 0.39
+   "v": 0.41
   }
  },
  "IA": {
@@ -141,8 +141,8 @@
  "ID": {
   "rain": {
    "date": "2027-01-01",
-   "name": "NR DECLO",
-   "v": 0.06
+   "name": "WESTON",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-31",
@@ -513,8 +513,8 @@
  "UT": {
   "rain": {
    "date": "2027-01-01",
-   "name": "MOUNTAIN GREEN",
-   "v": 0.12
+   "name": "LOGAN",
+   "v": 0.22
   },
   "snow": {
    "date": "2026-12-31",
@@ -548,9 +548,9 @@
  },
  "WA": {
   "rain": {
-   "date": "2026-12-31",
-   "name": "NR CUSICK",
-   "v": 0.68
+   "date": "2027-01-01",
+   "name": "REPUBLIC",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-27",
@@ -584,9 +584,9 @@
  },
  "WY": {
   "rain": {
-   "date": "2026-12-31",
-   "name": "NR MAMMOTH",
-   "v": 0.56
+   "date": "2027-01-01",
+   "name": "ALTA",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-28",
