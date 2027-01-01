@@ -51,7 +51,7 @@
   "rain": {
    "date": "2027-01-01",
    "name": "LYTLE CREEK",
-   "v": 5.72
+   "v": 6.96
   },
   "snow": {
    "date": "2027-01-01",
@@ -142,7 +142,7 @@
   "rain": {
    "date": "2027-01-01",
    "name": "WESTON",
-   "v": 0.35
+   "v": 0.39
   },
   "snow": {
    "date": "2027-01-01",
@@ -262,7 +262,7 @@
   "rain": {
    "date": "2027-01-01",
    "name": "WORTHINGTON",
-   "v": 0.05
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-25",
@@ -346,7 +346,7 @@
   "rain": {
    "date": "2027-01-01",
    "name": "NR LOUDON",
-   "v": 0.1
+   "v": 0.11
   },
   "snow": {
    "date": "2026-12-21",
@@ -382,7 +382,7 @@
   "rain": {
    "date": "2027-01-01",
    "name": "MOUNT CHARLESTON",
-   "v": 0.5
+   "v": 0.6
   },
   "snow": {
    "date": "2027-01-01",
@@ -488,8 +488,8 @@
  },
  "TN": {
   "rain": {
-   "date": "2026-12-31",
-   "name": "NR MOUNTAIN CITY",
+   "date": "2027-01-01",
+   "name": "SIBLEY",
    "v": 0.05
   },
   "snow": {
@@ -526,7 +526,7 @@
   "rain": {
    "date": "2027-01-01",
    "name": "LEESYLVANIA",
-   "v": 0.12
+   "v": 0.16
   },
   "snow": {
    "date": "2026-12-30",
@@ -585,8 +585,8 @@
  "WY": {
   "rain": {
    "date": "2027-01-01",
-   "name": "ALPINE",
-   "v": 0.26
+   "name": "BONDURANT",
+   "v": 0.29
   },
   "snow": {
    "date": "2026-12-28",
