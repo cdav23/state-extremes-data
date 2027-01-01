@@ -55,8 +55,8 @@
   },
   "snow": {
    "date": "2027-01-01",
-   "name": "NR SODA SPRINGS",
-   "v": 15.6
+   "name": "JUNE MOUNTAIN SKI BASE",
+   "v": 30.0
   }
  },
  "CO": {
@@ -122,8 +122,8 @@
  "HI": {
   "rain": {
    "date": "2027-01-01",
-   "name": "NR HANA",
-   "v": 0.13
+   "name": "NR WAILUA HOMESTEADS",
+   "v": 0.37
   }
  },
  "IA": {
@@ -386,15 +386,15 @@
   },
   "snow": {
    "date": "2027-01-01",
-   "name": "NR INCLINE VILLAGE",
-   "v": 18.0
+   "name": "MT. ROSE SKI BASE",
+   "v": 22.0
   }
  },
  "NY": {
   "rain": {
-   "date": "2026-12-31",
-   "name": "WORCESTER",
-   "v": 0.1
+   "date": "2027-01-01",
+   "name": "LAKE PLACID",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-30",
@@ -418,7 +418,7 @@
   "rain": {
    "date": "2027-01-01",
    "name": "SEWARD",
-   "v": 0.07
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-23",
@@ -514,7 +514,7 @@
   "rain": {
    "date": "2027-01-01",
    "name": "NR TABIONA",
-   "v": 5.9
+   "v": 6.6
   },
   "snow": {
    "date": "2026-12-31",
@@ -536,9 +536,9 @@
  },
  "VT": {
   "rain": {
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "name": "NR CHIMNEY HILL",
-   "v": 0.06
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-31",
@@ -573,8 +573,8 @@
  "WV": {
   "rain": {
    "date": "2027-01-01",
-   "name": "NR HILLSBORO",
-   "v": 0.08
+   "name": "NR FRANKLIN",
+   "v": 0.12
   },
   "snow": {
    "date": "2026-12-30",
