@@ -236,9 +236,9 @@
  },
  "ME": {
   "rain": {
-   "date": "2026-12-31",
-   "name": "NR WOODLAND",
-   "v": 0.06
+   "date": "2027-01-01",
+   "name": "CLAYTON LAKE",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-31",
@@ -513,8 +513,8 @@
  "UT": {
   "rain": {
    "date": "2027-01-01",
-   "name": "LOGAN",
-   "v": 0.74
+   "name": "NR TABIONA",
+   "v": 5.9
   },
   "snow": {
    "date": "2026-12-31",
