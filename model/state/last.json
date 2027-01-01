@@ -514,12 +514,12 @@
   "rain": {
    "date": "2026-12-31",
    "name": "NR TABIONA",
-   "v": 5.4
+   "v": 6.9
   },
   "snow": {
-   "date": "2026-12-23",
-   "name": "NR VERNAL",
-   "v": 0.5
+   "date": "2026-12-31",
+   "name": "BRIGHTON",
+   "v": 15.0
   }
  },
  "VA": {
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2026-12-31",
-   "name": "NR IONE",
-   "v": 0.6
+   "name": "NR CUSICK",
+   "v": 0.68
   },
   "snow": {
    "date": "2026-12-27",
@@ -586,7 +586,7 @@
   "rain": {
    "date": "2026-12-31",
    "name": "NR MAMMOTH",
-   "v": 0.55
+   "v": 0.56
   },
   "snow": {
    "date": "2026-12-28",
