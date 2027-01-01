@@ -2,8 +2,8 @@
  "AK": {
   "rain": {
    "date": "2027-01-01",
-   "name": "PORTAGE GLACIER CENTER",
-   "v": 0.08
+   "name": "NR LOWELL POINT",
+   "v": 0.1
   },
   "snow": {
    "date": "2026-12-30",
@@ -513,8 +513,8 @@
  "UT": {
   "rain": {
    "date": "2027-01-01",
-   "name": "LOGAN",
-   "v": 0.55
+   "name": "NR TABIONA",
+   "v": 2.0
   },
   "snow": {
    "date": "2026-12-31",
