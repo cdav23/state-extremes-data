@@ -38,8 +38,8 @@
  "AZ": {
   "rain": {
    "date": "2027-01-02",
-   "name": "NR WILLIAMSON",
-   "v": 0.6
+   "name": "NR CORDES LAKES",
+   "v": 1.14
   },
   "snow": {
    "date": "2026-12-23",
@@ -50,8 +50,8 @@
  "CA": {
   "rain": {
    "date": "2027-01-02",
-   "name": "NR JULIAN",
-   "v": 0.26
+   "name": "CAMP PENDLETON",
+   "v": 0.51
   },
   "snow": {
    "date": "2027-01-01",
@@ -123,7 +123,7 @@
   "rain": {
    "date": "2027-01-01",
    "name": "NR WAILUA HOMESTEADS",
-   "v": 1.12
+   "v": 1.23
   }
  },
  "IA": {
@@ -141,8 +141,8 @@
  "ID": {
   "rain": {
    "date": "2027-01-02",
-   "name": "SUN VALLEY",
-   "v": 0.12
+   "name": "HAILEY",
+   "v": 0.13
   },
   "snow": {
    "date": "2027-01-01",
@@ -381,8 +381,8 @@
  "NV": {
   "rain": {
    "date": "2027-01-02",
-   "name": "NR ELY",
-   "v": 0.09
+   "name": "NR CALIENTE",
+   "v": 0.22
   },
   "snow": {
    "date": "2027-01-01",
@@ -442,7 +442,7 @@
   "rain": {
    "date": "2027-01-02",
    "name": "WILLIAMSPORT",
-   "v": 0.07
+   "v": 0.08
   },
   "snow": {
    "date": "2027-01-01",
@@ -513,8 +513,8 @@
  "UT": {
   "rain": {
    "date": "2027-01-02",
-   "name": "ENTERPRISE",
-   "v": 0.37
+   "name": "NR IVINS",
+   "v": 0.39
   },
   "snow": {
    "date": "2026-12-31",
