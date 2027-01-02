@@ -38,8 +38,8 @@
  "AZ": {
   "rain": {
    "date": "2027-01-02",
-   "name": "NR CORDES LAKES",
-   "v": 0.53
+   "name": "NR WILLIAMSON",
+   "v": 0.6
   },
   "snow": {
    "date": "2026-12-23",
@@ -380,9 +380,9 @@
  },
  "NV": {
   "rain": {
-   "date": "2027-01-01",
-   "name": "MERCURY",
-   "v": 2.46
+   "date": "2027-01-02",
+   "name": "NR ELY",
+   "v": 0.09
   },
   "snow": {
    "date": "2027-01-01",
