@@ -38,13 +38,13 @@
  "AZ": {
   "rain": {
    "date": "2027-01-02",
-   "name": "NR FOUNTAIN HILLS",
-   "v": 1.59
+   "name": "PRESCOTT",
+   "v": 4.0
   },
   "snow": {
-   "date": "2026-12-23",
-   "name": "NR DOWNTOWN FLAGSTAFF",
-   "v": 5.0
+   "date": "2027-01-02",
+   "name": "BELLEMONT (NWS FLAGSTAF",
+   "v": 9.0
   }
  },
  "CA": {
