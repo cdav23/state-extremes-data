@@ -3,7 +3,7 @@
   "rain": {
    "date": "2027-01-01",
    "name": "PORTAGE GLACIER CENTER",
-   "v": 2.34
+   "v": 2.43
   },
   "snow": {
    "date": "2026-12-30",
@@ -38,8 +38,8 @@
  "AZ": {
   "rain": {
    "date": "2027-01-02",
-   "name": "NR WHY",
-   "v": 0.51
+   "name": "NR CORDES LAKES",
+   "v": 0.53
   },
   "snow": {
    "date": "2026-12-23",
@@ -49,9 +49,9 @@
  },
  "CA": {
   "rain": {
-   "date": "2027-01-01",
-   "name": "LYTLE CREEK",
-   "v": 12.48
+   "date": "2027-01-02",
+   "name": "NR JULIAN",
+   "v": 0.26
   },
   "snow": {
    "date": "2027-01-01",
@@ -141,8 +141,8 @@
  "ID": {
   "rain": {
    "date": "2027-01-02",
-   "name": "HAILEY",
-   "v": 0.05
+   "name": "SUN VALLEY",
+   "v": 0.12
   },
   "snow": {
    "date": "2027-01-01",
@@ -190,7 +190,7 @@
   "rain": {
    "date": "2027-01-02",
    "name": "MIDDLESBORO",
-   "v": 0.08
+   "v": 0.1
   },
   "snow": {
    "date": "2026-12-18",
@@ -394,7 +394,7 @@
   "rain": {
    "date": "2027-01-02",
    "name": "DUNKIRK",
-   "v": 0.1
+   "v": 0.11
   },
   "snow": {
    "date": "2027-01-02",
@@ -442,7 +442,7 @@
   "rain": {
    "date": "2027-01-02",
    "name": "WILLIAMSPORT",
-   "v": 0.06
+   "v": 0.07
   },
   "snow": {
    "date": "2027-01-01",
@@ -488,9 +488,9 @@
  },
  "TN": {
   "rain": {
-   "date": "2027-01-01",
-   "name": "SIBLEY",
-   "v": 0.06
+   "date": "2027-01-02",
+   "name": "NR GATLINBURG",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-28",
@@ -514,7 +514,7 @@
   "rain": {
    "date": "2027-01-02",
    "name": "ENTERPRISE",
-   "v": 0.22
+   "v": 0.37
   },
   "snow": {
    "date": "2026-12-31",
@@ -574,7 +574,7 @@
   "rain": {
    "date": "2027-01-02",
    "name": "NR RUPERT",
-   "v": 0.08
+   "v": 0.12
   },
   "snow": {
    "date": "2026-12-30",
