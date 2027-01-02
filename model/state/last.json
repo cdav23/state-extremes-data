@@ -39,7 +39,7 @@
   "rain": {
    "date": "2027-01-01",
    "name": "YUMA",
-   "v": 0.36
+   "v": 0.71
   },
   "snow": {
    "date": "2026-12-23",
@@ -51,7 +51,7 @@
   "rain": {
    "date": "2027-01-01",
    "name": "LYTLE CREEK",
-   "v": 12.08
+   "v": 12.25
   },
   "snow": {
    "date": "2027-01-01",
@@ -141,8 +141,8 @@
  "ID": {
   "rain": {
    "date": "2027-01-01",
-   "name": "NR MALAD CITY",
-   "v": 0.92
+   "name": "LOST RIVER",
+   "v": 1.0
   },
   "snow": {
    "date": "2027-01-01",
@@ -285,8 +285,8 @@
  "MS": {
   "rain": {
    "date": "2027-01-01",
-   "name": "NR BUDE",
-   "v": 0.09
+   "name": "BATESVILLE",
+   "v": 0.1
   },
   "snow": {
    "date": "2026-01-24",
@@ -489,8 +489,8 @@
  "TN": {
   "rain": {
    "date": "2027-01-01",
-   "name": "GATLINBURG",
-   "v": 0.16
+   "name": "SIBLEY",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-28",
