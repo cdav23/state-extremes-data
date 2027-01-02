@@ -3,7 +3,7 @@
   "rain": {
    "date": "2027-01-01",
    "name": "PORTAGE GLACIER CENTER",
-   "v": 2.0
+   "v": 2.02
   },
   "snow": {
    "date": "2026-12-30",
@@ -63,7 +63,7 @@
   "rain": {
    "date": "2027-01-01",
    "name": "NR LYONS",
-   "v": 0.07
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-26",
@@ -446,8 +446,8 @@
   },
   "snow": {
    "date": "2027-01-01",
-   "name": "NR LITCHFIELD",
-   "v": 2.0
+   "name": "ATHENS",
+   "v": 3.0
   }
  },
  "RI": {
@@ -514,7 +514,7 @@
   "rain": {
    "date": "2027-01-01",
    "name": "NR TABIONA",
-   "v": 10.8
+   "v": 14.2
   },
   "snow": {
    "date": "2026-12-31",
