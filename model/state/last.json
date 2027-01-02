@@ -3,7 +3,7 @@
   "rain": {
    "date": "2027-01-02",
    "name": "PORTAGE GLACIER CENTER",
-   "v": 0.69
+   "v": 0.79
   },
   "snow": {
    "date": "2026-12-30",
@@ -63,7 +63,7 @@
   "rain": {
    "date": "2027-01-02",
    "name": "CORTEZ",
-   "v": 0.15
+   "v": 0.17
   },
   "snow": {
    "date": "2026-12-26",
