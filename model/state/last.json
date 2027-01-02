@@ -38,8 +38,8 @@
  "AZ": {
   "rain": {
    "date": "2027-01-02",
-   "name": "NR CORDES LAKES",
-   "v": 1.25
+   "name": "NR FOUNTAIN HILLS",
+   "v": 1.59
   },
   "snow": {
    "date": "2026-12-23",
@@ -122,15 +122,15 @@
  "HI": {
   "rain": {
    "date": "2027-01-02",
-   "name": "KAAAWA",
-   "v": 0.09
+   "name": "NR WAILUA HOMESTEADS",
+   "v": 0.17
   }
  },
  "IA": {
   "rain": {
    "date": "2027-01-02",
    "name": "PALO",
-   "v": 0.06
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-24",
@@ -297,8 +297,8 @@
  "MT": {
   "rain": {
    "date": "2027-01-02",
-   "name": "NR AUGUSTA",
-   "v": 0.1
+   "name": "NR SOUTH BROWNING",
+   "v": 0.11
   },
   "snow": {
    "date": "2026-12-31",
@@ -309,8 +309,8 @@
  "NC": {
   "rain": {
    "date": "2027-01-02",
-   "name": "NR ROBBINSVILLE",
-   "v": 0.08
+   "name": "NR CHEROKEE",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-30",
@@ -358,7 +358,7 @@
   "rain": {
    "date": "2027-01-02",
    "name": "MILLSTONE",
-   "v": 0.08
+   "v": 0.16
   },
   "snow": {
    "date": "2027-01-02",
@@ -502,7 +502,7 @@
   "rain": {
    "date": "2027-01-02",
    "name": "SHAVANO PARK",
-   "v": 0.08
+   "v": 0.15
   },
   "snow": {
    "date": "2026-12-24",
@@ -525,8 +525,8 @@
  "VA": {
   "rain": {
    "date": "2027-01-02",
-   "name": "BLAND",
-   "v": 0.06
+   "name": "NR SINGERS GLEN",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-30",
