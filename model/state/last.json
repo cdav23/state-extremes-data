@@ -3,7 +3,7 @@
   "rain": {
    "date": "2027-01-02",
    "name": "PORTAGE GLACIER CENTER",
-   "v": 0.57
+   "v": 0.69
   },
   "snow": {
    "date": "2026-12-30",
@@ -14,8 +14,8 @@
  "AL": {
   "rain": {
    "date": "2027-01-02",
-   "name": "NORTHPORT",
-   "v": 0.23
+   "name": "TUSCALOOSA",
+   "v": 0.25
   },
   "snow": {
    "date": "2026-03-16",
@@ -63,7 +63,7 @@
   "rain": {
    "date": "2027-01-02",
    "name": "CORTEZ",
-   "v": 0.12
+   "v": 0.15
   },
   "snow": {
    "date": "2026-12-26",
@@ -226,7 +226,7 @@
   "rain": {
    "date": "2027-01-02",
    "name": "OCEAN CITY",
-   "v": 0.13
+   "v": 0.17
   },
   "snow": {
    "date": "2026-12-30",
@@ -418,7 +418,7 @@
   "rain": {
    "date": "2027-01-02",
    "name": "SEWARD",
-   "v": 0.06
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-23",
