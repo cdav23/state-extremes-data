@@ -3,7 +3,7 @@
   "rain": {
    "date": "2027-01-01",
    "name": "PORTAGE GLACIER CENTER",
-   "v": 1.29
+   "v": 1.46
   },
   "snow": {
    "date": "2026-12-30",
@@ -110,8 +110,8 @@
  "GA": {
   "rain": {
    "date": "2027-01-01",
-   "name": "NR NEWTON",
-   "v": 0.05
+   "name": "VALDOSTA",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-28",
@@ -123,7 +123,7 @@
   "rain": {
    "date": "2027-01-01",
    "name": "NR WAILUA HOMESTEADS",
-   "v": 0.67
+   "v": 0.78
   }
  },
  "IA": {
@@ -226,7 +226,7 @@
   "rain": {
    "date": "2027-01-01",
    "name": "GRANTSVILLE",
-   "v": 0.07
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-30",
@@ -262,7 +262,7 @@
   "rain": {
    "date": "2027-01-01",
    "name": "WORTHINGTON",
-   "v": 0.08
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-25",
@@ -382,7 +382,7 @@
   "rain": {
    "date": "2027-01-01",
    "name": "NR LAS VEGAS",
-   "v": 1.7
+   "v": 1.9
   },
   "snow": {
    "date": "2027-01-01",
@@ -501,8 +501,8 @@
  "TX": {
   "rain": {
    "date": "2027-01-01",
-   "name": "LAREDO",
-   "v": 0.09
+   "name": "NR HEDWIG VILLAGE",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-24",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2027-01-01",
    "name": "NR HOODSPORT",
-   "v": 0.64
+   "v": 0.69
   },
   "snow": {
    "date": "2026-12-27",
