@@ -43,7 +43,7 @@
   },
   "snow": {
    "date": "2027-01-02",
-   "name": "BELLEMONT (NWS FLAGSTAF",
+   "name": "NR DOWNTOWN FLAGSTAFF",
    "v": 9.0
   }
  },
@@ -98,8 +98,8 @@
  "FL": {
   "rain": {
    "date": "2027-01-02",
-   "name": "LAKEWOOD RANCH",
-   "v": 0.06
+   "name": "INGLIS",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-01-18",
@@ -110,7 +110,7 @@
  "GA": {
   "rain": {
    "date": "2027-01-02",
-   "name": "TIFTON",
+   "name": "NR ETON",
    "v": 0.07
   },
   "snow": {
@@ -357,8 +357,8 @@
  "NJ": {
   "rain": {
    "date": "2027-01-02",
-   "name": "ANDOVER",
-   "v": 0.05
+   "name": "MILLSTONE",
+   "v": 0.19
   },
   "snow": {
    "date": "2027-01-02",
