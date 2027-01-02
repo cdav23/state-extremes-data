@@ -38,8 +38,8 @@
  "AZ": {
   "rain": {
    "date": "2027-01-02",
-   "name": "PRESCOTT",
-   "v": 7.0
+   "name": "OAK CREEK CANYON",
+   "v": 2.06
   },
   "snow": {
    "date": "2027-01-02",
@@ -62,8 +62,8 @@
  "CO": {
   "rain": {
    "date": "2027-01-02",
-   "name": "SOUTH FORK",
-   "v": 0.21
+   "name": "NR DURANGO",
+   "v": 0.22
   },
   "snow": {
    "date": "2026-12-26",
@@ -370,7 +370,7 @@
   "rain": {
    "date": "2027-01-02",
    "name": "RESERVE",
-   "v": 0.68
+   "v": 0.7
   },
   "snow": {
    "date": "2026-12-24",
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2027-01-02",
-   "name": "ENTIAT",
-   "v": 0.14
+   "name": "PATEROS",
+   "v": 0.17
   },
   "snow": {
    "date": "2026-12-27",
