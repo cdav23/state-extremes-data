@@ -87,7 +87,7 @@
   "rain": {
    "date": "2027-01-02",
    "name": "GEORGETOWN",
-   "v": 0.11
+   "v": 0.13
   },
   "snow": {
    "date": "2026-03-12",
@@ -129,8 +129,8 @@
  "IA": {
   "rain": {
    "date": "2027-01-02",
-   "name": "PALO",
-   "v": 0.09
+   "name": "ORLEANS",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-24",
@@ -358,19 +358,19 @@
   "rain": {
    "date": "2027-01-02",
    "name": "MILLSTONE",
-   "v": 0.19
+   "v": 0.2
   },
   "snow": {
    "date": "2027-01-02",
-   "name": "WARREN",
-   "v": 1.0
+   "name": "STEWARTSVILLE",
+   "v": 1.6
   }
  },
  "NM": {
   "rain": {
-   "date": "2027-01-01",
-   "name": "NR DULCE",
-   "v": 0.05
+   "date": "2027-01-02",
+   "name": "MOGOLLON",
+   "v": 0.1
   },
   "snow": {
    "date": "2026-12-24",
@@ -399,7 +399,7 @@
   "snow": {
    "date": "2027-01-02",
    "name": "NR WAVERLY",
-   "v": 4.3
+   "v": 4.5
   }
  },
  "OH": {
@@ -525,8 +525,8 @@
  "VA": {
   "rain": {
    "date": "2027-01-02",
-   "name": "NEWPORT NEWS",
-   "v": 0.12
+   "name": "PORTSMOUTH",
+   "v": 0.14
   },
   "snow": {
    "date": "2026-12-30",
@@ -549,7 +549,7 @@
  "WA": {
   "rain": {
    "date": "2027-01-02",
-   "name": "AUBURN",
+   "name": "NR LEAVENWORTH",
    "v": 0.06
   },
   "snow": {
