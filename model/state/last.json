@@ -141,8 +141,8 @@
  "ID": {
   "rain": {
    "date": "2027-01-02",
-   "name": "SUN VALLEY",
-   "v": 0.79
+   "name": "LOST RIVER",
+   "v": 0.86
   },
   "snow": {
    "date": "2027-01-02",
@@ -309,7 +309,7 @@
  "NC": {
   "rain": {
    "date": "2027-01-02",
-   "name": "NR CHEROKEE",
+   "name": "FOSCOE",
    "v": 0.2
   },
   "snow": {
@@ -514,7 +514,7 @@
   "rain": {
    "date": "2027-01-02",
    "name": "NR IVINS",
-   "v": 1.4
+   "v": 1.47
   },
   "snow": {
    "date": "2026-12-31",
@@ -573,7 +573,7 @@
  "WV": {
   "rain": {
    "date": "2027-01-02",
-   "name": "NR RUPERT",
+   "name": "NR ADDISON",
    "v": 0.2
   },
   "snow": {
@@ -585,7 +585,7 @@
  "WY": {
   "rain": {
    "date": "2027-01-02",
-   "name": "NR KELLY",
+   "name": "NR ALTA",
    "v": 0.06
   },
   "snow": {
