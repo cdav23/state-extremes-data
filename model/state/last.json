@@ -301,9 +301,9 @@
    "v": 0.26
   },
   "snow": {
-   "date": "2026-12-31",
-   "name": "NR LAKEVIEW",
-   "v": 12.0
+   "date": "2027-01-02",
+   "name": "NR FRENCHTOWN",
+   "v": 4.0
   }
  },
  "NC": {
@@ -441,8 +441,8 @@
  "PA": {
   "rain": {
    "date": "2027-01-02",
-   "name": "HAWLEY",
-   "v": 0.11
+   "name": "NR LOGANTON",
+   "v": 0.12
   },
   "snow": {
    "date": "2027-01-02",
