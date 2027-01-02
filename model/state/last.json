@@ -50,8 +50,8 @@
  "CA": {
   "rain": {
    "date": "2027-01-02",
-   "name": "RAMONA",
-   "v": 1.4
+   "name": "NR JULIAN",
+   "v": 1.42
   },
   "snow": {
    "date": "2027-01-01",
@@ -142,7 +142,7 @@
   "rain": {
    "date": "2027-01-02",
    "name": "SUN VALLEY",
-   "v": 0.44
+   "v": 0.51
   },
   "snow": {
    "date": "2027-01-02",
@@ -224,9 +224,9 @@
  },
  "MD": {
   "rain": {
-   "date": "2027-01-01",
-   "name": "GRANTSVILLE",
-   "v": 0.09
+   "date": "2027-01-02",
+   "name": "LEONARDTOWN",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-30",
@@ -310,7 +310,7 @@
   "rain": {
    "date": "2027-01-02",
    "name": "NR CHEROKEE",
-   "v": 0.1
+   "v": 0.12
   },
   "snow": {
    "date": "2026-12-30",
@@ -362,7 +362,7 @@
   },
   "snow": {
    "date": "2027-01-02",
-   "name": "NR RANDOLPH",
+   "name": "WARREN",
    "v": 1.0
   }
  },
@@ -442,7 +442,7 @@
   "rain": {
    "date": "2027-01-02",
    "name": "HAWLEY",
-   "v": 0.1
+   "v": 0.11
   },
   "snow": {
    "date": "2027-01-02",
@@ -514,7 +514,7 @@
   "rain": {
    "date": "2027-01-02",
    "name": "ENTERPRISE",
-   "v": 0.8
+   "v": 0.87
   },
   "snow": {
    "date": "2026-12-31",
