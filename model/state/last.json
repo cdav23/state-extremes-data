@@ -3,7 +3,7 @@
   "rain": {
    "date": "2027-01-02",
    "name": "PORTAGE GLACIER CENTER",
-   "v": 0.98
+   "v": 1.05
   },
   "snow": {
    "date": "2026-12-30",
@@ -226,7 +226,7 @@
   "rain": {
    "date": "2027-01-02",
    "name": "OCEAN CITY",
-   "v": 0.18
+   "v": 0.2
   },
   "snow": {
    "date": "2026-12-30",
