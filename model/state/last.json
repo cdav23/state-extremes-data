@@ -3,7 +3,7 @@
   "rain": {
    "date": "2027-01-02",
    "name": "PORTAGE GLACIER CENTER",
-   "v": 0.5
+   "v": 0.57
   },
   "snow": {
    "date": "2026-12-30",
@@ -14,8 +14,8 @@
  "AL": {
   "rain": {
    "date": "2027-01-02",
-   "name": "NORTHPORT",
-   "v": 0.18
+   "name": "TUSCALOOSA",
+   "v": 0.22
   },
   "snow": {
    "date": "2026-03-16",
@@ -26,8 +26,8 @@
  "AR": {
   "rain": {
    "date": "2027-01-02",
-   "name": "MAMMOTH SPRING",
-   "v": 0.06
+   "name": "EARLE",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-15",
@@ -61,9 +61,9 @@
  },
  "CO": {
   "rain": {
-   "date": "2027-01-01",
-   "name": "NR LYONS",
-   "v": 0.09
+   "date": "2027-01-02",
+   "name": "CORTEZ",
+   "v": 0.12
   },
   "snow": {
    "date": "2026-12-26",
@@ -87,7 +87,7 @@
   "rain": {
    "date": "2027-01-02",
    "name": "GEORGETOWN",
-   "v": 0.18
+   "v": 0.2
   },
   "snow": {
    "date": "2026-03-12",
@@ -110,8 +110,8 @@
  "GA": {
   "rain": {
    "date": "2027-01-02",
-   "name": "TIFTON",
-   "v": 0.09
+   "name": "NR ETON",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-28",
@@ -123,7 +123,7 @@
   "rain": {
    "date": "2027-01-02",
    "name": "NR WAILUA HOMESTEADS",
-   "v": 0.48
+   "v": 0.59
   }
  },
  "IA": {
@@ -225,8 +225,8 @@
  "MD": {
   "rain": {
    "date": "2027-01-02",
-   "name": "SALISBURY",
-   "v": 0.1
+   "name": "OCEAN CITY",
+   "v": 0.13
   },
   "snow": {
    "date": "2026-12-30",
@@ -382,7 +382,7 @@
   "rain": {
    "date": "2027-01-02",
    "name": "NR ALAMO",
-   "v": 0.84
+   "v": 0.89
   },
   "snow": {
    "date": "2027-01-01",
@@ -586,7 +586,7 @@
   "rain": {
    "date": "2027-01-02",
    "name": "NR LANDER",
-   "v": 0.05
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-28",
