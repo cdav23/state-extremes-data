@@ -381,8 +381,8 @@
  "NV": {
   "rain": {
    "date": "2027-01-01",
-   "name": "NR LAS VEGAS",
-   "v": 2.06
+   "name": "NR ALAMO",
+   "v": 2.18
   },
   "snow": {
    "date": "2027-01-01",
@@ -397,9 +397,9 @@
    "v": 0.11
   },
   "snow": {
-   "date": "2026-12-30",
-   "name": "NR PORT HENRY",
-   "v": 5.0
+   "date": "2027-01-01",
+   "name": "CORNING",
+   "v": 2.0
   }
  },
  "OH": {
