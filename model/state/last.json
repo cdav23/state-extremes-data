@@ -141,8 +141,8 @@
  "ID": {
   "rain": {
    "date": "2027-01-01",
-   "name": "WESTON",
-   "v": 0.63
+   "name": "NR MALAD CITY",
+   "v": 0.7
   },
   "snow": {
    "date": "2027-01-01",
@@ -514,7 +514,7 @@
   "rain": {
    "date": "2027-01-01",
    "name": "NR TABIONA",
-   "v": 6.6
+   "v": 7.0
   },
   "snow": {
    "date": "2026-12-31",
