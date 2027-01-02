@@ -3,7 +3,7 @@
   "rain": {
    "date": "2027-01-01",
    "name": "PORTAGE GLACIER CENTER",
-   "v": 2.21
+   "v": 2.28
   },
   "snow": {
    "date": "2026-12-30",
@@ -142,7 +142,7 @@
   "rain": {
    "date": "2027-01-01",
    "name": "LOST RIVER",
-   "v": 1.16
+   "v": 1.29
   },
   "snow": {
    "date": "2027-01-01",
@@ -298,7 +298,7 @@
   "rain": {
    "date": "2027-01-01",
    "name": "WEST YELLOWSTONE",
-   "v": 0.19
+   "v": 0.2
   },
   "snow": {
    "date": "2026-12-31",
@@ -382,7 +382,7 @@
   "rain": {
    "date": "2027-01-01",
    "name": "MERCURY",
-   "v": 2.37
+   "v": 2.41
   },
   "snow": {
    "date": "2027-01-01",
@@ -392,9 +392,9 @@
  },
  "NY": {
   "rain": {
-   "date": "2027-01-01",
-   "name": "NIAGARA FALLS",
-   "v": 0.17
+   "date": "2027-01-02",
+   "name": "DUNKIRK",
+   "v": 0.07
   },
   "snow": {
    "date": "2027-01-02",
@@ -440,9 +440,9 @@
  },
  "PA": {
   "rain": {
-   "date": "2027-01-01",
-   "name": "NEW PARIS",
-   "v": 0.08
+   "date": "2027-01-02",
+   "name": "WILLIAMSPORT",
+   "v": 0.05
   },
   "snow": {
    "date": "2027-01-01",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2027-01-01",
    "name": "NR HOODSPORT",
-   "v": 0.76
+   "v": 0.77
   },
   "snow": {
    "date": "2026-12-27",
