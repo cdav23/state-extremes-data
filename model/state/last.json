@@ -3,7 +3,7 @@
   "rain": {
    "date": "2027-01-02",
    "name": "PORTAGE GLACIER CENTER",
-   "v": 0.41
+   "v": 0.5
   },
   "snow": {
    "date": "2026-12-30",
@@ -14,8 +14,8 @@
  "AL": {
   "rain": {
    "date": "2027-01-02",
-   "name": "NR BROOKWOOD",
-   "v": 0.12
+   "name": "TUSCALOOSA",
+   "v": 0.15
   },
   "snow": {
    "date": "2026-03-16",
@@ -43,15 +43,15 @@
   },
   "snow": {
    "date": "2027-01-02",
-   "name": "NR DOWNTOWN FLAGSTAFF",
-   "v": 9.0
+   "name": "NR ARIZONA SNOWBOWL",
+   "v": 14.0
   }
  },
  "CA": {
   "rain": {
    "date": "2027-01-02",
-   "name": "NR JULIAN",
-   "v": 1.42
+   "name": "RAMONA",
+   "v": 1.44
   },
   "snow": {
    "date": "2027-01-01",
@@ -87,7 +87,7 @@
   "rain": {
    "date": "2027-01-02",
    "name": "GEORGETOWN",
-   "v": 0.13
+   "v": 0.18
   },
   "snow": {
    "date": "2026-03-12",
@@ -286,7 +286,7 @@
   "rain": {
    "date": "2027-01-02",
    "name": "GOLDEN TRI",
-   "v": 0.46
+   "v": 0.52
   },
   "snow": {
    "date": "2026-01-24",
@@ -362,8 +362,8 @@
   },
   "snow": {
    "date": "2027-01-02",
-   "name": "STEWARTSVILLE",
-   "v": 1.6
+   "name": "NR MT. BETHEL",
+   "v": 2.2
   }
  },
  "NM": {
@@ -382,7 +382,7 @@
   "rain": {
    "date": "2027-01-02",
    "name": "NR ALAMO",
-   "v": 0.77
+   "v": 0.84
   },
   "snow": {
    "date": "2027-01-01",
@@ -525,7 +525,7 @@
  "VA": {
   "rain": {
    "date": "2027-01-02",
-   "name": "PORTSMOUTH",
+   "name": "BLAND",
    "v": 0.14
   },
   "snow": {
