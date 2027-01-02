@@ -50,8 +50,8 @@
  "CA": {
   "rain": {
    "date": "2027-01-02",
-   "name": "DESCANSO",
-   "v": 1.65
+   "name": "NR STRAWBERRY",
+   "v": 2.0
   },
   "snow": {
    "date": "2027-01-02",
@@ -86,8 +86,8 @@
  "DE": {
   "rain": {
    "date": "2027-01-02",
-   "name": "NR LONG NECK",
-   "v": 0.25
+   "name": "BETHANY BEACH",
+   "v": 0.26
   },
   "snow": {
    "date": "2026-03-12",
@@ -123,7 +123,7 @@
   "rain": {
    "date": "2027-01-02",
    "name": "NR WAILUA HOMESTEADS",
-   "v": 1.39
+   "v": 1.43
   }
  },
  "IA": {
@@ -142,7 +142,7 @@
   "rain": {
    "date": "2027-01-02",
    "name": "LOST RIVER",
-   "v": 0.97
+   "v": 1.02
   },
   "snow": {
    "date": "2027-01-02",
@@ -260,9 +260,9 @@
  },
  "MN": {
   "rain": {
-   "date": "2027-01-01",
-   "name": "DULUTH",
-   "v": 0.07
+   "date": "2027-01-02",
+   "name": "ELBA",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-25",
@@ -302,8 +302,8 @@
   },
   "snow": {
    "date": "2027-01-02",
-   "name": "NR FRENCHTOWN",
-   "v": 4.0
+   "name": "NR MISSOULA",
+   "v": 5.0
   }
  },
  "NC": {
@@ -429,8 +429,8 @@
  "OR": {
   "rain": {
    "date": "2027-01-02",
-   "name": "MCKAY",
-   "v": 0.12
+   "name": "BROOKINGS",
+   "v": 0.34
   },
   "snow": {
    "date": "2026-12-31",
@@ -441,12 +441,12 @@
  "PA": {
   "rain": {
    "date": "2027-01-02",
-   "name": "NR WILCOX",
-   "v": 0.12
+   "name": "ATLAS",
+   "v": 0.13
   },
   "snow": {
    "date": "2027-01-02",
-   "name": "LE RAYSVILLE",
+   "name": "NR LITCHFIELD",
    "v": 5.0
   }
  },
@@ -501,7 +501,7 @@
  "TX": {
   "rain": {
    "date": "2027-01-02",
-   "name": "LITTLE CYPRESS",
+   "name": "NR SUNSET",
    "v": 0.07
   },
   "snow": {
@@ -514,7 +514,7 @@
   "rain": {
    "date": "2027-01-02",
    "name": "NR OAKLEY",
-   "v": 9.9
+   "v": 13.1
   },
   "snow": {
    "date": "2026-12-31",
@@ -537,8 +537,8 @@
  "VT": {
   "rain": {
    "date": "2027-01-02",
-   "name": "ESSEX JUNCTION",
-   "v": 0.07
+   "name": "NR CHIMNEY HILL",
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-31",
@@ -586,7 +586,7 @@
   "rain": {
    "date": "2027-01-02",
    "name": "NR ALTA",
-   "v": 0.14
+   "v": 0.16
   },
   "snow": {
    "date": "2026-12-28",
