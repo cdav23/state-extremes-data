@@ -3,7 +3,7 @@
   "rain": {
    "date": "2027-01-02",
    "name": "PORTAGE GLACIER CENTER",
-   "v": 0.83
+   "v": 0.86
   },
   "snow": {
    "date": "2026-12-30",
@@ -27,7 +27,7 @@
   "rain": {
    "date": "2027-01-02",
    "name": "MAMMOTH SPRING",
-   "v": 0.08
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-15",
@@ -226,7 +226,7 @@
   "rain": {
    "date": "2027-01-02",
    "name": "OCEAN CITY",
-   "v": 0.17
+   "v": 0.18
   },
   "snow": {
    "date": "2026-12-30",
@@ -358,7 +358,7 @@
   "rain": {
    "date": "2027-01-02",
    "name": "MILLSTONE",
-   "v": 0.28
+   "v": 0.29
   },
   "snow": {
    "date": "2027-01-02",
@@ -393,8 +393,8 @@
  "NY": {
   "rain": {
    "date": "2027-01-02",
-   "name": "MOUNT MORRIS",
-   "v": 0.16
+   "name": "NR OAKFIELD",
+   "v": 0.17
   },
   "snow": {
    "date": "2027-01-02",
@@ -441,7 +441,7 @@
  "PA": {
   "rain": {
    "date": "2027-01-02",
-   "name": "NR LOGANTON",
+   "name": "NR WILCOX",
    "v": 0.12
   },
   "snow": {
@@ -538,7 +538,7 @@
   "rain": {
    "date": "2027-01-02",
    "name": "ESSEX JUNCTION",
-   "v": 0.06
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-31",
@@ -549,8 +549,8 @@
  "WA": {
   "rain": {
    "date": "2027-01-02",
-   "name": "NR LEAVENWORTH",
-   "v": 0.06
+   "name": "ENTIAT",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-27",
