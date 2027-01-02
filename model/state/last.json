@@ -2,8 +2,8 @@
  "AK": {
   "rain": {
    "date": "2027-01-02",
-   "name": "NR CORDOVA",
-   "v": 0.07
+   "name": "PORTAGE GLACIER CENTER",
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-30",
@@ -50,8 +50,8 @@
  "CA": {
   "rain": {
    "date": "2027-01-02",
-   "name": "NR FORT HUNTER LIGGETT",
-   "v": 0.65
+   "name": "NR JULIAN",
+   "v": 0.83
   },
   "snow": {
    "date": "2027-01-01",
@@ -142,7 +142,7 @@
   "rain": {
    "date": "2027-01-02",
    "name": "SUN VALLEY",
-   "v": 0.27
+   "v": 0.36
   },
   "snow": {
    "date": "2027-01-01",
@@ -382,7 +382,7 @@
   "rain": {
    "date": "2027-01-02",
    "name": "NR CALIENTE",
-   "v": 0.22
+   "v": 0.33
   },
   "snow": {
    "date": "2027-01-01",
@@ -394,7 +394,7 @@
   "rain": {
    "date": "2027-01-02",
    "name": "DUNKIRK",
-   "v": 0.11
+   "v": 0.12
   },
   "snow": {
    "date": "2027-01-02",
@@ -428,9 +428,9 @@
  },
  "OR": {
   "rain": {
-   "date": "2027-01-01",
-   "name": "BROOKINGS",
-   "v": 0.64
+   "date": "2027-01-02",
+   "name": "MCKAY",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-31",
@@ -441,8 +441,8 @@
  "PA": {
   "rain": {
    "date": "2027-01-02",
-   "name": "WILLIAMSPORT",
-   "v": 0.08
+   "name": "WEST MILTON",
+   "v": 0.09
   },
   "snow": {
    "date": "2027-01-01",
@@ -513,8 +513,8 @@
  "UT": {
   "rain": {
    "date": "2027-01-02",
-   "name": "LEEDS",
-   "v": 0.51
+   "name": "ENTERPRISE",
+   "v": 0.61
   },
   "snow": {
    "date": "2026-12-31",
@@ -524,9 +524,9 @@
  },
  "VA": {
   "rain": {
-   "date": "2027-01-01",
-   "name": "BAYWOOD",
-   "v": 0.31
+   "date": "2027-01-02",
+   "name": "WILLIAMSBURG",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-30",
@@ -584,9 +584,9 @@
  },
  "WY": {
   "rain": {
-   "date": "2027-01-01",
-   "name": "NR ALTA",
-   "v": 0.79
+   "date": "2027-01-02",
+   "name": "BONDURANT",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-28",
