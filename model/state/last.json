@@ -97,8 +97,8 @@
  },
  "FL": {
   "rain": {
-   "date": "2027-01-01",
-   "name": "ROEVILLE",
+   "date": "2027-01-02",
+   "name": "LAKEWOOD RANCH",
    "v": 0.06
   },
   "snow": {
@@ -123,7 +123,7 @@
   "rain": {
    "date": "2027-01-01",
    "name": "NR WAILUA HOMESTEADS",
-   "v": 1.03
+   "v": 1.04
   }
  },
  "IA": {
@@ -397,9 +397,9 @@
    "v": 0.17
   },
   "snow": {
-   "date": "2027-01-01",
-   "name": "NR ALEXANDER",
-   "v": 4.0
+   "date": "2027-01-02",
+   "name": "NR WAVERLY",
+   "v": 4.3
   }
  },
  "OH": {
@@ -430,7 +430,7 @@
   "rain": {
    "date": "2027-01-01",
    "name": "BROOKINGS",
-   "v": 0.58
+   "v": 0.6
   },
   "snow": {
    "date": "2026-12-31",
@@ -560,9 +560,9 @@
  },
  "WI": {
   "rain": {
-   "date": "2026-12-29",
-   "name": "CAMP DOUGLAS",
-   "v": 0.05
+   "date": "2027-01-01",
+   "name": "JUNEAU",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-25",
