@@ -142,7 +142,7 @@
   "rain": {
    "date": "2027-01-02",
    "name": "SUN VALLEY",
-   "v": 0.4
+   "v": 0.44
   },
   "snow": {
    "date": "2027-01-01",
@@ -285,8 +285,8 @@
  "MS": {
   "rain": {
    "date": "2027-01-02",
-   "name": "STARKVILLE",
-   "v": 0.1
+   "name": "GOLDEN TRI",
+   "v": 0.3
   },
   "snow": {
    "date": "2026-01-24",
@@ -310,7 +310,7 @@
   "rain": {
    "date": "2027-01-02",
    "name": "NR CHEROKEE",
-   "v": 0.09
+   "v": 0.1
   },
   "snow": {
    "date": "2026-12-30",
@@ -404,9 +404,9 @@
  },
  "OH": {
   "rain": {
-   "date": "2027-01-01",
-   "name": "ASHTABULA",
-   "v": 0.07
+   "date": "2027-01-02",
+   "name": "LEESBURG",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-19",
@@ -441,7 +441,7 @@
  "PA": {
   "rain": {
    "date": "2027-01-02",
-   "name": "WILLIAMSPORT",
+   "name": "HAWLEY",
    "v": 0.1
   },
   "snow": {
@@ -489,7 +489,7 @@
  "TN": {
   "rain": {
    "date": "2027-01-02",
-   "name": "HARROGATE",
+   "name": "BENTON",
    "v": 0.06
   },
   "snow": {
@@ -514,7 +514,7 @@
   "rain": {
    "date": "2027-01-02",
    "name": "ENTERPRISE",
-   "v": 0.7
+   "v": 0.8
   },
   "snow": {
    "date": "2026-12-31",
@@ -585,8 +585,8 @@
  "WY": {
   "rain": {
    "date": "2027-01-02",
-   "name": "BONDURANT",
-   "v": 0.06
+   "name": "NR LANDER",
+   "v": 0.05
   },
   "snow": {
    "date": "2026-12-28",
