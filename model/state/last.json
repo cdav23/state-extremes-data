@@ -3,7 +3,7 @@
   "rain": {
    "date": "2027-01-02",
    "name": "PORTAGE GLACIER CENTER",
-   "v": 0.79
+   "v": 0.83
   },
   "snow": {
    "date": "2026-12-30",
@@ -39,7 +39,7 @@
   "rain": {
    "date": "2027-01-02",
    "name": "PRESCOTT",
-   "v": 5.0
+   "v": 6.0
   },
   "snow": {
    "date": "2027-01-02",
@@ -50,8 +50,8 @@
  "CA": {
   "rain": {
    "date": "2027-01-02",
-   "name": "DESCANSO",
-   "v": 1.51
+   "name": "NR JULIAN",
+   "v": 1.52
   },
   "snow": {
    "date": "2027-01-01",
@@ -298,7 +298,7 @@
   "rain": {
    "date": "2027-01-02",
    "name": "NR SOUTH BROWNING",
-   "v": 0.3
+   "v": 0.34
   },
   "snow": {
    "date": "2027-01-02",
@@ -309,8 +309,8 @@
  "NC": {
   "rain": {
    "date": "2027-01-02",
-   "name": "FOSCOE",
-   "v": 0.2
+   "name": "NR CHEROKEE",
+   "v": 0.23
   },
   "snow": {
    "date": "2026-12-30",
@@ -370,7 +370,7 @@
   "rain": {
    "date": "2027-01-02",
    "name": "RESERVE",
-   "v": 0.64
+   "v": 0.66
   },
   "snow": {
    "date": "2026-12-24",
@@ -393,8 +393,8 @@
  "NY": {
   "rain": {
    "date": "2027-01-02",
-   "name": "NR OAKFIELD",
-   "v": 0.14
+   "name": "MOUNT MORRIS",
+   "v": 0.16
   },
   "snow": {
    "date": "2027-01-02",
@@ -513,8 +513,8 @@
  "UT": {
   "rain": {
    "date": "2027-01-02",
-   "name": "NR IVINS",
-   "v": 1.47
+   "name": "NR TABIONA",
+   "v": 6.7
   },
   "snow": {
    "date": "2026-12-31",
