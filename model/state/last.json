@@ -3,7 +3,7 @@
   "rain": {
    "date": "2027-01-01",
    "name": "PORTAGE GLACIER CENTER",
-   "v": 1.88
+   "v": 2.0
   },
   "snow": {
    "date": "2026-12-30",
@@ -226,7 +226,7 @@
   "rain": {
    "date": "2027-01-01",
    "name": "GRANTSVILLE",
-   "v": 0.08
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-30",
@@ -394,7 +394,7 @@
   "rain": {
    "date": "2027-01-01",
    "name": "NIAGARA FALLS",
-   "v": 0.13
+   "v": 0.17
   },
   "snow": {
    "date": "2027-01-01",
@@ -406,7 +406,7 @@
   "rain": {
    "date": "2027-01-01",
    "name": "ASHTABULA",
-   "v": 0.06
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-19",
@@ -445,9 +445,9 @@
    "v": 0.08
   },
   "snow": {
-   "date": "2026-12-30",
-   "name": "HUFFS CHURCH",
-   "v": 1.8
+   "date": "2027-01-01",
+   "name": "NR LITCHFIELD",
+   "v": 2.0
   }
  },
  "RI": {
