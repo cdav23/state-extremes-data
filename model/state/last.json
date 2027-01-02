@@ -3,7 +3,7 @@
   "rain": {
    "date": "2027-01-02",
    "name": "PORTAGE GLACIER CENTER",
-   "v": 0.3
+   "v": 0.41
   },
   "snow": {
    "date": "2026-12-30",
@@ -15,7 +15,7 @@
   "rain": {
    "date": "2027-01-02",
    "name": "NR BROOKWOOD",
-   "v": 0.1
+   "v": 0.12
   },
   "snow": {
    "date": "2026-03-16",
@@ -50,8 +50,8 @@
  "CA": {
   "rain": {
    "date": "2027-01-02",
-   "name": "MONTEREY PENINSULA",
-   "v": 1.97
+   "name": "RAMONA",
+   "v": 1.4
   },
   "snow": {
    "date": "2027-01-01",
@@ -85,8 +85,8 @@
  },
  "DE": {
   "rain": {
-   "date": "2026-12-30",
-   "name": "TOWNSEND",
+   "date": "2027-01-02",
+   "name": "GEORGETOWN",
    "v": 0.11
   },
   "snow": {
@@ -145,8 +145,8 @@
    "v": 0.44
   },
   "snow": {
-   "date": "2027-01-01",
-   "name": "NR SODA SPRINGS",
+   "date": "2027-01-02",
+   "name": "MOORE",
    "v": 9.0
   }
  },
@@ -286,7 +286,7 @@
   "rain": {
    "date": "2027-01-02",
    "name": "GOLDEN TRI",
-   "v": 0.3
+   "v": 0.46
   },
   "snow": {
    "date": "2026-01-24",
@@ -357,8 +357,8 @@
  "NJ": {
   "rain": {
    "date": "2027-01-02",
-   "name": "MILLSTONE",
-   "v": 0.16
+   "name": "ANDOVER",
+   "v": 0.05
   },
   "snow": {
    "date": "2027-01-02",
@@ -382,7 +382,7 @@
   "rain": {
    "date": "2027-01-02",
    "name": "NR ALAMO",
-   "v": 0.66
+   "v": 0.77
   },
   "snow": {
    "date": "2027-01-01",
@@ -416,9 +416,9 @@
  },
  "OK": {
   "rain": {
-   "date": "2027-01-01",
-   "name": "NR PINK",
-   "v": 0.09
+   "date": "2027-01-02",
+   "name": "SEWARD",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-23",
@@ -489,8 +489,8 @@
  "TN": {
   "rain": {
    "date": "2027-01-02",
-   "name": "BENTON",
-   "v": 0.06
+   "name": "NR OCOEE",
+   "v": 0.1
   },
   "snow": {
    "date": "2026-12-28",
@@ -525,8 +525,8 @@
  "VA": {
   "rain": {
    "date": "2027-01-02",
-   "name": "BLAND",
-   "v": 0.1
+   "name": "NEWPORT NEWS",
+   "v": 0.12
   },
   "snow": {
    "date": "2026-12-30",
