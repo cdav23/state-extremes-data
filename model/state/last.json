@@ -14,8 +14,8 @@
  "AL": {
   "rain": {
    "date": "2027-01-02",
-   "name": "TUSCALOOSA",
-   "v": 0.22
+   "name": "NORTHPORT",
+   "v": 0.23
   },
   "snow": {
    "date": "2026-03-16",
@@ -26,7 +26,7 @@
  "AR": {
   "rain": {
    "date": "2027-01-02",
-   "name": "EARLE",
+   "name": "MAMMOTH SPRING",
    "v": 0.07
   },
   "snow": {
@@ -123,7 +123,7 @@
   "rain": {
    "date": "2027-01-02",
    "name": "NR WAILUA HOMESTEADS",
-   "v": 0.59
+   "v": 0.88
   }
  },
  "IA": {
@@ -298,7 +298,7 @@
   "rain": {
    "date": "2027-01-02",
    "name": "NR SOUTH BROWNING",
-   "v": 0.22
+   "v": 0.24
   },
   "snow": {
    "date": "2026-12-31",
@@ -358,7 +358,7 @@
   "rain": {
    "date": "2027-01-02",
    "name": "MILLSTONE",
-   "v": 0.22
+   "v": 0.24
   },
   "snow": {
    "date": "2027-01-02",
@@ -370,7 +370,7 @@
   "rain": {
    "date": "2027-01-02",
    "name": "RESERVE",
-   "v": 0.36
+   "v": 0.6
   },
   "snow": {
    "date": "2026-12-24",
@@ -501,8 +501,8 @@
  "TX": {
   "rain": {
    "date": "2027-01-02",
-   "name": "SHAVANO PARK",
-   "v": 0.22
+   "name": "LITTLE CYPRESS",
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-24",
@@ -586,7 +586,7 @@
   "rain": {
    "date": "2027-01-02",
    "name": "NR LANDER",
-   "v": 0.07
+   "v": 0.09
   },
   "snow": {
    "date": "2026-12-28",
