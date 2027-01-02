@@ -86,8 +86,8 @@
  "DE": {
   "rain": {
    "date": "2027-01-02",
-   "name": "GEORGETOWN",
-   "v": 0.2
+   "name": "NR LONG NECK",
+   "v": 0.24
   },
   "snow": {
    "date": "2026-03-12",
@@ -142,7 +142,7 @@
   "rain": {
    "date": "2027-01-02",
    "name": "SUN VALLEY",
-   "v": 0.6
+   "v": 0.73
   },
   "snow": {
    "date": "2027-01-02",
@@ -309,8 +309,8 @@
  "NC": {
   "rain": {
    "date": "2027-01-02",
-   "name": "NR FRANKLIN",
-   "v": 0.16
+   "name": "NR CHEROKEE",
+   "v": 0.17
   },
   "snow": {
    "date": "2026-12-30",
@@ -344,9 +344,9 @@
  },
  "NH": {
   "rain": {
-   "date": "2027-01-01",
+   "date": "2027-01-02",
    "name": "NR LOUDON",
-   "v": 0.12
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-21",
@@ -381,8 +381,8 @@
  "NV": {
   "rain": {
    "date": "2027-01-02",
-   "name": "NR ALAMO",
-   "v": 0.89
+   "name": "NR CALIENTE",
+   "v": 2.68
   },
   "snow": {
    "date": "2027-01-01",
@@ -406,7 +406,7 @@
   "rain": {
    "date": "2027-01-02",
    "name": "LEESBURG",
-   "v": 0.06
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-19",
@@ -513,8 +513,8 @@
  "UT": {
   "rain": {
    "date": "2027-01-02",
-   "name": "ENTERPRISE",
-   "v": 0.89
+   "name": "NR IVINS",
+   "v": 0.92
   },
   "snow": {
    "date": "2026-12-31",
