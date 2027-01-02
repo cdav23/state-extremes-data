@@ -2,8 +2,8 @@
  "AK": {
   "rain": {
    "date": "2027-01-02",
-   "name": "NR SUNRISE",
-   "v": 0.11
+   "name": "PORTAGE GLACIER CENTER",
+   "v": 0.22
   },
   "snow": {
    "date": "2026-12-30",
@@ -50,8 +50,8 @@
  "CA": {
   "rain": {
    "date": "2027-01-02",
-   "name": "NR JULIAN",
-   "v": 0.83
+   "name": "MONTEREY PENINSULA",
+   "v": 1.37
   },
   "snow": {
    "date": "2027-01-01",
@@ -111,7 +111,7 @@
   "rain": {
    "date": "2027-01-02",
    "name": "TIFTON",
-   "v": 0.05
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-28",
@@ -121,9 +121,9 @@
  },
  "HI": {
   "rain": {
-   "date": "2027-01-01",
-   "name": "NR WAILUA HOMESTEADS",
-   "v": 1.24
+   "date": "2027-01-02",
+   "name": "KAAAWA",
+   "v": 0.09
   }
  },
  "IA": {
@@ -142,7 +142,7 @@
   "rain": {
    "date": "2027-01-02",
    "name": "SUN VALLEY",
-   "v": 0.36
+   "v": 0.4
   },
   "snow": {
    "date": "2027-01-01",
@@ -297,8 +297,8 @@
  "MT": {
   "rain": {
    "date": "2027-01-02",
-   "name": "NR GILMAN",
-   "v": 0.08
+   "name": "NR AUGUSTA",
+   "v": 0.1
   },
   "snow": {
    "date": "2026-12-31",
@@ -381,8 +381,8 @@
  "NV": {
   "rain": {
    "date": "2027-01-02",
-   "name": "NR CALIENTE",
-   "v": 0.33
+   "name": "NR ALAMO",
+   "v": 0.45
   },
   "snow": {
    "date": "2027-01-01",
@@ -429,7 +429,7 @@
  "OR": {
   "rain": {
    "date": "2027-01-02",
-   "name": "MCKAY",
+   "name": "ONTARIO",
    "v": 0.06
   },
   "snow": {
@@ -514,7 +514,7 @@
   "rain": {
    "date": "2027-01-02",
    "name": "ENTERPRISE",
-   "v": 0.61
+   "v": 0.7
   },
   "snow": {
    "date": "2026-12-31",
@@ -525,8 +525,8 @@
  "VA": {
   "rain": {
    "date": "2027-01-02",
-   "name": "WILLIAMSBURG",
-   "v": 0.05
+   "name": "BLAND",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-30",
@@ -548,9 +548,9 @@
  },
  "WA": {
   "rain": {
-   "date": "2027-01-01",
-   "name": "NR HOODSPORT",
-   "v": 0.77
+   "date": "2027-01-02",
+   "name": "AUBURN",
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-27",
