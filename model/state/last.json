@@ -50,8 +50,8 @@
  "CA": {
   "rain": {
    "date": "2027-01-02",
-   "name": "RAMONA",
-   "v": 1.44
+   "name": "NR JULIAN",
+   "v": 1.48
   },
   "snow": {
    "date": "2027-01-01",
@@ -111,7 +111,7 @@
   "rain": {
    "date": "2027-01-02",
    "name": "NR ETON",
-   "v": 0.07
+   "v": 0.08
   },
   "snow": {
    "date": "2026-12-28",
@@ -123,14 +123,14 @@
   "rain": {
    "date": "2027-01-02",
    "name": "NR WAILUA HOMESTEADS",
-   "v": 0.33
+   "v": 0.48
   }
  },
  "IA": {
   "rain": {
    "date": "2027-01-02",
    "name": "ORLEANS",
-   "v": 0.05
+   "v": 0.07
   },
   "snow": {
    "date": "2026-12-24",
@@ -142,7 +142,7 @@
   "rain": {
    "date": "2027-01-02",
    "name": "SUN VALLEY",
-   "v": 0.51
+   "v": 0.6
   },
   "snow": {
    "date": "2027-01-02",
@@ -225,8 +225,8 @@
  "MD": {
   "rain": {
    "date": "2027-01-02",
-   "name": "LEONARDTOWN",
-   "v": 0.07
+   "name": "SALISBURY",
+   "v": 0.1
   },
   "snow": {
    "date": "2026-12-30",
@@ -297,8 +297,8 @@
  "MT": {
   "rain": {
    "date": "2027-01-02",
-   "name": "NR AUGUSTA",
-   "v": 0.17
+   "name": "NR SOUTH BROWNING",
+   "v": 0.19
   },
   "snow": {
    "date": "2026-12-31",
@@ -309,8 +309,8 @@
  "NC": {
   "rain": {
    "date": "2027-01-02",
-   "name": "NR CHEROKEE",
-   "v": 0.12
+   "name": "NR FRANKLIN",
+   "v": 0.16
   },
   "snow": {
    "date": "2026-12-30",
@@ -406,7 +406,7 @@
   "rain": {
    "date": "2027-01-02",
    "name": "LEESBURG",
-   "v": 0.05
+   "v": 0.06
   },
   "snow": {
    "date": "2026-12-19",
@@ -429,7 +429,7 @@
  "OR": {
   "rain": {
    "date": "2027-01-02",
-   "name": "MCKAY",
+   "name": "NR MAPLETON",
    "v": 0.09
   },
   "snow": {
@@ -502,7 +502,7 @@
   "rain": {
    "date": "2027-01-02",
    "name": "SHAVANO PARK",
-   "v": 0.15
+   "v": 0.18
   },
   "snow": {
    "date": "2026-12-24",
@@ -514,7 +514,7 @@
   "rain": {
    "date": "2027-01-02",
    "name": "ENTERPRISE",
-   "v": 0.87
+   "v": 0.89
   },
   "snow": {
    "date": "2026-12-31",
@@ -525,8 +525,8 @@
  "VA": {
   "rain": {
    "date": "2027-01-02",
-   "name": "BLAND",
-   "v": 0.14
+   "name": "PORTSMOUTH",
+   "v": 0.26
   },
   "snow": {
    "date": "2026-12-30",
