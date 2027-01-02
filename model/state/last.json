@@ -39,7 +39,7 @@
   "rain": {
    "date": "2027-01-02",
    "name": "PRESCOTT",
-   "v": 6.0
+   "v": 7.0
   },
   "snow": {
    "date": "2027-01-02",
@@ -393,8 +393,8 @@
  "NY": {
   "rain": {
    "date": "2027-01-02",
-   "name": "NR OAKFIELD",
-   "v": 0.17
+   "name": "MOUNT MORRIS",
+   "v": 0.19
   },
   "snow": {
    "date": "2027-01-02",
