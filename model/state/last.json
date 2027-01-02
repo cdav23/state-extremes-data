@@ -3,7 +3,7 @@
   "rain": {
    "date": "2027-01-01",
    "name": "PORTAGE GLACIER CENTER",
-   "v": 1.6
+   "v": 1.76
   },
   "snow": {
    "date": "2026-12-30",
@@ -123,7 +123,7 @@
   "rain": {
    "date": "2027-01-01",
    "name": "NR WAILUA HOMESTEADS",
-   "v": 0.87
+   "v": 0.97
   }
  },
  "IA": {
@@ -262,7 +262,7 @@
   "rain": {
    "date": "2027-01-01",
    "name": "WORTHINGTON",
-   "v": 0.09
+   "v": 0.1
   },
   "snow": {
    "date": "2026-12-25",
@@ -382,7 +382,7 @@
   "rain": {
    "date": "2027-01-01",
    "name": "NR LAS VEGAS",
-   "v": 2.02
+   "v": 2.06
   },
   "snow": {
    "date": "2027-01-01",
@@ -394,7 +394,7 @@
   "rain": {
    "date": "2027-01-01",
    "name": "NIAGARA FALLS",
-   "v": 0.1
+   "v": 0.11
   },
   "snow": {
    "date": "2026-12-30",
@@ -550,7 +550,7 @@
   "rain": {
    "date": "2027-01-01",
    "name": "NR HOODSPORT",
-   "v": 0.72
+   "v": 0.74
   },
   "snow": {
    "date": "2026-12-27",
